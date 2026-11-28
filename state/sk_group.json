@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://biz.sbs.co.kr/article_hub/20000349059?division=NAVER",
-  "https://www.job-post.co.kr/news/articleView.html?idxno=241275",
-  "https://www.mk.co.kr/article/12219355",
-  "https://www.m-i.kr/news/articleView.html?idxno=2023868",
-  "https://sateconomy.co.kr/news/view/1065589134965149",
   "https://www.incheontoday.com/news/articleView.html?idxno=326956",
   "https://www.dt.co.kr/article/12097429",
   "https://www.fnnews.com/news/202611261412009758",
@@ -2999,14 +2994,14 @@
   "https://www.sentv.co.kr/article/view/sentv202611290002",
   "https://www.apnews.kr/news/articleView.html?idxno=3053674",
   "https://www.straightnews.co.kr/news/articleView.html?idxno=316471",
-  "https://www.jnilbo.com/news/articleView.html?idxno=90000087604"
+  "https://www.jnilbo.com/news/articleView.html?idxno=90000087604",
+  "https://www.autodaily.co.kr/news/articleView.html?idxno=602536",
+  "https://www.busan.com/view/busan/view.php?code=2026112908074964213",
+  "https://www.hankyung.com/article/202611275447i",
+  "https://www.tokenpost.kr/news/insights/445950",
+  "https://biz.chosun.com/science-chosun/bio/2026/11/29/SHMRZY6WURHUVARCLJC4JHYNKQ/"
  ],
  "seen_titles": [
-  "15개국에수출되는K핸드드립드리퍼…SK케미칼‘에코젠’으로열손실...",
-  "[셀럽의한수]지표로뜯어본소신발언\"코스피지금저점아니다\"",
-  "SK그룹채무보증34조원…SK온·SK이노베이션에83%집중",
-  "[투자전략따라잡기]복귀하자마자미의회소환엔비디아주가,또출렁...",
-  "실리콘투3만원선회복…북미유통매출확대",
   "핸드볼H리그두산,주축선수들의은퇴와이적…세대교체와새전력구...",
   "[기획]2배늘어난대미무역흑자…관세불확실성에K-산업긴장",
   "ETF512조시대의역설…상품은늘었는데투자처는반도체에집중",
@@ -6001,7 +5996,12 @@
   "하반기증시급락에황제주4개로줄어…SK하이닉스도위태",
   "그룹밖수주로152%↑…증권가,강정석'비티젠투자'에힘싣는다",
   "SK온,헝가리서발달장애인음악축제3년째개최",
-  "800조호남반도체,美는왜'과잉생산'이라하나"
+  "800조호남반도체,美는왜'과잉생산'이라하나",
+  "LTE꼬리표뗀'진짜5G⋯이통3사,'기업맞춤형'서비스본격화",
+  "‘반토막코스피’에촛불든투자자들…분노의함성·추모묵념도",
+  "대기업도다제쳤는데'증발'…1위타이틀내던진속사정[허진의테크...",
+  "[온체인주식선물]SK하이닉스,정규장종가보다0.59%웃돈",
+  "AI안경으로엿볼라…바이오기업금속탐지에특수보안용지까지"
  ],
  "recent_sigs": [
   [
@@ -6223,9 +6223,25 @@
   [
    "2026-11-29T08:31:09.876952+09:00",
    "호남 이라 800조 과잉생산 하나 반도체"
+  ],
+  [
+   "2026-11-29T08:40:59.335249+09:00",
+   "코스피 추모 반토막 투자자들 분노의 묵념도 함성 촛불든"
+  ],
+  [
+   "2026-11-29T08:40:59.335249+09:00",
+   "타이틀 속사정 증발 허진의 테크 1위 대기업도 제쳤는데 내던진"
+  ],
+  [
+   "2026-11-29T08:40:59.335249+09:00",
+   "웃돈 SK하이닉스 정규장 종가보다"
+  ],
+  [
+   "2026-11-29T08:40:59.335249+09:00",
+   "보안 엿볼라 AI 기업 금속 특수 용지까지 안경으로 탐지에 바이오"
   ]
  ],
- "last_run": "2026-11-29T08:31:20.987110+09:00",
+ "last_run": "2026-11-29T08:41:12.817010+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
