@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://biz.sbs.co.kr/article_hub/20000349109?division=NAVER",
-  "https://view.asiae.co.kr/article/2026112615375874843",
-  "http://www.enewstoday.co.kr/news/articleView.html?idxno=2497609",
-  "http://www.datanews.co.kr/news/article.html?no=147886",
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=887675",
-  "https://www.impacton.net/news/articleView.html?idxno=30854",
-  "http://www.newsprime.co.kr/news/article.html?no=756693",
   "https://www.kyeonggi.com/article/20261126580205",
   "https://www.thelec.kr/news/articleView.html?idxno=65954",
   "http://www.smedaily.co.kr/news/articleView.html?idxno=366678",
@@ -2999,16 +2992,16 @@
   "https://www.wikitree.co.kr/articles/1177665",
   "https://www.asiatime.co.kr/article/20261129500020",
   "https://www.seoul.co.kr/news/economy/securities/2026/11/29/20261129500020?wlog_tag3=naver",
-  "http://www.4th.kr/news/articleView.html?idxno=2122917"
+  "http://www.4th.kr/news/articleView.html?idxno=2122917",
+  "http://www.inews24.com/view/2031560",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509245",
+  "https://www.nextdaily.co.kr/news/articleView.html?idxno=255442",
+  "http://www.press9.kr/news/articleView.html?idxno=87198",
+  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088842",
+  "https://view.asiae.co.kr/article/2026112910151342335",
+  "https://www.chosun.com/economy/stock-finance/2026/11/29/GK4NWUZMLBDMJLDPFS3VEEKR5A/"
  ],
  "seen_titles": [
-  "[속보]삼성전자0.47%,SK하이닉스2.28%동반상승마감",
-  "SK이노·IET합병,5년치비용절감과맞바꾼'주식매수청구상향'",
-  "[산업Pick]현대엔지니어링·한화오션·한화첨단소재,발전수주·방산...",
-  "中화웨이·창신,첨단메모리개발급피치,삼성·SK하이닉스에도전장",
-  "17만전자·100만닉스사수…코스피4700선회복",
-  "시흥시,주차장·산단지붕서연1600만㎾h'햇빛노다지'캔다",
-  "경제5단체수장인선줄줄이···재계'싱크탱크'판도바뀌나",
   "SK에코플랜트,‘2026콘테크미트업데이’시상식개최",
   "[마켓H]거래위축에흔들린실적…카카오페이증권IB로뒤늦은확장",
   "【기획①】삼성전자·유한양행·오뚜기…이해관계자조사로본지속가...",
@@ -6001,7 +5994,14 @@
   "최상위권수험생6명중1명이지원…의대대신주목받는'이학과'",
   "돌아온젠슨황,이번엔美의회시험대…엔비디아위기지속",
   "“주식안한사람이승자”곳곳에서곡소리…AI뉴스하나에한국증시...",
-  "한국서10년,헝가리서3년…SK온이넓힌발달장애음악인의무대"
+  "한국서10년,헝가리서3년…SK온이넓힌발달장애음악인의무대",
+  "SK,K-AI얼라이언스제대로…\"100개사·기업가치100조목표\"",
+  "SK,AI생태계100조원키운다…SK하이닉스부터전력·로봇주까지들썩이...",
+  "K-AI얼라이언스,서울밋업개최…유영상'AI플라이휠,고객가치중심...",
+  "SK,국내AI기업역량결집…인프라넘어서비스수익화전환모색",
+  "박홍배의원,부전~마산복선전철조기완전개통촉구",
+  "동문회를하노이에서…UNIST서배운베트남인재,산업·학계잇는가교...",
+  "집단소송법전산업으로확산되나…긴장하는투자자들"
  ],
  "recent_sigs": [
   [
@@ -6379,9 +6379,21 @@
   [
    "2026-11-29T10:11:09.029931+09:00",
    "한국서 무대 음악인의 헝가리서 3년 10년 발달장애 넓힌 SK온이"
+  ],
+  [
+   "2026-11-29T10:21:02.722841+09:00",
+   "부전 박홍배 촉구 마산 복선전철 의원 조기 완전개통"
+  ],
+  [
+   "2026-11-29T10:21:02.722841+09:00",
+   "잇는 베트남 인재 가교 산업 동문회를 UNIST서 하노이에서 학계 배운"
+  ],
+  [
+   "2026-11-29T10:21:02.722841+09:00",
+   "집단소송법 투자자들 긴장하는 확산되나 산업으로"
   ]
  ],
- "last_run": "2026-11-29T10:11:25.770090+09:00",
+ "last_run": "2026-11-29T10:21:14.057875+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
