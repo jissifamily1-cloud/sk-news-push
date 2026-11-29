@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "http://www.newstomato.com/ReadNews.aspx?no=1321974&inflow=N",
-  "https://biz.sbs.co.kr/article_hub/20000349111?division=NAVER",
-  "https://www.edaily.co.kr/News/Read?newsId=03545686645649656&mediaCodeNo=257",
-  "https://www.yna.co.kr/view/AKR20261126136100017?input=1195m",
-  "https://en.yna.co.kr/view/AEN20261126008900320?input=2106m",
-  "http://www.metroseoul.co.kr/article/20261126500471",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=508482",
   "https://www.gukjenews.com/news/articleView.html?idxno=3764135",
   "https://www.namdonews.com/news/articleView.html?idxno=930586",
   "https://www.besteleven.com/news/articleView.html?idxno=314360",
@@ -2999,16 +2992,16 @@
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509252",
   "https://www.cfnews.kr/news/article.html?no=113803",
   "https://www.ddaily.co.kr/page/view/2026112901580022012",
-  "https://www.ddaily.co.kr/page/view/2026112909023807146"
+  "https://www.ddaily.co.kr/page/view/2026112909023807146",
+  "https://news.mtn.co.kr/article/2026112910265067296",
+  "https://biz.sbs.co.kr/article_hub/20000349525?division=NAVER",
+  "https://biz.sbs.co.kr/article_hub/20000349526?division=NAVER",
+  "https://www.news1.kr/industry/company/6369394",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509264",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509263",
+  "https://zdnet.co.kr/view/?no=20261128125236"
  ],
  "seen_titles": [
-  "코스피,급락하루만에반등했지만…0.29%오른4711.21마감",
-  "개미·외인팔고기관1조매수…코스피4711선방어",
-  "SKT·KT·LG유플러스,5G단독모드전국망시대개막…맞춤형통신서비스...",
-  "“수익의3배밖에”…시총까지꺼낸한은총재,반도체저평가지적",
-  "시총1000조붕괴삼전·100만원위협하닉…목표주가도줄하향",
-  "7년만에'진짜5G'시대…내통신요금은?",
-  "스틱얼터너티브,수서로즈데일빌딩2700억에인수",
   "\"내년AI산업더큰빅뱅…韓,美·中과최첨단AI경쟁해야\"",
   "KOSPI200ClosingPriceList-3",
   "삼성·SK,中YMTC와불편한공생···고부가낸드로차별화",
@@ -6001,7 +5994,14 @@
   "삼성전자로봇손에폴더블기술심었다…에스피지·에스비비테크주목",
   "[법정24]SK그룹경영권도흔들릴까…영풍제지창업주'35세연하배우자...",
   "판커진3차ESS,삼성SDI웃었다…SK온도물량확대[위클리배터리]",
-  "HBM4·파운드리승진자몰아준삼성인사…젠슨황복귀속美대중규..."
+  "HBM4·파운드리승진자몰아준삼성인사…젠슨황복귀속美대중규...",
+  "반도체호황에도소비회복더뎌…4%성장속경제양극화심화",
+  "반도체관세리스크재부상…삼성·SK경영셈법복잡",
+  "1년새4배성장한메모리시장…올해1조달러육박",
+  "\"AI투자,돈버는서비스로못이어져\"…SK,AI기업100곳결집",
+  "AI데이터센터가불붙인에너지株…비에이치아이·두산퓨얼셀'폭풍쇼'",
+  "ISC가끌고동박이발목잡나…SKC앞에놓인두가지숙제",
+  "인력판다시짜는글로벌IT…어떤직무에힘싣나"
  ],
  "recent_sigs": [
   [
@@ -6407,9 +6407,25 @@
   [
    "2026-11-29T10:31:17.707988+09:00",
    "대중 HBM4 승진자 몰아준 삼성 인사 젠슨 복귀 파운드리"
+  ],
+  [
+   "2026-11-29T10:41:04.996528+09:00",
+   "데이터센터가 불붙인 두산퓨얼셀 AI 비에이치아이 에너지 폭풍쇼"
+  ],
+  [
+   "2026-11-29T10:41:04.996528+09:00",
+   "결집 이어져 돈버는 100곳 서비스로 AI투자 AI기업"
+  ],
+  [
+   "2026-11-29T10:41:04.996528+09:00",
+   "ISC가 SKC 앞에 동박이 잡나 놓인 숙제 가지 끌고 발목"
+  ],
+  [
+   "2026-11-29T10:41:04.996528+09:00",
+   "인력 글로벌 IT 직무에 짜는 어떤 다시 싣나"
   ]
  ],
- "last_run": "2026-11-29T10:31:31.215763+09:00",
+ "last_run": "2026-11-29T10:41:18.569750+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
