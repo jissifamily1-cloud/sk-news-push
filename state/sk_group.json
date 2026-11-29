@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.thelec.kr/news/articleView.html?idxno=65989",
-  "https://www.straightnews.co.kr/news/articleView.html?idxno=316332",
-  "https://economist.co.kr/article/view/ecn202611260063",
-  "https://www.etnews.com/20261126000530",
-  "https://www.businesskorea.co.kr/news/articleView.html?idxno=282318",
-  "https://www.hankyung.com/article/2026112631101",
   "http://www.breaknews.com/1254434",
   "https://www.mt.co.kr/policy/2026/11/26/2026112617493645042",
   "https://www.hellot.net/news/article.html?no=116664",
@@ -2999,15 +2993,15 @@
   "https://www.bigtanews.co.kr/article/view/big202611290007",
   "https://news.tvchosun.com/site/data/html_dir/2026/11/29/2026112990114.html",
   "https://www.newspim.com/news/view/20261129000151",
-  "https://www.mk.co.kr/article/12221209"
+  "https://www.mk.co.kr/article/12221209",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719019",
+  "http://www.kwangju.co.kr/article.php?aid=1795950300805822277",
+  "https://www.hankyung.com/article/2026112751716",
+  "https://www.hankyung.com/article/2026112748906",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4447111",
+  "http://sateconomy.co.kr/news/view/1065610692165526"
  ],
  "seen_titles": [
-  "LTE의존안하는'진짜5G'시대열린다:SK텔레콤·KT·LG유플러스전국...",
-  "최태원측\"화해권고확정7일내9440억전액지급,지연이자5%\"제안",
-  "D램은품귀,낸드는하락…반도체슈퍼사이클균열조짐",
-  "“‘AI거품론’에메모리가격하락우려까지”…삼성·SK,위기커지나",
-  "5G통신품질도상품화…정부,망중립성기준손질",
-  "삼성전자·SK하이닉스\"오너만책임경영?\"…코스피고점이후임원자사...",
   "최태원'일주일내재산분할금9440억·지연이자지급'제안했다",
   "“삼성전자15%폭락차트보더니결국눈물”…생방송중무너진증시...",
   "[ClosingMarket]SeoulStocksFinishBarelyHigherAfterEarlyReboun",
@@ -6001,7 +5995,13 @@
   "[쇼츠뉴스]널뛰기한주보낸코스피,청문회고비넘을까",
   "[트렌드'요즘']한공장에사장님이7명…중소기업의생존법'뭉쳐야산...",
   "[프로축구]'최병찬해트트릭'강원,인천에4-1압승",
-  "라면·떡볶이·사과…11월‘빨간맛’축제흥행몰이[제철축제]"
+  "라면·떡볶이·사과…11월‘빨간맛’축제흥행몰이[제철축제]",
+  "금감원,증시급락에ELS점검강화...PB영업관행도손본다",
+  "위기의호남…국가재정투입해산업경쟁력키워야",
+  "널뛰기장세속기관이산로봇·바이오주…개미는팔았다[한경우의돈...",
+  "올해'산타랠리'없다는데…12월내계좌도피처는OOO[투자톡]",
+  "태평양장윤제\"내년주총,법적문제없어도주주기준통과해야\"",
+  "SK에코플랜트,싱가포르투자법인청산명령…744억원과거채권향방주..."
  ],
  "recent_sigs": [
   [
@@ -6431,9 +6431,29 @@
   [
    "2026-11-29T20:01:17.741298+09:00",
    "흥행몰이 11월 사과 축제 라면 빨간 떡볶이"
+  ],
+  [
+   "2026-11-29T20:11:03.207311+09:00",
+   "국가재정 호남 산업 위기의 경쟁력 키워야 투입해"
+  ],
+  [
+   "2026-11-29T20:11:03.207311+09:00",
+   "팔았다 기관이 바이오주 한경우의 장세 널뛰기 개미는 로봇"
+  ],
+  [
+   "2026-11-29T20:11:03.207311+09:00",
+   "올해 도피처는 계좌 없다는데 랠리 산타 OOO 12월"
+  ],
+  [
+   "2026-11-29T20:11:03.207311+09:00",
+   "태평양 주주기준 내년 통과해야 주총 없어도 법적문제 장윤제"
+  ],
+  [
+   "2026-11-29T20:11:03.207311+09:00",
+   "싱가포르 채권 744억원 향방 과거 명령 SK에코플랜트 투자법인 청산"
   ]
  ],
- "last_run": "2026-11-29T20:01:23.898299+09:00",
+ "last_run": "2026-11-29T20:11:28.708481+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
