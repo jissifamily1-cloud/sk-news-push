@@ -1,6 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newsian.co.kr/news/articleView.html?idxno=101520",
   "https://www.socialvalue.kr/news/view/1065596576589648",
   "https://www.cstimes.com/news/articleView.html?idxno=728405",
   "http://www.metroseoul.co.kr/article/20261118500359",
@@ -2999,10 +2998,10 @@
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868941&plink=ORI&cooper=NAVER",
   "https://www.newsclaim.co.kr/news/articleView.html?idxno=3083203",
   "https://www.medipana.com/news/articleView.html?idxno=422105",
-  "https://www.sedaily.com/article/20108166"
+  "https://www.sedaily.com/article/20108166",
+  "https://www.bloter.net/news/articleView.html?idxno=679963"
  ],
  "seen_titles": [
-  "최태원,韓日경제연대'빅텐트'플랫폼구축…공동성장기반마련",
   "[재계핫이슈]최태원회장이간파한엔비디아와젠슨황의문제",
   "최태원,사회문제해결경제적보상있어야…AI가정확성·신뢰도확보...",
   "[K-빅샷룩업]최태원회장\"사회적가치에경제적보상해야…AI결합시...",
@@ -6001,10 +6000,16 @@
   "쇼트트랙최민정,올시즌한국선수첫500m입상",
   "[카카오게임즈인사전망]김태환·이시우체제첫연말…본사·자회사...",
   "최영근한진약품대표빙모상",
-  "SK,하이닉스곽노정유임·이노정승일발탁…‘안정속쇄신’"
+  "SK,하이닉스곽노정유임·이노정승일발탁…‘안정속쇄신’",
+  "[박종면칼럼]노소영,'화해거부'다음에답해야할것"
  ],
- "recent_sigs": [],
- "last_run": "2026-11-30T06:00:46.713516+09:00",
+ "recent_sigs": [
+  [
+   "2026-11-30T06:10:19.185444+09:00",
+   "거부 화해 답해야 다음에"
+  ]
+ ],
+ "last_run": "2026-11-30T06:10:30.784845+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
