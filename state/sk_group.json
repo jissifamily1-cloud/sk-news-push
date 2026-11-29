@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.wikileaks-kr.org/news/articleView.html?idxno=195336",
-  "https://www.joongangenews.com/news/articleView.html?idxno=566961",
-  "https://news.tf.co.kr/read/economy/2393979.htm",
-  "https://www.econovill.com/news/articleView.html?idxno=758636",
-  "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5233127",
-  "https://www.bigtanews.co.kr/article/view/big202611260021",
   "https://www.cfnews.kr/news/article.html?no=113749",
   "https://www.kpinews.kr/newsView/1065599006937387",
   "https://www.munhwa.com/article/11634433",
@@ -2999,15 +2993,15 @@
   "https://www.jemin.com/news/articleView.html?idxno=848844",
   "https://www.ggilbo.com/news/articleView.html?idxno=1196222",
   "https://www.hankyung.com/article/2026112969071",
-  "https://www.donga.com/news/Politics/article/all/20261129/135109860/1"
+  "https://www.donga.com/news/Politics/article/all/20261129/135109860/1",
+  "https://www.sportschosun.com/football/2026-11-29/202611290100180600016638",
+  "https://biz.chosun.com/industry/company/2026/11/29/FTUGKMXROZAL7NYUN4G2HRRNBQ/",
+  "http://www.srtimes.kr/news/articleView.html?idxno=218929",
+  "https://www.newspim.com/news/view/20261129000122",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509321",
+  "https://www.cjb.co.kr/home/sub.php?menukey=61&mod=view&P_NO=261129505&PRO_CODE=99"
  ],
  "seen_titles": [
-  "'포수뎁스강화'LG트윈스,김민식영입...두번통합우승기여한경험...",
-  "광진구,골목형상점가3곳더늘렸다…골목상권에'활력'",
-  "윤풍영SK하이닉스사장,자사주16억원어치매입",
-  "윤풍영SK하이닉스사장,16억원규모자사주매입",
-  "SK이노,SKIET주식매수청구가30%인상승부수…\"추가비용감수·적기...",
-  "SK텔레콤주가,11월26일애프터마켓64,600원1,900원2.86%하락",
   "9440억부족했나…노소영'상고취하'요청이유는",
   "ESS시장,25년장기계약변수…K배터리3사전략은?",
   "코스피,폭락다음날0.29%'찔끔'반등…상승분줄줄이반납",
@@ -6001,21 +5995,15 @@
   "제주SK안양원정서패…7위확정마지막",
   "美,반도체·車·석화과잉생산지목…충청주력산업비상",
   "한미글로벌은롯데월드타워부터원전관리까지…67개국서종횡무진",
-  "李,강원AIDC찾아“AI전쟁,한걸음만늦어도영원한추격자신세”"
+  "李,강원AIDC찾아“AI전쟁,한걸음만늦어도영원한추격자신세”",
+  "올시즌인천MVP?\"이청용\"윤정환감독도놀란'베테랑의헌신'…\"팀에...",
+  "사회문제해결기업에812억보상…SK사회적가치연구원대통령표창",
+  "9440억원지급제안화해권고거절한노소영\"사건마침표법원판단이...",
+  "유영상SKAI위원장,AI시대필수서비스제시…생태계확장논의",
+  "해상풍력수주다시열린다…씨에스윈드·LS·HD현대일렉트릭도주목",
+  "[속보]14곳이던'황제주'딱4곳만남아…시가총액도와르르"
  ],
  "recent_sigs": [
-  [
-   "2026-11-29T10:21:02.722841+09:00",
-   "부전 박홍배 촉구 마산 복선전철 의원 조기 완전개통"
-  ],
-  [
-   "2026-11-29T10:21:02.722841+09:00",
-   "잇는 베트남 인재 가교 산업 동문회를 UNIST서 하노이에서 학계 배운"
-  ],
-  [
-   "2026-11-29T10:21:02.722841+09:00",
-   "집단소송법 투자자들 긴장하는 확산되나 산업으로"
-  ],
   [
    "2026-11-29T10:31:17.707988+09:00",
    "기술 에스비비테크 에스피지 주목 로봇 손에 심었다 폴더블 삼성전자"
@@ -6443,9 +6431,17 @@
   [
    "2026-11-29T16:21:01.603173+09:00",
    "AIDC 걸음만 늦어도 신세 AI 찾아 영원한 강원 추격자 전쟁"
+  ],
+  [
+   "2026-11-29T16:31:10.613796+09:00",
+   "HD현대일렉트릭도 주목 해상풍력 수주 LS 열린다 다시 씨에스윈드"
+  ],
+  [
+   "2026-11-29T16:31:10.613796+09:00",
+   "와르르 4곳만 황제주 시가총액도 14곳이던 남아"
   ]
  ],
- "last_run": "2026-11-29T16:21:09.729576+09:00",
+ "last_run": "2026-11-29T16:31:20.663470+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
