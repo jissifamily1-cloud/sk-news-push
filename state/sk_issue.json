@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "http://www.newstomato.com/ReadNews.aspx?no=1321280&inflow=N",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8719526",
-  "https://www.newsis.com/view/NISX20261120_0003877132",
   "https://imnews.imbc.com/replay/2026/nwtoday/article/6867683_37012.html",
   "https://www.kbanker.co.kr/news/articleView.html?idxno=226490",
   "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611201755009570994",
@@ -2999,12 +2996,12 @@
   "https://www.segye.com/newsView/20261129504966?OutUrl=naver",
   "https://www.joongang.co.kr/article/25482864",
   "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261129.99099009081",
-  "https://www.news1.kr/society/incident-accident/6369477"
+  "https://www.news1.kr/society/incident-accident/6369477",
+  "https://www.sedaily.com/article/20120235",
+  "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5233510",
+  "https://www.ytn.co.kr/_ln/0103_202611291309019381"
  ],
  "seen_titles": [
-  "한상혁무죄확정…남은건'기소책임'",
-  "투표하루전200만원,당일엔술…수사받자“휴대전화바꿔라”",
-  "선관위8명오늘구속심사…특검,출범77일만에신병확보시도",
   "'화석연료'극한대립‥17년만에합의무산",
   "[KB증권담합후폭풍]➂법인고발,경영진까지번질까",
   "‘소주면죄부’는옛말…건설사'조별모임'정보만나눠도담합",
@@ -6001,10 +5998,13 @@
   "‘스토킹혐의’전직정치인아들,29일구속심사",
   "경찰,‘리트만점자’故이진우휴대전화확보…‘성명불상공범’추...",
   "[속보]‘리트만점’공범여부수사…故이진우휴대전화포렌식",
-  "경찰'리트만점자'압수수색에서휴대전화확보…공범여부수사"
+  "경찰'리트만점자'압수수색에서휴대전화확보…공범여부수사",
+  "한미관계‘관리’하던국무부마저“공정위,美기업공격...대응옵션...",
+  "'리트만점'故이진우휴대전화확보…AI사용흔적·공범여부수사",
+  "경찰,'리트만점'이진우휴대전화확보...포렌식예정"
  ],
  "recent_sigs": [],
- "last_run": "2026-11-29T13:10:58.960941+09:00",
+ "last_run": "2026-11-29T13:20:56.204569+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
