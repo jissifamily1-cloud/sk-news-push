@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ytn.co.kr/_ln/0101_202611231627443298",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=302613",
-  "https://www.medipana.com/news/articleView.html?idxno=422410",
-  "https://www.edaily.co.kr/News/Read?newsId=03207846645648672&mediaCodeNo=257",
-  "https://www.consumuch.com/news/articleView.html?idxno=79639",
-  "https://sateconomy.co.kr/news/view/1065594975170450",
-  "https://news.tvchosun.com/site/data/html_dir/2026/11/23/2026112390216.html",
-  "https://www.chosun.com/economy/economy_general/2026/11/23/JNLPW5D6QND5ZBZRC2B3ZW244U/",
-  "https://www.mt.co.kr/politics/2026/11/23/2026112315544278206",
-  "https://www.busan.com/view/busan/view.php?code=2026112315024016506",
-  "https://www.news1.kr/local/incheon/6363213",
   "https://www.inthenews.co.kr/news/article.html?no=94878",
   "http://www.inews24.com/view/2029402",
   "https://www.joongang.co.kr/article/25481130",
@@ -2999,20 +2988,20 @@
   "https://www.ajunews.com/view/20261130141501099",
   "https://www.mediawatch.kr/news/article.html?no=261926",
   "https://www.ikbc.co.kr/article/view/kbc202611300036",
-  "https://www.ebn.co.kr/news/articleView.html?idxno=1733447"
+  "https://www.ebn.co.kr/news/articleView.html?idxno=1733447",
+  "https://www.kbsm.net/news/view.php?idx=543925",
+  "https://www.kado.net/news/articleView.html?idxno=2088155",
+  "https://www.ekn.kr/web/view.php?key=20261130025026595",
+  "http://www.4th.kr/news/articleView.html?idxno=2122997",
+  "https://www.swtvnews.com/news/newsview.php?ncode=1065575260931594",
+  "https://www.sedaily.com/article/20120686",
+  "https://www.delighti.co.kr/news/articleView.html?idxno=125907",
+  "http://www.yonhapnewstv.co.kr/news/AKR20261130142433S18",
+  "https://www.kukinews.com/article/view/kuk202611300123",
+  "https://www.dailian.co.kr/news/view/1721308/?sc=Naver",
+  "https://www.newspim.com/news/view/20261130000796"
  ],
  "seen_titles": [
-  "여\"탄핵사유차고넘쳐\"...야\"사유조차못찾는깡통탄핵\"[정치ON]",
-  "쿠팡'쿠블프'개막…해외직구·가전블프동시공략",
-  "감기인줄알았던마른기침…집안곰팡이가'폐렴원인'",
-  "공정위,소니코리아현장조사...플레이스테이션유통갑질혐의",
-  "베베드피노운영사더캐리,협력업체에'대금빠진'서면…공정위제재",
-  "매일·남양유업,대리점상생‘최우수’…공정위직권조사2년면제",
-  "공정위,소니'PS스토어강매'의혹현장조사",
-  "공정위,플레이스테이션유통‘불공정거래’혐의소니현장조사",
-  "장동혁\"'신천지4만3000명'민주당수사할차례…당사압수수색해야\"",
-  "국수본부장,숨진'리트만점자'의혹에\"필요하면강제수사\"",
-  "'환자4명사망'인천원병원…장애인단체\"책임자처벌·행정조치촉구...",
   "케이뱅크,자금세탁방지우수기관선정‘대통령표창’",
   "'리트만점자'부정행위의혹에…경찰\"공범있다면강제수사가능\"",
   "경찰,‘AI부정행위’세무사수석합격자OMR·논술형답안지확보",
@@ -6001,7 +5990,18 @@
   "'피부미용비대납의혹'정성주김제시장…경찰,시청압수수색",
   "안철수,제명10개월만에가처분예고한韓에“명의도용자부터고소...",
   "'리트만점자'고려대입학당시수능시험지폐기…경찰,공범여부수사",
-  "[Tech&Now]SK인텔릭스,납품대금연동우수기업선정·쿠쿠,미니김치..."
+  "[Tech&Now]SK인텔릭스,납품대금연동우수기업선정·쿠쿠,미니김치...",
+  "군위군드림스타트,과학체험연계아동인성교육운영",
+  "'무늬만친환경'광고제동...정부,'그린워싱'방지나선다",
+  "[똑똑한소비]쿠팡,롯데마트,신세계백화점,KT알파쇼핑,파리바게뜨...",
+  "파리바게뜨,공정거래협약최우수…상생모범사례선정",
+  "파리바게뜨,공정위‘가맹점·협력사상생협력모범사례’에선정",
+  "AI소비자역량점수62.8점…절반은“가상인물구별어려워”",
+  "'AI소비자역량'62.8점그쳐…10명중7명거래·정보이용과정서불...",
+  "리트만점자고대합격수능시험지는폐기…세무사'가짜수석',공소청...",
+  "리트만점자고대합격수능시험지는이미폐기…경찰,압수물분석중",
+  "'LEET만점자'故이진우2024학년도수능시험지폐기…경찰,이씨휴대...",
+  "경찰,한동훈'김승원기소계획서유출의혹'압수물분석중"
  ],
  "recent_sigs": [
   [
@@ -6017,7 +6017,7 @@
    "재판서 담합 입금가 올렸다 SK에너지 받아 경쟁사 정유사 가격"
   ]
  ],
- "last_run": "2026-11-30T14:20:57.618240+09:00",
+ "last_run": "2026-11-30T14:31:04.766248+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
