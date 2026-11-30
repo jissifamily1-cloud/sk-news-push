@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.econovill.com/news/articleView.html?idxno=755888",
-  "https://www.m-economynews.com/news/article.html?no=72933",
-  "https://www.ytn.co.kr/_ln/0134_202611141433418427",
-  "https://www.ytn.co.kr/_ln/0105_202611141114380743",
-  "https://www.womennews.co.kr/news/articleView.html?idxno=284270",
-  "https://www.segye.com/newsView/20261113512838?OutUrl=naver",
-  "https://www.agrinet.co.kr/news/articleView.html?idxno=408863",
-  "https://www.ekn.kr/web/view.php?key=20261113028319541",
-  "https://www.energydaily.co.kr/news/articleView.html?idxno=205094",
-  "https://www.etnews.com/20261113000184",
   "https://www.segye.com/newsView/20261123514755?OutUrl=naver",
   "https://www.chosun.com/international/us/2026/11/24/J7JZ2QWLZJCMPMVMRVZBXGCOUQ/",
   "https://www.chosun.com/economy/economy_general/2026/11/24/M7X7Q4OKHRCY3N7PECFHDH3DZM/",
@@ -2999,19 +2989,19 @@
   "https://news-s.kr/view.html?id=L26113017083092c0",
   "http://www.yonhapnewstv.co.kr/news/MYH20261130171308R8q",
   "https://www.news1.kr/local/busan-gyeongnam/6370930",
-  "http://www.dailypop.kr/news/articleView.html?idxno=105197"
+  "http://www.dailypop.kr/news/articleView.html?idxno=105197",
+  "https://sports.hankooki.com/news/articleView.html?idxno=6944464",
+  "http://www.biztribune.co.kr/news/articleView.html?idxno=363484",
+  "https://dealsite.co.kr/articles/173795",
+  "https://www.chosun.com/national/court_law/2026/11/30/ZUJDWBDVE5BRPNQRSRV7BIQ5DM/",
+  "https://news.jtbc.co.kr/article/NB12330562?influxDiv=NAVER",
+  "https://www.segye.com/newsView/20261130516823?OutUrl=naver",
+  "https://www.fnnews.com/news/202611301719266221",
+  "https://www.newspim.com/news/view/20261130001287",
+  "https://www.busan.com/view/busan/view.php?code=2026113016211440915",
+  "https://www.news1.kr/society/court-prosecution/6370963"
  ],
  "seen_titles": [
-  "[대우건설의해법,콘크리트는어떻게숲과공존하는가③]\"녹색전환넘...",
-  "한국형탄소시장,외형성장보다‘직접감축뒷받침’돼야",
-  "전기비중늘리면탄소도줄어들까...기후총회서약의'허점'[자막뉴스...",
-  "UN기후총회\"에너지35%전기로\"...\"전기는뭘로?\"",
-  "K팝넘어‘K환경’,기후재난막을1000억펀드만든다",
-  "“韓,국내탄소감축대신해외실적의존”[김은재기자의COP31리포트...",
-  "[박진희의먹거리정의이야기]조합원이빠진생협의위기",
-  "국제감축3750만t목표에쏟아지는비판...“NDC워싱그만”",
-  "\"한국국제감축정책,파리협정에부합하지않는다\"",
-  "[ESG칼럼]AI가부른전력수요폭증과그린워싱리스크",
   "[이코노브리핑]부당지원의혹OK금융그룹제재심의외",
   "“美무역대표부,한국겨냥한301조조사검토”…추가관세우려",
   "은행맘대로고객서비스변경·중단못한다",
@@ -6001,7 +5991,17 @@
   "[단독]경찰,이재준수원시장‘불송치’…불법당원모집등증거불...",
   "경찰\"리트만점자고대합격수능시험지폐기\"",
   "선거법혐의벗어난강기윤시장\"행복한창원실현에더매진\"",
-  "신협상생협력대출누적2376억…SK인텔릭스·파리바게뜨공정위원장표..."
+  "신협상생협력대출누적2376억…SK인텔릭스·파리바게뜨공정위원장표...",
+  "매일유업,공정위'공정거래협약이행평가'6년연속최우수",
+  "매일유업·남양유업,'공정거래협약이행평가'최우수평가",
+  "AI스타트업인수대신인재영입…우회M&A감시강화",
+  "선관위특검,수사기간30일연장...내년1월4일까지",
+  "경찰이불송치한'아르바이트생준강간'사건기소한검사…우수사례...",
+  "‘선거법위반혐의’강기윤창원시장불송치…“오직시민만바라볼...",
+  "선관위특검,수사기간연장결정...내년1월4일까지",
+  "선관위특검,수사기간30일연장…\"압수물분석에상당기간소요\"",
+  "'리트만점자'고대입학당시수능시험지이미폐기…포렌식분석진행...",
+  "선관위특검,수사기간30일연장결정…내년1월4일까지"
  ],
  "recent_sigs": [
   [
@@ -6025,7 +6025,7 @@
    "공정위원장 2376억 누적 신협 상생협력대출 파리바게뜨 SK인텔릭스"
   ]
  ],
- "last_run": "2026-11-30T17:20:59.420444+09:00",
+ "last_run": "2026-11-30T17:31:04.134696+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
