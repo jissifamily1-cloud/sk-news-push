@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "http://kor.theasian.asia/archives/423487",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509109",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509108",
-  "https://www.tokenpost.kr/news/insights/445673",
-  "https://www.m-economynews.com/news/article.html?no=73693",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509110",
-  "https://www.g-enews.com/view.php?ud=202611280837156009fbbec65dfb_1",
-  "https://m.sports.naver.com/basketball/article/065/0000305317",
   "http://www.press9.kr/news/articleView.html?idxno=87156",
   "https://biz.sbs.co.kr/article_hub/20000349491?division=NAVER",
   "https://www.greened.kr/news/articleView.html?idxno=355829",
@@ -2999,17 +2991,17 @@
   "https://www.newsis.com/view/NISX20261127_0003886604",
   "https://biz.sbs.co.kr/article_hub/20000349896?division=NAVER",
   "https://www.g-enews.com/view.php?ud=202612010741293529e250e8e188_1",
-  "https://www.etoday.co.kr/news/view/2654974"
+  "https://www.etoday.co.kr/news/view/2654974",
+  "http://www.newsroad.co.kr/news/articleView.html?idxno=68718",
+  "https://imnews.imbc.com/replay/2026/nwtoday/article/6869902_37012.html",
+  "https://jp.yna.co.kr/view/AJP20261201000100882?input=1728m",
+  "http://www.yonhapnewstv.co.kr/news/MYH20261201075704Y5O",
+  "https://www.getnews.co.kr/news/articleView.html?idxno=889007",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509819",
+  "https://slownews.kr/170483",
+  "https://www.slist.kr/news/articleView.html?idxno=786053"
  ],
  "seen_titles": [
-  "[칩톡]HBM도직접사는빅테크…삼성·SK메모리업체에기회일까",
-  "美증시,간만에일제히상승…AI·기술주반등",
-  "뉴욕증시,AI우려완화에일제히상승…나스닥2.31%↑",
-  "뉴욕증시,중국발훈풍·AI실질수요에일제히반등",
-  "[오늘의신문]미래기금논쟁확산·정년65세협상난항·반도체수출...",
-  "미국제조업보호전쟁재점화…LG에너지솔루션·삼성SDI수혜가능성은...",
-  "유안타증권\"지수보다종목실적이중요\"...HD현대일렉트릭·한화에어로...",
-  "[온체인주식선물]현대차,정규장종가보다0.40%할인",
   "뉴욕증시,AI투자우려완화에일제히상승...나스닥2.31%↑",
   "엔비디아신용등급흔들리고화웨이HBM추격…삼성전자·SK하이닉스위...",
   "삼성전자·SK하이닉스메모리장기계약확대…마이크론공시가짚은재...",
@@ -6001,7 +5993,15 @@
   "\"70년대생사장·오너4세전면등판\"…젊어진재계리더십,배경은?[인...",
   "[애프터마켓리뷰]CES앞두고주목받는'로봇주'",
   "“구글알파벳,저점찍고2027년반등유력”…주가7.35%급등",
-  "[전일주요공시]SK·카카오·롯데관광개발·태영건설·삼부토건등"
+  "[전일주요공시]SK·카카오·롯데관광개발·태영건설·삼부토건등",
+  "'K자형성장'더벌어졌다…상위10%대기업이영업이익72%쓸어담았다",
+  "뉴욕증시,AI주반등세이어져",
+  "韓国主要紙の朝刊ヘッドライン（12月1日）",
+  "[3분증시]뉴욕증시,바닥론확산에이틀연속상승",
+  "유동성가뭄에'단비?'...증안펀드출현에시장은벌써부터'들썩'",
+  "중국신약이돈된다…HK이노엔·JW중외제약,비만치료제시장'정조준'",
+  "지리멸렬한명-청갈등,민주당지지율31.8%충격:슬로우레터12월1일...",
+  "워커힐호텔,프래그런스홀리데이에디션→프리미엄고메선봬"
  ],
  "recent_sigs": [
   [
@@ -6355,9 +6355,33 @@
   [
    "2026-12-01T07:51:08.212057+09:00",
    "삼부토건 태영건설 카카오 롯데관광개발"
+  ],
+  [
+   "2026-12-01T08:01:18.533064+09:00",
+   ""
+  ],
+  [
+   "2026-12-01T08:01:18.533064+09:00",
+   "바닥론 이틀 뉴욕증시 확산에 연속 상승"
+  ],
+  [
+   "2026-12-01T08:01:18.533064+09:00",
+   "단비 시장은 벌써부터 유동성 출현에 가뭄에 증안펀드 들썩"
+  ],
+  [
+   "2026-12-01T08:01:18.533064+09:00",
+   "된다 JW중외제약 시장 중국 비만치료제 HK이노엔 신약이 정조준"
+  ],
+  [
+   "2026-12-01T08:01:18.533064+09:00",
+   "민주당 지지율 충격 갈등 12월1일 슬로우레터 지리멸렬한"
+  ],
+  [
+   "2026-12-01T08:01:18.533064+09:00",
+   "프리미엄 호텔 워커힐 고메 선봬 에디션 프래그런스 홀리데이"
   ]
  ],
- "last_run": "2026-12-01T07:51:19.414245+09:00",
+ "last_run": "2026-12-01T08:01:37.024621+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
