@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008852554&plink=ORI&cooper=NAVER",
-  "https://www.seoul.co.kr/news/economy/2026/11/19/20261119031004?wlog_tag3=naver",
   "https://www.kmib.co.kr/article/20261118502354",
   "https://www.kmib.co.kr/article/20261118502418",
   "https://www.donga.com/news/Economy/article/all/20261118/135050232/2",
@@ -2999,11 +2997,11 @@
   "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611261555345040106679",
   "https://www.todayenergy.kr/news/articleView.html?idxno=306266",
   "https://www.inthenews.co.kr/news/article.html?no=95210",
-  "https://futurechosun.com/?p=168133"
+  "https://futurechosun.com/?p=168133",
+  "http://www.cctimes.kr/news/articleView.html?idxno=939854",
+  "https://www.ebn.co.kr/news/articleView.html?idxno=1733049"
  ],
  "seen_titles": [
-  "‘쇼트여제’의라스트댄스?…최민정“월드투어에집중”",
-  "최태원·요미우리신문,한일전략협력플랫폼출범…에너지안보첫의...",
   "배당주로방어,그럼성장주는…",
   "팬들의은퇴만류에…최민정\"생각해볼게요\"",
   "세계행정학회서울대회참석",
@@ -6001,17 +5999,11 @@
   "[더벨][유통가인사포인트]부회장승진없었던롯데,이유는",
   "산단공,국내외탄소규제대응관련전문가해법논의",
   "노태우일가비자금‘300억메모’수사에침묵하는노소영관장왜?",
-  "발달장애자녀돌보는어머니들…나를돌보고서로를지지하다"
+  "발달장애자녀돌보는어머니들…나를돌보고서로를지지하다",
+  "충주시새마을회라오스동캄쌍마을에새마을운동전파",
+  "최태원'AI인프라'청사진현실로…SK,데이터센터사업가속"
  ],
  "recent_sigs": [
-  [
-   "2026-11-30T10:40:20.683272+09:00",
-   "기업 AI 만든다 54개 안된다 버는 뭉쳐 투자만으론"
-  ],
-  [
-   "2026-11-30T10:40:20.683272+09:00",
-   "마침표 화해제안 법원 찍어야 거부 판결로"
-  ],
   [
    "2026-11-30T12:00:35.020949+09:00",
    "SK하이닉스 HBM 젠슨 황에 쏠린 청문회 서는 삼성 K반도체"
@@ -6035,9 +6027,13 @@
   [
    "2026-11-30T16:10:20.185768+09:00",
    "승진 부회장 이유는 없었던 롯데"
+  ],
+  [
+   "2026-11-30T16:40:21.530570+09:00",
+   "청사진 가속 데이터센터 사업 AI 현실로 인프라"
   ]
  ],
- "last_run": "2026-11-30T16:30:37.525881+09:00",
+ "last_run": "2026-11-30T16:40:33.339668+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
