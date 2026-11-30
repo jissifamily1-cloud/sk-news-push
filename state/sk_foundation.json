@@ -1,6 +1,5 @@
 {
  "seen_urls": [
-  "http://www.segyebiz.com/newsView/20260624504862?OutUrl=naver",
   "https://biz.newdaily.co.kr/site/data/html/2026/06/24/2026062400034.html",
   "https://biz.heraldcorp.com/article/10786061",
   "https://www.news1.kr/industry/general-industry/6206425",
@@ -2999,10 +2998,10 @@
   "https://news.unn.net/news/articleView.html?idxno=601440",
   "https://www.businesspost.co.kr/BP?command=article_view&num=453189",
   "http://www.econotelling.com/news/articleView.html?idxno=21756",
-  "https://www.kukinews.com/article/view/kuk202611260221"
+  "https://www.kukinews.com/article/view/kuk202611260221",
+  "https://www.gokorea.kr/news/articleView.html?idxno=887587"
  ],
  "seen_titles": [
-  "[함꼐가자우리ESG]SK이노베이션,소아암어린이직업체험행사마련",
   "SK이노베이션,백혈병·소아암환아가족초청'키자니아직업체험'행사",
   "SK이노베이션,소아암환아가족에게특별한하루선물",
   "소아암투병어린이들의소방관·경찰관·승무원체험…SK이노베이션의...",
@@ -6001,10 +6000,11 @@
   "김나형대학혁신지원사업호남권협의회장\"교육부·연구재단에안정적...",
   "[WhoIs?]이윤재숭실대학교총장",
   "[차지혁캡틴,대한민국의운명을다시설계하다]국가혁신회로도(8)...",
-  "[인문학으로의초대]최금희의그림읽기(149)"
+  "[인문학으로의초대]최금희의그림읽기(149)",
+  "마인드뮤,용기와회복심리상담센터·공감조직컨설팅과EAP전문센터협약..."
  ],
  "recent_sigs": [],
- "last_run": "2026-11-30T10:01:04.722161+09:00",
+ "last_run": "2026-11-30T10:10:51.768971+09:00",
  "initialized": true,
  "press_names": {
   "econonews.co.kr": "이코노뉴스",
@@ -6205,6 +6205,7 @@
   "efnews.co.kr": "파이낸셜신문",
   "wikileaks-kr.org": "위키리크스한국",
   "kdpress.co.kr": "데일리경제",
-  "newspenguin.com": "뉴스펭귄"
+  "newspenguin.com": "뉴스펭귄",
+  "gokorea.kr": "공감신문"
  }
 }
