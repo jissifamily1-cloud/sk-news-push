@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "http://www.newsroad.co.kr/news/articleView.html?idxno=68628",
-  "https://www.hankyung.com/article/2026112857987",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509092",
-  "http://www.osen.co.kr/article/G1112916010",
-  "https://www.newsis.com/view/NISX20261127_0003886604",
-  "https://www.ebn.co.kr/news/articleView.html?idxno=1733293",
   "https://www.newscj.com/news/articleView.html?idxno=3452822",
   "https://www.khan.co.kr/article/202611280807001",
   "http://www.opinionnews.co.kr/news/articleView.html?idxno=147628",
@@ -2999,15 +2993,15 @@
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509809",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509810",
   "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005973814",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509808"
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509808",
+  "https://www.sidae.com/article/2026120107250923215",
+  "https://www.mt.co.kr/industry/2026/12/01/2026113017585245998",
+  "https://www.upkoreanews.kr/news/articleView.html?idxno=101475",
+  "https://www.greened.kr/news/articleView.html?idxno=355996",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16290052",
+  "https://www.hankyung.com/article/2026120104126"
  ],
  "seen_titles": [
-  "中화웨이,HBM기술SK하이닉스·삼성전자턱밑추격",
-  "현대차그룹,무뇨스·송호성'투톱CEO'에다시힘실었다…'순항'에방...",
-  "메모리반도체주,주간반등'이익절벽'우려해소될까?",
-  "폭락딛고반등했지만…반도체주에날아든서늘한경고",
-  "AI·반도체가끌어올린뉴욕증시…나스닥2.3%급등,'변동성은계속된...",
-  "\"삼성전자4만원까지떨어질수도\"…전문가'경고'",
   "앤트로픽에128억달러몰렸다…삼성SDS·LGCNS도AI수혜기대",
   "'굿바이캡틴'부천FC,김천상대로2026년마지막홈경기...'한지호은퇴...",
   "\"70년대생사장·오너4세전면등판\"…젊어진재계리더십,배경은?[인...",
@@ -6001,7 +5995,13 @@
   "AI데이터폭증에HDD·SSD동반관심…파두수혜기대'모락모락'",
   "앤트로픽급등에사이버보안주도폭발…안랩·지니언스수혜기대커지...",
   "[굿모닝오늘의증시]'산타랠리'기대감부활,SK하이닉스美D램팹연...",
-  "코어위브·스노우플레이크동반급등…국내AI데이터기업수혜는?"
+  "코어위브·스노우플레이크동반급등…국내AI데이터기업수혜는?",
+  "뉴욕증시,AI관련기술주반등세…마이크론6.73%급등",
+  "\"우리가낸돈으로\"국민연금'입김'더세질라...재계우려하는이유",
+  "[오늘증시전망]코스피5,200선회복…외국인매수세이어질지가12월...",
+  "최태원의승부수통했다…한일경제연대첫결실,양국의원연맹54년만...",
+  "코스피상승출발할까…삼성전자·SK하이닉스훈풍",
+  "AI반도체'훈풍'불었다…앤트로픽15%↑·마이크론6%↑[뉴욕증시브리..."
  ],
  "recent_sigs": [
   [
@@ -6299,9 +6299,29 @@
   [
    "2026-12-01T07:21:08.835798+09:00",
    "AI 데이터 급등 코어위브 동반 스노우플레이크 기업 수혜는 국내"
+  ],
+  [
+   "2026-12-01T07:31:23.403923+09:00",
+   "우리가 재계 이유 우려하는 국민연금 세질라 입김 돈으로"
+  ],
+  [
+   "2026-12-01T07:31:23.403923+09:00",
+   "200선 매수세 12월 이어질지가 외국인 코스피 회복"
+  ],
+  [
+   "2026-12-01T07:31:23.403923+09:00",
+   "결실 승부수 54년 경제연대 최태원의 양국 한일 통했다 의원연맹"
+  ],
+  [
+   "2026-12-01T07:31:23.403923+09:00",
+   "삼성전자 상승 출발할까 SK하이닉스 훈풍 코스피"
+  ],
+  [
+   "2026-12-01T07:31:23.403923+09:00",
+   "앤트로픽 뉴욕증시 AI반도체 브리 마이크론 훈풍 불었다"
   ]
  ],
- "last_run": "2026-12-01T07:21:19.489875+09:00",
+ "last_run": "2026-12-01T07:31:39.316404+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
