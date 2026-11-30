@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newspim.com/news/view/20261123001028",
-  "https://www.news1.kr/industry/sb-founded/6363255",
-  "http://www.jbsori.com/news/articleView.html?idxno=18246",
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8720655",
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8720657",
   "https://biz.heraldcorp.com/article/10946456",
@@ -2999,12 +2996,12 @@
   "http://www.consumernews.co.kr/news/articleView.html?idxno=705048",
   "https://www.mk.co.kr/article/11004060",
   "https://www.hankookilbo.com/News/Read/A2024043010170004032?did=NA",
-  "https://www.impacton.net/news/articleView.html?idxno=30908"
+  "https://www.impacton.net/news/articleView.html?idxno=30908",
+  "https://biz.chosun.com/policy/policy_sub/2024/04/30/C2A4DVZF2FE7XEBGCNNMFC7I2U/",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1007630562&plink=ORI&cooper=NAVER",
+  "https://www.kpinews.kr/newsView/1065601073492814"
  ],
  "seen_titles": [
-  "[60초노동정책]임금체불·괴롭힘,노동감독관이해결",
-  "소상공인도대기업에'거래조건협상'요구한다…협의요청권도입속도",
-  "전주시설공단이연상이사장'선거법위반혐의'송치,'엎친데덮친격...",
   "‘개표상황표위조혐의’선관위직원1명구속…7명은기각",
   "경찰,세무사부정행위피의자답안지확보…감독관도불러조사",
   "[단독]‘경찰이다!’겁먹은성매매여성,130만원명품백을털렸다…...",
@@ -6001,7 +5998,10 @@
   "공정위,SK계열사에과징금1억5300만…채무보증금지위반",
   "같은그룹사에불법채무보증한SK계열사,과징금제재",
   "\"위장계열사간채무보증\"...공정위,SK소속회사에과징금1.5억",
-  "기술은있는데탄소시장이없다…기후테크사업화가로막는세가지병..."
+  "기술은있는데탄소시장이없다…기후테크사업화가로막는세가지병...",
+  "공정위,SK위장계열사통한채무보증적발…과징금1.5억부과",
+  "\"위장계열사로부당채무보증\"…공정위,SK계열사에과징금",
+  "난방철가열식가습기경쟁…위닉스·쿠쿠·신일비교해보니"
  ],
  "recent_sigs": [
   [
@@ -6025,7 +6025,7 @@
    "공정위원장 2376억 누적 신협 상생협력대출 파리바게뜨 SK인텔릭스"
   ]
  ],
- "last_run": "2026-11-30T18:31:09.248261+09:00",
+ "last_run": "2026-11-30T18:40:57.077560+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
