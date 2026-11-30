@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509063",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509068",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509069",
-  "https://sports.hankooki.com/news/articleView.html?idxno=6944384",
-  "https://www.womennews.co.kr/news/articleView.html?idxno=285061",
-  "https://www.mediapen.com/news/view/1140789",
-  "https://www.moneystorm.kr/news/articleView.html?idxno=8949",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509074",
   "https://www.newsis.com/view/NISX20261126_0003885096",
   "https://www.news2day.co.kr/article/20261128500004",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509079",
@@ -2999,17 +2991,17 @@
   "https://news.bizwatch.co.kr/article/real_estate/2026/11/30/0043",
   "https://www.moneystorm.kr/news/articleView.html?idxno=9050",
   "https://www.sedaily.com/article/20120937",
-  "https://www.hankyung.com/article/2026113093626"
+  "https://www.hankyung.com/article/2026113093626",
+  "https://www.edaily.co.kr/News/Read?newsId=01302166645650312&mediaCodeNo=257",
+  "https://www.newsis.com/view/NISX20261127_0003886031",
+  "https://www.mk.co.kr/article/12214409",
+  "https://www.ebn.co.kr/news/articleView.html?idxno=1733512",
+  "https://www.mediapen.com/news/view/1141288",
+  "http://www.inews24.com/view/2032155",
+  "https://www.sedaily.com/article/20120957",
+  "https://www.news1.kr/world/usa-canada/6371182"
  ],
  "seen_titles": [
-  "“오래기다렸죠?”돌아온외국인…삼전닉스내다팔더니‘이것’샀다",
-  "[FIBAWC]KBL특급亞쿼터...필리핀신기록썼다!3점슛6방대폭발→前...",
-  "[주간거래소외국인]두산에너빌리티·LSELECTRIC사고반도체대형주...",
-  "'너무빠졌나'저가매수에기술주일제히반등…나스닥2.3%↑",
-  "[주간거래소기관]삼성전자·LG엔솔집중매수…SK하이닉스는팔았다",
-  "오픈AI,애플에맞소송…AI기기시장주도권싸움에삼성전자수혜기...",
-  "세계석유공급과잉우려에유가내리막…항공·해운주에볕들까",
-  "김민식영입…그래도LG는박동원이필요하다[초점]",
   "뉴욕증시,AI·기술주반등에일제히상승…나스닥2.3%↑",
   "[美증시]앤트로픽·반도체급등3대지수동반랠리…AI비관론완화",
   "[글로벌마켓뷰]한중일증시급등에뉴욕증시도화답했나…나스닥2.3...",
@@ -6001,7 +5993,15 @@
   "[인사이드스토리]'반도체·전기차?'건설사장님이달라졌어요",
   "[글로벌마켓뷰]뉴욕증시,바닥찍었나…반도체·AI주반등에일제히...",
   "고점까지아직141%더…하이닉스주주언제웃을까[이런국장저런주식...",
-  "'오천피'탈환했지만…\"비중확대\"vs\"신중\"갑론을박[분석+]"
+  "'오천피'탈환했지만…\"비중확대\"vs\"신중\"갑론을박[분석+]",
+  "“메모리중심으로AI인프라재설계”…파네시아,한국형데이터센터...",
+  "복합위기속'CEO유임'택했다…불확실성에내실다지기[인사로본재...",
+  "SKchairmanpledgesstrongerboard-ledgovernance",
+  "美기술주랠리…코스피상승기대속차익실현·환율변수",
+  "[美증시]앤트로픽폭등에나스닥강력랠리…반도체·데이터센터테마...",
+  "中,한국산고기능플라스틱반덤핑관세5년연장⋯최대46.8%",
+  "AI주,저가매수세에강세...앤트로픽16%급등[데일리국제금융]",
+  "韓대미투자속도달린美'인허가법'…하원문턱서좌초하나"
  ],
  "recent_sigs": [
   [
@@ -6203,9 +6203,17 @@
   [
    "2026-12-01T06:41:03.700031+09:00",
    "vs 신중 비중확대 갑론을박 오천피 탈환했지만"
+  ],
+  [
+   "2026-12-01T06:51:15.841040+09:00",
+   "앤트로픽 AI주 강세 저가매수세에 급등"
+  ],
+  [
+   "2026-12-01T06:51:15.841040+09:00",
+   "속도 대미투자 인허가법 하원 문턱서 달린 좌초하나"
   ]
  ],
- "last_run": "2026-12-01T06:41:22.066362+09:00",
+ "last_run": "2026-12-01T06:51:23.751731+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
