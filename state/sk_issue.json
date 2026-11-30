@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.news1.kr/society/incident-accident/6363190",
-  "https://www.hankyung.com/article/202611234678i",
-  "https://www.newspim.com/news/view/20261123000982",
-  "https://www.hankyung.com/article/2026112346967",
-  "https://www.businessplus.kr/news/articleView.html?idxno=120329",
-  "https://www.lcnews.co.kr/news/articleView.html?idxno=211864",
-  "https://www.fnnews.com/news/202611231607153273",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8720096",
-  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611230150&t=NN",
-  "https://www.sedaily.com/article/20117861",
   "https://www.livebiz.today/news/articleView.html?idxno=206811",
   "https://www.smarttoday.co.kr/ko-kr/articles/113977",
   "https://www.mt.co.kr/society/2026/11/23/2026112316042649729",
@@ -2999,19 +2989,19 @@
   "https://www.cstimes.com/news/articleView.html?idxno=729945",
   "https://www.ytn.co.kr/_ln/0103_202611301359109028",
   "https://imnews.imbc.com/news/2026/society/article/6869684_36918.html",
-  "https://www.thebigdata.co.kr/view.php?ud=20261130132222658d0a8833aad_23"
+  "https://www.thebigdata.co.kr/view.php?ud=20261130132222658d0a8833aad_23",
+  "https://www.pressian.com/pages/articles/2026113012265727290",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509562",
+  "https://www.dt.co.kr/article/12097958",
+  "https://www.vegannews.co.kr/news/article.html?no=413863",
+  "https://www.hankookilbo.com/news/article/A2026113013060000378?did=NA",
+  "http://news.lghellovision.net/news/articleView.html?idxno=564170",
+  "https://www.kado.net/news/articleView.html?idxno=2088149",
+  "https://www.ebn.co.kr/news/articleView.html?idxno=1733439",
+  "https://news.jtbc.co.kr/article/NB12330497?influxDiv=NAVER",
+  "https://www.yna.co.kr/view/AKR20261130097700061?input=1195m"
  ],
  "seen_titles": [
-  "경찰,'AI커닝'세무사수석답안지확보…시험감독관도조사(종합)",
-  "'태움'에우울증앓다숨진간호사…경찰,가해간호사불구속송치",
-  "국민의힘\"민주당신천지당원최대4.3만추산…강제수사와특검수용...",
-  "숨진'리트만점자'수사계속될까…경찰\"공범있으면강제수사\"",
-  "[금융권이모저모]토스뱅크,AI결제3대조건제시外",
-  "[금융게시판]토스뱅크,AI결제신뢰조건제시…케이뱅크,자금세탁...",
-  "튀르키예언론탄압에대규모항의시위",
-  "특검,‘양평고속도로노선변경특혜’국토부직원에징역3년6개월...",
-  "OK금융,계열사부당지원혐의…최윤회장고발가능성",
-  "공정위,소니현장조사...‘플레이스테이션’유통갑질혐의",
   "케이뱅크,자금세탁방지우수기관대통령표창...AI로의심거래분석지...",
   "[은행가]신한은행,소아암어린이지원위한‘2026브레이브런’개최...",
   "경찰,세무사수석합격자OMR답안지확보…감독관조사",
@@ -6001,7 +5991,17 @@
   "AI소비자역량62.8점…10명중7명거래불만·피해경험",
   "경찰,'리트만점의혹'증거물분석...\"24년수능시험지는없어\"",
   "경찰,'정원오후보후원강요의혹'서울교통공사간부압수수색",
-  "SK인텔릭스,납품대금연동우수기업2년연속선정…3분기관심도113%..."
+  "SK인텔릭스,납품대금연동우수기업2년연속선정…3분기관심도113%...",
+  "군위곳곳에번지는따뜻한나눔...아이들에겐배움을,어르신에겐온기...",
+  "2028년ESG공시의무화…에코아이·에코프로에이치엔수혜기대커지나",
+  "ESG공시의무화1년앞…대한상의“기업들,법적리스크대비서둘러...",
+  "‘친환경’광고,어디까지믿을까?표시에서확인할세가지",
+  "경찰,'세무사커닝장비'구입해시연추진…'리트만점자'고대수능...",
+  "정성주김제시장,미용비대납수수혐의압수수색",
+  "'리트만점'이진우고대입학당시수능시험지폐기",
+  "경찰,'자사주출연의혹'조원태회장소환저울질",
+  "리트만점자고려대입학수능시험지는폐기…세무사'가짜수석'오늘...",
+  "[일지]1심선고만앞둔'성남FC후원금의혹'사건"
  ],
  "recent_sigs": [
   [
@@ -6017,7 +6017,7 @@
    "재판서 담합 입금가 올렸다 SK에너지 받아 경쟁사 정유사 가격"
   ]
  ],
- "last_run": "2026-11-30T14:01:16.793064+09:00",
+ "last_run": "2026-11-30T14:10:57.730801+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
