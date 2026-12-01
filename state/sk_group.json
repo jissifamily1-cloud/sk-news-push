@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "http://www.worktoday.co.kr/news/articleView.html?idxno=92850",
-  "https://www.chosun.com/economy/industry-company/2026/11/29/FQQMH4DSBVBDFH47SOKOPKWPJY/",
-  "https://www.lcnews.co.kr/news/articleView.html?idxno=212202",
-  "https://www.jnilbo.com/news/articleView.html?idxno=90000087675",
-  "https://www.pennmike.com/news/articleView.html?idxno=133035",
-  "https://www.tokenpost.kr/news/blockchain/446012",
   "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=101495",
   "https://www.ajunews.com/view/20261126145659634",
   "https://www.dt.co.kr/article/12097793",
@@ -2999,15 +2993,15 @@
   "https://www.kmaeil.com/news/articleView.html?idxno=660440",
   "http://www.weeklytoday.com/news/articleView.html?idxno=804138",
   "https://www.businesskorea.co.kr/news/articleView.html?idxno=282597",
-  "http://www.kjdaily.com/article.php?aid=1796097103694001276"
+  "http://www.kjdaily.com/article.php?aid=1796097103694001276",
+  "https://sports.khan.co.kr/article/202612011259003?pt=nv",
+  "https://www.webeconomy.co.kr/news/articleView.html?idxno=2398195",
+  "https://www.busan.com/view/busan/view.php?code=2026120113033399129",
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612010092&t=NN",
+  "https://www.thelec.kr/news/articleView.html?idxno=66125",
+  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290129&CMPT_CD=P0010"
  ],
  "seen_titles": [
-  "인디애나州경재개발공사\"고용약속부풀리지말라\"",
-  "ETRI,AI네트워크미래기술과국제표준경쟁력논의",
-  "SK사회적가치연구원,사회연대경제활성화공로대통령표창",
-  "사회적가치연구원,사회연대경제활성화공로대통령표창…SPC성과제...",
-  "SK,AI기업연합100사로늘려‘100조생태계’구축",
-  "SKAI얼라이언스,회원사100개·기업가치100조원목표",
   "반도체초호황으로인한초과부가가치576조원",
   "[재계핫이슈]생성형AI에서피지컬AI로판바꾸려는삼성전자",
   "[로빈후드온체인]앤트로픽A주에보유지갑1816개가몰려있다...포티...",
@@ -6001,7 +5995,13 @@
   "인천서해구,SK인천석유화학방문해ESG환경분야상생협력사업추진...",
   "[위클리오늘]'일자리'가가르는지방분양시장···산단배후단지청...",
   "Korea'sNovemberExportsDoubletoRecord$121.6BillionAmidHeavyDe",
-  "에이엘로봇·엑스게이트회전율76.5%·37.4%…손바뀜활발"
+  "에이엘로봇·엑스게이트회전율76.5%·37.4%…손바뀜활발",
+  "스무번붙어딱한번이겼다…휴식기마친프로농구,삼성·정관장‘...",
+  "SK텔레콤,5G단독모드상용화…SK브로드밴드방송·통신서비스고도화",
+  "SK하이닉스,소부장양산지원…내년4분기‘트리니티팹’가동",
+  "증안펀드기대·외국인수급에반등…오늘밤젠슨황청문회'분수령'...",
+  "네이버·두나무가입한한경협\"거래소지분20%규제반대\"",
+  "국정원,민간인이메일압수수색후뒤늦게통보...\"국가보안법폐지해..."
  ],
  "recent_sigs": [
   [
@@ -7063,9 +7063,17 @@
   [
    "2026-12-01T13:01:27.825586+09:00",
    "손바뀜 엑스게이트 활발 에이엘로봇 회전율"
+  ],
+  [
+   "2026-12-01T13:11:12.966564+09:00",
+   "가입한 네이버 반대 한경협 거래소 지분 규제 두나무"
+  ],
+  [
+   "2026-12-01T13:11:12.966564+09:00",
+   "국가보안법 폐지해 이메일 국정원 민간인 뒤늦게 통보 압수수색"
   ]
  ],
- "last_run": "2026-12-01T13:01:38.559889+09:00",
+ "last_run": "2026-12-01T13:11:21.718664+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
