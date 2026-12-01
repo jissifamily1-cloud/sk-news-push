@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://economist.co.kr/article/view/ecn202611300013",
-  "https://www.etoday.co.kr/news/view/2654598",
-  "https://www.globalepic.co.kr/view.php?ud=2026113010432919214ee4ea3d05_29",
-  "https://www.cbci.co.kr/news/articleView.html?idxno=631845",
-  "https://www.insight.co.kr/news/584070",
   "https://www.businesspost.co.kr/BP?command=article_view&num=453224",
   "https://www.headlinejeju.co.kr/news/articleView.html?idxno=602972",
   "https://www.econovill.com/news/articleView.html?idxno=758827",
@@ -2999,14 +2994,14 @@
   "https://www.kbsm.net/news/view.php?idx=543999",
   "https://www.khan.co.kr/article/202612012027035",
   "https://www.ebn.co.kr/news/articleView.html?idxno=1733645",
-  "https://www.econovill.com/news/articleView.html?idxno=759093"
+  "https://www.econovill.com/news/articleView.html?idxno=759093",
+  "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160273827674505",
+  "https://www.khan.co.kr/article/202612012035025",
+  "https://www.newstnt.com/news/articleView.html?idxno=731716",
+  "https://view.asiae.co.kr/article/2026120120391212358",
+  "https://www.segye.com/newsView/20261201516324?OutUrl=naver"
  ],
  "seen_titles": [
-  "SK쉴더스,법률·보안기술결합사이버보안협력모델선보인다",
-  "코스피,증안펀드기대감에장중4%상승…5천선탈환",
-  "[특징주]증안펀드확대기대에증권株급등…키움증권10%↑",
-  "아이엘로보틱스,SK텔레콤에휴머노이드로봇‘아이엘봇H2’공급",
-  "SKB,국내통신업계최초와이파이‘자가진단·조치’특허출원",
   "SK인텔릭스,납품대금연동우수기업2년연속선정…공정거래위원장표...",
   "전기제품상장기업브랜드평판2026년11월빅데이터…1위LG에너지솔루...",
   "SKT,LTE망거치지않는5G시작...출퇴근길통신부터공장로봇까지",
@@ -6001,33 +5996,14 @@
   "대기업K자형양극화심화…고성장24개사가영업익72%",
   "정부,정유사손실보전‘짠돌이정산’",
   "삼성전자·SK하이닉스,3Q글로벌D램1·2위수성…시장성장세는둔화",
-  "전남광주특별시,반도체용수30만톤공급추진"
+  "전남광주특별시,반도체용수30만톤공급추진",
+  "안성시,4일용인SK반도체산단방류수주민설명회",
+  "‘모두의AI’15일출시…이대통령“많이쓰면데이터배당”",
+  "[공시]12월2일,코스피상장사56개종목자사주매수신청",
+  "박두형여주시의장“물내주고대가‘0’은불의…용인반도체용수공...",
+  "증시위기감최고조…투매수준‘목표주가하향’"
  ],
  "recent_sigs": [
-  [
-   "2026-12-01T14:41:02.989066+09:00",
-   "chipmaking seeks in investment hynix Sources"
-  ],
-  [
-   "2026-12-01T14:41:02.989066+09:00",
-   "삼성 낸드 고전압 뭉쳤다 구현 세계 5사 핀펫"
-  ],
-  [
-   "2026-12-01T14:41:02.989066+09:00",
-   "포석 방어 재무통 기술통 현대차 앉힌 대신 대표 수익성"
-  ],
-  [
-   "2026-12-01T14:41:02.989066+09:00",
-   "AI가 결제한다 얼라이언스 대신 인증해야 FIDO 시켰는지 CEO 누가"
-  ],
-  [
-   "2026-12-01T14:41:02.989066+09:00",
-   "tv SKB 핫딜 달성 판매액 1년간 150억"
-  ],
-  [
-   "2026-12-01T14:41:02.989066+09:00",
-   "10조원대 연말 준비 증안펀드 증시 출격 산타 찾아올까"
-  ],
   [
    "2026-12-01T14:51:03.024970+09:00",
    "페이스튼 간담회 개최 삼성 학부모 레드랜즈 임직원"
@@ -7027,9 +7003,17 @@
   [
    "2026-12-01T20:11:14.551526+09:00",
    "무너뜨린 역전의 AI가 인생"
+  ],
+  [
+   "2026-12-01T20:41:05.816691+09:00",
+   "용수 내주고 용인반도체 대가 박두형 여주시의장 불의"
+  ],
+  [
+   "2026-12-01T20:41:05.816691+09:00",
+   "위기감 투매 목표주가 최고조 수준 하향 증시"
   ]
  ],
- "last_run": "2026-12-01T20:31:27.545045+09:00",
+ "last_run": "2026-12-01T20:41:13.859451+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
