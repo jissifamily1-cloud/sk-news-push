@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.apnews.kr/news/articleView.html?idxno=3053700",
-  "https://www.thepowernews.co.kr/view.php?ud=202611301014232291de3f0aa1be_7",
-  "https://www.thepublic.kr/news/articleView.html?idxno=329000",
-  "https://www.news1.kr/finance/general-stock/6370431",
-  "https://www.vegannews.co.kr/news/article.html?no=413824",
-  "http://www.metroseoul.co.kr/article/20261130500216",
-  "https://www.kwnews.co.kr/article/20261130500459",
-  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611300069&t=NN",
-  "https://www.impacton.net/news/articleView.html?idxno=30901",
   "https://sateconomy.co.kr/news/view/1065580131063900",
   "https://www.tokenpost.kr/news/blockchain/446330",
   "https://www.fnnews.com/news/202611301045301840",
@@ -2999,18 +2990,18 @@
   "https://www.news1.kr/it-science/internet-platform/6372548",
   "https://www.seoul.co.kr/news/economy/securities/2026/12/02/20261202500005?wlog_tag3=naver",
   "https://www.yna.co.kr/view/AKR20261130125452007?input=1195m",
-  "https://www.edaily.co.kr/News/Read?newsId=01413686645674584&mediaCodeNo=257"
+  "https://www.edaily.co.kr/News/Read?newsId=01413686645674584&mediaCodeNo=257",
+  "https://www.stnsports.co.kr/news/articleView.html?idxno=326232",
+  "https://www.news1.kr/world/usa-canada/6372661",
+  "https://www.munhwa.com/article/11635536",
+  "https://www.fnnews.com/news/202612020625538287",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=888909",
+  "https://www.goodkyung.com/news/articleView.html?idxno=294052",
+  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612011000137620381",
+  "https://www.news1.kr/world/international-economy/6372660",
+  "https://www.news2day.co.kr/article/20261201500202"
  ],
  "seen_titles": [
-  "코스피4%대급등에'매수사이드카'발동",
-  "[속보]코스피4%대급등에매수사이드카발동",
-  "[속보]코스피4%급등…매수사이드카,삼전닉스4%,8%놀라",
-  "2,878세대고정수요품은'광명자이힐스테이트SKVIEW'단지내상가,금일...",
-  "알럭스,35개럭셔리뷰티브랜드할인전…12월13일까지진행",
-  "SK인텔릭스,공정위'납품대금연동우수기업'표창…2년연속선정",
-  "'증안펀드기대'코스피매수사이드카발동…4%대급등(상보)",
-  "효성중공업,AI데이터센터전력설계협약…오전186만9000원",
-  "코스피,4%대급등'5100선'탈환...올해30번째매수사이드카",
   "[속보]삼성전자4%,SK하이닉스8%넘게오르며코스피매수사이드카...",
   "증안펀드기대감에코스피'반색'…매수사이드카발동",
   "【ESG채용】우리금융경영연구소,NICE평가정보,사회적가치연구원,퀀...",
@@ -6001,7 +5992,16 @@
   "\"어?이미되는건데\"…출시앞둔'모두의AI',승부수는?",
   "[서울데이터랩]미국증시,기술주·반도체강세에일제히상승마감…나...",
   "◇내일의경기(3일)",
-  "고위직아닌'허리급'이떠난다…공직사회덮친민간행엑소더스"
+  "고위직아닌'허리급'이떠난다…공직사회덮친민간행엑소더스",
+  "KIA서방출된고종욱,키움으로돌아왔다",
+  "[뉴욕마감]AI주랠리에상승…나스닥1.31%↑·반도체지수4.71%급등",
+  "[속보]나스닥1.3%상승…마이크론6%↑",
+  "[뉴욕증시]엔비디아3%오르며3대지수상승지속…'속슬'15%폭등",
+  "[오디트①]이미경배만불린CJENM…1조적자에주주는'나몰라'",
+  "SK,SK에코플랜트보통증권장외매수완료…RCPS매입으로완전자회사...",
+  "SK에코,엔지니어링다시품었다…반도체ㆍAI인프라강화‘초강수’",
+  "美AI주5000억달러랠리…필라델피아반도체지수4.71%급등",
+  "[N2모닝경제브리핑-12월2일]美증시,반도체주랠리에나스닥1.31%↑..."
  ],
  "recent_sigs": [
   [
@@ -6119,9 +6119,37 @@
   [
    "2026-12-02T06:21:13.472681+09:00",
    "엑소더스 민간행 공직사회 허리급 아닌 덮친 떠난다 고위직"
+  ],
+  [
+   "2026-12-02T06:31:16.850667+09:00",
+   "나스닥 상승 마이크론"
+  ],
+  [
+   "2026-12-02T06:31:16.850667+09:00",
+   "지속 오르며 지수 엔비디아 속슬 3대 폭등 상승"
+  ],
+  [
+   "2026-12-02T06:31:16.850667+09:00",
+   "주주는 배만 적자에 불린 나몰라 이미경 1조 CJ ENM"
+  ],
+  [
+   "2026-12-02T06:31:16.850667+09:00",
+   "완전자회사 RCPS 매입으로 장외매수 완료 SK에코플랜트 보통증권"
+  ],
+  [
+   "2026-12-02T06:31:16.850667+09:00",
+   "품었다 인프라 강화 SK에코 초강수 다시 AI 반도체 엔지니어링"
+  ],
+  [
+   "2026-12-02T06:31:16.850667+09:00",
+   "필라델피아 반도체지수 5000억달러 급등 AI주 랠리"
+  ],
+  [
+   "2026-12-02T06:31:16.850667+09:00",
+   "나스닥 랠리에 반도체주 증시"
   ]
  ],
- "last_run": "2026-12-02T06:21:24.284292+09:00",
+ "last_run": "2026-12-02T06:31:38.448634+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
