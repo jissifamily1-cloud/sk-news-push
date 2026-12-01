@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://biz.heraldcorp.com/article/10942273",
-  "https://www.techm.kr/news/articleView.html?idxno=157515",
-  "https://www.insight.co.kr/news/582668",
-  "https://www.wikileaks-kr.org/news/articleView.html?idxno=194865",
   "http://www.newslock.co.kr/news/articleView.html?idxno=140421",
   "https://www.delighti.co.kr/news/articleView.html?idxno=125211",
   "https://www.lcnews.co.kr/news/articleView.html?idxno=211646",
@@ -2999,13 +2995,13 @@
   "https://www.insightkorea.co.kr/news/articleView.html?idxno=260222",
   "https://www.joongdo.co.kr/web/view.php?key=20261201010000308",
   "https://biz.chosun.com/policy/policy_sub/2026/12/01/ECUD6TBMKJFXVMOGFVP3P73DM4/",
-  "https://www.apnews.kr/news/articleView.html?idxno=3053728"
+  "https://www.apnews.kr/news/articleView.html?idxno=3053728",
+  "https://www.tenasia.co.kr/article/2026120114514",
+  "https://www.kmaeil.com/news/articleView.html?idxno=660572",
+  "http://www.newstomato.com/ReadNews.aspx?no=1322550&inflow=N",
+  "https://biz.chosun.com/policy/policy_sub/2026/12/01/ZCWSW4KYC5GZPLVMA6JDQ25SVM/"
  ],
  "seen_titles": [
-  "SK,AI시대이사회역할논의...전·현직모여거버넌스점검",
-  "SK그룹현직·퇴임독립이사와전략논의,최태원\"이사회중심경영할...",
-  "SK그룹,이사회중심경영강화…디렉터스서밋·거버넌스데이개최",
-  "최태원“이사회독립성강화로주주가치극대화”",
   "최태원SK회장\"이사회중심경영,SK거버넌스진화동력\"",
   "최태원회장,SK퇴임독립이사41명만났다...첫'거버넌스데이'",
   "최태원SK회장\"이사회중심경영으로SK거버넌스한단계더높이겠다...",
@@ -6001,7 +5997,11 @@
   "최태원의SK하이닉스,'넥스트엔비디아'급부상…추론시대패권쥔다",
   "전통의맛,지역경제의힘으로…경기도식품명인산업화시험대",
   "[첨단산업표준리더십포럼]LGAI연구원데이터랩장“개발한AI모델...",
-  "'300억메모'수사시한임박…노소영·노재헌'침묵'에미궁빠지나"
+  "'300억메모'수사시한임박…노소영·노재헌'침묵'에미궁빠지나",
+  "금메달리스트최민정,예능서승부욕터졌다…일일감독으로왔다가선...",
+  "최종현경기도의원,전통식품산업육성연구회중간보고회열어",
+  "인수부터연내착공까지…미압박에SK하닉투자설‘반복’",
+  "[첨단산업표준리더십포럼]대드론장비부터HBM까지…첨단산업표준..."
  ],
  "recent_sigs": [
   [
@@ -6043,9 +6043,17 @@
   [
    "2026-12-01T16:50:20.414379+09:00",
    "모델 데이터랩장 LG AI 개발한 AI연구원"
+  ],
+  [
+   "2026-12-01T17:10:19.583276+09:00",
+   "압박에 인수부터 SK하닉 반복 연내 투자설 착공까지"
+  ],
+  [
+   "2026-12-01T17:10:19.583276+09:00",
+   "표준 장비부터 첨단산업 대드론 HBM까지"
   ]
  ],
- "last_run": "2026-12-01T17:00:51.709519+09:00",
+ "last_run": "2026-12-01T17:10:35.701434+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
