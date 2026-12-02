@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newsjeju.net/news/articleView.html?idxno=429154",
-  "https://www.donga.com/news/Economy/article/all/20261201/135120527/1",
   "https://www.pressman.kr/news/articleView.html?idxno=104753",
   "https://www.yna.co.kr/view/AKR20261201062000054?input=1195m",
   "https://dealsite.co.kr/articles/173814",
@@ -2999,11 +2997,11 @@
   "https://www.ytn.co.kr/_ln/0102_202612021957287555",
   "https://www.newsis.com/view/NISX20261201_0003890165",
   "https://www.segye.com/newsView/20261202516998?OutUrl=naver",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8728562"
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8728562",
+  "http://www.ujeil.com/news/articleView.html?idxno=396304",
+  "http://www.ujeil.com/news/articleView.html?idxno=396278"
  ],
  "seen_titles": [
-  "대기업도‘K자형성장’…상위24개사에영업익72%쏠렸다",
-  "외국인,지난달코스피11.6조팔았다…기관은코스닥2.6조저점매수...",
   "SK하이닉스용인반도체1기팹…'트리니티팹·분석센터'로K-소부장양...",
   "SK브로드밴드,'Btv핫딜'출시1주년…홈쇼핑·중소기업판로확대",
   "JDC,12월3~4일'제6회영리더스포럼,제주'개최",
@@ -6001,7 +5999,9 @@
   "나흘연속'바이코리아'...삼전닉스4.5조원담았다",
   "고려대·한양대연합팀,아시아석유탐사경진대회3위차지",
   "증안펀드출자안하는키움증권‘최대수혜주’",
-  "[B컷,非컷]반도체가쏘아올린공"
+  "[B컷,非컷]반도체가쏘아올린공",
+  "현대차·고려아연,한미경제협력공로인정받았다",
+  "[윤혜진의가위바위보인문학]20년전일본에서만난가위바위보,동아..."
  ],
  "recent_sigs": [
   [
@@ -6971,9 +6971,13 @@
   [
    "2026-12-02T20:11:17.516407+09:00",
    "반도체가 올린 쏘아"
+  ],
+  [
+   "2026-12-02T20:21:09.043492+09:00",
+   "20년 가위바위보 일본에서 만난 동아"
   ]
  ],
- "last_run": "2026-12-02T20:11:26.343299+09:00",
+ "last_run": "2026-12-02T20:21:14.770540+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
