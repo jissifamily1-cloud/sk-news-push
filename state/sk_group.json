@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.junggi.co.kr/news/articleView.html?idxno=38716",
-  "https://www.yna.co.kr/view/AKR20261201054900057?input=1195m",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509906",
-  "https://dealsite.co.kr/articles/173775",
-  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612010938352470366",
-  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612010946406010372",
-  "https://www.ajunews.com/view/20261201101710346",
   "https://www.e-science.co.kr/news/articleView.html?idxno=141135",
   "https://www.thebigdata.co.kr/view.php?ud=202612010945543189d0a8833aad_23",
   "https://www.news1.kr/finance/market-exr/6371565",
@@ -2999,16 +2992,16 @@
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510576",
   "https://daily.hankooki.com/news/articleView.html?idxno=1431557",
   "https://www.ccdn.co.kr/news/articleView.html?idxno=1115212",
-  "https://www.pointdaily.co.kr/news/articleView.html?idxno=328469"
+  "https://www.pointdaily.co.kr/news/articleView.html?idxno=328469",
+  "https://www.thelec.kr/news/articleView.html?idxno=66272",
+  "https://www.newspim.com/news/view/20261202001288",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16291623",
+  "https://www.ccdn.co.kr/news/articleView.html?idxno=1115231",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8728385",
+  "https://www.dt.co.kr/article/12098608",
+  "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042889"
  ],
  "seen_titles": [
-  "[상생경영]SK하이닉스'라라워시이천점'이보여준동반성장자립모델",
-  "리노공업,파업후유증딛고신뢰회복할까···내년신공장가동'잰걸...",
-  "협력사위해9천억쏘는SK하이닉스…분석센터이어테스트베드도구축",
-  "[대한민국굿잡스]건설사채용이어져...반도건설·서한등공개채용",
-  "SK㈜,SK에코플랜트상장접고100%자회사로",
-  "동서발전,에너지저장장치입찰672㎿확보…누적용량국내최대",
-  "KB금융주가기세등등…STO테마에무슨이슈있나",
   "[엔비디아發투자파장]젠슨황돌아왔지만…엔비디아변수커진韓전...",
   "[CAR브리프]한국앤컴퍼니ㆍ넥센타이어ㆍ롯데렌탈ㆍ벤츠ㆍBMWㆍ볼보ㆍ...",
   "[뷰티톡톡]쿠팡ㆍ롯데온ㆍ오딧세이ㆍ바이오던스ㆍ미샤",
@@ -6001,33 +5994,16 @@
   "대신증권\"자사주소각이증시새수급주체로…지주사·저PBR주재평가...",
   "'모두의AI'통해코레일열차승차권예매가능해진다",
   "\"열차승차권예매,AI에게말만하세요\"",
-  "OCI,SK실트론과8065억원규모반도체용폴리실리콘공급계약"
+  "OCI,SK실트론과8065억원규모반도체용폴리실리콘공급계약",
+  "해외평가서KT11점,SKT9점인데...'모두의AI'90%성능믿을수있나...",
+  "삼성전자,3분기낸드시장1위...키옥시아매출급증·3위탈환",
+  "삼성전자공매도36%급감…SK하이닉스는23%증가",
+  "\"반도체호황을지역내고용으로확산돼야\"",
+  "대통령발언이틀만에전격합의…남은과제는?",
+  "“최고가격제는최후수단…시장기능회복해야”",
+  "누구나청약가능…실수요자선호도높은구성"
  ],
  "recent_sigs": [
-  [
-   "2026-12-02T13:11:19.585409+09:00",
-   "반도체로 패권 달러 석유에서 이동"
-  ],
-  [
-   "2026-12-02T13:11:19.585409+09:00",
-   "신중 선점 증설 배터리 기술 삼성SDI 특허의 역주행"
-  ],
-  [
-   "2026-12-02T13:11:19.585409+09:00",
-   "도시가스 전국 배관망 설치 1년 860km"
-  ],
-  [
-   "2026-12-02T13:11:19.585409+09:00",
-   "하수재이용수 공급한다 용수 반도체 호남"
-  ],
-  [
-   "2026-12-02T13:11:19.585409+09:00",
-   "SK하이닉스 거래 전날보다 삼성전자 6조"
-  ],
-  [
-   "2026-12-02T13:11:19.585409+09:00",
-   "500여 참여 패키징 대학 호서대로 반도체 배우러 40여"
-  ],
   [
    "2026-12-02T13:21:08.682094+09:00",
    "부담은 남한강 여주시 없는 용인으로 여주에 상생 물은 용수 지역"
@@ -7131,9 +7107,29 @@
   [
    "2026-12-02T19:01:25.744097+09:00",
    "재평가 지주사 증시 주체로 대신증권 소각이 자사주 저PBR주 수급"
+  ],
+  [
+   "2026-12-02T19:21:08.541420+09:00",
+   "삼성전자 공매도 급감 SK하이닉스는 증가"
+  ],
+  [
+   "2026-12-02T19:21:08.541420+09:00",
+   "지역 확산돼야 고용으로 호황을 반도체"
+  ],
+  [
+   "2026-12-02T19:21:08.541420+09:00",
+   "합의 이틀 과제는 발언 남은 만에 대통령 전격"
+  ],
+  [
+   "2026-12-02T19:21:08.541420+09:00",
+   "최고가격제는 최후 시장기능 수단 회복해야"
+  ],
+  [
+   "2026-12-02T19:21:08.541420+09:00",
+   "높은 누구나 청약 구성 실수요자 가능 선호도"
   ]
  ],
- "last_run": "2026-12-02T19:11:10.276105+09:00",
+ "last_run": "2026-12-02T19:21:25.196704+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
