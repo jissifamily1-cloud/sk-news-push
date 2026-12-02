@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.cstimes.com/news/articleView.html?idxno=728613",
-  "https://www.mk.co.kr/article/12213561",
   "https://www.intn.co.kr/news/articleView.html?idxno=3000373",
   "https://www.autodaily.co.kr/news/articleView.html?idxno=602239",
   "https://www.edaily.co.kr/News/Read?newsId=03243926645647360&mediaCodeNo=257",
@@ -2999,11 +2997,11 @@
   "https://weekly.khan.co.kr/article/202612021845001",
   "https://www.newsworker.co.kr/news/articleView.html?idxno=517563",
   "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085239",
-  "http://www.yonhapnewstv.co.kr/news/MYH20261202195012hTo"
+  "http://www.yonhapnewstv.co.kr/news/MYH20261202195012hTo",
+  "http://www.cctimes.kr/news/articleView.html?idxno=940336",
+  "http://www.ujeil.com/news/articleView.html?idxno=396278"
  ],
  "seen_titles": [
-  "'女王들의티키타카'람보르길리\"최민정언니,좀쉬고복귀해요…일단...",
-  "'무쇠소녀단3',제작진이전한주장설인아의재능→관전포인트\"또한...",
   "\"접경지역목소리하나로\"…강원도의회,특위12명인선완료",
   "앤트로픽상장으로최태원SK그룹4.3조'잭폿'",
   "“주주신뢰로AI격변넘는다”...SK그룹,디렉터스서밋·거버넌스데...",
@@ -6001,7 +5999,9 @@
   "“처음인사드립니다이부진입니다.”스레드에등장한수상한기업인계...",
   "충남도의회교육위,교육지원청추경·내년본예산안집중심사",
   "경기도의회지방의회부활35년만에독립법제정가시화",
-  "차량에납치후61만원빼앗은뒤…도주하자잔혹살해"
+  "차량에납치후61만원빼앗은뒤…도주하자잔혹살해",
+  "교육위,예산안심사에서\"학생안전및교육권총력\"당부",
+  "[윤혜진의가위바위보인문학]20년전일본에서만난가위바위보,동아..."
  ],
  "recent_sigs": [
   [
@@ -6027,9 +6027,13 @@
   [
    "2026-12-02T18:50:22.958619+09:00",
    "수상한 인사드립니다 처음 기업인 등장한 스레드에 이부진입니다"
+  ],
+  [
+   "2026-12-02T20:20:21.208961+09:00",
+   "만난 동아 20년 일본에서 가위바위보"
   ]
  ],
- "last_run": "2026-12-02T20:10:31.773477+09:00",
+ "last_run": "2026-12-02T20:20:35.911819+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
@@ -6428,6 +6432,7 @@
   "the-pr.co.kr": "The PR 더피알",
   "consumuch.com": "컨슈머치",
   "newspenguin.com": "뉴스펭귄",
-  "100ssd.co.kr": "백세시대"
+  "100ssd.co.kr": "백세시대",
+  "ujeil.com": "울산제일일보"
  }
 }
