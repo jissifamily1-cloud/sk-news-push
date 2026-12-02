@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.kukinews.com/article/view/kuk202611260088",
-  "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261126.99099008321",
   "https://www.dt.co.kr/article/12097383",
   "https://www.news1.kr/it-science/mobile/6366959",
   "https://www.seoul.co.kr/news/society/2026/11/26/20261126500120?wlog_tag3=naver",
@@ -2999,11 +2997,11 @@
   "http://www.whosaeng.com/sub_read.html?uid=175864",
   "https://www.nocutnews.co.kr/news/6616250",
   "https://www.ekn.kr/web/view.php?key=20261203024587998",
-  "https://www.jibs.co.kr/news/articles/articlesDetail/68190?feed=na"
+  "https://www.jibs.co.kr/news/articles/articlesDetail/68190?feed=na",
+  "http://www.newsroad.co.kr/news/articleView.html?idxno=68843",
+  "https://www.ajunews.com/view/20261203073614039"
  ],
  "seen_titles": [
-  "애플,아이폰16AI기능기만광고혐의…공정위심의착수",
-  "공정위,아이폰16의중요정보뺀채광고한애플에대해제재나서",
   "애플‘아이폰16AI기만광고’혐의…공정위제재심의",
   "애플,아이폰16'AI기만광고'혐의반박…\"공정위결론동의못해\"",
   "외항선면세해상유474억빼돌려국내선사공급…2명구속·98명입건",
@@ -6001,7 +5999,9 @@
   "복지부,응급실등필수의료수사가이드라인연말까지마련",
   "김상욱\"조희대탄핵신중해야…정계은퇴수준책임져야\"[한판승부]",
   "[똑똑한리빙]신세계까사자주,SK매직,코웨이,한샘,세라젬",
-  "尹정부경호처서'횡령'터졌다...경찰,당시처장까지겨누나"
+  "尹정부경호처서'횡령'터졌다...경찰,당시처장까지겨누나",
+  "코스닥임원·PEF간'M&A정보카르텔'…200억대내부자거래적발",
+  "[아주증시포커스]미공개M&A정보로200억대차익…상장사·PEF임원등..."
  ],
  "recent_sigs": [
   [
@@ -6013,7 +6013,7 @@
    "세라젬 신세계까사 SK매직 한샘 코웨이 자주"
   ]
  ],
- "last_run": "2026-12-03T07:31:17.195379+09:00",
+ "last_run": "2026-12-03T07:41:00.786566+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
