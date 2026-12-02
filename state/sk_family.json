@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.jnilbo.com/news/articleView.html?idxno=90000084480",
-  "https://www.womentimes.co.kr/news/articleView.html?idxno=108070",
   "https://www.mk.co.kr/article/12213475",
   "https://biz.heraldcorp.com/article/10942638",
   "https://biz.sbs.co.kr/article_hub/20000347532?division=NAVER",
@@ -2999,11 +2997,11 @@
   "https://www.thefairnews.co.kr/news/articleView.html?idxno=96258",
   "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202610300914004100105528",
   "https://www.edaily.co.kr/News/Read?newsId=02906086645674584&mediaCodeNo=257",
-  "https://www.mediapen.com/news/view/1141775"
+  "https://www.mediapen.com/news/view/1141775",
+  "https://www.kukinews.com/article/view/kuk202612020099",
+  "https://www.dailian.co.kr/news/view/1722464/?sc=Naver"
  ],
  "seen_titles": [
-  "KB금융,'쇼트트랙월드투어'서울대회후원...금융권,ESG강화",
-  "[금융소식]하나금융,연세의대동문맞춤금융추진…KB금융,쇼트트랙...",
   "KB금융,서울쇼트트랙월드투어공식후원…국가대표19년째지원",
   "광주도시철도2호선국비969억감액…\"시비미매칭탓\"",
   "KB금융,쇼트트랙월드투어서울대회후원...19년째대표팀지원",
@@ -6001,7 +5999,9 @@
   "노소영,비자금노쇼언제까지?...수사기관출석요구무시일관",
   "[더벨][2026SK인사]변화보다안정택했다...최창원의장연임",
   "SK텔레콤,3년연속임원줄인다…AI시대의사결정체계효율화",
-  "수사불응에증인신문노쇼·과태료항고까지…노소영,책임회피논란"
+  "수사불응에증인신문노쇼·과태료항고까지…노소영,책임회피논란",
+  "[충남도의회브리핑]강종국의원,치유농업프로그램육성·지원기반...",
+  "9440억원엔'법원판단'찾더니,100만원엔'불복'…노소영의두법정"
  ],
  "recent_sigs": [
   [
@@ -6051,9 +6051,13 @@
   [
    "2026-12-02T12:50:20.293527+09:00",
    "노쇼 불응에 회피 책임 증인신문 수사 논란 항고까지 과태료"
+  ],
+  [
+   "2026-12-02T13:00:40.984189+09:00",
+   "100만원엔 찾더니 법정 판단 9440억원엔 노소영의 불복 법원"
   ]
  ],
- "last_run": "2026-12-02T12:50:31.627051+09:00",
+ "last_run": "2026-12-02T13:00:51.628557+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
