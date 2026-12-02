@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4446664",
-  "https://www.newsis.com/view/NISX20261126_0003884250",
-  "https://www.dailian.co.kr/news/view/1719980/?sc=Naver",
-  "https://www.mt.co.kr/economy/2026/11/26/2026112608590569827",
   "https://www.newscj.com/news/articleView.html?idxno=3452242",
   "https://view.asiae.co.kr/article/2026112611093401459",
   "https://www.joongang.co.kr/article/25482167",
@@ -2999,13 +2995,13 @@
   "https://www.tjb.co.kr/news05/bodo/view/id/106831",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510601",
   "http://www.yonhapnewstv.co.kr/news/MYH202612022106504LV",
-  "https://www.kyeongin.com/article/1775894"
+  "https://www.kyeongin.com/article/1775894",
+  "https://www.koreareport.co.kr/news/articleView.html?idxno=55470",
+  "http://www.breaknews.com/1256221",
+  "https://jtv.co.kr/news/article.php?id=72438",
+  "https://www.idaegu.co.kr/news/articleView.html?idxno=567184"
  ],
  "seen_titles": [
-  "주병기공정거래위원장,중소기업만나애로사항청취",
-  "주병기\"가맹본부,내달부터점주단체와협의의무…기술탈취무관용\"",
-  "공정위,중소기업거래환경개선논의…담합규제완화건의",
-  "주병기\"재벌대기업집단이성장성과독차지…친족경영권세습,청산...",
   "[속보]경찰,'리트만점자'집·수능시험지보관장소압수수색",
   "[속보]경찰,리트만점자주거지·수능시험지보관학교압수수색",
   "[속보]경찰,‘리트만점자’집·수능시험지보관장소압수수색",
@@ -6001,7 +5997,11 @@
   "(R)\"세종중학교흉기난동30대구속\"…숨진피해자추모행렬",
   "합동대응단,미공개M&A정보이용200억대부당이득적발",
   "선관위특검,'선거물품납품비리'업체대표3명구속영장청구",
-  "‘종잇값담합’공동소송나선출판사들…국회는제재강화법안발의"
+  "‘종잇값담합’공동소송나선출판사들…국회는제재강화법안발의",
+  "우리은행,한국형녹색여신2조돌파…내년전환금융확대",
+  "한샘,동반성장지수7년연속'우수'",
+  "'여론조사참여호소'유희태완주군수불기소",
+  "안철수\"응급실압색시사전협의해야\""
  ],
  "recent_sigs": [
   [
@@ -6009,7 +6009,7 @@
    "SK에너지 활용법 최태원의 슬기로운 리니언시"
   ]
  ],
- "last_run": "2026-12-02T21:21:00.496214+09:00",
+ "last_run": "2026-12-02T21:31:15.092826+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
