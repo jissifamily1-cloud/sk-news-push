@@ -1,6 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newsis.com/view/NISX20261126_0003884388",
   "https://www.munhwa.com/article/11634381",
   "https://www.tjb.co.kr/news05/bodo/view/id/106548",
   "https://www.newsis.com/view/NISX20261126_0003884407",
@@ -2999,10 +2998,10 @@
   "http://www.metroseoul.co.kr/article/20261202500510",
   "https://www.medipana.com/news/articleView.html?idxno=423218",
   "http://www.consumernews.co.kr/news/articleView.html?idxno=769495",
-  "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045111"
+  "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045111",
+  "https://www.sedaily.com/article/20122045"
  ],
  "seen_titles": [
-  "공정위,애플'AI기능기만광고'제재착수…과징금최대536억",
   "경찰,‘리트만점자’고이진우씨집압수수색",
   "숨진'LEET만점자'집등압수수색...경찰,부정의혹강제수사",
   "\"202억\"환동해관상어펫플라자…'입찰비리의혹'수사",
@@ -6001,10 +6000,16 @@
   "메트로신문12월3일자한줄뉴스",
   "政·警,응급실등필수의료수사가이드라인연말도출방침化",
   "조원태'6년뚝심'결실,세계10위통합대한항공뜬다...화학적결합·...",
-  "경찰은\"주의\",학회는\"준수\"…필수의료수사지침연내나올까"
+  "경찰은\"주의\",학회는\"준수\"…필수의료수사지침연내나올까",
+  "초호황SK하이닉스가벌어준‘효자수익’…SK브랜드사용료7000억육..."
  ],
- "recent_sigs": [],
- "last_run": "2026-12-03T06:31:09.035269+09:00",
+ "recent_sigs": [
+  [
+   "2026-12-03T06:40:59.685030+09:00",
+   "SK하이닉스가 초호황 사용료 7000억 효자 벌어준 브랜드 수익"
+  ]
+ ],
+ "last_run": "2026-12-03T06:41:05.839322+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
