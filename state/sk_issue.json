@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.seoul.co.kr/news/society/2026/11/26/20261126500120?wlog_tag3=naver",
-  "https://www.pennmike.com/news/articleView.html?idxno=132834",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008864708&plink=ORI&cooper=NAVER",
   "https://www.sisajournal.com/news/articleView.html?idxno=395338",
   "https://imnews.imbc.com/replay/2026/nw1200/article/6868750_36967.html",
   "https://www.yna.co.kr/view/AKR20261126085551004?input=1195m",
@@ -2999,12 +2996,12 @@
   "http://www.newsroad.co.kr/news/articleView.html?idxno=68843",
   "https://www.ajunews.com/view/20261203073614039",
   "https://www.newspim.com/news/view/20261203000041",
-  "https://www.etoday.co.kr/news/view/2656120"
+  "https://www.etoday.co.kr/news/view/2656120",
+  "https://www.ajunews.com/view/20261203075624079",
+  "https://www.edaily.co.kr/News/Read?newsId=01790886645674912&mediaCodeNo=257",
+  "https://dealsite.co.kr/articles/173931"
  ],
  "seen_titles": [
-  "외항선면세해상유474억빼돌려국내선사공급…2명구속·98명입건",
-  "경북경찰청,'전화식성주군수'공소청송치",
-  "'리트만점자'고이진우생전집·영훈고등학교압수수색",
   "'리트만점자'수사본격화…경찰,주거지및수능시험지보관장소압...",
   "경찰,'리트만점자'집·수능시험지보관압수수색",
   "경찰,'리트만점'이진우집·수능시험지보관장소압수수색(종합)",
@@ -6001,7 +5998,10 @@
   "코스닥임원·PEF간'M&A정보카르텔'…200억대내부자거래적발",
   "[아주증시포커스]미공개M&A정보로200억대차익…상장사·PEF임원등...",
   "[2027예산]기후부15.8%늘어난25.2조…태양광·전력망전·전기차속도",
-  "[증시키워드]'200억부당이득'성호전자급락…현대차·대원전선'美모..."
+  "[증시키워드]'200억부당이득'성호전자급락…현대차·대원전선'美모...",
+  "기후부내년예산15.8%늘어난25조1986억원…전력망확충집중",
+  "기후부,내년도예산25조1986억원확정…메가프로젝트·탄소중립집중",
+  "2631억이득의혹방시혁…검경법리충돌에수사장기화"
  ],
  "recent_sigs": [
   [
@@ -6013,7 +6013,7 @@
    "세라젬 신세계까사 SK매직 한샘 코웨이 자주"
   ]
  ],
- "last_run": "2026-12-03T08:01:22.395437+09:00",
+ "last_run": "2026-12-03T08:11:04.099223+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
