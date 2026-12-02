@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.dt.co.kr/article/12097383",
-  "https://www.news1.kr/it-science/mobile/6366959",
   "https://www.seoul.co.kr/news/society/2026/11/26/20261126500120?wlog_tag3=naver",
   "https://www.pennmike.com/news/articleView.html?idxno=132834",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008864708&plink=ORI&cooper=NAVER",
@@ -2999,11 +2997,11 @@
   "https://www.ekn.kr/web/view.php?key=20261203024587998",
   "https://www.jibs.co.kr/news/articles/articlesDetail/68190?feed=na",
   "http://www.newsroad.co.kr/news/articleView.html?idxno=68843",
-  "https://www.ajunews.com/view/20261203073614039"
+  "https://www.ajunews.com/view/20261203073614039",
+  "https://www.newspim.com/news/view/20261203000041",
+  "https://www.etoday.co.kr/news/view/2656120"
  ],
  "seen_titles": [
-  "애플‘아이폰16AI기만광고’혐의…공정위제재심의",
-  "애플,아이폰16'AI기만광고'혐의반박…\"공정위결론동의못해\"",
   "외항선면세해상유474억빼돌려국내선사공급…2명구속·98명입건",
   "경북경찰청,'전화식성주군수'공소청송치",
   "'리트만점자'고이진우생전집·영훈고등학교압수수색",
@@ -6001,7 +5999,9 @@
   "[똑똑한리빙]신세계까사자주,SK매직,코웨이,한샘,세라젬",
   "尹정부경호처서'횡령'터졌다...경찰,당시처장까지겨누나",
   "코스닥임원·PEF간'M&A정보카르텔'…200억대내부자거래적발",
-  "[아주증시포커스]미공개M&A정보로200억대차익…상장사·PEF임원등..."
+  "[아주증시포커스]미공개M&A정보로200억대차익…상장사·PEF임원등...",
+  "[2027예산]기후부15.8%늘어난25.2조…태양광·전력망전·전기차속도",
+  "[증시키워드]'200억부당이득'성호전자급락…현대차·대원전선'美모..."
  ],
  "recent_sigs": [
   [
@@ -6013,7 +6013,7 @@
    "세라젬 신세계까사 SK매직 한샘 코웨이 자주"
   ]
  ],
- "last_run": "2026-12-03T07:50:56.656869+09:00",
+ "last_run": "2026-12-03T08:01:22.395437+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
