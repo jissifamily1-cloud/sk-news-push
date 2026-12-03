@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "http://www.osen.co.kr/article/G1112913418",
-  "http://www.osen.co.kr/article/G1112913421",
   "http://www.osen.co.kr/article/G1112913416",
   "http://www.osen.co.kr/article/G1112913423",
   "http://www.osen.co.kr/article/G1112913417",
@@ -2999,11 +2997,11 @@
   "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5234438",
   "https://www.hani.co.kr/arti/economy/marketing/1290426.html",
   "https://www.hankyung.com/article/2026120382711",
-  "http://www.doctorstimes.com/news/articleView.html?idxno=241381"
+  "http://www.doctorstimes.com/news/articleView.html?idxno=241381",
+  "https://www.hankookilbo.com/news/article/A2026120317330005746?did=NA",
+  "https://www.joongang.co.kr/article/25484415"
  ],
  "seen_titles": [
-  "[사진]침착하게레이스펼치는김건희",
-  "[사진]람보르길리달린다",
   "[사진]김길리,'팬향해다정한인사'",
   "[사진]한국여자쇼트트랙,'아쉬운준우승'",
   "[사진]아쉬워도웃음잃지않는김길리",
@@ -6001,7 +5999,9 @@
   "'최태원장녀'최윤정,그룹경영전면나선다…SK수펙스합류",
   "‘SK재벌3세’최윤정의중책겸임…이례적인기회확대",
   "다산경영상최고의CEO,'변화의설계자'최태원",
-  "[제약업계소식]12월3일"
+  "[제약업계소식]12월3일",
+  "최태원장녀최윤정SK수펙스합류…하이닉스엔빅테크전담조직",
+  "“이건한국에나있다”IFRS委도포기한정체불명PRS…주가내리면손..."
  ],
  "recent_sigs": [
   [
@@ -6195,9 +6195,13 @@
   [
    "2026-12-03T17:50:20.970594+09:00",
    "3일 12월"
+  ],
+  [
+   "2026-12-03T18:00:37.535927+09:00",
+   "IFRS 내리면 포기한 이건 정체불명 주가 한국에나 있다 PRS"
   ]
  ],
- "last_run": "2026-12-03T17:50:37.490743+09:00",
+ "last_run": "2026-12-03T18:00:51.137350+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
