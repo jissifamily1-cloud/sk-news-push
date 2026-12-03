@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "http://www.4th.kr/news/articleView.html?idxno=2121218",
-  "http://www.biztribune.co.kr/news/articleView.html?idxno=361961",
-  "https://www.cstimes.com/news/articleView.html?idxno=726772",
-  "https://www.ajunews.com/view/20261105141537942",
-  "http://www.bizwnews.com/news/articleView.html?idxno=150997",
-  "http://www.econotelling.com/news/articleView.html?idxno=21578",
-  "http://www.whitepaper.co.kr/news/articleView.html?idxno=268472",
-  "http://www.dailypop.kr/news/articleView.html?idxno=104196",
-  "http://www.press9.kr/news/articleView.html?idxno=85669",
-  "https://www.delighti.co.kr/news/articleView.html?idxno=124436",
-  "http://www.newscape.co.kr/news/articleView.html?idxno=125602",
   "http://www.consumernews.co.kr/news/articleView.html?idxno=767645",
   "https://www.pointdaily.co.kr/news/articleView.html?idxno=324893",
   "https://sateconomy.co.kr/news/view/1065576222112063",
@@ -2999,20 +2988,20 @@
   "http://www.biztribune.co.kr/news/articleView.html?idxno=363709",
   "https://www.news1.kr/bio/pharmaceutical-bio/6375134",
   "https://www.hankyung.com/article/202612037411g",
-  "http://www.smedaily.co.kr/news/articleView.html?idxno=367024"
+  "http://www.smedaily.co.kr/news/articleView.html?idxno=367024",
+  "https://www.globalepic.co.kr/view.php?ud=20261203145522281548439a4874_29",
+  "https://www.asiatoday.co.kr/kn/view.php?key=20261203010001473",
+  "https://zdnet.co.kr/view/?no=20261203145723",
+  "https://www.khan.co.kr/article/202612031503001",
+  "http://www.lkp.news/news/articleView.html?idxno=86798",
+  "https://www.bloter.net/news/articleView.html?idxno=680332",
+  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031315229340843",
+  "https://www.newstopkorea.com/ko-kr/articles/49493",
+  "https://www.huffingtonpost.kr/article/262637",
+  "https://www.medicaltimes.com/Main/News/InformView.html?ID=11626",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=890036"
  ],
  "seen_titles": [
-  "공주시,충남장애인체육대회종합8위…83개메달획득",
-  "공주시,충남장애인체육대회종합8위로선전",
-  "공주시,'지난해보다메달27개껑충'...충남장애인체전선전",
-  "[보험브리핑]푸본현대생명·신한라이프·교보생명",
-  "금융사기막고분쟁판단보완…금융권,고객보호장치정비",
-  "보험금분쟁에외부의결권…신한라이프,'내부중심'심의바꾼다",
-  "신한라이프,소비자권익보호위외부전문가영입…보험분쟁심의전문...",
-  "신한라이프,외부전문가3인소비자권익보호위위촉",
-  "신한라이프,소비자보호위에외부전문가3명위촉…분쟁심의강화",
-  "신한라이프,소비자권익보호위원회에외부전문위원3명위촉",
-  "신한라이프,외부인사3명소비자권익보호위위원으로위촉",
   "신한라이프,보험분쟁심의'외부전문가영입'으로객관성높인다",
   "신한라이프,보험금분쟁심의에외부전문가위촉…내부위원과같은...",
   "신한라이프,소비자권익위에외부전문가3명위촉",
@@ -6001,7 +5990,18 @@
   "SK그룹,AI·반도체중심조직재편…최태원장녀최윤정수펙스합류",
   "SK바이오팜,2027년조직개편…최윤정전략·AX부문장승진",
   "'80년대생임원'몰려온다…반도체·AI에힘싣는SK,젊은피대거발탁",
-  "[인사]SK바이오팜2027년조직개편·임원인사"
+  "[인사]SK바이오팜2027년조직개편·임원인사",
+  "최태원회장장녀최윤정,그룹컨트롤타워SK수펙스합류",
+  "'최태원장녀'최윤정수펙스합류...SK,미래사업발굴총력",
+  "최태원의'AI플라이휠'속도…반도체넘어에너지에도힘싣는SK",
+  "SK신규임원112명,2023년이후최대…반도체·AI로무게중심",
+  "최태원장녀최윤정,수펙스추구협의회합류…주요계열사'80년대생·A...",
+  "'SK컨트롤타워'입성한최윤정,최태원자녀중경영행보'두각'",
+  "[2027SK인사]①SK,AI·반도체·에너지조직키운다…글로벌사업전진...",
+  "SK컨트롤타워입성한최윤정…책임경영·AI재편속도",
+  "SK그룹최태원장녀최윤정수펙스추구협의회합류로역할커진다:80년...",
+  "SK바이오팜,최윤정부문장승진·신용제임원선임",
+  "SK바이오팜,성장전략에AI입힌다…최윤정부문장승진"
  ],
  "recent_sigs": [
   [
@@ -6119,9 +6119,13 @@
   [
    "2026-12-03T14:50:19.341271+09:00",
    "투자 컨트롤타워 양산은 수십조 개발 조율할 경영 SK하이닉스 떴다"
+  ],
+  [
+   "2026-12-03T15:10:21.444679+09:00",
+   "수펙스추구협의회 장녀 합류로 커진다 역할 80년"
   ]
  ],
- "last_run": "2026-12-03T15:00:47.347840+09:00",
+ "last_run": "2026-12-03T15:10:31.778695+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
