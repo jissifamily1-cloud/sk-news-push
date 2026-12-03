@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.inews365.com/news/article.html?no=944452",
-  "http://www.iminju.net/news/articleView.html?idxno=172769",
-  "https://www.todayeconomic.com/news/article.html?no=32909",
   "https://www.kgnews.co.kr/news/article.html?no=920305",
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=885129",
   "https://www.ziksir.com/news/articleView.html?idxno=154022",
@@ -2999,12 +2996,12 @@
   "https://news.mtn.co.kr/article/2026120309011686046",
   "https://www.topstarnews.net/news/articleView.html?idxno=16292153",
   "http://enews.imbc.com/News/RetrieveNewsInfo/526844",
-  "https://www.news2day.co.kr/article/20261203500074"
+  "https://www.news2day.co.kr/article/20261203500074",
+  "https://www.news1.kr/industry/general-industry/6374204",
+  "https://www.slist.kr/news/articleView.html?idxno=786634",
+  "https://www.news1.kr/finance/general-stock/6374492"
  ],
  "seen_titles": [
-  "[IB탈탈털기]SK㈜가정한8만8000원…계열사SK디스커버리엔4179억차익...",
-  "[한일경제공동체②]반도체·AI패권경쟁,적과동지사이…협력의조...",
-  "[패트롤]용인시-여주시-성남시-용인시의회",
   "대한민국수출1조달러달성,충북반도체·이차전지수출호조밀어올...",
   "[금융계동향]BNK경남은행·KB금융·IBK기업은행",
   "KB금융,쇼트트랙월드투어서울대회공식후원…대표팀지원19년째",
@@ -6001,7 +5998,10 @@
   "최태원회장건의..한일상의양국의회에제안[여의도Pick!]",
   "'라디오스타'동시간대시청률1위",
   "'라스'문희경→이현,세대초월입담폭발…동시간대시청률1위",
-  "애플아이폰만드는폭스콘,해킹피해확인…세계최대전자제품위탁..."
+  "애플아이폰만드는폭스콘,해킹피해확인…세계최대전자제품위탁...",
+  "대한상의,전국곳곳서연말나눔행사…김장봉사부터환경정화까지",
+  "최민정,500m퀸레이스출격...엄청난속도로추격자김도연위협",
+  "삼성전기다시100만원'황제주'…SK하닉도130만원돌파[핫종목]"
  ],
  "recent_sigs": [
   [
@@ -6027,9 +6027,13 @@
   [
    "2026-12-03T09:40:22.370376+09:00",
    "해킹 위탁 아이폰 피해 세계 애플 확인 전자제품 만드는 폭스콘"
+  ],
+  [
+   "2026-12-03T10:10:21.128172+09:00",
+   "SK하닉도 130만원 삼성전기 돌파 황제주 다시 100만원"
   ]
  ],
- "last_run": "2026-12-03T10:00:44.079453+09:00",
+ "last_run": "2026-12-03T10:10:33.543219+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
