@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ebn.co.kr/news/articleView.html?idxno=1732562",
-  "https://www.mt.co.kr/industry/2026/11/21/2026112117240652754",
-  "https://www.newsis.com/view/NISX20261121_0003877780",
-  "https://www.dailian.co.kr/news/view/1718028/?sc=Naver",
-  "https://biz.heraldcorp.com/article/10944742",
-  "https://www.wikitree.co.kr/articles/1176558",
   "https://www.newscj.com/news/articleView.html?idxno=3450904",
   "https://www.xportsnews.com/article/2221783",
   "https://www.news1.kr/sports/general-sport/6361677",
@@ -2999,15 +2993,15 @@
   "https://www.mt.co.kr/industry/2026/12/03/2026120315591251265",
   "http://www.sisacast.kr/news/articleView.html?idxno=102723",
   "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085342",
-  "https://www.tfmedia.co.kr/news/article.html?no=209453"
+  "https://www.tfmedia.co.kr/news/article.html?no=209453",
+  "https://www.seoulfn.com/news/articleView.html?idxno=644857",
+  "https://www.newsworks.co.kr/news/articleView.html?idxno=905512",
+  "https://www.pointdaily.co.kr/news/articleView.html?idxno=328639",
+  "https://new.dailypharm.com/user/news/today-focus/12606?REFERER=NP",
+  "https://www.businesspost.co.kr/BP?command=article_view&num=453650",
+  "https://www.safetimes.co.kr/news/articleView.html?idxno=248197"
  ],
  "seen_titles": [
-  "[사진]최민정-김길리,'중국에이어아쉬운2위'",
-  "[사진]최민정,'김길리멋진레이스였어'",
-  "최민정-김길리'역전을부탁해'[포토]",
-  "최민정,안방서쇼트트랙월드투어여자1,000ｍ3연속우승(종합)",
-  "‘최민정전관왕도전좌절!’한국쇼트트랙여자계주3000m에서아쉬운...",
-  "최태원\"AI시대대학,기존교육체계벗어나야\"",
   "최태원\"AI시대의대학,현시스템무시해야\"..'韓日플랫폼'제안",
   "'쇼트트랙간판'최민정,3차월드투어1000m우승…여자계주는銀(종합...",
   "‘은퇴예고’쇼트트랙최민정,안방서여자1000m3연속우승",
@@ -6001,7 +5995,13 @@
   "'세대교체+R&D강화'방점찍은SK그룹…'AI컴퍼니'전환가속",
   "SK그룹,1980년대생임원32명발탁…AI·반도체조직확대",
   "[SK그룹인사추적]②지난해발탁한임원85명…강상철·조윤정·박영훈...",
-  "SK그룹,2027년도임원인사·조직개편단행…미래성장및내실강화방점"
+  "SK그룹,2027년도임원인사·조직개편단행…미래성장및내실강화방점",
+  "'최태원장녀'최윤정,SK컨트롤타워합류···3세경영보폭확대?",
+  "SK㈜,조직개편통해투자전문성높여…AI전환속도",
+  "SK바이오팜,조직개편및임원인사단행",
+  "인사-최윤정전략/AX부문장외SK바이오팜임원인사",
+  "[인사]SK,농협,KBS",
+  "[인사종합·3일]국토부·농협중앙회·SK하이닉스등"
  ],
  "recent_sigs": [
   [
@@ -6175,9 +6175,17 @@
   [
    "2026-12-03T17:00:36.788849+09:00",
    "임원 지난해 발탁한 조윤정 박영훈 강상철 85명"
+  ],
+  [
+   "2026-12-03T17:10:19.763083+09:00",
+   "농협 KBS"
+  ],
+  [
+   "2026-12-03T17:10:19.763083+09:00",
+   "국토부 농협중앙회 SK하이닉스"
   ]
  ],
- "last_run": "2026-12-03T17:00:50.796260+09:00",
+ "last_run": "2026-12-03T17:10:34.509429+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
