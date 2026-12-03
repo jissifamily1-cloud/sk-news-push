@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.dailian.co.kr/news/view/1722496/?sc=Naver",
-  "https://www.viva100.com/article/20261202500841",
-  "https://www.consumuch.com/news/articleView.html?idxno=79720",
-  "https://www.newsway.co.kr/news/view?ud=2026120211505022826",
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=889488",
-  "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89511",
-  "http://www.the-biz.co.kr/news/articleView.html?idxno=732621",
-  "https://www.yonhapmidas.com/news/articleView.html?idxno=10758",
   "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290465&CMPT_CD=P0010",
   "https://m.sports.naver.com/basketball/article/065/0000305446",
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=889417",
@@ -2999,17 +2991,17 @@
   "https://www.medicopharma.co.kr/news/articleView.html?idxno=70793",
   "https://www.sedaily.com/article/20122489",
   "https://dealsite.co.kr/articles/173911",
-  "https://www.yna.co.kr/view/AKR20261204014100009?input=1195m"
+  "https://www.yna.co.kr/view/AKR20261204014100009?input=1195m",
+  "https://www.globale.co.kr/news/articleView.html?idxno=42030",
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612040018&t=NN",
+  "https://www.hankyung.com/article/2026120486686",
+  "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261917",
+  "https://www.fntimes.com/html/view.php?ud=202612040704355756141825007d_18",
+  "https://www.sisaon.co.kr/news/articleView.html?idxno=206675",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16292867",
+  "https://view.asiae.co.kr/article/2026120309581385807"
  ],
  "seen_titles": [
-  "한은,올해부터향후3년간잠재성장률2.3→2.4%로상향",
-  "SK매직,풀스테인리스노즐적용실속형비데출시",
-  "​안병길해진공사장,‘한국해양대상’영예…공공기관장최초수상",
-  "안병길해진공사장,‘2026한국해양대상’수상…공공기관장최초",
-  "안병길해진공사장,'2026한국해양대상'수상…해양산업지원확대성...",
-  "광주군공항무안이전'급물살'…호남반도체클러스터조성탄력",
-  "[미선거산업여파]배터리·태양광·전기차…다시훈풍부나",
-  "공장자동화투자확대기대…피아이이·알에스오토메이션상승대열",
   "삼성전자황상준사장,낸드선두수성…고적층기술로원가경쟁력모...",
   "日은출구예고했는데…韓은9개월째첫손실보전부터'원가'공방",
   "“한국서생산하면엄청난관세”⋯트럼프,상시관세압박에韓기업부...",
@@ -6001,7 +5993,15 @@
   "SK바이오팜,오파칼림1조계약종결…추가임상비부담상한비대칭",
   "SKB,AX추진실·사업개발실신설...중장기성장전략발굴",
   "[ETF리그테이블][2026년11월]KB운용점유율8%눈앞…급락장서채권...",
-  "골드만삭스'마이크론매수'상향에메모리주급반등"
+  "골드만삭스'마이크론매수'상향에메모리주급반등",
+  "메모리반등에필라델피아반도체3.9%급등···미증시혼조",
+  "\"마이크론사라\"골드만전망...메모리주일제히'들썩'",
+  "AI암호해독우려속혼조마감…SK하닉ADR6.88%↑[뉴욕증시브리핑...",
+  "[넥스트-샷]'안전한암호'에물음표붙자···비트코인추락·보안주...",
+  "[KFT모닝브리프]2026.12.04—오늘꼭알아야할국내외경제뉴스",
+  "삼성SDS·LGCNS,'GPU매출'기지개…관건은가동률",
+  "주식고수63억,개미도따라할수있나?",
+  "주가누르기방지법'성긴그물''합법적면죄부'비판나오는이유는"
  ],
  "recent_sigs": [
   [
@@ -6259,9 +6259,29 @@
   [
    "2026-12-04T07:21:24.762465+09:00",
    "마이크론 골드만삭스 매수 급반등 메모리주 상향에"
+  ],
+  [
+   "2026-12-04T07:31:12.867538+09:00",
+   "보안주 물음표 암호 비트코인 안전한 붙자 추락"
+  ],
+  [
+   "2026-12-04T07:31:12.867538+09:00",
+   "경제뉴스 알아야 국내외"
+  ],
+  [
+   "2026-12-04T07:31:12.867538+09:00",
+   "매출 GPU 기지개 LG 가동률 삼성SDS 관건은 CNS"
+  ],
+  [
+   "2026-12-04T07:31:12.867538+09:00",
+   "63억 있나 개미도 따라 고수 주식"
+  ],
+  [
+   "2026-12-04T07:31:12.867538+09:00",
+   "성긴 주가누르기 방지법 합법적 비판 이유는 그물 나오는 면죄부"
   ]
  ],
- "last_run": "2026-12-04T07:21:35.653973+09:00",
+ "last_run": "2026-12-04T07:31:28.947123+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
