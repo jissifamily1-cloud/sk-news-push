@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.busan.com/view/busan/view.php?code=2026112213544202501",
-  "http://www.stoo.com/article.php?aid=110035324805",
   "https://www.kmib.co.kr/article/20261122500446",
   "https://www.econovill.com/news/articleView.html?idxno=758080",
   "https://www.sportsseoul.com/news/read/1651431",
@@ -2999,11 +2997,11 @@
   "https://www.dailypharm.com/user/news/345350?REFERER=NP",
   "https://www.medipana.com/news/articleView.html?idxno=423319",
   "http://www.metroseoul.co.kr/article/20261203500387",
-  "https://www.segye.com/newsView/20261203516968?OutUrl=naver"
+  "https://www.segye.com/newsView/20261203516968?OutUrl=naver",
+  "http://www.consumernews.co.kr/news/articleView.html?idxno=769689",
+  "https://biz.chosun.com/topics/topics_social/2026/12/04/FVCDZWNIFVAZDKIMSND7ZOELP4/"
  ],
  "seen_titles": [
-  "“개인적으로최민정선수가오래타줬으면…”김재열ISU회장과이수...",
-  "ISU김재열회장“쇼트트랙월드투어다음시즌은8차까지확장”",
   "최태원,도쿄서“한일기업·대학AI인재공동육성”제안",
   "김재열ISU회장\"쇼트트랙월드투어8개대회로확대…한국서도매년...",
   "“이제야와보네요”…길선주목사후손이걸어본120년전부흥의길",
@@ -6001,7 +5999,9 @@
   "최태원장녀수펙스입성…오너3세경영수업무대된바이오",
   "SK바이오팜,AI역량강화행보…오너최윤정역할확대주목",
   "메트로신문12월4일자한줄뉴스",
-  "최태원장녀최윤정,SK경영전면에"
+  "최태원장녀최윤정,SK경영전면에",
+  "최태원장녀최윤정,초고속승진하며4년연속역할확대…후계자입지...",
+  "오픈AI는포항,앤트로픽은동해…데이터센터유치전,계약은‘산넘..."
  ],
  "recent_sigs": [
   [
@@ -6015,9 +6015,13 @@
   [
    "2026-12-04T06:10:20.976730+09:00",
    "한줄뉴스 4일자 메트로신문 12월"
+  ],
+  [
+   "2026-12-04T06:20:21.771785+09:00",
+   "오픈AI는 계약은 동해 앤트로픽은 데이터센터 포항 유치전"
   ]
  ],
- "last_run": "2026-12-04T06:10:43.251661+09:00",
+ "last_run": "2026-12-04T06:20:33.608245+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
