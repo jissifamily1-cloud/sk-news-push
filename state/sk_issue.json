@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "http://www.segyebiz.com/newsView/20261126519179?OutUrl=naver",
-  "https://www.chosun.com/national/national_general/2026/11/26/CKOJQXKRWREJZPPNSZKENZNNLA/",
-  "https://imnews.imbc.com/news/2026/society/article/6868876_36918.html",
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8723599",
   "http://www.ggmedinews.com/news/articleView.html?idxno=7076",
   "https://www.mydaily.co.kr/page/view/2026112619211866152",
@@ -2999,12 +2996,12 @@
   "https://www.news1.kr/finance/blockchain-fintech/6375376",
   "https://view.asiae.co.kr/article/2026120314271778368",
   "https://news.tvchosun.com/site/data/html_dir/2026/12/03/2026120390232.html",
-  "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562819"
+  "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562819",
+  "https://zdnet.co.kr/view/?no=20261203170017",
+  "https://www.newsis.com/view/NISX20261203_0003894726",
+  "https://www.newstopkorea.com/ko-kr/articles/49474"
  ],
  "seen_titles": [
-  "백악관,쿠팡과징금에“韓,공정대우약속어겨”비판",
-  "경찰,‘AI커닝’세무사수석구속영장신청",
-  "[속보]경찰,'AI부정행위'세무사에사전구속영장신청‥\"시험공정성...",
   "‘리트만점자’이진우거주지등압수수색…공범유무수사",
   "필수의료지키려이순신급위인만기대할수없어…\"누구나필수과선택...",
   "공정위“내달가맹점단체등록제시행…내년10월유통대금지급기한...",
@@ -6001,15 +5998,22 @@
   "두나무공동창업자김형년사의…\"불합리한규제와맞서싸우겠다\"",
   "'중학교흉기난동범'SNS서\"인생정말부질없다\"한탄",
   "전영부인체포해검은두건씌웠다…대통령파면한나라는?",
-  "‘대장동항소포기’비판후강등정유미검사장,2심도“인사취소..."
+  "‘대장동항소포기’비판후강등정유미검사장,2심도“인사취소...",
+  "\"외풍속딜완주못해\"…두나무김형년부회장사직의사",
+  "프로필엔비관글·가방엔흉기2자루…세종흉기범수사속도(종합)",
+  "손실보전금놓고'낀'정유업계…주주소송·정부눈치에고심"
  ],
  "recent_sigs": [
   [
    "2026-12-03T11:20:59.465793+09:00",
    "투썸플레이스 SK하이닉스 유진투자증권"
+  ],
+  [
+   "2026-12-03T17:10:57.855507+09:00",
+   "놓고 소송 정부 주주 눈치에 정유업계 고심 손실보전금"
   ]
  ],
- "last_run": "2026-12-03T17:01:25.990320+09:00",
+ "last_run": "2026-12-03T17:11:05.071847+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
@@ -6133,6 +6137,7 @@
   "thepublic.kr": "더퍼블릭",
   "junggi.co.kr": "중기이코노미",
   "hinews.co.kr": "하이뉴스",
-  "inthenews.co.kr": "인더뉴스 인터넷신문"
+  "inthenews.co.kr": "인더뉴스 인터넷신문",
+  "newstopkorea.com": "뉴스톱"
  }
 }
