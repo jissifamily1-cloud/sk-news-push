@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.nocutnews.co.kr/news/6613335",
-  "https://www.sedaily.com/article/20119474",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008865272&plink=ORI&cooper=NAVER",
-  "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5233125",
-  "https://biz.chosun.com/topics/topics_social/2026/11/26/EARMNK6OCFG4BGB6TWZLRFRAQA/",
-  "https://www.nocutnews.co.kr/news/6613322",
   "https://www.1conomynews.co.kr/news/articleView.html?idxno=51622",
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=887778",
   "https://www.ddaily.co.kr/page/view/2026112616591980598",
@@ -2999,15 +2993,15 @@
   "https://www.bntnews.co.kr/article/view/bnt202612030062",
   "https://view.asiae.co.kr/article/2026120316015610885",
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8729421",
-  "https://www.donga.com/news/Society/article/all/20261203/135137694/1"
+  "https://www.donga.com/news/Society/article/all/20261203/135137694/1",
+  "http://www.segyebiz.com/newsView/20261203515596?OutUrl=naver",
+  "https://www.insight.co.kr/news/584696",
+  "https://www.newsis.com/view/NISX20261203_0003894803",
+  "http://www.medisobizanews.com/news/articleView.html?idxno=145102",
+  "https://www.imaeil.com/page/view/2026120315565899019",
+  "http://www.popcornnews.net/news/articleView.html?idxno=142699"
  ],
  "seen_titles": [
-  "'담보금30억미납'…태안해경,불법조업중국어선2척나포",
-  "일본서사면10만원이나싸다더니…마운자로몰래들여와되판일당‘...",
-  "[D리포트]외항선면세유474억원어치불법유통한100명검거",
-  "1·2심이어대법원도'무죄'…윤석열,위증혐의벗었다[짤e몽땅]",
-  "CJ제일제당·동원F&B‘어묵포장’소송…메로나·크린랲판결로본모...",
-  "'구더기속아내방치'前부사관2심도징역30년…\"비참하게생마감\"",
   "강동수SK에너지대표,취임초부터과징금리스크…정유2사최대4.6조...",
   "26일픽스가습기캐시워크돈버는퀴즈정답공개",
   "[현장]출근할때도쉴때도‘무탠다드’…800평에담은하루",
@@ -6001,7 +5995,13 @@
   "[단독]캐시워크돈버는퀴즈정답12월3일",
   "\"인쇄용지13%인상철회하라\"…한솔제지본사앞에모인인쇄인들",
   "‘네이버합병추진’두나무김형년부회장사의…“더완주못해”",
-  "세종흉기난동범,택배기사로위장해학교침입…“죄송하다”진술거..."
+  "세종흉기난동범,택배기사로위장해학교침입…“죄송하다”진술거...",
+  "기후부내년예산25.2조…전기차보조금22%증액",
+  "로봇청소기제쳤다...바디프랜드헬스케어로봇·마사지체어,위시가전...",
+  "전북지자체장선거법사건…\"이젠법원의시간\"",
+  "[기고문]\"임플란트환자사망사고잇따라\"…치과수술전확인해야할...",
+  "판사선배추미애의사법부꾸중\"계엄2년지났는데내란혐의확정판...",
+  "AGF앞두고다시불붙은'블루아카이브'갈등…넥슨게임즈·디나미스원..."
  ],
  "recent_sigs": [
   [
@@ -6009,7 +6009,7 @@
    "투썸플레이스 SK하이닉스 유진투자증권"
   ]
  ],
- "last_run": "2026-12-03T16:11:07.167569+09:00",
+ "last_run": "2026-12-03T16:20:56.105125+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
