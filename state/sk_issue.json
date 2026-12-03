@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "http://www.metroseoul.co.kr/article/20261126500326",
-  "http://www.iminju.net/news/articleView.html?idxno=173145",
-  "https://www.newsis.com/view/NISX20261126_0003884389",
-  "https://m.skyedaily.com/news_view.html?ID=315244",
-  "http://www.inews24.com/view/2030794",
-  "https://www.gokorea.kr/news/articleView.html?idxno=887389",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=303405",
-  "https://www.swtvnews.com/news/newsview.php?ncode=1065587925797290",
-  "https://www.nocutnews.co.kr/news/6613082",
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=904534",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3764007",
   "https://www.khan.co.kr/article/202611261412001",
   "http://www.foodnews.co.kr/news/articleView.html?idxno=121164",
   "https://www.newsway.co.kr/news/view?ud=2026112614222387052",
@@ -2999,20 +2988,20 @@
   "https://www.newsway.co.kr/news/view?ud=2026120309362152724",
   "https://www.mt.co.kr/society/2026/12/03/2026120310481911803",
   "https://news.tvchosun.com/site/data/html_dir/2026/12/03/2026120390119.html",
-  "https://www.kmib.co.kr/article/20261203500196"
+  "https://www.kmib.co.kr/article/20261203500196",
+  "https://view.asiae.co.kr/article/2026120310261497168",
+  "https://www.kukinews.com/article/view/kuk202612030086",
+  "https://www.safetimes.co.kr/news/articleView.html?idxno=248195",
+  "http://www.kdfnews.com/news/articleView.html?idxno=191761",
+  "https://biz.heraldcorp.com/article/10957901",
+  "https://www.busan.com/view/busan/view.php?code=2026120311104255163",
+  "https://www.daejonilbo.com/news/articleView.html?idxno=2318348",
+  "https://www.jnilbo.com/news/articleView.html?idxno=90000089458",
+  "https://www.medigatenews.com/news/117655012",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8729199",
+  "https://news.dealsitetv.com/articles/179576"
  ],
  "seen_titles": [
-  "주병기\"불공정거래관행근절노력다하겠다\"",
-  "[단독]먹다남긴갈비를다른손님상에…명륜진사갈비한가맹점'영업...",
-  "성범죄두차례실형30대,이번엔아동성착취물…\"중형\"",
-  "[스카이View]젠슨황의복귀…정치·경제·안보는하나다",
-  "경찰,고인이된'리트만점자'자택·시험지보관장소압수수색",
-  "경찰,고이진우씨시험부정행위의혹본격수사돌입…거주지압수수...",
-  "공정위,애플'기만광고'칼빼들었다",
-  "공정위,현대그린푸드현장조사…‘급식기부금’의혹",
-  "'기자매수'혐의이남호전전북교육감후보'혐의없음'",
-  "신수정전남광주시북구청장불기소처분…6개월경찰수사일단락",
-  "추미애\"부당한지시에이의제기지신지킬수있는힘\"",
   "경계선2.8㎞안쪽서까나리8t···무허가조업중국어선2척나포",
   "햇반용기가시계로…CJ제일제당,업사이클링교육으로자원순환행보",
   "\"4월에된다더니18개월뒤에\"…애플아이폰16AI광고,공정위심판대...",
@@ -6001,7 +5990,18 @@
   "'서버폐기'KT前직원송치에…은폐의혹LGU+'초긴장'",
   "AI로세무사수석합격한'세무냥이'구속기로…연신\"죄송하다\"",
   "세종흉기난동피의자,택배기사로위장침입…횟집용칼로범행",
-  "[속보]택배기사차림으로교내침입…세종중학교흉기범‘계획범행’"
+  "[속보]택배기사차림으로교내침입…세종중학교흉기범‘계획범행’",
+  "잘못버린소형가전·배터리는재앙…1100억시설잿더미될수도",
+  "기후부내년예산25조1986억원확정…에너지분야두배확대",
+  "횡령·배임경영진복귀차단해야'코리아디스카운트'해소",
+  "세종흉기난동범,택배기사복장으로박스에흉기넣고해당중학교잠...",
+  "[헤럴드광장]응급실압수수색기준부터세우자",
+  "세종흉기난동범,택배기사로위장해중학교침입…\"죄송하다\"면서도...",
+  "[속보]\"삶포기하고싶다\"…세종흉기피습피의자자택서비관메시지",
+  "세종중학교흉기난동…계획적보복범죄가능성수사",
+  "안철수의원,응급실압수수색전의료진과사전협의의무화추진",
+  "[특보]김건희‘매관매직’상고심선고특보",
+  "[뉴스TOP5]SK하이닉스·유진투자증권·투썸플레이스"
  ],
  "recent_sigs": [
   [
@@ -6011,9 +6011,13 @@
   [
    "2026-12-03T07:21:05.580805+09:00",
    "세라젬 신세계까사 SK매직 한샘 코웨이 자주"
+  ],
+  [
+   "2026-12-03T11:20:59.465793+09:00",
+   "투썸플레이스 SK하이닉스 유진투자증권"
   ]
  ],
- "last_run": "2026-12-03T11:11:03.602023+09:00",
+ "last_run": "2026-12-03T11:21:06.443716+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
@@ -6040,7 +6044,7 @@
   "sjsori.com": "세종의소리",
   "moneystorm.kr": "머니스톰",
   "smarttoday.co.kr": "스마트투데이",
-  "news.dealsitetv.com": "news.dealsitetv.com",
+  "news.dealsitetv.com": "DealSite경제TV",
   "nocutnews.co.kr": "노컷뉴스",
   "newscj.com": "천지일보",
   "kookje.co.kr": "국제신문",
