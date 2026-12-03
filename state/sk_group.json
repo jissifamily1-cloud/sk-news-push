@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.fnnews.com/news/202612011539512974",
-  "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499305",
-  "https://platum.kr/archives/299932",
-  "http://www.iminju.net/news/articleView.html?idxno=173422",
-  "http://www.nongaek.com/news/articleView.html?idxno=97687",
-  "https://www.sportschosun.com/life/2026-12-01/202612010100005230000100",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=304371",
-  "https://www.newscj.com/news/articleView.html?idxno=3453782",
   "https://www.meconomynews.com/news/articleView.html?idxno=204376",
   "https://www.techm.kr/news/articleView.html?idxno=157968",
   "https://www.cnbnews.com/news/articleView.html?idxno=1026110",
@@ -2999,17 +2991,17 @@
   "https://view.asiae.co.kr/article/2026120309054232201",
   "http://www.choicenews.co.kr/news/articleView.html?idxno=173738",
   "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031056285560806",
-  "http://www.the-biz.co.kr/news/articleView.html?idxno=732703"
+  "http://www.the-biz.co.kr/news/articleView.html?idxno=732703",
+  "https://www.munhwa.com/article/11635994",
+  "https://www.incheontoday.com/news/articleView.html?idxno=327277",
+  "https://m.skyedaily.com/news_view.html?ID=315671",
+  "https://www.kmaeil.com/news/articleView.html?idxno=660833",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4447861",
+  "https://www.bntnews.co.kr/article/view/bnt202612030212",
+  "https://www.businesskorea.co.kr/news/articleView.html?idxno=282805",
+  "https://www.ekn.kr/web/view.php?key=20261203026458123"
  ],
  "seen_titles": [
-  "세계D램3분기25%성장…분기당성장률은둔화",
-  "벤처천억기업1031개사돌파…이소영\"규제·장애물혁파,회수시장키울...",
-  "오늘의프리미엄9콘텐츠다이제스트(12월1일)",
-  "정부는'원가',정유사는'시세'…2.5조원간극에갈등",
-  "증시나흘째반등...시장보다더뛴섹터어디?",
-  "'진짜5G'시대,통신요금제어떻게변할까···\"특화서비스시행이...",
-  "노타,SBVA·SK네트웍스등서334억원투자유치…상장후초기투자자...",
-  "[민주IT]KT·SK쉴더스·LG유플러스",
   "LX,초호황에도반도체사업서죽쒀…삼전닉스날때'뒷걸음질'",
   "현대차그룹,전기차충전시작대기시간30초→2초단축…기술적용확...",
   "SK브로드밴드'핫딜',출시1년만누적판매액150억원돌파",
@@ -6001,7 +5993,15 @@
   "반도체호황에내년법인세217.7조…15년만에소득세추월",
   "신한라이프,보험업계유일지배구조'A+'획득...ESG차별화'눈길'",
   "금리재상승에커진비은행권PF부담…기업신용도도‘양극화’심화",
-  "수자원공사,반도체용수공급갈등AI로선제대응"
+  "수자원공사,반도체용수공급갈등AI로선제대응",
+  "대기업장애인고용2년연속↑…삼성전자2146명최다",
+  "쿠팡화재때선행베푼인천서해구카페사장,행안부장관표창",
+  "2027년금융시장,세가지위험신호에주목",
+  "인천서해구,쿠팡물류센터화재당시소방관지원한김은희대표재난...",
+  "삼전닉스,채권맨잇단수혈…'1천조'반도체머니국채에유입되나",
+  "트롯챔피언라인업…장민호→손빈아",
+  "[OpeningMarket]KOSPIReclaims5,400onInstitutionalBuying",
+  "[패트롤]경북도-경북도의회-경북교육청-한국국학진흥원-경북문화재단콘..."
  ],
  "recent_sigs": [
   [
@@ -7059,9 +7059,29 @@
   [
    "2026-12-03T11:51:12.999330+09:00",
    "반도체 AI로 선제 공급 수자원공사 대응 용수 갈등"
+  ],
+  [
+   "2026-12-03T12:01:22.333424+09:00",
+   "대표 물류센터 서해구 화재 지원한 김은희 쿠팡 당시 소방관 인천 재난"
+  ],
+  [
+   "2026-12-03T12:01:22.333424+09:00",
+   "수혈 잇단 반도체머니 유입되나 채권맨 1천조 삼전닉스 국채에"
+  ],
+  [
+   "2026-12-03T12:01:22.333424+09:00",
+   "손빈아 장민호 라인업 트롯챔피언"
+  ],
+  [
+   "2026-12-03T12:01:22.333424+09:00",
+   "Institutional Reclaims Buying KOSPI on"
+  ],
+  [
+   "2026-12-03T12:01:22.333424+09:00",
+   "한국국학진흥원 경북도 경북교육청 경북도의회 경북문화재단"
   ]
  ],
- "last_run": "2026-12-03T11:51:29.415392+09:00",
+ "last_run": "2026-12-03T12:01:38.706971+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
