@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://biz.heraldcorp.com/article/10956442",
-  "https://www.job-post.co.kr/news/articleView.html?idxno=242328",
-  "https://www.businesskorea.co.kr/news/articleView.html?idxno=282692",
-  "http://www.newskr.kr/news/articleView.html?idxno=108473",
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=889420",
-  "https://www.biotimes.co.kr/news/articleView.html?idxno=36649",
   "https://www.newspim.com/news/view/20261202000610",
   "https://www.koreaherald.com/article/10956432",
   "https://www.widedaily.com/news/articleView.html?idxno=305318",
@@ -2999,15 +2993,15 @@
   "http://www.osen.co.kr/article/G1112918667",
   "http://www.osen.co.kr/article/G1112918668",
   "https://m.sports.naver.com/basketball/article/065/0000305494",
-  "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562868"
+  "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562868",
+  "https://www.starnewskorea.com/sports/2026/12/03/2026120313473876363",
+  "https://www.mydaily.co.kr/page/view/2026120320035955600",
+  "https://www.webeconomy.co.kr/news/articleView.html?idxno=2402431",
+  "https://www.segye.com/newsView/20261203517190?OutUrl=naver",
+  "https://www.datanet.co.kr/news/articleView.html?idxno=300864",
+  "https://www.hankyung.com/article/2026120378416"
  ],
  "seen_titles": [
-  "전남광주특별시,7200억원투입해반도체산업용수공급기반구축",
-  "정유업계“최고가격제9개월…단계적정상화기대”",
-  "SK매직,풀스테인리스노즐과자동세척갖춘실속형‘풀스텐베이직...",
-  "SKAX\"기업데이터,AI가읽을수있게정비해야\"",
-  "[개장시황]코스피,외국인매수세에2%대상승…5400선회복",
-  "[오늘증시]코스피5400선도넘었다…'20만전자'복귀눈앞에",
   "불확실성커진반도체시장…삼성전자·SK하이닉스,탄력적설비투자로...",
   "대국민AI서비스‘모두의AI’로확정...15일부터전화·카톡·TV로이...",
   "삼전닉스급등에…장중20만전자·130만닉스회복했다",
@@ -6001,29 +5995,15 @@
   "[사진]장지민'내가가져갈게'",
   "[사진]슛성공하는자밀워니",
   "[기록]‘통산6위도눈앞’워니,역대7호4000리바운드돌파",
-  "최태원장녀,SK컨트롤타워합류…3세경영시동?"
+  "최태원장녀,SK컨트롤타워합류…3세경영시동?",
+  "\"(구)자욱이형궁금해서아침마다네이버들어갔어요\"내년FA최대어도...",
+  "'올시즌가장젠틀한선수는두산정수빈'2026KBO페어플레이상수상...",
+  "SK브로드밴드,AI기반서비스기업전환본격화…AX추진실·사업개발실...",
+  "[인사]농협중앙회·농협경제지주외",
+  "SK하이닉스,2027년조직개편·임원인사단행",
+  "6일연속뛴코스피…\"바닥지났다\"vs\"6천피넘어야\"[분석+]"
  ],
  "recent_sigs": [
-  [
-   "2026-12-03T14:01:38.212994+09:00",
-   "주우정의 현대엔지니어링 턴어라운드 바통 5조"
-  ],
-  [
-   "2026-12-03T14:01:38.212994+09:00",
-   "AI 강화 체제로 시너지 SK텔레콤 사업총괄 2027년 통신"
-  ],
-  [
-   "2026-12-03T14:01:38.212994+09:00",
-   "삼성전자 카카오 LG전자"
-  ],
-  [
-   "2026-12-03T14:01:38.212994+09:00",
-   "엔진부터 기자재까지 배관 하이록코리아 힘찬 선박 HD현대마린엔진"
-  ],
-  [
-   "2026-12-03T14:01:38.212994+09:00",
-   "핵심 미래 경영진 SK이노 싣는다 성장사업 교체"
-  ],
   [
    "2026-12-03T14:11:19.192864+09:00",
    "승진 SK바이오사이언스 임원"
@@ -6915,9 +6895,21 @@
   [
    "2026-12-03T19:51:20.696753+09:00",
    "역대급 95주 대출규제 서울 아파트값 통했다"
+  ],
+  [
+   "2026-12-03T20:11:14.918972+09:00",
+   "농협중앙회 농협경제지주"
+  ],
+  [
+   "2026-12-03T20:11:14.918972+09:00",
+   "조직개편 임원인사 단행 2027년 SK하이닉스"
+  ],
+  [
+   "2026-12-03T20:11:14.918972+09:00",
+   "지났다 연속 6천피 6일 바닥 vs 코스피 넘어야"
   ]
  ],
- "last_run": "2026-12-03T20:01:31.077183+09:00",
+ "last_run": "2026-12-03T20:11:26.312884+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
