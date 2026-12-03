@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.impacton.net/news/articleView.html?idxno=30637",
-  "https://www.asiaa.co.kr/news/articleView.html?idxno=270609",
-  "http://www.metroseoul.co.kr/article/20261111500440",
-  "https://www.hani.co.kr/arti/society/environment/1286797.html",
-  "http://www.dtnews24.com/news/articleView.html?idxno=817076",
-  "https://www.huffingtonpost.kr/article/261983",
-  "https://www.lawtimes.co.kr/news/articleView.html?idxno=229212",
-  "https://www.job-post.co.kr/news/articleView.html?idxno=237837",
-  "https://www.m-i.kr/news/articleView.html?idxno=2017161",
-  "http://www.iminju.net/news/articleView.html?idxno=172269",
   "http://www.whitepaper.co.kr/news/articleView.html?idxno=268650",
   "https://it.chosun.com/news/articleView.html?idxno=3000000001947",
   "https://www.kpanews.co.kr/news/articleView.html?idxno=550034",
@@ -2999,19 +2989,19 @@
   "https://biz.newdaily.co.kr/site/data/html/2026/12/03/2026120350383.html",
   "https://news.skbroadband.com/news/articleView.html?idxno=245030",
   "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261203.99099001296",
-  "https://view.asiae.co.kr/article/2026120317291360414"
+  "https://view.asiae.co.kr/article/2026120317291360414",
+  "https://www.tjb.co.kr/news05/bodo/view/id/106881",
+  "http://www.metroseoul.co.kr/article/20261203500539",
+  "https://biz.heraldcorp.com/article/10958370",
+  "http://www.inews24.com/view/2033695",
+  "https://www.news1.kr/local/kangwon/6375510",
+  "https://news.mtn.co.kr/article/2026120317392734884",
+  "https://www.wikileaks-kr.org/news/articleView.html?idxno=195740",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876742&plink=ORI&cooper=NAVER",
+  "https://www.chosun.com/national/court_law/2026/12/03/AQ2QIZ5YQNCMBMFC7PGSNRFEZU/",
+  "https://www.mediatoday.co.kr/news/articleView.html?idxno=338898"
  ],
  "seen_titles": [
-  "ESG공시의무화,투자자는무엇을보나…숫자보다'숫자뒤설명'",
-  "[A증권가소식]미래에셋증권,11월개인투자용국채청약실시...10·20년...",
-  "대신경제연구소·임팩트온,ESG공시리스크대응·기업가치제고논의",
-  "전쟁으로127조번석유기업들…유엔총장“횡재세물려기후대응하자...",
-  "대전상의,지역기업ESG규제대응역량강화나서",
-  "[허프사람&말]그레타툰베리'기후변화총회'현장나타나'위선'질타...",
-  "린·온전히,공급망온실가스데이터통합시스템구축협력",
-  "대신경제연구소·임팩트온,ESG공시활용한기업가치제고전략논의",
-  "공시점검하고새집달고…증권가,ESG경영활동확대[여의도소식]",
-  "[금융계동향]대신경제연구소·NH농협은행·하나금융그룹",
   "대신경제연구소·임팩트온,ESG공시전략세미나개최",
   "5G라더니6년지나서야진짜5G나온다고?…요금도오를듯",
   "[단독]비보존제약32개품목,12월10일부터3개월판매정지처분",
@@ -6001,7 +5991,17 @@
   "김형년두나무부회장사의표명…네이버와기업결합추진차질",
   "세종중학교흉기난동'계획범죄'정황…\"택배원가장해침입\"",
   "[속보]세종중학교흉기난동범계속진술거부…경찰“신상정보공개...",
-  "'세종중학교'흉기난동범,계획범죄였다…택배기사복장으로침입"
+  "'세종중학교'흉기난동범,계획범죄였다…택배기사복장으로침입",
+  "기후부내년예산25.2조원확정…전기차43만대지원·침수대응확대",
+  "두나무,김형년부회장사의...\"네이버와합병완주할수없어\"",
+  "“10%할인맞나요?”똑같은제품6500원비싸게사…무인양품에무슨...",
+  "두나무김형년부회장사의\"과도한규제로네이버와딜완주어려워\"",
+  "'도현이법'정무위통과에도유족은쓴소리…\"피해자목소리안들어\"",
+  "두나무공동창업자김형년사임…\"네이버와합병완주어렵다\"",
+  "이석기교보증권대표세번째임기'기로'…실적선방에도국고채담합...",
+  "법원\"종합특검,공소유지어떡하려고그러나…자료덜컥내면증거오...",
+  "법원,2차특검에“증거덜컥내면오염…공소유지어떻게하려고하나...",
+  "\"그때의시민들을기억하는가\"…내란2년,尹탄핵최후변론변호사의..."
  ],
  "recent_sigs": [
   [
@@ -6009,7 +6009,7 @@
    "놓고 소송 정부 주주 눈치에 정유업계 고심 손실보전금"
   ]
  ],
- "last_run": "2026-12-03T17:51:12.819577+09:00",
+ "last_run": "2026-12-03T18:01:17.905060+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
