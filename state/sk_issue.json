@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.kukinews.com/article/view/kuk202611190070",
-  "http://www.amnews.co.kr/news/articleView.html?idxno=75724",
-  "http://www.foodnews.co.kr/news/articleView.html?idxno=121061",
-  "http://www.breaknews.com/1252180",
-  "https://www.joongang.co.kr/article/25479887",
-  "https://www.raonnews.com/news/article.html?no=62862",
-  "https://www.newstree.kr/newsView/ntr202611170023",
-  "http://www.kdfnews.com/news/articleView.html?idxno=190803",
-  "https://www.newstree.kr/newsView/ntr202611110019",
   "https://www.impacton.net/news/articleView.html?idxno=30637",
   "https://www.asiaa.co.kr/news/articleView.html?idxno=270609",
   "http://www.metroseoul.co.kr/article/20261111500440",
@@ -2999,18 +2990,18 @@
   "https://magazine.hankyung.com/business/article/202612038136b",
   "https://www.ebn.co.kr/news/articleView.html?idxno=1733895",
   "https://www.newsworks.co.kr/news/articleView.html?idxno=905547",
-  "https://www.ccdailynews.com/news/articleView.html?idxno=2454814"
+  "https://www.ccdailynews.com/news/articleView.html?idxno=2454814",
+  "https://www.yna.co.kr/view/AKR20261203180900062?input=1195m",
+  "http://www.consumernews.co.kr/news/articleView.html?idxno=769708",
+  "https://www.news1.kr/finance/blockchain-fintech/6375512",
+  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031709486570930",
+  "https://www.thelec.kr/news/articleView.html?idxno=66339",
+  "https://biz.newdaily.co.kr/site/data/html/2026/12/03/2026120350383.html",
+  "https://news.skbroadband.com/news/articleView.html?idxno=245030",
+  "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261203.99099001296",
+  "https://view.asiae.co.kr/article/2026120317291360414"
  ],
  "seen_titles": [
-  "푸른아시아,온실가스‘Scope3국제표준’한국어공식번역본공개",
-  "축평원,'해외저탄소축산및축산물품질인증제'보고서발간",
-  "그린워싱규제에바뀐해외축산물인증…\"객관적입증이관건\"",
-  "푸른아시아,GHG프로토콜‘Scope3표준’한국어번역본공개",
-  "‘기후악당’된데이터센터…AI서약엔미·중다빠지고한국만참여",
-  "107개사ESG공시내년실적부터적용…근거법은아직국회통과전",
-  "\"기후·자연위험,AI활용해측정하고경영·투자전략에반영해야\"",
-  "[증권가NOW!]한국투자·미래에셋증권,개인투자용국채청약…투자서...",
-  "툰베리\"그린워싱서커스\"...청정에너지빠진COP31전기화목표에강력...",
   "ESG공시의무화,투자자는무엇을보나…숫자보다'숫자뒤설명'",
   "[A증권가소식]미래에셋증권,11월개인투자용국채청약실시...10·20년...",
   "대신경제연구소·임팩트온,ESG공시리스크대응·기업가치제고논의",
@@ -6001,7 +5992,16 @@
   "김형년두나무부회장사의표명…\"네이버합병완주어렵다\"",
   "김형년두나무부회장사퇴…\"주주로서두나무지킬것\"",
   "넥슨게임즈-디나미스원'사보타주'공방…\"고의지연\"vs\"2년치계획남...",
-  "세종중학교교직원살해사건…경찰\"계획범죄무게\""
+  "세종중학교교직원살해사건…경찰\"계획범죄무게\"",
+  "'도현이법'상임위통과에도유족반발…\"입증책임완화부족\"",
+  "김형년두나무부회장사의표명...\"주주로남아규제대응할것\"",
+  "\"딜완주못하겠다\"두나무김형년부회장사의...네이버와'빅딜'어디...",
+  "\"네이버딜완주못해\"…김형년두나무부회장사의",
+  "두나무김형년부회장사의…\"거센외풍에네이버와딜완주못해\"",
+  "김형년두나무부회장사의표명…네이버와기업결합추진차질",
+  "세종중학교흉기난동'계획범죄'정황…\"택배원가장해침입\"",
+  "[속보]세종중학교흉기난동범계속진술거부…경찰“신상정보공개...",
+  "'세종중학교'흉기난동범,계획범죄였다…택배기사복장으로침입"
  ],
  "recent_sigs": [
   [
@@ -6009,7 +6009,7 @@
    "놓고 소송 정부 주주 눈치에 정유업계 고심 손실보전금"
   ]
  ],
- "last_run": "2026-12-03T17:41:03.966445+09:00",
+ "last_run": "2026-12-03T17:51:12.819577+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
