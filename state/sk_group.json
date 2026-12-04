@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.mydaily.co.kr/page/view/2026120314050014736",
-  "https://www.mk.co.kr/article/12225059",
-  "https://www.seoul.co.kr/news/economy/industry/2026/12/03/20261203500136?wlog_tag3=naver",
-  "https://www.joongangenews.com/news/articleView.html?idxno=568569",
-  "https://news.tf.co.kr/read/economy/2396581.htm",
-  "https://www.socialvalue.kr/news/view/1065589589297042",
-  "https://www.etoday.co.kr/news/view/2656458",
   "https://www.newsquest.co.kr/news/articleView.html?idxno=306468",
   "https://www.newsway.co.kr/news/view?ud=2026120314022278790",
   "https://www.inthenews.co.kr/news/article.html?no=95425",
@@ -2999,16 +2992,16 @@
   "https://www.jasm.co.kr/news/view/327488/?sc=Naver",
   "https://www.yna.co.kr/view/AKR20261205018400007?input=1195m",
   "https://www.newsway.co.kr/news/view?ud=2026120415585345644",
-  "https://www.bzeronews.com/news/articleView.html?idxno=826377"
+  "https://www.bzeronews.com/news/articleView.html?idxno=826377",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16294142",
+  "http://www.newsroad.co.kr/news/articleView.html?idxno=68976",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720854",
+  "https://www.kizmom.com/news/articleView.html?idxno=114431",
+  "https://www.etoday.co.kr/news/view/2657213",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=305161",
+  "https://biz.heraldcorp.com/article/10959895"
  ],
  "seen_titles": [
-  "선박엔진부터배관기자재까지…HD현대마린엔진·하이록코리아힘찬...",
-  "SK이노,핵심경영진46%교체…미래성장사업힘싣는다",
-  "SK그룹,80년대생임원전면에…최태원장녀최윤정수펙스행",
-  "최태원장녀최윤정,SK바이오팜전략·AX부문장승진",
-  "SK그룹,신규임원30%80년대생…최태원회장장녀최윤정수펙스합류",
-  "SK하이닉스,미래기술부터용인팹까지…AI시대겨냥조직개편·임원...",
-  "SK하이닉스\"AI리더십지속\"…미래기술·고객중심조직개편",
   "11번가,신임대표에권태섭전요기요공동대표내정",
   "SKAX,제조AI전담조직신설…인재양성·현장엔지니어배치방점",
   "SKAX,제조AI·피지컬AI조직신설…고객사AX사업확대",
@@ -6001,7 +5994,14 @@
   "[부동산캘린더]다음주전국9666가구분양…세종스마트시티엘수자인...",
   "'이한범선발'브루게,베베런에1-2패배…벨기에컵16강탈락",
   "증안펀드기대에반등한증권주…수익구조·자금여력이수혜가른다[s...",
-  "충북71개기업'수출의탑'…자화전자4억불탑최고영예"
+  "충북71개기업'수출의탑'…자화전자4억불탑최고영예",
+  "'이한범선발'클뤼프브루게,베베렌에1-2패…벨기에컵16강탈락",
+  "[뉴욕증시]AI수익성우려에기술주급락…나스닥2.4%하락",
+  "\"SK하이닉스솔리다임,450억달러뉴욕낸드공장계획철회\"",
+  "SK하이닉스,뉴욕낸드공장2곳접었다…59조투자에걸린'다롄장비허...",
+  "투자자예탁금90조회복…‘빚투’감소·인버스쏠림에증가세지속미...",
+  "합작13년만의창저우매각…SK온,중국거점옌청단일화'생산능력최...",
+  "트리븐가흥㈜에스케이리츠,영주가흥1동에성금·쌀기탁"
  ],
  "recent_sigs": [
   [
@@ -6247,9 +6247,21 @@
   [
    "2026-12-05T08:21:07.863292+09:00",
    "충북 수출의 영예 자화전자 기업 4억불탑 최고 71개"
+  ],
+  [
+   "2026-12-05T08:31:14.612650+09:00",
+   "회복 지속 투자자예탁금 쏠림에 증가세 감소 90조 인버스 빚투"
+  ],
+  [
+   "2026-12-05T08:31:14.612650+09:00",
+   "창저우 13년만의 SK온 단일화 거점 생산능력 매각 옌청 합작 중국"
+  ],
+  [
+   "2026-12-05T08:31:14.612650+09:00",
+   "기탁 에스케이리츠 영주 가흥1동에 성금 가흥 트리븐"
   ]
  ],
- "last_run": "2026-12-05T08:21:16.321058+09:00",
+ "last_run": "2026-12-05T08:31:25.586314+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
