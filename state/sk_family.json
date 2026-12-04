@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.xportsnews.com/article/2221908",
-  "http://www.osen.co.kr/article/G1112913629",
-  "https://www.xportsnews.com/article/2221907",
-  "https://www.xportsnews.com/article/2221906",
-  "https://www.xportsnews.com/article/2221905",
-  "https://www.hankookilbo.com/news/article/A2026112214360001941?did=NA",
   "https://www.topstarnews.net/news/articleView.html?idxno=16282820",
   "https://www.news1.kr/sports/general-sport/6361988",
   "https://www.newspim.com/news/view/20261122000087",
@@ -2999,15 +2993,15 @@
   "http://www.yonhapnewstv.co.kr/news/AKR20261204104446mnV",
   "https://www.ddaily.co.kr/page/view/2026120409190568314",
   "https://www.ebn.co.kr/news/articleView.html?idxno=1733929",
-  "https://idsn.co.kr/news/view/1065578694430516"
+  "https://idsn.co.kr/news/view/1065578694430516",
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612040057&t=NN",
+  "https://www.edaily.co.kr/News/Read?newsId=02633846645675240&mediaCodeNo=257",
+  "https://www.esgeconomy.com/news/articleView.html?idxno=17646",
+  "https://www.pointdaily.co.kr/news/articleView.html?idxno=328731",
+  "https://biz.heraldcorp.com/article/10959168",
+  "http://www.seouleconews.com/news/articleView.html?idxno=95442"
  ],
  "seen_titles": [
-  "쇼트트랙신동민,0.006초차이로생애첫금메달",
-  "'여전한월드클래스'최민정은퇴예고,\"번복강요하기는무리지만...\"...",
-  "최민정'빠르게'[포토]",
-  "‘쇼트트랙여제’최민정,대회2관왕시동걸었다…500m도무난하게4...",
-  "최민정'선두는나의것'[포토]",
-  "역주펼치는최민정[포토]",
   "최민정'500m준준결승가볍게1위로통과'[포토]",
   "김재열ISU회장\"쇼트트랙월드투어,매년한국개최협의중\"",
   "김재열ISU회장\"쇼트트랙월드투어,2027-2028시즌8개대회로확대…...",
@@ -6001,7 +5995,13 @@
   "석방된김세의,곧바로유튜브방송...\"12kg빠져,위고비저리가라\"",
   "바이오연구원에서그룹미래전략으로…SK최윤정의넓어지는경영보폭",
   "바이오에힘싣는셀트·SK·롯데…'오너家'서진석·최윤정·신유열전...",
-  "SK그룹,2027년조직개편·임원인사...신규임원112명선임"
+  "SK그룹,2027년조직개편·임원인사...신규임원112명선임",
+  "석방되자마자방송켠김세의…\"12kg빠져,위고비저리가라\"",
+  "풀려난김세의,곧장유튜브로“12㎏빠져,위고비저리가라”",
+  "최태원장녀윤정씨,SK그룹경영전면에…향후승계구도주목",
+  "계열사는줄이고임원은늘리고···SK의'AI승부'",
+  "신규임원30%80년대생…AI시대대응‘세대교체’",
+  "삼성·SK·LG,임원인사특징은...승진규모달라도AI·B2B인재중용"
  ],
  "recent_sigs": [
   [
@@ -6063,9 +6063,21 @@
   [
    "2026-12-04T11:00:33.551862+09:00",
    "경영 바이오 넓어지는 미래전략으로 보폭 최윤정의 연구원에서"
+  ],
+  [
+   "2026-12-04T11:20:18.611930+09:00",
+   "계열사는 승부 SK의 임원은 늘리고 줄이고 AI"
+  ],
+  [
+   "2026-12-04T11:20:18.611930+09:00",
+   "신규 임원 세대교체 대응 AI시대 80년대생"
+  ],
+  [
+   "2026-12-04T11:20:18.611930+09:00",
+   "특징은 B2B 삼성 달라도 LG 중용 임원인사 승진규모 인재 AI"
   ]
  ],
- "last_run": "2026-12-04T11:10:28.399303+09:00",
+ "last_run": "2026-12-04T11:20:35.582374+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
