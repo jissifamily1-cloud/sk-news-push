@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.jnilbo.com/news/articleView.html?idxno=90000089469",
-  "https://www.yna.co.kr/view/AKR20261203087400008?input=1195m",
-  "http://www.rookie.co.kr/news/articleView.html?idxno=131608",
-  "http://www.seouleconews.com/news/articleView.html?idxno=95426",
   "https://www.pressian.com/pages/articles/2026120309162058096",
   "https://www.econovill.com/news/articleView.html?idxno=759407",
   "https://www.newstnt.com/news/articleView.html?idxno=732116",
@@ -2999,13 +2995,13 @@
   "https://www.businesspost.co.kr/BP?command=article_view&num=453779",
   "http://www.yonhapnewstv.co.kr/news/MYH202612042055495wb",
   "http://www.kjdaily.com/article.php?aid=1796385029694517276",
-  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612040072&t=NN"
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612040072&t=NN",
+  "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023610",
+  "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160272613927142",
+  "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501112",
+  "https://www.mk.co.kr/article/12220097"
  ],
  "seen_titles": [
-  "삼전닉스내년영업익1075조…정부예산보다30%더번다",
-  "OCI,SK실트론과8천억규모반도체용폴리실리콘공급계약",
-  "SK오션플랜트띠앗봉사단，공공실버주택물품후원",
-  "\"美전력인프라법통과,전력기기주수혜\"...삼전닉스도기대",
   "SeoulsharesextendgainslateThu.morningontechrally",
   "나스닥-필반내렸지만국내기술주는외국인-기관매수에강한반등...오...",
   "복재성강사‘복재성닷컴’,실시간경제현황판·AI챗봇공개",
@@ -6001,7 +5997,11 @@
   "[12월5일자]비즈니스포스트아침의주요기사",
   "상승세였는데…오픈AI쇼크에코스피5%급락",
   "삼성전자·SK하이닉스거래대금70.5%급증…합산12.8조원",
-  "젠슨황의달라진입…중국밀수인정하고규제비판접었다"
+  "젠슨황의달라진입…중국밀수인정하고규제비판접었다",
+  "[오피셜]최준용,미국대신일본무대로향한다!'이현중친정팀'나가...",
+  "이상일용인특례시장,경희대서청년정책·반도체산업특강",
+  "안성시,용인반도체클러스터방류수주민설명회개최…우회방류추진",
+  "젊은오너시대…‘70년대후반’약진"
  ],
  "recent_sigs": [
   [
@@ -6725,7 +6725,7 @@
    "젠슨 규제 달라진 인정하고 황의 밀수 비판 접었다 중국"
   ]
  ],
- "last_run": "2026-12-04T21:02:02.182715+09:00",
+ "last_run": "2026-12-04T21:11:10.565327+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
