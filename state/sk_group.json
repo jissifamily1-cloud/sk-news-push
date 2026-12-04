@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newsis.com/view/NISX20261203_0003894304",
-  "https://dealsite.co.kr/articles/174031",
-  "https://www.kgnews.co.kr/news/article.html?no=922298",
-  "https://www.etoday.co.kr/news/view/2656434",
-  "http://www.popcornnews.net/news/articleView.html?idxno=142645",
   "https://news.tf.co.kr/read/economy/2396574.htm",
   "https://biz.chosun.com/it-science/ict/2026/12/03/HCCD4URM3ZCXPFDVWUT4F5IG6I/",
   "https://www.fnnews.com/news/202612031343340087",
@@ -2999,14 +2994,14 @@
   "https://www.hitnews.co.kr/news/articleView.html?idxno=81395",
   "https://www.seoul.co.kr/news/publicnews/local_govern/2026/12/05/20261205500005?wlog_tag3=naver",
   "https://www.womennews.co.kr/news/articleView.html?idxno=285327",
-  "https://www.mediapen.com/news/view/1142609"
+  "https://www.mediapen.com/news/view/1142609",
+  "https://www.newscj.com/news/articleView.html?idxno=3454868",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730833",
+  "https://www.news1.kr/industry/sb-founded/6376547",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4448159",
+  "https://www.newspim.com/news/view/20261205000018"
  ],
  "seen_titles": [
-  "[인사]SK바이오팜",
-  "[AI는지금]중국AI에내준안방…한국이용제한현실로",
-  "SK이노베이션,설루션전략실신설…부문장급46%교체'초강수'",
-  "SK스퀘어,하이닉스와인력교류…美투자법인샌프란시스코로이전",
-  "[프로농구전망]'이번엔설욕이다'수원KT,현대모비스잡고2연승정...",
   "SKC,ISC신임대표에이상락영입…정기임원인사단행",
   "[인사]SK이노베이션",
   "SK이노베이션,임원26명신규선임…46%리더십교체",
@@ -6001,7 +5996,12 @@
   "단일제지킨SK·유유,240억은행엽복합제방어주목",
   "용인시,일자리창출우수기업인증서·현판수여…지원사업가점부여",
   "SK하이닉스,미뉴욕주60조원규모낸드공장계획철회",
-  "[美증시특징주]반도체급락장서샌디스크강세…SK하이닉스낸드공장..."
+  "[美증시특징주]반도체급락장서샌디스크강세…SK하이닉스낸드공장...",
+  "로이터\"SK하이닉스,美뉴욕60조원낸드공장계획철회\"(종합)",
+  "“SK하이닉스,미뉴욕주반도체공장건설계획철회”",
+  "겨울철욕실위생전쟁…물청소·스팀품은겨울비데[강추아이템]",
+  "[뉴욕증시]오픈AI·비트코인에발목잡힌연말랠리…필리6.4%↓",
+  "한-메르코수르무역협상5년만에재개…2.7억명거대남미시장열린다"
  ],
  "recent_sigs": [
   [
@@ -6075,9 +6075,21 @@
   [
    "2026-12-05T06:21:11.550475+09:00",
    "샌디스크 반도체 강세 SK하이닉스 낸드공장 급락장서"
+  ],
+  [
+   "2026-12-05T06:31:15.142611+09:00",
+   "겨울 위생 스팀 욕실 비데 겨울철 물청소 전쟁 품은"
+  ],
+  [
+   "2026-12-05T06:31:15.142611+09:00",
+   "연말 오픈AI 잡힌 필리 비트코인에 발목 랠리"
+  ],
+  [
+   "2026-12-05T06:31:15.142611+09:00",
+   "열린다 5년만에 7억명 메르코수르 무역협상 거대 남미시장 재개"
   ]
  ],
- "last_run": "2026-12-05T06:21:24.873489+09:00",
+ "last_run": "2026-12-05T06:31:26.114859+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
