@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://en.yna.co.kr/view/AEN20261203004100320?input=2106m",
-  "http://www.babytimes.co.kr/news/articleView.html?idxno=74867",
-  "https://www.sentv.co.kr/article/view/sentv202612030094",
   "https://www.jnilbo.com/news/articleView.html?idxno=90000089469",
   "https://www.yna.co.kr/view/AKR20261203087400008?input=1195m",
   "http://www.rookie.co.kr/news/articleView.html?idxno=131608",
@@ -2999,12 +2996,12 @@
   "http://www.newsfc.co.kr/news/articleView.html?idxno=82983",
   "https://www.sentv.co.kr/article/view/sentv202612030032",
   "https://www.mediaus.co.kr/news/articleView.html?idxno=319389",
-  "https://www.businesspost.co.kr/BP?command=article_view&num=453779"
+  "https://www.businesspost.co.kr/BP?command=article_view&num=453779",
+  "http://www.yonhapnewstv.co.kr/news/MYH202612042055495wb",
+  "http://www.kjdaily.com/article.php?aid=1796385029694517276",
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612040072&t=NN"
  ],
  "seen_titles": [
-  "PickleclimbstoNo.3inKoreanAIappinstalls,overtakingGemini",
-  "오픈AI‘닷츠’문턱낮추고,쇼핑연계···달아오르는AI비서경쟁",
-  "한국광고총연합회,2026한국광고대회개최...AI시대,'광고인의열정·...",
   "삼전닉스내년영업익1075조…정부예산보다30%더번다",
   "OCI,SK실트론과8천억규모반도체용폴리실리콘공급계약",
   "SK오션플랜트띠앗봉사단，공공실버주택물품후원",
@@ -6001,25 +5998,12 @@
   "삼전닉스,7일만상승세꺾여...시장\"현재주가,비관론과도하게반영...",
   "안성고삼저수지우회방류가닥…갈등새국면",
   "코스피5%급락…오픈AI성장둔화에반도체주직격탄",
-  "[12월5일자]비즈니스포스트아침의주요기사"
+  "[12월5일자]비즈니스포스트아침의주요기사",
+  "상승세였는데…오픈AI쇼크에코스피5%급락",
+  "삼성전자·SK하이닉스거래대금70.5%급증…합산12.8조원",
+  "젠슨황의달라진입…중국밀수인정하고규제비판접었다"
  ],
  "recent_sigs": [
-  [
-   "2026-12-04T15:01:36.781279+09:00",
-   "주가 돌아왔다 다지나 외국인 바닥 줄고 젬백스 공매도"
-  ],
-  [
-   "2026-12-04T15:01:36.781279+09:00",
-   "일본의 경제공동체 이제 필요 닛케이 최태원이 각오가 제안한"
-  ],
-  [
-   "2026-12-04T15:01:36.781279+09:00",
-   "미끌 오픈AI 악재에 나가다 반도체주 와르르"
-  ],
-  [
-   "2026-12-04T15:01:36.781279+09:00",
-   "전국보일러설비협회 주거환경 개선 성남지부 취약계층 봉사활동"
-  ],
   [
    "2026-12-04T15:11:12.210326+09:00",
    "김학홍 9기 문경시장 유치 머큐리 코스닥 민선 기업 1호 자회사 상장사"
@@ -6735,9 +6719,13 @@
   [
    "2026-12-04T20:51:17.998844+09:00",
    "비즈니스포스트 아침의 주요기사"
+  ],
+  [
+   "2026-12-04T21:01:55.031922+09:00",
+   "젠슨 규제 달라진 인정하고 황의 밀수 비판 접었다 중국"
   ]
  ],
- "last_run": "2026-12-04T20:51:23.559277+09:00",
+ "last_run": "2026-12-04T21:02:02.182715+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
