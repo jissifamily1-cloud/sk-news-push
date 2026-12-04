@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92156",
-  "https://www.chosun.com/economy/industry-company/2026/12/03/6EZ2QP7IJNC6POP5B3MDBECCFY/",
-  "https://www.ezyeconomy.com/news/articleView.html?idxno=242464",
-  "https://www.peoplewatch.co.kr/article/view/ppw202612030004",
-  "https://www.ilovepc.co.kr/news/articleView.html?idxno=61564",
-  "https://www.sidae.com/article/2026120313254062394",
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=905463",
-  "https://www.newsinside.kr/news/articleView.html?idxno=5062873",
-  "http://www.paxetv.com/news/articleView.html?idxno=288584",
-  "https://www.etnews.com/20261203000262",
-  "https://www.autodaily.co.kr/news/articleView.html?idxno=602702",
   "https://www.newspim.com/news/view/20261203000900",
   "https://www.topdaily.kr/articles/113277",
   "https://www.ebn.co.kr/news/articleView.html?idxno=1733794",
@@ -2999,20 +2988,20 @@
   "https://www.etoday.co.kr/news/view/2657209",
   "https://basketkorea.com/news/newsview.php?ncode=1065543778391102",
   "https://it.chosun.com/news/articleView.html?idxno=3000000002641",
-  "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261938"
+  "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261938",
+  "https://www.nocutnews.co.kr/news/6617493",
+  "http://www.choicenews.co.kr/news/articleView.html?idxno=173801",
+  "https://www.g-enews.com/view.php?ud=20261205080434505fbbec65dfb_1",
+  "http://www.newskr.kr/news/articleView.html?idxno=108587",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4448169",
+  "https://www.sentv.co.kr/article/view/sentv202612040077",
+  "https://www.hankyung.com/article/2026120510077",
+  "https://www.theguru.co.kr/news/article.html?no=110571",
+  "https://www.sentv.co.kr/article/view/sentv202612040226",
+  "https://www.sedaily.com/article/20122852",
+  "https://www.yna.co.kr/view/AKR20261204143400008?input=1195m"
  ],
  "seen_titles": [
-  "최태원장녀최윤정,SK그룹핵심수펙스합류…3세경영속도",
-  "SK에코플랜트머티리얼즈'경영협의체'신설…미래전략·AX·SHE3개분과",
-  "[산업브리핑]SK·LG전자·카카오·삼성전자",
-  "SK임원인사,최태원장녀최윤정그룹경영합류",
-  "SK그룹,2027년AI중심조직재편…신규임원112명선임",
-  "최윤정그룹합류·80년대생32명발탁…최태원,차세대리더전진배치",
-  "SK그룹,신규임원112명...\"미래성장,차세대발탁,3세경영\"",
-  "SK,신규임원112명선임…최태원회장장녀수펙스합류",
-  "SK하이닉스,선행R&D·글로벌거점신설…신규임원32명",
-  "최태원,미래성장판다시짰다…SK,AI·반도체조직대수술",
-  "SK그룹,2027임원인사단행···최태원회장장녀최윤정수펙스합류",
   "[2026SK그룹임원인사·조직개편]SK그룹,2027년임원인사…최태원장녀...",
   "SK그룹,신규임원112명정기인사⋯29%가'1980년대생'",
   "최태원장녀최윤정,SK경영중심부로…차세대경영자행보본격화",
@@ -6001,7 +5990,18 @@
   "SK하이닉스,60조원규모美뉴욕낸드공장백지화…다롄장비수출허가...",
   "[BK프리뷰]이겨도불안한소노,정관장은그틈을파고들까?",
   "ESS로살아나는K배터리…美보조금빼도돈벌까",
-  "[여경코멘토]11월마지막주2명활동···지적·의견7건무슨내용..."
+  "[여경코멘토]11월마지막주2명활동···지적·의견7건무슨내용...",
+  "\"진짜연승기록좀알려주세요\"[아빠,이건왜파울이야?]",
+  "SK솔리다임,59조원대美뉴욕주공장계획철회",
+  "솔리다임,59조원규모뉴욕낸드공장철회…SK하이닉스미국낸드투...",
+  "美증시·코인폭락…'블랙먼데이'공포확산",
+  "'KRX반도체'거래증거금률2.8%p인상…전기초자산중최대폭상향",
+  "135만원vs300만원…삼성전기목표가엇갈린셈법",
+  "급락한코스피에산타올까…26번중14번만웃었다",
+  "[글로벌4대테크패권논쟁,팩트체크]中반도체굴기,턱밑추격인가...",
+  "돌아온외국인,하루만에‘팔자’…‘반짝매수’공식재연되나",
+  "中낸드출하량50%급증…삼성·SK위협할‘진짜변수’는[갭월드]",
+  "[머니플로우]최근증시반등에예탁금90조원회복…추가증가는미지수"
  ],
  "recent_sigs": [
   [
@@ -6207,9 +6207,41 @@
   [
    "2026-12-05T08:01:34.492878+09:00",
    "활동 무슨 내용 2명 의견 마지막 7건 지적 11월"
+  ],
+  [
+   "2026-12-05T08:11:10.377238+09:00",
+   "코인 먼데이 폭락 공포 블랙 증시 확산"
+  ],
+  [
+   "2026-12-05T08:11:10.377238+09:00",
+   "인상 기초자산 KRX 거래증거금률 상향 최대폭 반도체"
+  ],
+  [
+   "2026-12-05T08:11:10.377238+09:00",
+   "135만원 목표가 삼성전기 셈법 vs 300만원 엇갈린"
+  ],
+  [
+   "2026-12-05T08:11:10.377238+09:00",
+   "코스피에 산타 26번 올까 급락한 웃었다 14번만"
+  ],
+  [
+   "2026-12-05T08:11:10.377238+09:00",
+   "반도체 굴기 턱밑 추격인가"
+  ],
+  [
+   "2026-12-05T08:11:10.377238+09:00",
+   "외국인 반짝 만에 팔자 하루 재연되나 매수 돌아온"
+  ],
+  [
+   "2026-12-05T08:11:10.377238+09:00",
+   "위협할 급증 삼성 진짜 변수 출하량 낸드"
+  ],
+  [
+   "2026-12-05T08:11:10.377238+09:00",
+   "회복 미지수 예탁금 증시반등에 증가는 90조원 최근 추가"
   ]
  ],
- "last_run": "2026-12-05T08:01:47.125567+09:00",
+ "last_run": "2026-12-05T08:11:34.418853+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
