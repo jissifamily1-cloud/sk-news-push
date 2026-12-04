@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newspim.com/news/view/20261203000960",
-  "https://www.news1.kr/industry/general-industry/6374989",
-  "https://www.edaily.co.kr/News/Read?newsId=03184886645674912&mediaCodeNo=257",
   "https://sateconomy.co.kr/news/view/1065588068003076",
   "https://www.joongangenews.com/news/articleView.html?idxno=568570",
   "https://www.newsis.com/view/NISX20261203_0003894395",
@@ -2999,12 +2996,12 @@
   "http://www.yonhapnewstv.co.kr/news/AKR20261205083233Kkx",
   "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065568813857225",
   "https://www.tokenpost.kr/news/insights/449615",
-  "https://www.kizmom.com/news/articleView.html?idxno=114432"
+  "https://www.kizmom.com/news/articleView.html?idxno=114432",
+  "https://www.segye.com/newsView/20261204512903?OutUrl=naver",
+  "https://www.dailian.co.kr/news/view/1723562/?sc=Naver",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4448176"
  ],
  "seen_titles": [
-  "[TOP'sPick][건설]SK에코플랜트,AI인프라성장중심조직개편단행...",
-  "SK이노,신규임원42%가80년대생…에너지솔루션조직강화",
-  "SK스퀘어,하이닉스와투자인력교류…AI투자역량결집",
   "최태원장녀최윤정,부문장승진…SK수펙스글로벌R&D지원팀합류",
   "SK㈜,몸집대신기능강화…투자·AI힘준다",
   "SK그룹,반도체넘어AI·전력으로…에너지계열임원발탁확대",
@@ -6001,7 +5998,10 @@
   "'이한범선발출전'클뤼프브루게,벨기에컵16강탈락…양민혁결장",
   "서울'압·여·목·성'58조수주잔치vs지방미분양5만호…PF·인력난...",
   "[온체인주식선물]현대차,정규장종가보다1.45%할인",
-  "코스피5500선되찾은주,개미순매수1위는'곱버스'…2242억담았다"
+  "코스피5500선되찾은주,개미순매수1위는'곱버스'…2242억담았다",
+  "“삼전69만·하닉370만간다”는증권가…오픈AI악재딛고재시동걸...",
+  "SK하이닉스,美60조규모반도체공장계획철회",
+  "[뉴욕마켓워치]비트코인5만달러붕괴에고용쇼크…주가·달러↓채권..."
  ],
  "recent_sigs": [
   [
@@ -6271,9 +6271,13 @@
   [
    "2026-12-05T08:41:16.005386+09:00",
    "1위는 되찾은 담았다 5500선 곱버스 2242억 개미 순매수 코스피"
+  ],
+  [
+   "2026-12-05T08:51:09.044715+09:00",
+   "쇼크 주가 비트코인 붕괴에 채권 5만달러 달러 고용"
   ]
  ],
- "last_run": "2026-12-05T08:41:28.621393+09:00",
+ "last_run": "2026-12-05T08:51:14.573995+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
