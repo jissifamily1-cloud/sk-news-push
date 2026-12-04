@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://view.asiae.co.kr/article/2026112709195433055",
-  "http://www.iminju.net/news/articleView.html?idxno=173217",
-  "https://www.chosun.com/politics/assembly/2026/11/27/AAR2Y4RTW5H25PO7XVADCTB5WY/",
-  "https://news.bbsi.co.kr/news/articleView.html?idxno=4121354",
-  "https://www.sisajournal.com/news/articleView.html?idxno=395482",
-  "https://www.news1.kr/society/incident-accident/6368129",
-  "https://view.asiae.co.kr/article/2026112710345519828",
-  "https://www.joongang.co.kr/article/25482509",
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8724326",
   "https://news-s.kr/view.html?id=L2611271027441bbc",
   "https://www.yna.co.kr/view/AKR20261127059500004?input=1195m",
@@ -2999,17 +2991,17 @@
   "https://www.nextdaily.co.kr/news/articleView.html?idxno=255691",
   "https://www.jasm.co.kr/news/view/327395/?sc=Naver",
   "https://www.newspim.com/news/view/20261202001245",
-  "https://www.busan.com/view/busan/view.php?code=2026120410203574757"
+  "https://www.busan.com/view/busan/view.php?code=2026120410203574757",
+  "https://www.energydaily.co.kr/news/articleView.html?idxno=205814",
+  "http://www.breaknews.com/1256722",
+  "https://view.asiae.co.kr/article/2026120410463091363",
+  "https://news.dealsitetv.com/articles/179316",
+  "https://www.farminsight.net/news/articleView.html?idxno=17317",
+  "https://biz.chosun.com/topics/topics_social/2026/12/04/CUVZ7ZRV45CBLI443KGEWZFYIY/",
+  "https://www.ytn.co.kr/_ln/0101_202612040753172180",
+  "https://www.sisajournal-e.com/news/articleView.html?idxno=425534"
  ],
  "seen_titles": [
-  "애플\"공정위심사보고서에동의못해\"...세계각국서허위광고소송전",
-  "[경남은오늘]경상남도·창원시·김해시",
-  "경찰,공소청압수수색에한동훈“민중의지팡이가아니라‘민주당의...",
-  "'한동훈자료유출의혹'수사본격화…법무부·공소청압수수색",
-  "'공익제보'냐'비밀누설'이냐…경찰,한동훈자료유출의혹강제수사",
-  "'한동훈수사자료유출의혹'수사본격화…법무부·공소청압수수색(종...",
-  "'공직법불송치'박완수경남지사\"흔들림없이경남대도약약속지킬...",
-  "경찰,‘한동훈자료유출의혹’법무부·공소청압수수색",
   "전유력정치인아들‘스토킹·폭행혐의’로체포",
   "이재준수원시장측‘불법당원모집’…전·현직공무원등6명기소",
   "임플란트시술환자2명사망…경찰,강남소재치과압수수색",
@@ -6001,10 +5993,23 @@
   "당근,중고거래이용자보호공로로공정위원장표창",
   "'피클'접근제한확산하자…정부,'모두의AI'허용여부고심",
   "[新형소법의그늘]②영장청구위축에수사차질우려…스토킹부터횡...",
-  "'전연인폭행·스토킹'전직정치인아들구속송치…약물오남용의..."
+  "'전연인폭행·스토킹'전직정치인아들구속송치…약물오남용의...",
+  "[분석]기후부25조원시대…에너지대전환·탄소중립·K-GX실현본격화",
+  "푸른아시아,GHG프로토콜Scope3배출량계산‘한국어공식번역본’...",
+  "스포츠레저업종'대리점갑질'막는다…공정위,표준계약서제정",
+  "[애플페이지각변동]NFC막힌한국…당국은'모르쇠'",
+  "[단독]공정위'도매법인수집·판매허용'주장에농식품부·기재부는...",
+  "전직유력정치인아들,‘스토킹·폭행혐의’로오늘구속송치",
+  "김영배\"尹부부옥중기도문…하나님이무슨죄?하나님도당황하실듯...",
+  "SK텔레콤'5G과장광고'과징금168억취소확정···KT139억처분은유..."
  ],
- "recent_sigs": [],
- "last_run": "2026-12-04T10:41:00.203459+09:00",
+ "recent_sigs": [
+  [
+   "2026-12-04T10:51:00.130548+09:00",
+   "SK텔레콤 처분은 168억 KT 139억 확정 과장광고 취소 5G 과징금"
+  ]
+ ],
+ "last_run": "2026-12-04T10:51:07.363532+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
