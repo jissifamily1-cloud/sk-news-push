@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "http://www.opinionnews.co.kr/news/articleView.html?idxno=147873",
-  "https://www.etnews.com/20261203000268",
-  "https://www.m-i.kr/news/articleView.html?idxno=2026785",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=304802",
-  "https://www.segye.com/newsView/20261203511043?OutUrl=naver",
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=905472",
   "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92156",
   "https://www.chosun.com/economy/industry-company/2026/12/03/6EZ2QP7IJNC6POP5B3MDBECCFY/",
   "https://www.ezyeconomy.com/news/articleView.html?idxno=242464",
@@ -2999,15 +2993,15 @@
   "http://www.4th.kr/news/articleView.html?idxno=2123489",
   "https://m.sports.naver.com/basketball/article/065/0000305580",
   "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065566293887918",
-  "https://www.cbci.co.kr/news/articleView.html?idxno=633606"
+  "https://www.cbci.co.kr/news/articleView.html?idxno=633606",
+  "https://zdnet.co.kr/view/?no=20261204142058",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16294124",
+  "https://www.etoday.co.kr/news/view/2657209",
+  "https://basketkorea.com/news/newsview.php?ncode=1065543778391102",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000002641",
+  "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261938"
  ],
  "seen_titles": [
-  "SKAX,제조특화AX조직신설…고객사AI전환지원강화",
-  "SK하이닉스,미국빅테크전담조직신설…AI메모리전열정비",
-  "SK하이닉스인사핵심'AI메모리기술리더십강화'...곽노정\"지속성...",
-  "SK텔레콤,CIC없애고'사업총괄'체제로…통신·AI한데묶는다",
-  "SK그룹,임원112명신규선임…반도체·AI·에너지중심성장체제강화",
-  "[인사]SK,새임원30%가80년대생…장녀최윤정부문장은수펙스로",
   "최태원장녀최윤정,SK그룹핵심수펙스합류…3세경영속도",
   "SK에코플랜트머티리얼즈'경영협의체'신설…미래전략·AX·SHE3개분과",
   "[산업브리핑]SK·LG전자·카카오·삼성전자",
@@ -6001,7 +5995,13 @@
   "SK하이닉스,美60조원낸드공장건설철회…中장비반입규제여파",
   "희한하게3쿼터에약한KCC,25점차역전패빌미",
   "엔비디아7%대급락·비트코인5만달러붕괴…AI악재에위험자산흔들...",
-  "SK이터닉스6%대하락…애프터마켓서는3만2,300원"
+  "SK이터닉스6%대하락…애프터마켓서는3만2,300원",
+  "AI에이전트시대열린다...정부·업계,협력방안논의",
+  "미국증시급락,AI수익성위기부각",
+  "SK하이닉스,60조원규모美뉴욕낸드공장백지화…다롄장비수출허가...",
+  "[BK프리뷰]이겨도불안한소노,정관장은그틈을파고들까?",
+  "ESS로살아나는K배터리…美보조금빼도돈벌까",
+  "[여경코멘토]11월마지막주2명활동···지적·의견7건무슨내용..."
  ],
  "recent_sigs": [
   [
@@ -6195,9 +6195,21 @@
   [
    "2026-12-05T07:51:08.082385+09:00",
    "SK이터닉스 하락 300원 애프터마켓서는 3만2"
+  ],
+  [
+   "2026-12-05T08:01:34.492878+09:00",
+   "소노 파고들까 틈을 불안한 정관장은 이겨도"
+  ],
+  [
+   "2026-12-05T08:01:34.492878+09:00",
+   "살아나는 벌까 보조금 K배터리 빼도 ESS로"
+  ],
+  [
+   "2026-12-05T08:01:34.492878+09:00",
+   "활동 무슨 내용 2명 의견 마지막 7건 지적 11월"
   ]
  ],
- "last_run": "2026-12-05T07:51:13.450225+09:00",
+ "last_run": "2026-12-05T08:01:47.125567+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
