@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.topdaily.kr/articles/113277",
-  "https://www.ebn.co.kr/news/articleView.html?idxno=1733794",
-  "https://www.cnbizm.com/news/articleView.html?idxno=323649",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510841",
-  "https://daily.hankooki.com/news/articleView.html?idxno=1431868",
   "https://www.mydaily.co.kr/page/view/2026120314050014736",
   "https://www.mk.co.kr/article/12225059",
   "https://www.seoul.co.kr/news/economy/industry/2026/12/03/20261203500136?wlog_tag3=naver",
@@ -2999,14 +2994,14 @@
   "https://www.sentv.co.kr/article/view/sentv202612040226",
   "https://www.sedaily.com/article/20122852",
   "https://www.yna.co.kr/view/AKR20261204143400008?input=1195m",
-  "https://www.getnews.co.kr/news/articleView.html?idxno=889641"
+  "https://www.getnews.co.kr/news/articleView.html?idxno=889641",
+  "https://www.hankyung.com/article/2026120510407",
+  "https://www.jasm.co.kr/news/view/327488/?sc=Naver",
+  "https://www.yna.co.kr/view/AKR20261205018400007?input=1195m",
+  "https://www.newsway.co.kr/news/view?ud=2026120415585345644",
+  "https://www.bzeronews.com/news/articleView.html?idxno=826377"
  ],
  "seen_titles": [
-  "SK그룹,신규임원112명정기인사⋯29%가'1980년대생'",
-  "최태원장녀최윤정,SK경영중심부로…차세대경영자행보본격화",
-  "[인사]SK그룹,112명신규임원선임…'최태원장녀'최윤정수펙스합...",
-  "[새수장,새전략]주우정의1.5조턴어라운드바통…현대엔지니어링...",
-  "SK텔레콤,2027년'사업총괄'체제로전환…통신·AI시너지강화",
   "선박엔진부터배관기자재까지…HD현대마린엔진·하이록코리아힘찬...",
   "SK이노,핵심경영진46%교체…미래성장사업힘싣는다",
   "SK그룹,80년대생임원전면에…최태원장녀최윤정수펙스행",
@@ -6001,7 +5996,12 @@
   "돌아온외국인,하루만에‘팔자’…‘반짝매수’공식재연되나",
   "中낸드출하량50%급증…삼성·SK위협할‘진짜변수’는[갭월드]",
   "[머니플로우]최근증시반등에예탁금90조원회복…추가증가는미지수",
-  "AI인프라주,오픈AI·엔비디아악재여파로급락"
+  "AI인프라주,오픈AI·엔비디아악재여파로급락",
+  "美공장지으려다中허가에막혀…SK하이닉스,뉴욕투자철회보도",
+  "[부동산캘린더]다음주전국9666가구분양…세종스마트시티엘수자인...",
+  "'이한범선발'브루게,베베런에1-2패배…벨기에컵16강탈락",
+  "증안펀드기대에반등한증권주…수익구조·자금여력이수혜가른다[s...",
+  "충북71개기업'수출의탑'…자화전자4억불탑최고영예"
  ],
  "recent_sigs": [
   [
@@ -6239,9 +6239,17 @@
   [
    "2026-12-05T08:11:10.377238+09:00",
    "회복 미지수 예탁금 증시반등에 증가는 90조원 최근 추가"
+  ],
+  [
+   "2026-12-05T08:21:07.863292+09:00",
+   "수혜 가른다 기대에 증권주 수익구조 반등한 증안펀드 여력이 자금"
+  ],
+  [
+   "2026-12-05T08:21:07.863292+09:00",
+   "충북 수출의 영예 자화전자 기업 4억불탑 최고 71개"
   ]
  ],
- "last_run": "2026-12-05T08:13:19.791779+09:00",
+ "last_run": "2026-12-05T08:21:16.321058+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
