@@ -1,6 +1,5 @@
 {
  "seen_urls": [
-  "https://www.xportsnews.com/article/2221973",
   "http://www.osen.co.kr/article/G1112913673",
   "https://www.news1.kr/sports/general-sport/6362078",
   "https://www.topstarnews.net/news/articleView.html?idxno=16282936",
@@ -2999,10 +2998,10 @@
   "https://www.segye.com/newsView/20261204509435?OutUrl=naver",
   "https://biz.sbs.co.kr/article_hub/20000350881?division=NAVER",
   "https://www.dailian.co.kr/news/view/1723520/?sc=Naver",
-  "https://www.sedaily.com/article/20122757"
+  "https://www.sedaily.com/article/20122757",
+  "https://www.bzeronews.com/news/articleView.html?idxno=826377"
  ],
  "seen_titles": [
-  "아쉬워하는최민정'월드투어2관왕무산'[포토]",
   "'아쉽다'최민정,여자1500m'한끝차'최종4위...김길리은메달쾌거...",
   "최민정-김길리'치고나가자'[포토]",
   "[사진]라스트댄스최민정,1500m마치고관중에게인사",
@@ -6001,7 +6000,8 @@
   "재계는‘80년대생임원시대’라는데…[김태훈의의미또는재미]",
   "30대부사장에90년대생상무까지…제약·바이오임원이젊어졌다[취재...",
   "CES휴머노이드승부수이재용·한일연대물꼬최태원·세액공제환원...",
-  "[선승혜의K판타지아]AI와예술접목하는중국"
+  "[선승혜의K판타지아]AI와예술접목하는중국",
+  "충북71개기업'수출의탑'…자화전자4억불탑최고영예"
  ],
  "recent_sigs": [
   [
@@ -6015,9 +6015,13 @@
   [
    "2026-12-05T07:10:19.992364+09:00",
    "바이오 90년대생 부사장에 취재 젊어졌다 30대 상무까지 제약 임원이"
+  ],
+  [
+   "2026-12-05T08:20:21.128739+09:00",
+   "영예 기업 71개 자화전자 충북 4억불탑 수출의 최고"
   ]
  ],
- "last_run": "2026-12-05T08:12:27.639539+09:00",
+ "last_run": "2026-12-05T08:20:33.829658+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
@@ -6420,6 +6424,7 @@
   "ujeil.com": "울산제일일보",
   "medipana.com": "메디파나뉴스",
   "dailypharm.com": "데일리팜",
-  "dailymedi.com": "데일리메디"
+  "dailymedi.com": "데일리메디",
+  "bzeronews.com": "공뉴스"
  }
 }
