@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://kpenews.com/View.aspx?No=4341924",
-  "https://www.cnbizm.com/news/articleView.html?idxno=323641",
-  "https://www.yna.co.kr/view/AKR20261203119400003?input=1195m",
   "http://www.opinionnews.co.kr/news/articleView.html?idxno=147873",
   "https://www.etnews.com/20261203000268",
   "https://www.m-i.kr/news/articleView.html?idxno=2026785",
@@ -2999,12 +2996,12 @@
   "http://www.breaknews.com/1257054",
   "http://www.joseilbo.com/news/news_read.php?uid=581166&class=17",
   "https://www.slist.kr/news/articleView.html?idxno=787326",
-  "http://www.4th.kr/news/articleView.html?idxno=2123489"
+  "http://www.4th.kr/news/articleView.html?idxno=2123489",
+  "https://m.sports.naver.com/basketball/article/065/0000305580",
+  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065566293887918",
+  "https://www.cbci.co.kr/news/articleView.html?idxno=633606"
  ],
  "seen_titles": [
-  "SKT,1년만에양대CIC체제폐지…한명진사업총괄선임",
-  "SKT,2조직개편…통신·AI묶은'사업총괄'체제로통합",
-  "SK브로드밴드,고객서비스부터직원업무까지AI전환..AX추진실신설",
   "SKAX,제조특화AX조직신설…고객사AI전환지원강화",
   "SK하이닉스,미국빅테크전담조직신설…AI메모리전열정비",
   "SK하이닉스인사핵심'AI메모리기술리더십강화'...곽노정\"지속성...",
@@ -6001,7 +5998,10 @@
   "SKT,연말갤럭시스마트폰체험이벤트진행",
   "솔리다임,美60조낸드공장접었다…SK하이닉스,대중규제에발목",
   "\"SK하이닉스,美뉴욕주60조원규모낸드공장계획철회\"",
-  "SK하이닉스,美60조원낸드공장건설철회…中장비반입규제여파"
+  "SK하이닉스,美60조원낸드공장건설철회…中장비반입규제여파",
+  "희한하게3쿼터에약한KCC,25점차역전패빌미",
+  "엔비디아7%대급락·비트코인5만달러붕괴…AI악재에위험자산흔들...",
+  "SK이터닉스6%대하락…애프터마켓서는3만2,300원"
  ],
  "recent_sigs": [
   [
@@ -6191,9 +6191,13 @@
   [
    "2026-12-05T07:31:22.243285+09:00",
    "체험 SKT 갤럭시 스마트폰 진행 연말 이벤트"
+  ],
+  [
+   "2026-12-05T07:51:08.082385+09:00",
+   "SK이터닉스 하락 300원 애프터마켓서는 3만2"
   ]
  ],
- "last_run": "2026-12-05T07:41:16.203955+09:00",
+ "last_run": "2026-12-05T07:51:13.450225+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
