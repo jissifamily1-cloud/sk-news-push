@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "http://www.financialreview.co.kr/news/articleView.html?idxno=46835",
-  "https://www.autodaily.co.kr/news/articleView.html?idxno=602634",
-  "https://biz.chosun.com/stock/stock_general/2026/12/03/DKXKBQ5SW5CJ3BKMRAMNQJNYDA/",
-  "http://www.inews24.com/view/2033615",
-  "http://www.newsprime.co.kr/news/article.html?no=757721",
-  "http://www.ttlnews.com/news/articleView.html?idxno=3169129",
-  "https://www.mt.co.kr/stock/2026/12/03/2026120315464863401",
   "https://www.etoday.co.kr/news/view/2656481",
   "https://www.segye.com/newsView/20261203515672?OutUrl=naver",
   "https://www.dailian.co.kr/news/view/1723221/?sc=Naver",
@@ -2999,16 +2992,16 @@
   "https://www.bigtanews.co.kr/article/view/big202612060001",
   "https://biz.heraldcorp.com/article/10960202",
   "https://www.ddaily.co.kr/page/view/2026120518390642813",
-  "https://www.kmib.co.kr/article/20261206500042"
+  "https://www.kmib.co.kr/article/20261206500042",
+  "https://www.mydaily.co.kr/page/view/2026120405092708773",
+  "https://www.newsis.com/view/NISX20261204_0003896745",
+  "https://www.busan.com/view/busan/view.php?code=2026120317431288699",
+  "https://www.newsis.com/view/NISX20261205_0003897151",
+  "https://www.g-enews.com/view.php?ud=202612041659505601b065b72042_1",
+  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091510",
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612060006&t=NN"
  ],
  "seen_titles": [
-  "SK하이닉스,전담조직신설하고성과중심인사로전문가들배치",
-  "[분석]연말인사로본4대그룹내년전략⋯수장은'안정',실무는'기술...",
-  "저PBR기업11곳자사주취득·소각…밸류업공시기업809곳으로늘어",
-  "코스피,3%대상승'5500선'탈환⋯외인·기관'쌍끌이'매수",
-  "코스피,外人·기관'쌍끌이매수'에'5500선회복'…코스닥3.27%↑",
-  "SKAX,제조현장AX전문조직·고객사AX지원'AXFDE'신설",
-  "코스피한달만에5500선회복,양대시장3%대상승마감",
   "AI발해킹·개인정보유출위협…보안업계“암호키관리강화필요”",
   "SKT,통신·AI양대조직통합…사업총괄에한명진사장",
   "\"6거래일째달리는코스피\"…5500선탈환마감[시황]",
@@ -6001,7 +5994,14 @@
   "KB증권,12월첫째주CJ등10종목매수추천",
   "일본에선출시미뤄져접종보류…한국‘198억독감백신’수급괜찮...",
   "[문닫는中AI③·完]AI모델종속리스크커져…소버린AI,속도·성능...",
-  "용인특례시,‘제5차국가철도망구축계획’공청회‘대만족?’"
+  "용인특례시,‘제5차국가철도망구축계획’공청회‘대만족?’",
+  "통신3사,5G기술경쟁2라운드…맞춤형통신부터드론탐지까지",
+  "이번주'이종섭도피혐의'尹항소심본격화…노소영'비자금의혹'증...",
+  "[비즈앤피플]‘AI발경제성장’내년에도쭈욱",
+  "배당에자사주소각까지…'주주환원빅뱅'오나[갈림길선코스피②]",
+  "보령,AI로일하는방식바꾼다…美케이론지분투자도",
+  "[가전&쿡커]12월2주,편안한연말집콕도와줄…청호나이스외2가지...",
+  "개미들반등에환호할때…공매도잔고는더쌓였다"
  ],
  "recent_sigs": [
   [
@@ -6195,9 +6195,29 @@
   [
    "2026-12-06T07:51:05.402000+09:00",
    "대만족 국가철도망 공청회 제5차 용인특례시 구축계획"
+  ],
+  [
+   "2026-12-06T08:01:18.001952+09:00",
+   "쭈욱 경제성장 내년에도 AI발"
+  ],
+  [
+   "2026-12-06T08:01:18.001952+09:00",
+   "주주환원 소각까지 오나 자사주 배당에 빅뱅"
+  ],
+  [
+   "2026-12-06T08:01:18.001952+09:00",
+   "투자도 일하는 방식 케이론 바꾼다 AI로 보령 지분"
+  ],
+  [
+   "2026-12-06T08:01:18.001952+09:00",
+   "2주 연말 청호나이스 집콕 2가지 편안한 도와줄 12월"
+  ],
+  [
+   "2026-12-06T08:01:18.001952+09:00",
+   "쌓였다 개미들 환호할 잔고는 반등에 공매도"
   ]
  ],
- "last_run": "2026-12-06T07:51:10.598888+09:00",
+ "last_run": "2026-12-06T08:01:34.444682+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
