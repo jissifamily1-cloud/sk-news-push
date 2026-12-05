@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.insightkorea.co.kr/news/articleView.html?idxno=260432",
-  "https://www.thelec.kr/news/articleView.html?idxno=66319",
-  "https://www.straightnews.co.kr/news/articleView.html?idxno=316879",
-  "https://www.womennews.co.kr/news/articleView.html?idxno=285253",
   "https://zdnet.co.kr/view/?no=20261203135338",
   "https://www.news1.kr/industry/general-industry/6375018",
   "https://www.hankyung.com/article/2026120374496",
@@ -2999,13 +2995,13 @@
   "http://www.stoo.com/article.php?aid=110228856672",
   "https://www.topstarnews.net/news/articleView.html?idxno=16294224",
   "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612050019&t=NN",
-  "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043161"
+  "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043161",
+  "https://www.sidae.com/article/2026120510280494224",
+  "https://www.joongangenews.com/news/articleView.html?idxno=569032",
+  "http://www.worktoday.co.kr/news/articleView.html?idxno=93249",
+  "https://www.thebilliards.kr/news/articleView.html?idxno=32689"
  ],
  "seen_titles": [
-  "SK그룹,신규임원112명선임…최태원장녀최윤정수펙스로",
-  "SKAX,제조AI·FDE전문조직신설…신임임원3명선임",
-  "SK하이닉스,차세대메모리개발·글로벌고객대응조직강화…임원32...",
-  "대기업장애인고용증가세둔화…삼성전자늘고현대차는줄어",
   "IFACEO,SK하이닉스에러브콜...반도체·로봇영역확대",
   "SK그룹,4년만에세자릿수임원발탁'세대교체'…AI올인(종합)",
   "기업가치제고계획공시809사…시총비중82.5%",
@@ -6001,7 +5997,11 @@
   "'이한범선발출전'브루게,베베렌에1-2패배…벨기에컵16강탈락",
   "SK하이닉스美낸드공장철회,악재인가?",
   "'연말국장에산타오실까'...과거'랠리'확률봤더니",
-  "(단독)용인SK하이닉스직방류,수달보호환경·농민단체반발확산"
+  "(단독)용인SK하이닉스직방류,수달보호환경·농민단체반발확산",
+  "SK하이닉스솔리다임,60조원미국낸드공장건설백지화",
+  "12월1주간SK하이닉스주가변동현황",
+  "12월둘째주전국9666가구청약…세종·부산등지방대단지주목",
+  "에디레펀스,3개국어로생일축하에감사인사…\"한국에서가족같은..."
  ],
  "recent_sigs": [
   [
@@ -6419,9 +6419,21 @@
   [
    "2026-12-05T10:41:12.128538+09:00",
    "환경 반발 직방류 수달보호 농민단체 용인 확산 SK하이닉스"
+  ],
+  [
+   "2026-12-05T10:51:10.971320+09:00",
+   "1주간 주가 변동 현황 SK하이닉스 12월"
+  ],
+  [
+   "2026-12-05T10:51:10.971320+09:00",
+   "부산 둘째 청약 지방 9666가구 전국 세종 12월 주목 대단지"
+  ],
+  [
+   "2026-12-05T10:51:10.971320+09:00",
+   "축하에 한국에서 레펀스 가족 3개 인사 같은 감사 에디 국어로 생일"
   ]
  ],
- "last_run": "2026-12-05T10:41:18.827373+09:00",
+ "last_run": "2026-12-05T10:51:21.981050+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
