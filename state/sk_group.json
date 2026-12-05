@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "http://www.worktoday.co.kr/news/articleView.html?idxno=93141",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510794",
-  "https://www.etoday.co.kr/news/view/2656470",
-  "https://news.ifm.kr/news/articleView.html?idxno=486304",
-  "https://www.smartbizn.com/news/articleView.html?idxno=161428",
-  "http://www.metroseoul.co.kr/article/20261203500363",
-  "http://www.newsprime.co.kr/news/article.html?no=757678",
-  "https://daily.hankooki.com/news/articleView.html?idxno=1431884",
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4447902",
-  "http://www.newsprime.co.kr/news/article.html?no=757679",
   "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090981",
   "https://www.seoultimes.news/news/article.html?no=2000103063",
   "https://www.munhwa.com/article/11636055",
@@ -2999,19 +2989,19 @@
   "https://www.fnnews.com/news/202612041638414862",
   "https://www.mt.co.kr/culture/2026/12/05/2026120309333154823",
   "https://www.newspim.com/news/view/20261204001157",
-  "https://www.khan.co.kr/article/202612050900011"
+  "https://www.khan.co.kr/article/202612050900011",
+  "http://www.samdailbo.com/news/articleView.html?idxno=273485",
+  "https://www.the-today.com/news/articleView.html?idxno=94590",
+  "https://www.hankookilbo.com/news/article/A2026120509090002624?did=NA",
+  "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563104",
+  "https://www.aitimes.com/news/articleView.html?idxno=218130",
+  "https://www.thepublic.kr/news/articleView.html?idxno=330070",
+  "http://www.kjdaily.com/article.php?aid=1796429704694521276",
+  "https://www.thepublic.kr/news/articleView.html?idxno=330046",
+  "https://www.thepublic.kr/news/articleView.html?idxno=329936",
+  "https://www.thepublic.kr/news/articleView.html?idxno=329980"
  ],
  "seen_titles": [
-  "SK바이오팜,최윤정전략/AX부문장승진",
-  "SK이노베이션,신규임원26명선임…젊은리더십으로성장사업본격화",
-  "SK그룹,2027년조직개편·임원인사…반도체·AIDC·에너지솔루션...",
-  "SK브로드밴드,'Bworld'전면개편…AI검색창으로고객편의높인다",
-  "SKB,‘AX추진실’신설…미래성장동력위한리더십세대교체",
-  "SK하이닉스,2027년조직개편단행…AI주도권·미래성장'정조준'",
-  "SK이노베이션,2027년인사단행…80년대생전면배치·솔루션전략실신...",
-  "11번가,차기대표에권태섭전요기요공동대표내정",
-  "SK스퀘어,조직개편통해글로벌AI·반도체투자실행력강화",
-  "SK브로드밴드,AX추진실·사업개발실신설…신임임원8명",
   "'반도체·AI인프라·에너지'힘싣는SK그룹,조직개편·임원인사",
   "[SK사단]SK그룹,반도체·AIDC전진배치…최태원장녀최윤정,수펙스...",
   "SK그룹,2027년임원112명신규선임…최윤정수펙스합류",
@@ -6001,7 +5991,17 @@
   "혼란스러운'롤러코스피',프로포커플레이어라면어떻게살아남을까...",
   "K미술도'여의도시대'열린다…\"종로·강남만으로부족\"",
   "[AI프리뷰]5일KBL원주DB-서울SK전,엘런슨과워니의화력대결",
-  "30년을함께먹고마셨다…한일커플,식탁에쌓인이야기"
+  "30년을함께먹고마셨다…한일커플,식탁에쌓인이야기",
+  "AI시대청년의도전,'문제발굴'에서출발해야",
+  "엔비디아·오픈AI겹악재에기술주'휘청'…뉴욕증시나스닥2.37%급락",
+  "로이터“SK하이닉스,美60조원규모낸드공장계획철회”",
+  "\"SK하이닉스솔리다임,59조원美반도체공장계획철회\"",
+  "오픈AI매출부진에글로벌AI주급락…반도체·네오클라우드직격탄",
+  "정진완우리은행장,수출금융활성화공로'대통령표창'수상",
+  "엔비디아순매수55.4%↑…마이크로소프트순매도3.5배",
+  "[집중분석]주가는한겨울,수출은사상최대…반도체슈퍼사이클,2028...",
+  "화려한빅테크MOU이면의현실적장벽…AI데이터센터'착공문턱'높다",
+  "8개월오른D램값,현물가는한달새7%급락…드디어상승세꺾이나"
  ],
  "recent_sigs": [
   [
@@ -6327,9 +6327,25 @@
   [
    "2026-12-05T09:11:07.338679+09:00",
    "쌓인 먹고 마셨다 커플 이야기 함께 30년을 식탁에 한일"
+  ],
+  [
+   "2026-12-05T09:21:14.586348+09:00",
+   "마이크로소프트 순매도 5배 엔비디아 순매수"
+  ],
+  [
+   "2026-12-05T09:21:14.586348+09:00",
+   "사상 슈퍼사이클 주가는 한겨울 반도체 수출은"
+  ],
+  [
+   "2026-12-05T09:21:14.586348+09:00",
+   "데이터센터 빅테크 착공 문턱 높다 이면의 화려한 장벽 AI MOU 현실적"
+  ],
+  [
+   "2026-12-05T09:21:14.586348+09:00",
+   "꺾이나 8개월 D램값 드디어 상승세 급락 현물가는 오른"
   ]
  ],
- "last_run": "2026-12-05T09:11:31.059327+09:00",
+ "last_run": "2026-12-05T09:21:27.997323+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
