@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.irobotnews.com/news/articleView.html?idxno=49417",
-  "https://www.sisajournal-e.com/news/articleView.html?idxno=425503",
-  "https://www.etnews.com/20261203000317",
-  "https://www.news1.kr/industry/distribution/6374975",
   "https://www.newsis.com/view/NISX20261203_0003894374",
   "https://www.dailian.co.kr/news/view/1723105/?sc=Naver",
   "https://www.businessplus.kr/news/articleView.html?idxno=120901",
@@ -2999,13 +2995,13 @@
   "https://www.gokorea.kr/news/articleView.html?idxno=888216",
   "https://economychosun.com/site/data/html_dir/2026/11/29/2026112900027.html",
   "https://www.g-enews.com/view.php?ud=202612051007176397fbbec65dfb_1",
-  "https://www.ebn.co.kr/news/articleView.html?idxno=1733930"
+  "https://www.ebn.co.kr/news/articleView.html?idxno=1733930",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3773119",
+  "https://www.ppss.kr/news/articleView.html?idxno=325032",
+  "https://www.yna.co.kr/view/AKR20261205026100011?input=1195m",
+  "https://www.mediapen.com/news/view/1142564"
  ],
  "seen_titles": [
-  "지능형로봇표준포럼,9일'족형로봇산업적용·확산세미나'개최",
-  "SK하이닉스,미래기술연구원에첨단패키징통합···'HBM공신'김종환...",
-  "[인사]SK스퀘어",
-  "임정현화해CEO\"리뷰중심으로앱개편…K뷰티성장플랫폼될것\"",
   "SK브로드밴드,'AX추진실·사업개발실'신설",
   "반도체호황속다음판짜는최태원…美·전력에힘실었다(종합)",
   "[비즈+]SKT,통신·AI다시한조직으로…1년만에CIC체제개편",
@@ -6001,7 +5997,11 @@
   "SK하이닉스,美60조원낸드공장계획철회…'다롄장비허가'가발목",
   "[재계이슈]2027년대기업정기인사키워드|수장은그대로,오너가·...",
   "트럼프,빅테크에전력망청구서252조원넘겼다…가온전선·효성중공...",
-  "[쿠팡사태1년,책임의무게를묻다]①쿠팡4236억vsSKT1348억vs듀오..."
+  "[쿠팡사태1년,책임의무게를묻다]①쿠팡4236억vsSKT1348억vs듀오...",
+  "\"엔비디아보고서지연에오픈AI실적난항겹쳤다\"…뉴욕증시3대지수...",
+  "한국증시덮친AI충격,뉴욕까지강타…글로벌반도체주동반급락",
+  "[연합뉴스이시각헤드라인]-10:30",
+  "건설업계'숙련공쟁탈전'…중견사는현장·대형사는첨단사업인재찾..."
  ],
  "recent_sigs": [
   [
@@ -6407,9 +6407,17 @@
   [
    "2026-12-05T10:21:01.240498+09:00",
    "vs 듀오 1348억 쿠팡 SKT 4236억"
+  ],
+  [
+   "2026-12-05T10:31:16.703279+09:00",
+   ""
+  ],
+  [
+   "2026-12-05T10:31:16.703279+09:00",
+   "숙련공 건설업계 인재 대형사는 현장 중견사는 첨단사업 쟁탈전"
   ]
  ],
- "last_run": "2026-12-05T10:21:12.998980+09:00",
+ "last_run": "2026-12-05T10:31:24.875627+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
