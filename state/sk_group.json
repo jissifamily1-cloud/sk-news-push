@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "http://mcnews.co.kr/87015",
-  "https://biz.newdaily.co.kr/site/data/html/2026/12/03/2026120350281.html",
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4447915",
-  "http://www.beyondpost.co.kr/view.php?ud=202612031504095981be44c0aacd_30",
   "https://www.womentimes.co.kr/news/articleView.html?idxno=108502",
   "https://www.ajunews.com/view/20261203144618899",
   "https://www.moneystorm.kr/news/articleView.html?idxno=9173",
@@ -2999,13 +2995,13 @@
   "https://www.newsverse.kr/news/articleView.html?idxno=12151",
   "https://www.the-today.com/news/articleView.html?idxno=94470",
   "http://coinreaders.com/276198",
-  "https://www.topstarnews.net/news/articleView.html?idxno=16294329"
+  "https://www.topstarnews.net/news/articleView.html?idxno=16294329",
+  "https://www.dailian.co.kr/news/view/1723583/?sc=Naver",
+  "https://www.viva100.com/article/20261205500198",
+  "https://econotimes.com/SK-hynix-Plans-Japan-U-S-Research-Centers-in-2027-Reorganization-1783647",
+  "https://www.autodaily.co.kr/news/articleView.html?idxno=602767"
  ],
  "seen_titles": [
-  "“AI인프라성장가속화”…SK에코플랜트,조직개편단행",
-  "[SK스퀘어人事]신임임원김진만경영기획담당外",
-  "SK에코플랜트머티리얼즈,조직개편…품질·AX·신사업강화",
-  "SKT,통신·AI하나로묶는다…'사업총괄'에한명진사장선임",
   "SK하이닉스,2027년조직개편·임원인사단행...AI메모리기술리더십...",
   "반도체회사가'시공'까지직접…SK하이닉스,팹건설전담조직신설",
   "SK브로드밴드,'Bworld'전면개편…AI도입·업무처리시간50%단축",
@@ -6001,21 +5997,13 @@
   "[신간서평]AI는제갈공명이될것인가,십상시가될것인가",
   "[NZSIINDEX]2026년11월30일…코스피6.21%급등,시가총액270조원증...",
   "[서학개미레이더]코스피5%급락여진…비트코인4만4,000달러대로",
-  "프로농구오늘(5일)경기일정…DBVSSK,중계채널→현재순위?"
+  "프로농구오늘(5일)경기일정…DBVSSK,중계채널→현재순위?",
+  "SK하이닉스,뉴욕450억달러낸드공장철회",
+  "게이츠재단서울사무소마련…“한국바이오·R&D·제약역량글로벌보...",
+  "SKhynixPlansJapan,U.S.ResearchCentersin2027Reorganization",
+  "전기차넘어전력망으로⋯정부ESS예산8095억원,K배터리새수요기반"
  ],
  "recent_sigs": [
-  [
-   "2026-12-05T09:31:40.607555+09:00",
-   "국내 추론 토큰 글로벌 KT 모델로 시장서 성과 12월1주 AI"
-  ],
-  [
-   "2026-12-05T09:31:40.607555+09:00",
-   "전부인 비데 등장한 100도 변좌 데우는 알았는데 스팀까지"
-  ],
-  [
-   "2026-12-05T09:41:02.151946+09:00",
-   "올라타야 스페이스X 동맹 강경주 삼전닉스 이유 엔비디아 우주"
-  ],
   [
    "2026-12-05T09:51:16.710161+09:00",
    "Fed Jobs Overshadows Inflation Putting Shock Fight Kore"
@@ -6287,9 +6275,17 @@
   [
    "2026-12-05T15:31:11.817534+09:00",
    "중계 경기 VS 채널 일정 프로농구 현재 DB 순위 5일"
+  ],
+  [
+   "2026-12-05T15:41:05.117274+09:00",
+   "Centers hynix Plans in Japan Reorganization Research"
+  ],
+  [
+   "2026-12-05T15:41:05.117274+09:00",
+   "넘어 전기차 ESS 기반 K배터리 전력망으로 예산 8095억원 정부 수요"
   ]
  ],
- "last_run": "2026-12-05T15:31:18.408501+09:00",
+ "last_run": "2026-12-05T15:41:13.200933+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
