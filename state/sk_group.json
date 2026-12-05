@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newsian.co.kr/news/articleView.html?idxno=102566",
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=905488",
-  "https://www.sidae.com/article/2026120314165516682",
-  "https://www.mk.co.kr/article/12225110",
-  "https://www.businessplus.kr/news/articleView.html?idxno=120893",
   "https://www.ebn.co.kr/news/articleView.html?idxno=1733855",
   "https://news.tf.co.kr/read/economy/2396590.htm",
   "https://www.businesspost.co.kr/BP?command=article_view&num=453612",
@@ -2999,14 +2994,14 @@
   "https://www.financialpost.co.kr/news/articleView.html?idxno=305168",
   "https://www.mediapen.com/news/view/1142591",
   "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=101794",
-  "https://www.kyeongin.com/article/1776022"
+  "https://www.kyeongin.com/article/1776022",
+  "https://news.bbsi.co.kr/news/articleView.html?idxno=4122932",
+  "https://www.viva100.com/article/20261205500097",
+  "https://www.thescoop.co.kr/news/articleView.html?idxno=312544",
+  "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722944",
+  "https://www.cbci.co.kr/news/articleView.html?idxno=633680"
  ],
  "seen_titles": [
-  "11번가새대표에권태섭전요기요공동대표내정",
-  "SK이노베이션인사단행…솔루션·리스크조직신설과세대교체방점",
-  "11번가새사령탑권태섭,흑자이후성장맡는다",
-  "KoreatolaunchfreenationwideAIservicesDec.15",
-  "SKAX,제조현장에AI조직전진배치…피지컬AI사업확대",
   "SK브로드밴드,AX추진실·사업개발실신설…AI전환·미래성장가속",
   "최태원장녀최윤정SK바이오팜AX부문장승진",
   "SK에코플랜트AI데이터센터부문독립편제,SK에코엔지어링은에너지...",
@@ -6001,7 +5996,12 @@
   "[FPnews]Fed'sInflationFightOvershadowsU.S.JobsShock,PuttingK",
   "널뛰는코스피,다음주美FOMC에쏠린눈",
   "전한국국대감독과수석코치,K리그서적으로만난다…포르투갈매체...",
-  "국내최대‘중고차수출’인천항…업체이전할대체단지는표류중"
+  "국내최대‘중고차수출’인천항…업체이전할대체단지는표류중",
+  "SK하이닉스,59조원규모미국낸드공장건설계획철회",
+  "“SK하이닉스,59조원규모美낸드공장건설계획철회”",
+  "6거래일반등하루만에무너졌다…삼전닉스덮친'오픈AI쇼크'[주간증...",
+  "\"기술수출넘어기술도입\"···SK바이오팜,글로벌제약사도약",
+  "[속보]마이크론4.47%·AMD8.01%급락…미국기술주줄줄이하락"
  ],
  "recent_sigs": [
   [
@@ -6371,9 +6371,17 @@
   [
    "2026-12-05T09:51:16.710161+09:00",
    "표류중 이전할 수출 대체단지는 중고차 인천항 업체 국내"
+  ],
+  [
+   "2026-12-05T10:01:20.824127+09:00",
+   "기술수출 기술도입 도약 글로벌 넘어 제약사 SK바이오팜"
+  ],
+  [
+   "2026-12-05T10:01:20.824127+09:00",
+   "줄줄이 급락 마이크론 기술주 하락 AMD 미국"
   ]
  ],
- "last_run": "2026-12-05T09:51:30.455004+09:00",
+ "last_run": "2026-12-05T10:01:29.531264+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
