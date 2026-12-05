@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://sports.donga.com/sports/article/all/20261122/135067836/1",
-  "https://www.news1.kr/sports/general-sport/6362114",
-  "https://www.hankookilbo.com/news/article/A2026112215330002575?did=NA",
   "https://www.ajunews.com/view/20261122182431348",
   "https://www.newsis.com/view/NISX20261122_0003878298",
   "https://www.starnewskorea.com/sports/2026/11/22/2026112217385661505",
@@ -2999,12 +2996,12 @@
   "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023697",
   "https://www.newsis.com/view/NISX20261106_0003858518",
   "https://www.jejusori.net/news/articleView.html?idxno=508545",
-  "https://www.khan.co.kr/article/202611221705001"
+  "https://www.khan.co.kr/article/202611221705001",
+  "https://www.newspim.com/news/view/20261204000896",
+  "https://www.mt.co.kr/society/2026/12/06/2026120410161977809",
+  "https://www.jeonmae.co.kr/news/articleView.html?idxno=1319201"
  ],
  "seen_titles": [
-  "1500m경기역주하는최민정과김길리",
-  "‘은메달’김길리,올시즌첫입상…“첫메달한국에서따기뻐”",
-  "한국쇼트트랙,안방서계주금메달로월드투어3차대미장식…금3·은...",
   "쇼트트랙최민정,서울대회최종일'빈손'…남자계주金(종합)",
   "‘위기론’에금메달로응답…남자쇼트트랙,5000m계주정상",
   "한국쇼트트랙,남자5000ｍ계주금매달…신동민2관왕",
@@ -6001,10 +5998,26 @@
   "최민정,금메달+금메달+금메달+금메달→충격탈락!'적수가없던'쇼트...",
   "SK네트웍스,3Q영업익201억원전년比9.9%↓…\"AI기술기업투자지속...",
   "제주공공체육시설장애인안전'사각지대'...\"장애유형별대책시급\"",
-  "독립선언서두번째이름,길선주를아십니까?"
+  "독립선언서두번째이름,길선주를아십니까?",
+  "[금주재판일정]'노태우일가비자금'노소영증인신문…출석여부불...",
+  "헌정사상처음,재벌총수9명이국회에...10년전청문회서생긴일[뉴...",
+  "[10년전그날]재계총수9인국정조사출석…정경유착의혹집중추궁"
  ],
- "recent_sigs": [],
- "last_run": "2026-12-06T06:00:51.846066+09:00",
+ "recent_sigs": [
+  [
+   "2026-12-06T06:10:26.132417+09:00",
+   "처음 재벌 총수 사상 9명이 10년 생긴 국회에 헌정 청문회서"
+  ],
+  [
+   "2026-12-06T06:10:26.132417+09:00",
+   "총수 집중 의혹 출석 정경유착 추궁 국정조사 9인 재계"
+  ],
+  [
+   "2026-12-06T06:10:26.132417+09:00",
+   "여부 노태우 일가 출석 증인신문 비자금"
+  ]
+ ],
+ "last_run": "2026-12-06T06:10:43.528722+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
