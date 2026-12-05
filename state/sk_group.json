@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4447921",
-  "http://www.opinionnews.co.kr/news/articleView.html?idxno=147868",
   "https://www.etoday.co.kr/news/view/2656545",
   "https://news.unn.net/news/articleView.html?idxno=601385",
   "https://www.yna.co.kr/view/AKR20261203046651008?input=1195m",
@@ -2999,11 +2997,11 @@
   "https://www.mk.co.kr/article/12220177",
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731007",
   "https://www.topstarnews.net/news/articleView.html?idxno=16294511",
-  "http://coinreaders.com/276256"
+  "http://coinreaders.com/276256",
+  "https://www.moneystorm.kr/news/articleView.html?idxno=9242",
+  "https://www.newspim.com/news/view/20261205000126"
  ],
  "seen_titles": [
-  "성장금융K-그로쓰어워즈,베스트운용사에키움인베스트",
-  "美,중국바이오기술거래까지규제추진…K바이오반사수혜기대",
   "[인사]SK그룹",
   "고려대,개원10주년맞아졸업기업5개참여데모데이등개최",
   "[특징주]美전력인프라투자가속화기대…전력기기주강세(종합)",
@@ -6001,7 +5999,9 @@
   "한국형AI비서‘피클’2주간써보니",
   "트럼프또압박…“미국에공장안지으면300%관세”",
   "트럼프300%관세경고…한국반도체에매기면엔비디아는?",
-  "[서학개미레이더]브로드컴주가,217억달러AI시험대…슈퍼위크개..."
+  "[서학개미레이더]브로드컴주가,217억달러AI시험대…슈퍼위크개...",
+  "[인사이트뉴스]트럼프\"美에공장안지으면300%관세\"…SK하이닉스...",
+  "中옌청서한중경제무역협력교류회,기업인400여명참석"
  ],
  "recent_sigs": [
   [
@@ -6227,9 +6227,13 @@
   [
    "2026-12-05T21:21:20.449019+09:00",
    "시험대 주가 브로드컴 AI 달러 217억 슈퍼위크"
+  ],
+  [
+   "2026-12-05T21:31:11.609701+09:00",
+   "옌청서 기업인 한중 참석 400여 경제무역협력 교류회"
   ]
  ],
- "last_run": "2026-12-05T21:21:28.355180+09:00",
+ "last_run": "2026-12-05T21:31:17.476223+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
