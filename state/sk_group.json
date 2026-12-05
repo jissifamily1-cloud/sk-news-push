@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "http://www.finomy.com/news/articleView.html?idxno=268811",
-  "https://biz.newdaily.co.kr/site/data/html/2026/12/03/2026120350265.html",
-  "https://www.autodaily.co.kr/news/articleView.html?idxno=602708",
-  "https://www.bloter.net/news/articleView.html?idxno=680365",
-  "https://www.bloter.net/news/articleView.html?idxno=680369",
-  "https://www.dailybrief.co.kr/news/articleView.html?idxno=7492",
-  "https://www.fnnews.com/news/202612031445419990",
   "https://www.mt.co.kr/stock/2026/12/03/2026120314523927937",
   "https://www.mt.co.kr/tech/2026/12/03/2026120314190683475",
   "https://www.inthenews.co.kr/news/article.html?no=95434",
@@ -2999,16 +2992,16 @@
   "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603312",
   "https://www.chosun.com/sports/baseball/2026/12/05/CIYJBS45WJFDHIMMZAEPEO2ZPI/",
   "https://www.jemin.com/news/articleView.html?idxno=850094",
-  "http://www.footballist.co.kr/news/articleView.html?idxno=217603"
+  "http://www.footballist.co.kr/news/articleView.html?idxno=217603",
+  "https://m.sports.naver.com/basketball/article/065/0000305597",
+  "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553759073",
+  "https://www.starnewskorea.com/sports/2026/12/05/2026120512445689723",
+  "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603313",
+  "https://news.tvchosun.com/site/data/html_dir/2026/12/05/2026120590048.html",
+  "http://www.rookie.co.kr/news/articleView.html?idxno=131730",
+  "https://www.hinews.co.kr/view.php?ud=202612051347162612cd8b879b3c_48"
  ],
  "seen_titles": [
-  "SKAX,공장로봇과생산라인잇는다···제조AI전담조직신설",
-  "SKB,‘AX추진실·사업개발실’신설…AI전환속도낸다",
-  "SK이노베이션,주요경영진46%교체⋯신규임원26명선임",
-  "SK,AI·에너지키우고'세대교체'…최태원장녀최윤정수펙스합류",
-  "SK이노베이션,경영진46%교체…인사쇄신칼빼들었다",
-  "최태원회장장녀윤정,SK멤버사R&D이끈다",
-  "SKAX,제조현장AX특화전문조직신설",
   "코스피한달만에5500선돌파,3%대상승",
   "SKICT계열사,AI중심조직재편…통신·반도체시너지강화(종합)",
   "SKB,2027년조직개편·임원인사시행…AI네이티브전환본격화",
@@ -6001,13 +5994,16 @@
   "세르지우제주SK감독,벤투전북부임설에\"루머로만들었다\"",
   "최동원의209구,이종범의84도루,이만수가건넨글러브…",
   "빌게이츠재단,한국에글로벌보건거점구축…K바이오·AI기술세계...",
-  "'좋은지도자란?'유병훈감독의철학\"내가'유럽축구명장'이된것..."
+  "'좋은지도자란?'유병훈감독의철학\"내가'유럽축구명장'이된것...",
+  "\"체력훈련열심히해서더잘하고싶어요!\"형들과코트누빈강동SK홍...",
+  "[현장목소리]유병훈감독,\"시즌중자진사퇴순간가장후회,실패속...",
+  "'승강PO확정→국대미드필더전역합류'이정규감독\"굉장히놀라운...",
+  "세르지우코스타제주SK감독\"소년팬준형군명복빌어...슬픔함께공...",
+  "라이트·게이츠재단,국내제약바이오8개사와백신·AI협력논의",
+  "소노손창환감독\"이제는국내선수들의득점이터져야할때\"",
+  "[오하은의기업주주되기]영업이익7조원인데매출은3048억원…SK스퀘어..."
  ],
  "recent_sigs": [
-  [
-   "2026-12-05T07:51:08.082385+09:00",
-   "SK이터닉스 하락 300원 애프터마켓서는 3만2"
-  ],
   [
    "2026-12-05T08:01:34.492878+09:00",
    "소노 파고들까 틈을 불안한 정관장은 이겨도"
@@ -6371,9 +6367,17 @@
   [
    "2026-12-05T13:50:59.840701+09:00",
    "명장 유럽 감독의 지도자란 좋은 유병훈 철학 내가 축구"
+  ],
+  [
+   "2026-12-05T14:01:21.928884+09:00",
+   "손창환 터져야할 소노 득점이 국내선수들의 감독 이제는"
+  ],
+  [
+   "2026-12-05T14:01:21.928884+09:00",
+   "3048억원 7조원인데 SK스퀘어 영업이익 매출은"
   ]
  ],
- "last_run": "2026-12-05T13:51:06.076824+09:00",
+ "last_run": "2026-12-05T14:01:31.006316+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
