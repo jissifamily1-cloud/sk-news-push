@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.job-post.co.kr/news/articleView.html?idxno=242891",
-  "https://www.gokorea.kr/news/articleView.html?idxno=887997",
-  "http://www.thevaluenews.co.kr/news/view.php?idx=203980",
   "https://www.1conomynews.co.kr/news/articleView.html?idxno=51818",
   "http://www.consumernews.co.kr/news/articleView.html?idxno=769691",
   "https://www.news1.kr/local/jeju/6375299",
@@ -2999,12 +2996,12 @@
   "https://www.theguru.co.kr/news/article.html?no=110651",
   "https://news.mtn.co.kr/article/2026120600482113669",
   "https://www.sentv.co.kr/article/view/sentv202612040087",
-  "http://www.jeollailbo.com/news/articleView.html?idxno=818853"
+  "http://www.jeollailbo.com/news/articleView.html?idxno=818853",
+  "https://www.apnews.kr/news/articleView.html?idxno=3053864",
+  "https://www.medigatenews.com/news/2170001119",
+  "https://www.pennmike.com/news/articleView.html?idxno=133603"
  ],
  "seen_titles": [
-  "저PBR상장사11곳,자사주취득·소각결정…총1363억원규모",
-  "삼성전자'20만전자'·SK하이닉스'130만닉스'동반회복",
-  "[인사]SK그룹,2027년임원인사및조직개편단행…신규임원112명선...",
   "최태원장녀최윤정,SK그룹수펙스합류…경영보폭넓힌다",
   "SK그룹,새임원4명중1명은80년대생...최태원장녀최윤정,전략·AX...",
   "\"AI는해결거들뿐…청년들,몰입하고부딪치며나만의통찰력필요\"",
@@ -6001,7 +5998,10 @@
   "SK,11월中서특허109건확보…CXL·전고체·침지냉각등미래기술정...",
   "극동건설,SK하이닉스공장공업용수공급사업수주유력",
   "손실보전금업계추산3분의1…정유4사,이의신청‘진퇴양난’",
-  "윤준병\"새만금·광주대형투자와정읍연결\""
+  "윤준병\"새만금·광주대형투자와정읍연결\"",
+  "이주원개발전략6년…종근당,'시총30%'달하는신약가치품었다",
+  "라이트재단·게이츠재단,평의회기업대표간담회개최",
+  "[재계핫이슈]비트코인흔든앤트로픽양자연구…AI규제시'삼전닉스..."
  ],
  "recent_sigs": [
   [
@@ -6247,9 +6247,21 @@
   [
    "2026-12-06T08:21:09.459577+09:00",
    "연결 투자와 윤준병 대형 새만금 광주 정읍"
+  ],
+  [
+   "2026-12-06T08:31:13.529563+09:00",
+   "이주원 6년 가치 개발전략 시총 달하는 신약 품었다 종근당"
+  ],
+  [
+   "2026-12-06T08:31:13.529563+09:00",
+   "기업 라이트재단 간담회 대표 평의회 개최 게이츠재단"
+  ],
+  [
+   "2026-12-06T08:31:13.529563+09:00",
+   "비트코인 연구 양자 삼전닉스 흔든 앤트로픽 규제 AI"
   ]
  ],
- "last_run": "2026-12-06T08:21:15.427502+09:00",
+ "last_run": "2026-12-06T08:31:25.736216+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
