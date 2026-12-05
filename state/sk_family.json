@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.xportsnews.com/article/2221970",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3759578",
   "https://sports.khan.co.kr/article/202611221748003?pt=nv",
   "http://www.osen.co.kr/article/G1112913675",
   "https://www.sportsworldi.com/newsView/20261122509269",
@@ -2999,11 +2997,11 @@
   "http://www.opinionnews.co.kr/news/articleView.html?idxno=147947",
   "https://www.wolyo.co.kr/news/articleView.html?idxno=321565",
   "https://www.thepublic.kr/news/articleView.html?idxno=329936",
-  "http://www.yonhapnewstv.co.kr/news/MYH20261205092351961"
+  "http://www.yonhapnewstv.co.kr/news/MYH20261205092351961",
+  "http://www.yonhapnewstv.co.kr/news/MYH20261205100813bwn",
+  "https://economist.co.kr/article/view/ecn202612040026"
  ],
  "seen_titles": [
-  "쇼트트랙김길리,월드투어3차여자1,500m은메달…시즌첫개인전메...",
-  "쇼트트랙김길리,안방서1500m은메달…시즌첫개인전입상",
   "최민정'치열한자리다툼'[포토]",
   "최민정,월드투어1000m3개대회연속우승…계주은메달",
   "김길리,안방에서시즌첫개인전입상…최민정은금1은1로대회마무...",
@@ -6001,7 +5999,9 @@
   "70년대생사장·80년대생임원...4대그룹,리더십젊어진다",
   "재계오너3·4세경영보폭확대...그룹미래전략·신사업총괄",
   "화려한빅테크MOU이면의현실적장벽…AI데이터센터'착공문턱'높다",
-  "아직은불법인'AI선거송'…\"명확한처벌기준필요\""
+  "아직은불법인'AI선거송'…\"명확한처벌기준필요\"",
+  "제2우주센터입지9일결정…고흥·제주2파전",
+  "입사9년만에수펙스로…최윤정인사의의미는[서소문인사이트]"
  ],
  "recent_sigs": [
   [
@@ -6027,9 +6027,13 @@
   [
    "2026-12-05T09:20:20.301543+09:00",
    "문턱 AI 현실적 높다 착공 MOU 장벽 화려한 데이터센터 이면의 빅테크"
+  ],
+  [
+   "2026-12-05T10:10:19.604056+09:00",
+   "인사의 만에 수펙스로 입사 9년 의미는"
   ]
  ],
- "last_run": "2026-12-05T10:00:44.936826+09:00",
+ "last_run": "2026-12-05T10:10:30.596506+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
