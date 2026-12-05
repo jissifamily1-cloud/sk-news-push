@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090981",
-  "https://www.seoultimes.news/news/article.html?no=2000103063",
-  "https://www.munhwa.com/article/11636055",
-  "https://www.sedaily.com/article/20122312",
-  "https://www.newsway.co.kr/news/view?ud=2026120313464102149",
-  "https://www.newsis.com/view/NISX20261203_0003894413",
-  "http://www.whitepaper.co.kr/news/articleView.html?idxno=269428",
-  "https://www.mhj21.com/news/articleView.html?idxno=255120",
   "https://dealsite.co.kr/articles/174032",
   "https://www.ajunews.com/view/20261203141551717",
   "http://sateconomy.co.kr/news/view/1065590256235537",
@@ -2999,17 +2991,17 @@
   "http://www.kjdaily.com/article.php?aid=1796429704694521276",
   "https://www.thepublic.kr/news/articleView.html?idxno=330046",
   "https://www.thepublic.kr/news/articleView.html?idxno=329936",
-  "https://www.thepublic.kr/news/articleView.html?idxno=329980"
+  "https://www.thepublic.kr/news/articleView.html?idxno=329980",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=890733",
+  "https://www.youthdaily.co.kr/news/article.html?no=230824",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=305167",
+  "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563105",
+  "https://www.sentv.co.kr/article/view/sentv202612050007",
+  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612050903591590087",
+  "https://www.theguru.co.kr/news/article.html?no=110659",
+  "https://www.segye.com/newsView/20261205502352?OutUrl=naver"
  ],
  "seen_titles": [
-  "'반도체·AI인프라·에너지'힘싣는SK그룹,조직개편·임원인사",
-  "[SK사단]SK그룹,반도체·AIDC전진배치…최태원장녀최윤정,수펙스...",
-  "SK그룹,2027년임원112명신규선임…최윤정수펙스합류",
-  "‘최태원장녀’최윤정,SK바이오팜전략·AX부문장승진",
-  "‘최태원장녀’최윤정,SK수펙스합류…SK,차세대리더전진배치",
-  "최태원AI승부수뒷받침할인재재편…SK그룹,미래사업실행력에방점",
-  "'평균48.8세,최연소는84년생'…SK그룹112명신규임원세대교체면면...",
-  "최태원장녀최윤정수펙스합류···SK그룹,신규임원112명선임",
   "SK그룹,2027년임원112명신규선임…'80년대생30%'전진배치",
   "SK,반도체·AI조직강화…최태원장녀최윤정수펙스합류",
   "[인사]SKAX",
@@ -6001,7 +5993,15 @@
   "엔비디아순매수55.4%↑…마이크로소프트순매도3.5배",
   "[집중분석]주가는한겨울,수출은사상최대…반도체슈퍼사이클,2028...",
   "화려한빅테크MOU이면의현실적장벽…AI데이터센터'착공문턱'높다",
-  "8개월오른D램값,현물가는한달새7%급락…드디어상승세꺾이나"
+  "8개월오른D램값,현물가는한달새7%급락…드디어상승세꺾이나",
+  "SK하이닉스\"美뉴욕낸드공장투자,확정된계획없어\"",
+  "코스피급등에예탁금90조원'회복'…개인투자자는'하락베팅'",
+  "[분석]美고용쇼크속'금리인상'전망…K-반도체,긴축경로촉각",
+  "\"SK하이닉스,59조원뉴욕공장건설계획철회\"",
+  "로이터“SK하이닉스,美뉴욕주59조원규모낸드공장건설계획철회...",
+  "SK하이닉스,美뉴욕60조낸드공장계획철회…“SK하닉,공장설립ㆍ철...",
+  "[통신리뷰]KT,국내추론AI모델로글로벌AI토큰시장서성과(12월1주...",
+  "찬변좌데우는게전부인줄알았는데…100도스팀까지등장한비데경..."
  ],
  "recent_sigs": [
   [
@@ -6343,9 +6343,17 @@
   [
    "2026-12-05T09:21:14.586348+09:00",
    "꺾이나 8개월 D램값 드디어 상승세 급락 현물가는 오른"
+  ],
+  [
+   "2026-12-05T09:31:40.607555+09:00",
+   "국내 추론 토큰 글로벌 KT 모델로 시장서 성과 12월1주 AI"
+  ],
+  [
+   "2026-12-05T09:31:40.607555+09:00",
+   "전부인 비데 등장한 100도 변좌 데우는 알았는데 스팀까지"
   ]
  ],
- "last_run": "2026-12-05T09:21:27.997323+09:00",
+ "last_run": "2026-12-05T09:31:48.742785+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
