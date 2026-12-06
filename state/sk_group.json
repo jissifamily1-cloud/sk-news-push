@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "http://www.osen.co.kr/article/G1112918747",
-  "https://www.lcnews.co.kr/news/articleView.html?idxno=212547",
-  "https://www.newspim.com/news/view/20261203001405",
-  "https://www.newspim.com/news/view/20261203001407",
-  "https://www.wolyo.co.kr/news/articleView.html?idxno=321498",
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=890282",
-  "https://www.fntimes.com/html/view.php?ud=202612032122101413fa6b69a559_18",
   "https://www.newsis.com/view/NISX20261203_0003895101",
   "http://www.econonews.co.kr/news/articleView.html?idxno=448150",
   "https://www.yeongnam.com/web/view.php?key=20261203025174640",
@@ -2999,16 +2992,16 @@
   "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065611414447823",
   "http://www.consumernews.co.kr/news/articleView.html?idxno=769685",
   "https://www.viva100.com/article/20261206500531",
-  "https://www.yna.co.kr/view/AKR20261206008000007?input=1195m"
+  "https://www.yna.co.kr/view/AKR20261206008000007?input=1195m",
+  "https://www.news1.kr/industry/general-industry/6376818",
+  "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045258",
+  "https://www.goodkyung.com/news/articleView.html?idxno=294212",
+  "https://www.news1.kr/local/gwangju-jeonnam/6376456",
+  "https://www.news1.kr/industry/general-industry/6377639",
+  "https://biz.sbs.co.kr/article_hub/20000351086?division=NAVER",
+  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612041704323500057"
  ],
  "seen_titles": [
-  "‘연장전에서만8득점’정희재의미친퍼포먼스…소노,SK에대역전승",
-  "SK브로드밴드,'AX추진실'·'사업개발실'신설…AI네이티브전환가속",
-  "[AI상보]소노,15점차뒤집고SK에81-73연장끝역전승…시즌첫4연...",
-  "[AI그래픽]3일KBL소노-SK전기록,연장역전승소노3점슛우위",
-  "재계임원인사키워드'성과주의·기술인재'...삼성·SK·LG미래준비...",
-  "식스티헤르츠,매출100억전망",
-  "‘SK3세’최윤정,수펙스합류…그룹R&D보폭확대",
   "프로농구LG,정관장82-79제압…양준석·양홍석37점합작",
   "코스피,3%대상승에5500선회복...심성전기,SK하이닉스등상승",
   "상급종합병원없던경북,정원40명의대로첫발",
@@ -6001,7 +5994,14 @@
   "착한기업이수익창출모델…SK표사회적가치5644억,글로벌공유",
   "40만원주고고쳤는데또돈내라고?...보일러·가전AS보증기간2개월...",
   "2조국내입찰에북미잭팟까지⋯K-배터리“내년은성과입증의해”",
-  "◇오늘의경기(7일)"
+  "◇오늘의경기(7일)",
+  "LG엔솔'오창'·SK온'서산'…내년LFP배터리국내생산원년",
+  "원조국넘어'혁신공급국'으로…게이츠재단이주목한한국의힘",
+  "'AX페달밟는다'…SKAX,제조현장자동화에집중하는이유",
+  "[호남반도체제언]\"이천·청주로떠난제자들,고향으로돌아오려해...",
+  "재계,연말키다리아저씨예고…소외계층지원돌입",
+  "[외신헤드라인]비트코인4만달러대급락…한달새반토막",
+  "[2026년을빛낸건축사사무소]한미글로벌"
  ],
  "recent_sigs": [
   [
@@ -6079,9 +6079,33 @@
   [
    "2026-12-07T06:21:06.951984+09:00",
    "7일 오늘의 경기"
+  ],
+  [
+   "2026-12-07T06:31:18.252326+09:00",
+   "원조국 으로 공급국 혁신 게이츠재단이 한국의 주목한 넘어"
+  ],
+  [
+   "2026-12-07T06:31:18.252326+09:00",
+   "밟는다 이유 제조 페달 자동화에 현장 집중하는 AX"
+  ],
+  [
+   "2026-12-07T06:31:18.252326+09:00",
+   "돌아오려 제자들 고향으로 떠난 이천 청주로"
+  ],
+  [
+   "2026-12-07T06:31:18.252326+09:00",
+   "예고 소외계층 돌입 키다리 지원 연말 아저씨 재계"
+  ],
+  [
+   "2026-12-07T06:31:18.252326+09:00",
+   "4만달러대 반토막 비트코인 급락 한달새"
+  ],
+  [
+   "2026-12-07T06:31:18.252326+09:00",
+   "한미글로벌"
   ]
  ],
- "last_run": "2026-12-07T06:21:22.109088+09:00",
+ "last_run": "2026-12-07T06:31:36.787924+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
