@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newsis.com/view/NISX20261203_0003895101",
-  "http://www.econonews.co.kr/news/articleView.html?idxno=448150",
-  "https://www.yeongnam.com/web/view.php?key=20261203025174640",
-  "https://www.lcnews.co.kr/news/articleView.html?idxno=212546",
-  "https://econotimes.com/NVIDIA-On-Chain-Contract-Sits-2-75-Below-Close-Hyperliquid-s-xyz-Market-Records-4-20-Billion-in-24-Hour-Volume-1782927",
   "http://www.bizwnews.com/news/articleView.html?idxno=154140",
   "https://basketkorea.com/news/newsview.php?ncode=1065615592700874",
   "https://news.tvchosun.com/site/data/html_dir/2026/12/03/2026120390272.html",
@@ -2999,14 +2994,14 @@
   "https://www.news1.kr/local/gwangju-jeonnam/6376456",
   "https://www.news1.kr/industry/general-industry/6377639",
   "https://biz.sbs.co.kr/article_hub/20000351086?division=NAVER",
-  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612041704323500057"
+  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612041704323500057",
+  "https://www.sedaily.com/article/20123352",
+  "https://www.g-enews.com/view.php?ud=202612070631278859fbbec65dfb_1",
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612070009&t=NN",
+  "https://www.yna.co.kr/view/AKR20261206032200003?input=1195m",
+  "https://www.hankyung.com/article/2026120621856"
  ],
  "seen_titles": [
-  "프로농구LG,정관장82-79제압…양준석·양홍석37점합작",
-  "코스피,3%대상승에5500선회복...심성전기,SK하이닉스등상승",
-  "상급종합병원없던경북,정원40명의대로첫발",
-  "SK텔레콤,'사업총괄'신설하며통신·AI성장기어가동…수장은한명진...",
-  "NVIDIAOn-ChainContractSits2.75%BelowClose;Hyperliquid’sxyzMa",
   "SK텔레콤,1만8776명의독립운동가기억담은캠페인으로'대한민국광고...",
   "이탈자원많다?워니는강했다!그러나...",
   "[단독]'대선테마주'회사취업직전대관회사설립…청문자료엔'누...",
@@ -6001,7 +5996,12 @@
   "[호남반도체제언]\"이천·청주로떠난제자들,고향으로돌아오려해...",
   "재계,연말키다리아저씨예고…소외계층지원돌입",
   "[외신헤드라인]비트코인4만달러대급락…한달새반토막",
-  "[2026년을빛낸건축사사무소]한미글로벌"
+  "[2026년을빛낸건축사사무소]한미글로벌",
+  "최태원의사회적가치보상실험,中산업계에소개",
+  "아시아낮시간열린뉴욕증시23시간거래…5944조원아시아자금에...",
+  "뉴욕증시기술주조정속빅테크차별화…엔비디아·MS밀리고앤트로픽...",
+  "정인국케이카대표\"중고차플랫폼모빌리티전반으로확대\"",
+  "\"목표가하향8주째지만실적은튼튼\"…반등조짐나온종목[한경우의..."
  ],
  "recent_sigs": [
   [
@@ -6103,9 +6103,25 @@
   [
    "2026-12-07T06:31:18.252326+09:00",
    "한미글로벌"
+  ],
+  [
+   "2026-12-07T06:41:07.178590+09:00",
+   "5944조 뉴욕 증시 23시간 거래 아시아 시간 자금에 열린"
+  ],
+  [
+   "2026-12-07T06:41:07.178590+09:00",
+   "기술주 앤트로픽 차별화 조정 엔비디아 뉴욕증시 밀리고 MS 빅테크"
+  ],
+  [
+   "2026-12-07T06:41:07.178590+09:00",
+   "정인국 케이카 중고차 모빌리티 전반으로 대표 플랫폼 확대"
+  ],
+  [
+   "2026-12-07T06:41:07.178590+09:00",
+   "한경우의 목표가 조짐 튼튼 실적은 나온 종목 하향 8주째지만 반등"
   ]
  ],
- "last_run": "2026-12-07T06:31:36.787924+09:00",
+ "last_run": "2026-12-07T06:41:21.029040+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
