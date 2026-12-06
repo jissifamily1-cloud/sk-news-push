@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.mk.co.kr/article/12225340",
-  "http://www.sisacast.kr/news/articleView.html?idxno=102723",
-  "https://biz.newdaily.co.kr/site/data/html/2026/12/03/2026120350076.html",
-  "https://www.it-b.co.kr/news/articleView.html?idxno=90985",
-  "https://www.g-enews.com/view.php?ud=2026120313583923473d7a510102_1",
-  "https://www.joongang.co.kr/article/25484391",
   "https://www.tfmedia.co.kr/news/article.html?no=209453",
   "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091199",
   "https://www.delighti.co.kr/news/articleView.html?idxno=126196",
@@ -2999,15 +2993,15 @@
   "http://www.segyebiz.com/newsView/20261206503761?OutUrl=naver",
   "http://www.ftoday.co.kr/news/articleView.html?idxno=371354",
   "https://www.jbnews.com/news/articleView.html?idxno=1517683",
-  "https://econotimes.com/Samsung-and-CXMT-Advance-4F-DRAM-as-Micron-Develops-3D-Options-1783835"
+  "https://econotimes.com/Samsung-and-CXMT-Advance-4F-DRAM-as-Micron-Develops-3D-Options-1783835",
+  "https://www.munhwa.com/article/11636581",
+  "https://www.edaily.co.kr/News/Read?newsId=01377606645675896&mediaCodeNo=257",
+  "https://www.ajunews.com/view/20261206105526199",
+  "https://www.g-enews.com/view.php?ud=202612061107128953112616b072_1",
+  "https://www.techm.kr/news/articleView.html?idxno=158108",
+  "https://www.edaily.co.kr/News/Read?newsId=01371046645675896&mediaCodeNo=257"
  ],
  "seen_titles": [
-  "SKT,통신·AI사업총괄신설…40대기술인재신규임원발탁",
-  "SK그룹,1980년대생임원32명발탁…AI·반도체조직확대",
-  "무안군'1조지원'합의에도재원조달두고갈등증폭…반도체산단...",
-  "SKT,통신∙AI성장기어'사업총괄'신설…한명진사장맡는다",
-  "이통3사최적요금제고지시작…소비자단체\"알뜰폰도필요\"",
-  "“70조강릉AI데이터센터유치”발표우상호강원지사공직선거법위...",
   "SK그룹,2027년도임원인사·조직개편단행…미래성장및내실강화방점",
   "[마감시황]외인·기관쌍끌이'사자'…코스피엿새째상승에5500선탈환",
   "코스피,외국인·기관쌍끌이에3.17%↑…한달만에5500선탈환",
@@ -6001,7 +5995,13 @@
   "오너家3세·4세속속경영전면에…‘경영권세습’논란속경영능력...",
   "대한상의,제주서첫'찾아가는사회적가치페스타'…지역기업판로·창...",
   "9천억투자·1천160명일자리…진천테크노폴리스'완판준공',다음은메...",
-  "SamsungandCXMTAdvance4F²DRAMasMicronDevelops3DOptions"
+  "SamsungandCXMTAdvance4F²DRAMasMicronDevelops3DOptions",
+  "국민주‘삼전·닉스’어디로…“지금안사면후회”vs“AI거품붕...",
+  "코스피·코스닥반등에도공매도잔고1.7조원증가…경계감여전",
+  "코스피,단기간너무급등했나…공매도잔고1조증가",
+  "삼성전자·SK하이닉스,AI메모리집중…中구형D램시장공략",
+  "통신사,통신경쟁도AI경쟁도'우리가최고'",
+  "배터리株부진속ESS수주株‘들썩’…커지는전력저장시장"
  ],
  "recent_sigs": [
   [
@@ -6499,9 +6499,17 @@
   [
    "2026-12-06T11:11:10.395878+09:00",
    "경영능력 오너 세습 4세 전면에 3세 논란 속속 경영 경영권"
+  ],
+  [
+   "2026-12-06T11:21:05.549613+09:00",
+   "통신사 최고 경쟁도 우리가 통신 AI"
+  ],
+  [
+   "2026-12-06T11:21:05.549613+09:00",
+   "시장 들썩 커지는 부진 배터리 ESS 전력저장 수주"
   ]
  ],
- "last_run": "2026-12-06T11:11:23.571343+09:00",
+ "last_run": "2026-12-06T11:21:14.011344+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
