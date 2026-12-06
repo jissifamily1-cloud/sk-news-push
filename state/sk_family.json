@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.redian.org/news/articleView.html?idxno=257709",
-  "http://www.queen.co.kr/news/articleView.html?idxno=466727",
-  "https://www.ddaily.co.kr/page/view/2026112309313375418",
-  "https://www.mhns.co.kr/news/articleView.html?idxno=770272",
   "https://www.nocutnews.co.kr/news/6610744",
   "https://www.dailian.co.kr/news/view/1718335/?sc=Naver",
   "https://www.widedaily.com/news/articleView.html?idxno=304422",
@@ -2999,13 +2995,13 @@
   "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612031534510080103876",
   "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612031513269200102879",
   "https://www.medigatenews.com/news/3402752980",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880234&plink=ORI&cooper=NAVER"
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880234&plink=ORI&cooper=NAVER",
+  "https://www.newsis.com/view/NISI20261207_0002312135",
+  "https://www.newsis.com/view/NISI20261207_0002312134",
+  "https://www.pointe.co.kr/news/articleView.html?idxno=88930",
+  "https://www.cstimes.com/news/articleView.html?idxno=730836"
  ],
  "seen_titles": [
-  "\"한미동맹,조선산업·핵추진잠수함협력으로새지평연다\"",
-  "SK그룹美투자판재편…SKT자산넘겨받은하이닉스,투자허브로",
-  "최태원\"AI시대,대학교육의틀부터바꿔야\"...도쿄포럼2026",
-  "최태원\"AI네이티브대학은설계부터달라야\"...AI변화이끌인재육성...",
   "최태원SK회장\"AI네이티브사회대비해야\"…한일공동AI인재육성제...",
   "최태원회장\"AI네이티브사회맞춰교육전면재설계해야…한·일산...",
   "대구시중구남산3동새마을부녀회,'행복텃밭'수확물로따뜻한이웃...",
@@ -6001,7 +5997,11 @@
   "[더벨][2026SK인사]SK바이오팜,최윤정부문장승진…미래성장전략...",
   "[더벨][2026SK인사]'오너3세'최윤정,수펙스합류…경영보폭넓어...",
   "소아청소년과지원자6년새최다…반등이유와남겨진과제",
-  "환상역전쇼로금메달2개…'한국계주의날'"
+  "환상역전쇼로금메달2개…'한국계주의날'",
+  "혼성계주1위골인,환호하는이정민",
+  "혼성계주1위골인,코치진과환호하는이정민",
+  "10년간5644억원가치창출한SK의실험,베이징S-Summit·칭화대달궜다",
+  "광주군공항부지에메모리팹4기…호남반도체클러스터실행단계로"
  ],
  "recent_sigs": [
   [
@@ -6019,9 +6019,17 @@
   [
    "2026-12-07T07:10:19.828984+09:00",
    "미래 부문장 승진 SK바이오팜 성장전략"
+  ],
+  [
+   "2026-12-07T08:10:19.229415+09:00",
+   "Summit 가치 5644억원 칭화대 SK의 실험 달궜다 베이징 10년간 창출한"
+  ],
+  [
+   "2026-12-07T08:10:19.229415+09:00",
+   "군공항 메모리 호남 반도체 실행 광주 단계로 클러스터 4기 부지에"
   ]
  ],
- "last_run": "2026-12-07T08:00:47.747142+09:00",
+ "last_run": "2026-12-07T08:10:34.702290+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
