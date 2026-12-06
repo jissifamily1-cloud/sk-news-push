@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.polinews.co.kr/news/articleView.html?idxno=749890",
-  "https://www.polinews.co.kr/news/articleView.html?idxno=749889",
-  "https://www.hani.co.kr/arti/economy/marketing/1290426.html",
-  "https://www.mk.co.kr/article/12225472",
-  "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5234438",
   "https://www.hankyung.com/article/2026120382741",
   "https://www.bloter.net/news/articleView.html?idxno=680415",
   "https://www.mk.co.kr/article/12225498",
@@ -2999,14 +2994,14 @@
   "https://www.hankookilbo.com/news/article/A2026120613410003263?did=NA",
   "https://magazine.hankyung.com/job-joy/article/202612062233d",
   "https://www.naeil.com/news/read/611305",
-  "https://www.cnbnews.com/news/articleView.html?idxno=1026777"
+  "https://www.cnbnews.com/news/articleView.html?idxno=1026777",
+  "https://www.yna.co.kr/view/AKR20261206039000007?input=1195m",
+  "https://www.kgnews.co.kr/news/article.html?no=922612",
+  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091893",
+  "https://www.joongang.co.kr/article/25485011",
+  "https://www.hankookilbo.com/news/article/A2026120611190001167?did=NA"
  ],
  "seen_titles": [
-  "코레일,'모두의AI'에승차권예매연동···대화형예약추진",
-  "이통3사,4000만가입자에최적요금제안내···통신비인하시험대",
-  "‘SK재벌3세’최윤정의중책겸임…이례적인기회확대",
-  "80년대생신규임원32명…SK,더젊어졌다",
-  "'최태원장녀'최윤정,그룹경영전면나선다…SK수펙스합류",
   "바이오기업간첫적대적M&A",
   "SK바이오사이언스,IDT앞세워백신협력망확장…유럽조달진입",
   "“지금도비싼데더오르겠네”…전자제품초비상,범용D램값8개월째...",
@@ -6001,7 +5996,12 @@
   "K반도체앞커지는미국수출통제변수...대미투자,공급망불확실성커...",
   "[울산창조경제혁신센터스마트해운물류창업Flame선정기업CEO]이온주...",
   "용인반도체산단방류수,안성고삼저수지우회",
-  "이상일용인시장,경희대청년들에\"창의력은관찰과상상에서\""
+  "이상일용인시장,경희대청년들에\"창의력은관찰과상상에서\"",
+  "SK호크스,핸드볼H리그개막전서챔피언인천도시공사제압",
+  "고삼저수지방류우려해소글쎄…우회공사한다지만,5년간기존방식...",
+  "SK사회적가치연구원,중국서'한국형성과인센티브'사례공유",
+  "[팩플]피클·닷츠·뮤즈‘AI비서’몰려오는데,‘막을까열까’커지...",
+  "엔비디아가쏘아올린'안보청구서'…美의회서'대중강경론'부상"
  ],
  "recent_sigs": [
   [
@@ -6375,9 +6375,17 @@
   [
    "2026-12-06T16:31:18.444301+09:00",
    "상상에서 창의력은 경희대 용인시장 이상일 청년들에 관찰과"
+  ],
+  [
+   "2026-12-06T16:41:11.567916+09:00",
+   "피클 커지 뮤즈 열까 닷츠 막을까 몰려오는데 AI 비서"
+  ],
+  [
+   "2026-12-06T16:41:11.567916+09:00",
+   "강경론 청구서 대중 안보 엔비디아가 올린 쏘아 부상 의회서"
   ]
  ],
- "last_run": "2026-12-06T16:31:34.281802+09:00",
+ "last_run": "2026-12-06T16:41:20.232035+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
