@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92163",
-  "https://www.ajunews.com/view/20261203142517786",
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=905539",
   "https://www.news1.kr/local/busan-gyeongnam/6375436",
   "https://www.khan.co.kr/article/202612031715001",
   "https://www.dynews.co.kr/news/articleView.html?idxno=876833",
@@ -2999,12 +2996,12 @@
   "https://www.newsis.com/view/NISX20261206_0003897526",
   "https://www.dynews.co.kr/news/articleView.html?idxno=877218",
   "https://www.newsway.co.kr/news/view?ud=2026120410111189626",
-  "https://www.etoday.co.kr/news/view/2657332"
+  "https://www.etoday.co.kr/news/view/2657332",
+  "https://www.mdtoday.co.kr/news/articleView.html?idxno=629779",
+  "https://www.edaily.co.kr/News/Read?newsId=01544886645675896&mediaCodeNo=257",
+  "https://www.newscj.com/news/articleView.html?idxno=3455064"
  ],
  "seen_titles": [
-  "반도체시험시설특례통과…세수추계·부가세빠져",
-  "[AJU+MONEY]2026재테크승자는?'미우나고우나'수익률1위는삼전닉스",
-  "[경북교육소식]유아급식우수사례공모전우수상·한국반도체마이스...",
   "'SK해운'이름바꾼K-LNG,부산서새출발…가스선사도약선언",
   "물위에데이터센터를띄운다…K조선새먹거리될까",
   "동양일보4분기독자권익위원회",
@@ -6001,21 +5998,12 @@
   "'세종스마트시티엘수자인'등9666가구다음주청약",
   "청주본사자화전자㈜,무역의날4억불탑수상",
   "신약개발전략바꾸는K바이오…中서후보물질찾는다",
-  "최태원구상서출발한‘사회성과보상’…中무대서10년성과공유"
+  "최태원구상서출발한‘사회성과보상’…中무대서10년성과공유",
+  "삼성전자·SK하이닉스고부가제품집중…중업체,공급공백파고든다",
+  "젠슨황,'AI칩中밀반입'첫인정…엔비디아신용·금융망흔들",
+  "서버D램은품귀인데모바일은재고…엇갈린메모리호황"
  ],
  "recent_sigs": [
-  [
-   "2026-12-06T08:31:13.529563+09:00",
-   "이주원 6년 가치 개발전략 시총 달하는 신약 품었다 종근당"
-  ],
-  [
-   "2026-12-06T08:31:13.529563+09:00",
-   "기업 라이트재단 간담회 대표 평의회 개최 게이츠재단"
-  ],
-  [
-   "2026-12-06T08:31:13.529563+09:00",
-   "비트코인 연구 양자 삼전닉스 흔든 앤트로픽 규제 AI"
-  ],
   [
    "2026-12-06T08:41:16.251066+09:00",
    "청주시 논란 요금 기업 하수도 편향"
@@ -6415,9 +6403,13 @@
   [
    "2026-12-06T14:21:11.049108+09:00",
    "사회성과 출발한 무대서 공유 최태원 성과 구상서 보상 10년"
+  ],
+  [
+   "2026-12-06T14:31:16.913644+09:00",
+   "엇갈린 D램은 품귀인데 재고 서버 호황 메모리 모바일은"
   ]
  ],
- "last_run": "2026-12-06T14:21:22.303949+09:00",
+ "last_run": "2026-12-06T14:31:22.664343+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
