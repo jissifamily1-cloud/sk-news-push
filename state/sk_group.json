@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "http://www.dailypop.kr/news/articleView.html?idxno=105359",
-  "https://www.joongangenews.com/news/articleView.html?idxno=568682",
   "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031537028150897",
   "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031705129570928",
   "http://www.newstomato.com/ReadNews.aspx?no=1322971&inflow=N",
@@ -2999,11 +2997,11 @@
   "http://www.metroseoul.co.kr/article/20261206500181",
   "https://www.econovill.com/news/articleView.html?idxno=759746",
   "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031104498530815",
-  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065587534840836"
+  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065587534840836",
+  "https://www.edaily.co.kr/News/Read?newsId=01495686645675896&mediaCodeNo=257",
+  "https://www.koreaherald.com/article/10960400"
  ],
  "seen_titles": [
-  "[2027인사]SK그룹,구조조정속AI성장축은키운다…신규임원32%확...",
-  "외국인나흘간6조원'바이코리아'에코스피5500선탈환...'단기유입...",
   "[2027SK인사]⑤SK스퀘어,전략투자수장에하이닉스임원선임",
   "[2027SK인사]⑥SKAX,SKAX,‘제조AI·AXFDE’신설",
   "AI에이전트시대본격화…'데이터접근권'쟁점부상",
@@ -6001,7 +5999,9 @@
   "대한상의,제주서첫'찾아가는사회적가치페스타'…지역협력확산",
   "SKTㆍKTㆍLG유플내년비즈니스준비는?",
   "대기업,장애인고용2년연속상승…삼성전자2146명‘최다’",
-  "코스피20%반등후단기조정,과거회복공식닮았다…10일美CPI·앤트..."
+  "코스피20%반등후단기조정,과거회복공식닮았다…10일美CPI·앤트...",
+  "[단독]LG화학'여수·대산패키지재편'난항…석화구조조정해넘기나",
+  "Trump’s300%tariffthreatpilespressureonSamsung,SKhynix"
  ],
  "recent_sigs": [
   [
@@ -6411,9 +6411,17 @@
   [
    "2026-12-06T13:41:04.380141+09:00",
    "반등 과거 조정 코스피 회복 닮았다 CPI 앤트 10일 단기"
+  ],
+  [
+   "2026-12-06T13:51:04.286307+09:00",
+   "난항 LG화학 재편 구조조정 여수 넘기나 석화 패키지 대산"
+  ],
+  [
+   "2026-12-06T13:51:04.286307+09:00",
+   "piles pressure Samsung on tariff hynix Trump threat"
   ]
  ],
- "last_run": "2026-12-06T13:41:13.574783+09:00",
+ "last_run": "2026-12-06T13:51:12.634139+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
