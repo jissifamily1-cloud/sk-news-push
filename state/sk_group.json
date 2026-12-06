@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://news.bizwatch.co.kr/article/mobile/2026/12/03/0031",
-  "https://www.businesspost.co.kr/BP?command=article_view&num=453646",
-  "https://www.donga.com/news/Economy/article/all/20261203/135139083/1",
   "https://www.seoulfn.com/news/articleView.html?idxno=644857",
   "https://www.hankyung.com/article/2026120380607",
   "https://www.bizwork.co.kr/news/articleView.html?idxno=421438",
@@ -2999,12 +2996,12 @@
   "https://www.newsworks.co.kr/news/articleView.html?idxno=905715",
   "https://www.fnnews.com/news/202612040817351691",
   "https://www.asiatime.co.kr/article/20261206500040",
-  "https://www.busan.com/view/busan/view.php?code=2026120612230441266"
+  "https://www.busan.com/view/busan/view.php?code=2026120612230441266",
+  "https://www.busan.com/view/busan/view.php?code=2026120612300413270",
+  "https://zdnet.co.kr/view/?no=20261206123836",
+  "http://www.rookie.co.kr/news/articleView.html?idxno=131840"
  ],
  "seen_titles": [
-  "SKAX,제조AI전담조직신설…고객사현장에AI엔지니어투입",
-  "SK,투자관리담당정규조직격상\"지주사포트폴리오관리체계고도화...",
-  "SKT,통신·AI양대체제1년만에‘사업총괄’로통합…한명진사장이...",
   "'최태원장녀'최윤정,SK컨트롤타워합류···3세경영보폭확대?",
   "김주선SK하이닉스사장,주당12만원에스톡옵션행사",
   "SK에코플랜트,AI데이터센터부문독립…AI인프라조직개편",
@@ -6001,21 +5998,12 @@
   "대한상의,제주서'찾아가는사회적가치페스타'…귀농귀촌청년창업논...",
   "모건스탠리韓IB'투톱시대'본격화…김석봉앞세워대기업빅딜공략...",
   "中공장막히자美공장도접었다…엇박자美반도체정책에투자셈법...",
-  "코스피반등닷새간공매도잔고1조↑…나스닥급락에긴장"
+  "코스피반등닷새간공매도잔고1조↑…나스닥급락에긴장",
+  "LGU+,야구중계에서5GSA실증…엄파이어캠에서활용",
+  "[ZD브리핑]델-구글-MS참석ACC2026열린다",
+  "\"앞으로아들에게잔소리를줄이겠다...\"부자(父子)가함께코트에선..."
  ],
  "recent_sigs": [
-  [
-   "2026-12-06T06:35:03.564017+09:00",
-   "구형 중국 삼성 메모리로 쏠리는 파고드는 AI D램"
-  ],
-  [
-   "2026-12-06T06:35:03.564017+09:00",
-   "삼성 낙인에 관세까지 대선 투자 압박 과잉생산 앞두고"
-  ],
-  [
-   "2026-12-06T06:41:05.571640+09:00",
-   "100조원 감소 고비 급감 수주 잘나가던 시총 K방산"
-  ],
   [
    "2026-12-06T06:51:03.651793+09:00",
    "부산에서 간판 SK해운에서 바꾼 아시아 LNG선사 LNG 천명"
@@ -6443,9 +6431,17 @@
   [
    "2026-12-06T12:21:08.341350+09:00",
    "IB 공략 대기업 본격화 모건스탠리 김석봉 빅딜 투톱 시대 앞세워"
+  ],
+  [
+   "2026-12-06T12:41:06.600593+09:00",
+   "구글 참석 MS 열린다 ACC2026"
+  ],
+  [
+   "2026-12-06T12:41:06.600593+09:00",
+   "부자 함께 줄이겠다 잔소리를 코트에 앞으로 아들에게"
   ]
  ],
- "last_run": "2026-12-06T12:31:22.341892+09:00",
+ "last_run": "2026-12-06T12:41:15.529890+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
