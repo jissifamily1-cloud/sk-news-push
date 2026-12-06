@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "http://www.ftoday.co.kr/news/articleView.html?idxno=371231",
-  "https://www.wikileaks-kr.org/news/articleView.html?idxno=195745",
-  "https://www.sentv.co.kr/article/view/sentv202612030107",
-  "https://www.m-i.kr/news/articleView.html?idxno=2027011",
   "https://www.getnews.co.kr/news/articleView.html?idxno=889496",
   "https://www.koreabiomed.com/news/articleView.html?idxno=34084",
   "https://www.hankyung.com/article/2026120382501",
@@ -2999,13 +2995,13 @@
   "https://www.incheonilbo.com/news/articleView.html?idxno=1338700",
   "https://www.incheonilbo.com/news/articleView.html?idxno=1338701",
   "https://www.dt.co.kr/article/12099164",
-  "https://www.dt.co.kr/article/12099163"
+  "https://www.dt.co.kr/article/12099163",
+  "http://www.4th.kr/news/articleView.html?idxno=2123547",
+  "http://www.rookie.co.kr/news/articleView.html?idxno=131904",
+  "https://www.pennmike.com/news/articleView.html?idxno=133628",
+  "https://www.the-today.com/news/articleView.html?idxno=94651"
  ],
  "seen_titles": [
-  "SK텔레콤,조직개편통해통신·AI사업통합관리…'사업총괄'신설",
-  "SK에코플랜트,AIDC부문독립편제…AI인프라실행력높인다",
-  "SK바이오팜,FDA임상제동걸린신약물질에5000억베팅",
-  "SK하이닉스사장단주식보상잇따라…김주선보유주식16%↑",
   "고속도로충전소,주말도명절급수요…전기차충전인프라확충시급",
   "SKBiopharmaceuticalscompletes$795millionBiohavenlicensingdea",
   "실리콘밸리큰손된과학도\"창업첫날부터글로벌로가야\"",
@@ -6001,29 +5997,13 @@
   "[경기반도체RE100의길]1.외부의전력의존한계…사회적비용분담...",
   "[항동에서]롤러코스터탄반도체주가'AI버블'때문일까?",
   "SK하닉,美60조낸드투자접었다",
-  "[기획]월급200만원으로근근이…갈곳잃은청년들"
+  "[기획]월급200만원으로근근이…갈곳잃은청년들",
+  "최태원의사회성과보상실험…정부정책으로확대",
+  "4Q지배하며쇼다운승리한엘런슨\"스펠맨의터프샷,좀놀라웠다\"",
+  "[금융핫이슈]엔비디아덮친'텐큐폭탄'…삼전닉스는안전한가?",
+  "[NZSIINDEX]2026년12월4일…코스피5.01%급락…엔비디아·오픈AI발..."
  ],
  "recent_sigs": [
-  [
-   "2026-12-06T13:11:15.570802+09:00",
-   "변화는 기본이다 예외가 낳고 낳는 조직론 생생 아니라"
-  ],
-  [
-   "2026-12-06T13:11:15.570802+09:00",
-   "정부 2027년 잔치 예산 825조"
-  ],
-  [
-   "2026-12-06T13:11:15.570802+09:00",
-   "뉴욕 백지화 투자 장비 막히자 솔리다임 무산 공장"
-  ],
-  [
-   "2026-12-06T13:11:15.570802+09:00",
-   "무슨 잘나가던 주식인데 날아갔다 100조 한때 가까이"
-  ],
-  [
-   "2026-12-06T13:11:15.570802+09:00",
-   "매치법 인정에 밀수 젠슨황 탄력 메모리 영향은"
-  ],
   [
    "2026-12-06T13:31:10.901429+09:00",
    "KT 비즈니스 SKT 준비는 내년 LG유플"
@@ -6523,9 +6503,21 @@
   [
    "2026-12-06T19:11:05.680802+09:00",
    "잃은 200만원으로 근근이 청년들 월급"
+  ],
+  [
+   "2026-12-06T19:21:01.615694+09:00",
+   "엘런슨 터프샷 승리한 4Q 놀라웠다 지배하며 쇼다운 스펠맨의"
+  ],
+  [
+   "2026-12-06T19:21:01.615694+09:00",
+   "안전한가 폭탄 삼전닉스는 덮친 엔비디아 텐큐"
+  ],
+  [
+   "2026-12-06T19:21:01.615694+09:00",
+   "오픈AI발 12월 급락 2026년 코스피 엔비디아 4일"
   ]
  ],
- "last_run": "2026-12-06T19:11:14.865837+09:00",
+ "last_run": "2026-12-06T19:21:13.251755+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
