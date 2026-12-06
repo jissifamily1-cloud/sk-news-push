@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "http://www.queen.co.kr/news/articleView.html?idxno=467356",
-  "http://www.koreastocknews.com/news/articleView.html?idxno=122654",
-  "https://www.joongang.co.kr/article/25484378",
-  "http://www.ttlnews.com/news/articleView.html?idxno=3169083",
-  "http://www.newsroad.co.kr/news/articleView.html?idxno=68902",
-  "https://www.autodaily.co.kr/news/articleView.html?idxno=602712",
-  "https://www.newsway.co.kr/news/view?ud=2026120316014471509",
   "https://www.medicopharma.co.kr/news/articleView.html?idxno=70789",
   "https://bizhankook.com/articles/samsung-sk-hbm-organizational-strategy.html",
   "https://www.kado.net/news/articleView.html?idxno=2089031",
@@ -2999,16 +2992,16 @@
   "http://www.kjdaily.com/article.php?aid=1796518031694490276",
   "http://www.kjdaily.com/article.php?aid=1796517911694505276",
   "https://www.asiatime.co.kr/article/20261206500012",
-  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091679"
+  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091679",
+  "https://www.viva100.com/article/20261206500009",
+  "https://www.dt.co.kr/article/12099038",
+  "https://www.jeonmae.co.kr/news/articleView.html?idxno=1319275",
+  "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723018",
+  "https://view.asiae.co.kr/article/2026120414005899821",
+  "https://www.bloter.net/news/articleView.html?idxno=680525",
+  "https://www.m-i.kr/news/articleView.html?idxno=2027319"
  ],
  "seen_titles": [
-  "최태원장녀최윤정,부문장승진SK수펙스추구협의회합류…그룹R&D·...",
-  "SK그룹,'젊은실행력'앞세운세대교체···신규임원3명중1명이80년...",
-  "SK임원인사,AI힘주고젊은피전진배치…최태원장녀수펙스합류",
-  "SK그룹,미래성장조직확대·차세대리더전진배치…2027년인사",
-  "SK그룹,AI·반도체·에너지조직강화…80년대생임원30%발탁",
-  "계열사→지주사→그룹컨트롤타워⋯SK3세경영'정통코스'밟는최윤정...",
-  "재계임원인사4년만에최대…성장사업중심인재보강",
   "[바이오마감브리핑]제약주희비…코스닥2%반등·메타바이오메드상...",
   "삼성은'개발직할',SK는'고객밀착'…차세대HBM조직개편의두해법",
   "반등장서개미들11조원팔았다…외국인은전기·전자6조원순매수",
@@ -6001,7 +5994,14 @@
   "11월삼성전자·SK하이닉스거래대금174조원…전월比7.4%↓",
   "11월ETF상위50종목거래309조원…인버스비중20%육박",
   "젠슨황복귀에도엔비디아위기확산…재무보고까지차질",
-  "용인반도체산단방류수,고삼저수지우회추진…안성시주민설명회개..."
+  "용인반도체산단방류수,고삼저수지우회추진…안성시주민설명회개...",
+  "[주간증시전망]AI수익성우려에흔들린코스피⋯FOMC·증안펀드시험...",
+  "삼성·SKAI메모리경쟁하는사이…범용D램파고드는중국",
+  "[오늘의일정]12월6일일요일스포츠경기",
+  "[밸류메이커]함영진우리은행랩장\"부동산도자산관리영역···보유보...",
+  "[이슈인터뷰]712명중5명…우리은행생산적금융'최정예요원'을만나...",
+  "SK㈜,단기차입부담에만기구조장기화속도",
+  "기업대출우량중소기업외면속대기업에집중"
  ],
  "recent_sigs": [
   [
@@ -6403,9 +6403,25 @@
   [
    "2026-12-06T09:51:01.730637+09:00",
    "방류수 용인 안성시 우회 고삼저수지 반도체산단 주민설명회"
+  ],
+  [
+   "2026-12-06T10:01:25.343025+09:00",
+   "함영진 자산관리 부동산도 보유보 우리은행 영역 랩장"
+  ],
+  [
+   "2026-12-06T10:01:25.343025+09:00",
+   "금융 만나 최정예 생산적 712명 우리은행 5명 요원"
+  ],
+  [
+   "2026-12-06T10:01:25.343025+09:00",
+   "단기차입 만기구조 장기화 속도 부담에"
+  ],
+  [
+   "2026-12-06T10:01:25.343025+09:00",
+   "외면 대기업에 기업대출 우량 중소기업 집중"
   ]
  ],
- "last_run": "2026-12-06T09:51:17.670657+09:00",
+ "last_run": "2026-12-06T10:01:39.478241+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
