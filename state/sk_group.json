@@ -1,6 +1,5 @@
 {
  "seen_urls": [
-  "https://www.safetimes.co.kr/news/articleView.html?idxno=248197",
   "http://www.weeklytoday.com/news/articleView.html?idxno=804336",
   "https://www.ikbc.co.kr/article/view/kbc202612030064",
   "https://www.socialvalue.kr/news/view/1065599633877871",
@@ -2999,10 +2998,10 @@
   "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043199",
   "http://www.metroseoul.co.kr/article/20261205500003",
   "http://www.newstomato.com/ReadNews.aspx?no=1323118&inflow=N",
-  "https://www.dt.co.kr/article/12099070"
+  "https://www.dt.co.kr/article/12099070",
+  "https://www.bigtanews.co.kr/article/view/big202612060006"
  ],
  "seen_titles": [
-  "[인사종합·3일]국토부·농협중앙회·SK하이닉스등",
   "[위클리오늘]산업일반소식_한화시스템,SK이노베이션(12.3)",
   "\"내일서울에서부산가는KTX두자리찾아줘\"…AI와대화하며기차표...",
   "SK㈜,투자관리TF상설화…그룹투자전문성강화",
@@ -6001,7 +6000,8 @@
   "안성시,용인반도체산단폐수방류관련주민설명회열고해결책모색",
   "안성시,용인반도체산단방류수주민설명회개최…고삼저수지우회방...",
   "배터리떼어내전기차값낮춘다…구독제,새시장열까",
-  "SK하이닉스,일본·대만조직강화…맞춤형AI메모리경쟁력높인다"
+  "SK하이닉스,일본·대만조직강화…맞춤형AI메모리경쟁력높인다",
+  "[쇼츠뉴스]4일웃고하루운코스피,이번주는?"
  ],
  "recent_sigs": [
   [
@@ -6509,7 +6509,7 @@
    "시장 들썩 커지는 부진 배터리 ESS 전력저장 수주"
   ]
  ],
- "last_run": "2026-12-06T11:45:05.527035+09:00",
+ "last_run": "2026-12-06T11:51:18.009248+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
