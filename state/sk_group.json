@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newstree.kr/article/view/ntr202612030021",
-  "https://www.bzeronews.com/news/articleView.html?idxno=826296",
-  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065604636636920",
-  "http://www.inews24.com/view/2033724",
-  "http://www.joseilbo.com/news/news_read.php?uid=581061&class=53",
-  "https://www.mdtoday.co.kr/news/articleView.html?idxno=629339",
-  "http://www.e2news.com/news/articleView.html?idxno=336764",
   "http://www.newstomato.com/ReadNews.aspx?no=1323001&inflow=N",
   "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065604630091447",
   "http://www.ftoday.co.kr/news/articleView.html?idxno=371232",
@@ -2999,16 +2992,16 @@
   "https://www.news1.kr/sports/basketball/6377656",
   "https://www.kmib.co.kr/article/20261206500701",
   "https://www.news2day.co.kr/article/20261206500061",
-  "https://www.newsis.com/view/NISX20261206_0003897634"
+  "https://www.newsis.com/view/NISX20261206_0003897634",
+  "http://www.kjdaily.com/article.php?aid=1796549927694650002",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16294934",
+  "https://www.yna.co.kr/view/AKR20261206039051007?input=1195m",
+  "https://www.etnews.com/20261206000097",
+  "https://www.segye.com/newsView/20261206508564?OutUrl=naver",
+  "http://www.kjdaily.com/article.php?aid=1796549922694647277",
+  "https://magazine.hankyung.com/job-joy/article/202612062499d"
  ],
  "seen_titles": [
-  "SK그룹,신규임원112명…80년대생차세대리더로대거발탁",
-  "한국반도체마이스터고출범…250억투입해반도체기술인재육성",
-  "SKC,반등경영역량집중으로임원조직개편…반도체사업리더십승부...",
-  "SK하이닉스김주선사장,스톡옵션행사로자사주459주취득",
-  "저PBR기업주주환원확산…'주가누르기방지법'에도지주사는변수",
-  "﻿SK하이닉스,'AI메모리초격차'굳히기위한조직개편단행",
-  "SK이노E&S계열도시가스사대표이사선임및임원인사",
   "SKAX,제조AI전담조직신설…\"고객사AX가속화\"",
   "SK이노베이션,수뇌부46%교체'승부수'…에너지솔루션·ESS성장가속",
   "SKB,2027년조직개편단행...AI전환·미래사업전담조직신설",
@@ -6001,21 +5994,16 @@
   "'허훈위닝샷'KCC,연장접전끝에KT제압…공동6위도약",
   "대한상의,제주서첫‘찾아가는사회적가치페스타’",
   "K방산,신규수주급감에성장동력'흔들'...2027년재도약분수령",
-  "프로농구KCC,연장끝에KT제압…가스공사·DB도승전고(종합)"
+  "프로농구KCC,연장끝에KT제압…가스공사·DB도승전고(종합)",
+  "‘2030년첫양산’호남반도체클러스터실행채비",
+  "삼성전자·SK하이닉스주가전망…AI서버성장률하향",
+  "SK호크스,핸드볼H리그개막전서챔피언인천도시공사제압(종합)",
+  "SK하이닉스,24GBLPDDR5X내년생산중단",
+  "트럼프관세압박속TSMC“투자확대”SK는“철회”",
+  "지역미래‘반도체팹’…호남형산업생태계만들자",
+  "[UlsanCenterforCreativeEconomy&Innovation:RegionalAITransfor"
  ],
  "recent_sigs": [
-  [
-   "2026-12-06T12:41:06.600593+09:00",
-   "구글 참석 MS 열린다 ACC2026"
-  ],
-  [
-   "2026-12-06T12:41:06.600593+09:00",
-   "부자 함께 줄이겠다 잔소리를 코트에 앞으로 아들에게"
-  ],
-  [
-   "2026-12-06T12:51:04.438421+09:00",
-   "언론인 권로미 출신 수장에 SK그룹 홍보 부사장"
-  ],
   [
    "2026-12-06T13:01:22.665911+09:00",
    "키우는 기회 몸집 삼성 긴장 미국서 TSMC"
@@ -6519,9 +6507,25 @@
   [
    "2026-12-06T18:41:06.405440+09:00",
    "프로농구 가스공사 제압 끝에 KCC KT 승전고 DB도 연장"
+  ],
+  [
+   "2026-12-06T18:51:09.035880+09:00",
+   "LPDDR5X 내년 24GB 생산 중단 SK하이닉스"
+  ],
+  [
+   "2026-12-06T18:51:09.035880+09:00",
+   "SK는 투자 트럼프 관세 TSMC 확대 철회 압박"
+  ],
+  [
+   "2026-12-06T18:51:09.035880+09:00",
+   "지역 만들자 산업생태계 미래 반도체 호남형"
+  ],
+  [
+   "2026-12-06T18:51:09.035880+09:00",
+   "Center Ulsan AI Regional for Innovation Economy Transformati Creative"
   ]
  ],
- "last_run": "2026-12-06T18:41:17.513421+09:00",
+ "last_run": "2026-12-06T18:51:22.640356+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
