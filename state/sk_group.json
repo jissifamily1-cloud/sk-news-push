@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "http://www.newstomato.com/ReadNews.aspx?no=1323001&inflow=N",
-  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065604630091447",
   "http://www.ftoday.co.kr/news/articleView.html?idxno=371232",
   "https://www.lawissue.co.kr/view.php?ud=20261203181848426204ead0791_12",
   "http://www.ftoday.co.kr/news/articleView.html?idxno=371231",
@@ -2999,11 +2997,11 @@
   "https://www.etnews.com/20261206000097",
   "https://www.segye.com/newsView/20261206508564?OutUrl=naver",
   "http://www.kjdaily.com/article.php?aid=1796549922694647277",
-  "https://magazine.hankyung.com/job-joy/article/202612062499d"
+  "https://magazine.hankyung.com/job-joy/article/202612062499d",
+  "https://www.incheonilbo.com/news/articleView.html?idxno=1338700",
+  "https://www.incheonilbo.com/news/articleView.html?idxno=1338701"
  ],
  "seen_titles": [
-  "SKAX,제조AI전담조직신설…\"고객사AX가속화\"",
-  "SK이노베이션,수뇌부46%교체'승부수'…에너지솔루션·ESS성장가속",
   "SKB,2027년조직개편단행...AI전환·미래사업전담조직신설",
   "SK스퀘어,하이닉스와핵심임원맞교류…미국투자거점서부로이전",
   "SK텔레콤,조직개편통해통신·AI사업통합관리…'사업총괄'신설",
@@ -6001,7 +5999,9 @@
   "SK하이닉스,24GBLPDDR5X내년생산중단",
   "트럼프관세압박속TSMC“투자확대”SK는“철회”",
   "지역미래‘반도체팹’…호남형산업생태계만들자",
-  "[UlsanCenterforCreativeEconomy&Innovation:RegionalAITransfor"
+  "[UlsanCenterforCreativeEconomy&Innovation:RegionalAITransfor",
+  "[경기반도체RE100의길]1.외부의전력의존한계…사회적비용분담...",
+  "[항동에서]롤러코스터탄반도체주가'AI버블'때문일까?"
  ],
  "recent_sigs": [
   [
@@ -6523,9 +6523,17 @@
   [
    "2026-12-06T18:51:09.035880+09:00",
    "Center Ulsan AI Regional for Innovation Economy Transformati Creative"
+  ],
+  [
+   "2026-12-06T19:01:18.415218+09:00",
+   "분담 의존 비용 한계 전력 외부의 사회적"
+  ],
+  [
+   "2026-12-06T19:01:18.415218+09:00",
+   "주가 AI 때문일까 반도체 롤러코스터 버블"
   ]
  ],
- "last_run": "2026-12-06T18:51:22.640356+09:00",
+ "last_run": "2026-12-06T19:01:27.204184+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
