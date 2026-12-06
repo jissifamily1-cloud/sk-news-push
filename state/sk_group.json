@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "http://www.ftoday.co.kr/news/articleView.html?idxno=371232",
-  "https://www.lawissue.co.kr/view.php?ud=20261203181848426204ead0791_12",
   "http://www.ftoday.co.kr/news/articleView.html?idxno=371231",
   "https://www.wikileaks-kr.org/news/articleView.html?idxno=195745",
   "https://www.sentv.co.kr/article/view/sentv202612030107",
@@ -2999,11 +2997,11 @@
   "http://www.kjdaily.com/article.php?aid=1796549922694647277",
   "https://magazine.hankyung.com/job-joy/article/202612062499d",
   "https://www.incheonilbo.com/news/articleView.html?idxno=1338700",
-  "https://www.incheonilbo.com/news/articleView.html?idxno=1338701"
+  "https://www.incheonilbo.com/news/articleView.html?idxno=1338701",
+  "https://www.dt.co.kr/article/12099164",
+  "https://www.dt.co.kr/article/12099163"
  ],
  "seen_titles": [
-  "SKB,2027년조직개편단행...AI전환·미래사업전담조직신설",
-  "SK스퀘어,하이닉스와핵심임원맞교류…미국투자거점서부로이전",
   "SK텔레콤,조직개편통해통신·AI사업통합관리…'사업총괄'신설",
   "SK에코플랜트,AIDC부문독립편제…AI인프라실행력높인다",
   "SK바이오팜,FDA임상제동걸린신약물질에5000억베팅",
@@ -6001,25 +5999,11 @@
   "지역미래‘반도체팹’…호남형산업생태계만들자",
   "[UlsanCenterforCreativeEconomy&Innovation:RegionalAITransfor",
   "[경기반도체RE100의길]1.외부의전력의존한계…사회적비용분담...",
-  "[항동에서]롤러코스터탄반도체주가'AI버블'때문일까?"
+  "[항동에서]롤러코스터탄반도체주가'AI버블'때문일까?",
+  "SK하닉,美60조낸드투자접었다",
+  "[기획]월급200만원으로근근이…갈곳잃은청년들"
  ],
  "recent_sigs": [
-  [
-   "2026-12-06T13:01:22.665911+09:00",
-   "키우는 기회 몸집 삼성 긴장 미국서 TSMC"
-  ],
-  [
-   "2026-12-06T13:01:22.665911+09:00",
-   "전국민 민주당 현금성 보너스 잠재성장률 높이겠다더니"
-  ],
-  [
-   "2026-12-06T13:01:22.665911+09:00",
-   "대낮에도 웃던 이젠 엔비디아에 간밤 울고 삼전닉스"
-  ],
-  [
-   "2026-12-06T13:01:22.665911+09:00",
-   "4대 신사업에 내년 연말 로봇 경영전략 인사로 AI 싣는다"
-  ],
   [
    "2026-12-06T13:11:15.570802+09:00",
    "변화는 기본이다 예외가 낳고 낳는 조직론 생생 아니라"
@@ -6531,9 +6515,17 @@
   [
    "2026-12-06T19:01:18.415218+09:00",
    "주가 AI 때문일까 반도체 롤러코스터 버블"
+  ],
+  [
+   "2026-12-06T19:11:05.680802+09:00",
+   "SK하닉 60조 접었다 낸드 투자"
+  ],
+  [
+   "2026-12-06T19:11:05.680802+09:00",
+   "잃은 200만원으로 근근이 청년들 월급"
   ]
  ],
- "last_run": "2026-12-06T19:01:27.204184+09:00",
+ "last_run": "2026-12-06T19:11:14.865837+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
