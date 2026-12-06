@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.pressman.kr/news/articleView.html?idxno=104814",
-  "https://www.sisajournal-e.com/news/articleView.html?idxno=425515",
-  "https://www.ezyeconomy.com/news/articleView.html?idxno=242486",
-  "https://www.newscj.com/news/articleView.html?idxno=3454486",
-  "https://zdnet.co.kr/view/?no=20261203165934",
-  "https://www.socialvalue.kr/news/view/1065599818745358",
-  "http://www.whitepaper.co.kr/news/articleView.html?idxno=269444",
-  "http://www.newsfc.co.kr/news/articleView.html?idxno=82952",
   "https://www.mk.co.kr/article/12225340",
   "http://www.sisacast.kr/news/articleView.html?idxno=102723",
   "https://biz.newdaily.co.kr/site/data/html/2026/12/03/2026120350076.html",
@@ -2999,17 +2991,17 @@
   "https://www.financialpost.co.kr/news/articleView.html?idxno=305190",
   "http://www.metroseoul.co.kr/article/20261204500005",
   "https://www.ddaily.co.kr/page/view/2026120610133452486",
-  "http://www.rookie.co.kr/news/articleView.html?idxno=131830"
+  "http://www.rookie.co.kr/news/articleView.html?idxno=131830",
+  "https://www.joongangenews.com/news/articleView.html?idxno=569168",
+  "http://www.smedaily.co.kr/news/articleView.html?idxno=367110",
+  "https://biz.newdaily.co.kr/site/data/html/2026/12/06/2026120650030.html",
+  "https://economist.co.kr/article/view/ecn202612020058",
+  "http://www.segyebiz.com/newsView/20261206503761?OutUrl=naver",
+  "http://www.ftoday.co.kr/news/articleView.html?idxno=371354",
+  "https://www.jbnews.com/news/articleView.html?idxno=1517683",
+  "https://econotimes.com/Samsung-and-CXMT-Advance-4F-DRAM-as-Micron-Develops-3D-Options-1783835"
  ],
  "seen_titles": [
-  "[인사]SK",
-  "[다시뛰는K증시-上]실적·환원확대에금리·환율'꿈틀'···삼전·닉...",
-  "SK에코플랜트,AI데이터센터부문독립…반도체·에너지협업강화",
-  "코스피,한달만에5500선탈환…6거래일연속올라",
-  "KISIA,3회시큐리티아카데미밋업데이성료...수료생102명배출",
-  "SKC,2027년정기임원인사…ISC이상락·SK리비오최달병",
-  "SKT,통신·AI조직'사업총괄'로일원화···총괄사장에한명진",
-  "SK,'미래성장'인사…최태원장녀최윤정SK바이오팜전략/AX부문장에",
   "SKT,통신·AI사업총괄신설…40대기술인재신규임원발탁",
   "SK그룹,1980년대생임원32명발탁…AI·반도체조직확대",
   "무안군'1조지원'합의에도재원조달두고갈등증폭…반도체산단...",
@@ -6001,7 +5993,15 @@
   "삼전닉스반도체7천억달러시대열린다…내년수출1.4조달러질주",
   "경북교육청,한국반도체마이스터고출범…미래반도체기술인재양성",
   "29년만에부활한석유최고가격제…손실보전갈등속해넘기나[헤비...",
-  "두시즌만의두자릿수득점,부상병동SK를지탱한베테랑전준범"
+  "두시즌만의두자릿수득점,부상병동SK를지탱한베테랑전준범",
+  "'6.3GW'전력망구축나선한전...호남반도체클러스터실행단계진입",
+  "K방산4사수주공백…반등열쇠현지화에국내부품몫줄어",
+  "나스닥,7일부터'23시간거래'시대연다…서학개미·국내증시파장...",
+  "50조원광반도체시장…삼성·SK에또다른기회될까",
+  "오너家3세·4세속속경영전면에…‘경영권세습’논란속경영능력...",
+  "대한상의,제주서첫'찾아가는사회적가치페스타'…지역기업판로·창...",
+  "9천억투자·1천160명일자리…진천테크노폴리스'완판준공',다음은메...",
+  "SamsungandCXMTAdvance4F²DRAMasMicronDevelops3DOptions"
  ],
  "recent_sigs": [
   [
@@ -6483,9 +6483,25 @@
   [
    "2026-12-06T11:01:20.428526+09:00",
    "부상 SK를 지탱한 득점 시즌만의 베테랑 전준범 자릿수 병동"
+  ],
+  [
+   "2026-12-06T11:11:10.395878+09:00",
+   "찾아가는 제주서 사회적가치 대한상의 페스타 지역기업 판로"
+  ],
+  [
+   "2026-12-06T11:11:10.395878+09:00",
+   "9천억 다음은 진천테크노폴리스 1천160명 투자 일자리 준공 완판"
+  ],
+  [
+   "2026-12-06T11:11:10.395878+09:00",
+   "DRAM 3D Micron as Options Advance 4F Develops CXMT and Samsung"
+  ],
+  [
+   "2026-12-06T11:11:10.395878+09:00",
+   "경영능력 오너 세습 4세 전면에 3세 논란 속속 경영 경영권"
   ]
  ],
- "last_run": "2026-12-06T11:01:31.349978+09:00",
+ "last_run": "2026-12-06T11:11:23.571343+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
