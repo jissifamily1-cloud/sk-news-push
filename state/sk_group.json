@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.asiatoday.co.kr/kn/view.php?key=20261203010001572",
-  "https://www.mk.co.kr/article/12225383",
   "https://www.etnews.com/20261203000443",
   "https://www.newspost.kr/news/articleView.html?idxno=228075",
   "https://www.hankyung.com/article/2026120381831",
@@ -2999,11 +2997,11 @@
   "https://www.mt.co.kr/stock/2026/12/06/2026120610392920221",
   "https://www.yna.co.kr/view/AKR20261206032800003?input=1195m",
   "https://www.sedaily.com/article/20123246",
-  "https://www.g-enews.com/view.php?ud=202612061438095871fbbec65dfb_1"
+  "https://www.g-enews.com/view.php?ud=202612061438095871fbbec65dfb_1",
+  "https://www.mt.co.kr/industry/2026/12/06/2026120614421677701",
+  "https://www.koreaherald.com/article/10960440"
  ],
  "seen_titles": [
-  "SK인사키워드는‘GOFAST’…글로벌·기술로인사재편",
-  "[인사]SK그룹/대한항공/농협금융등",
   "“삼성닉스만82조사들였다”…올해코스피그나마떠받친'역대급큰...",
   "SKAX,디지털트윈·RX·피지컬AI등'제조AI'전문조직체계구축",
   "SK플래닛,11번가매각추진",
@@ -6001,7 +5999,9 @@
   "오픈AI·젠슨황에막힌6거래일랠리…美FOMC후회복할까",
   "사회적가치연구원,중국서한국형성과인센티브성공사례공유",
   "폰낸드접은마이크론,AI서버에‘올인’…고수익에집중",
-  "창신메모리HBM3E초기수율40%…삼성과한세대격차못좁힌속사정"
+  "창신메모리HBM3E초기수율40%…삼성과한세대격차못좁힌속사정",
+  "최태원회장이제안한SPC10년성과…中텐센트·칭화대서공유",
+  "Georgia'sblueturnputsKoreanmanufacturersonwatch"
  ],
  "recent_sigs": [
   [
@@ -6407,9 +6407,13 @@
   [
    "2026-12-06T15:01:23.109989+09:00",
    "삼성과 격차 좁힌 창신메모리 세대 초기 수율 HBM3E 속사정"
+  ],
+  [
+   "2026-12-06T15:11:04.318855+09:00",
+   "blue on turn manufacturers Korean puts watch Georgia"
   ]
  ],
- "last_run": "2026-12-06T15:01:52.149299+09:00",
+ "last_run": "2026-12-06T15:11:09.519597+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
