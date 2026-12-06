@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085342",
-  "https://www.mt.co.kr/industry/2026/12/03/2026120315591251265",
   "https://www.safetimes.co.kr/news/articleView.html?idxno=248197",
   "http://www.weeklytoday.com/news/articleView.html?idxno=804336",
   "https://www.ikbc.co.kr/article/view/kbc202612030064",
@@ -2999,11 +2997,11 @@
   "https://www.edaily.co.kr/News/Read?newsId=01371046645675896&mediaCodeNo=257",
   "https://biz.chosun.com/it-science/ict/2026/12/06/5TGWOQQLZ5FHZCLWENK4EZ2TOU/",
   "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043199",
-  "http://www.metroseoul.co.kr/article/20261205500003"
+  "http://www.metroseoul.co.kr/article/20261205500003",
+  "http://www.newstomato.com/ReadNews.aspx?no=1323118&inflow=N",
+  "https://www.dt.co.kr/article/12099070"
  ],
  "seen_titles": [
-  "[SK그룹인사추적]②지난해발탁한임원85명…강상철·조윤정·박영훈...",
-  "'세대교체+R&D강화'방점찍은SK그룹…'AI컴퍼니'전환가속",
   "[인사종합·3일]국토부·농협중앙회·SK하이닉스등",
   "[위클리오늘]산업일반소식_한화시스템,SK이노베이션(12.3)",
   "\"내일서울에서부산가는KTX두자리찾아줘\"…AI와대화하며기차표...",
@@ -6001,7 +5999,9 @@
   "배터리株부진속ESS수주株‘들썩’…커지는전력저장시장",
   "AI메모리에집중하는삼성·SK…구형D램시장파고드는中",
   "안성시,용인반도체산단폐수방류관련주민설명회열고해결책모색",
-  "안성시,용인반도체산단방류수주민설명회개최…고삼저수지우회방..."
+  "안성시,용인반도체산단방류수주민설명회개최…고삼저수지우회방...",
+  "배터리떼어내전기차값낮춘다…구독제,새시장열까",
+  "SK하이닉스,일본·대만조직강화…맞춤형AI메모리경쟁력높인다"
  ],
  "recent_sigs": [
   [
@@ -6509,7 +6509,7 @@
    "시장 들썩 커지는 부진 배터리 ESS 전력저장 수주"
   ]
  ],
- "last_run": "2026-12-06T11:31:26.128374+09:00",
+ "last_run": "2026-12-06T11:41:09.403435+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
