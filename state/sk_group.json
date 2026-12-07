@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.wikileaks-kr.org/news/articleView.html?idxno=195800",
-  "http://www.4th.kr/news/articleView.html?idxno=2123463",
-  "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=525965",
-  "https://www.etoday.co.kr/news/view/2657157",
-  "http://www.econotelling.com/news/articleView.html?idxno=21816",
-  "https://www.news1.kr/sports/basketball/6376811",
-  "https://daily.hankooki.com/news/articleView.html?idxno=1432495",
-  "https://www.donga.com/news/Economy/article/all/20261204/135144596/2",
   "https://www.newspim.com/news/view/20261204001082",
   "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005977209",
   "http://www.thefirstmedia.net/news/articleView.html?idxno=215615",
@@ -2999,16 +2991,17 @@
   "https://www.gokorea.kr/news/articleView.html?idxno=888471",
   "https://www.yna.co.kr/view/PYH20261207193000052?input=1196m",
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732221",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732205"
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732205",
+  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085592",
+  "https://www.medipana.com/news/articleView.html?idxno=423585",
+  "https://www.yna.co.kr/view/PYH20261207194200052?input=1196m",
+  "https://www.nocutnews.co.kr/news/6618331",
+  "https://www.vegannews.co.kr/news/article.html?no=418060",
+  "https://www.yna.co.kr/view/PYH20261207194600052?input=1196m",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881671&plink=ORI&cooper=NAVER",
+  "https://www.hankyung.com/article/202612074206g"
  ],
  "seen_titles": [
-  "[ChipWar]SK하이닉스,'트리니티팹·분석지원센터'로소부장검증문...",
-  "AI공급사,고객사에엔지니어투입..업무설계부터시스템연동까지",
-  "[박윤옥논설위원]에너지예산2배,돈보다설계가먼저다",
-  "6거래일33%뛴뒤숨고른SK…추가상승관건은주주환원",
-  "기세좋게오르던코스피'급브레이크'",
-  "'해외진출선언'최준용,이현중뛴일본B리그나가사키입단",
-  "코스피,7영업일만에상승세마감...5%급락해5200대후퇴",
   "한계극복한평면설계…용인동일하이빌파크밸리2단지가보니[분양...",
   "최준용,일본프로농구도전...'이현중전소속팀'나가사키벨카입단",
   "젠슨황청문회종료…AI불확실성여전에코스피급락전환",
@@ -6001,33 +5994,16 @@
   "트럼프'최대300%관세'압박…삼성·SK,美D램공장저울질",
   "집중하는조상현감독",
   "주은기·전용주반도체실장2명임명",
-  "반도체인재양성…지역일자리얼마나늘어나나"
+  "반도체인재양성…지역일자리얼마나늘어나나",
+  "[SK지오센트릭인사추적]임재균·임현준신규발탁…운영·화학설비새...",
+  "AI신약개발손잡은K-제약…결국승부는'신약의권리'",
+  "겨울밤에도농구장으로",
+  "中매체\"창신메모리,HBM3E양산…2년뒤졌지만추격속도빨라\"",
+  "테스,SK하이닉스공급계약체결…매출의5.24%",
+  "한곳뚫리자전체먹통됐는데…LG엔솔,1년전에이미",
+  "소송에제재에몇년씩허송세월…\"이겨도진게임\"기업들한숨"
  ],
  "recent_sigs": [
-  [
-   "2026-12-07T14:01:36.359168+09:00",
-   "Bio 센터 차바이오텍 참여기업 오픈이노베이션 모집"
-  ],
-  [
-   "2026-12-07T14:01:36.359168+09:00",
-   "티맵 협상 FI 막판 가치 쉽지 지분 두고 않네 매각 SK스퀘어"
-  ],
-  [
-   "2026-12-07T14:01:36.359168+09:00",
-   "혈세로 따릉이에 우체국까지 줄줄 벌금내나 집단소송법 개인정보"
-  ],
-  [
-   "2026-12-07T14:01:36.359168+09:00",
-   "확보 격상 기술 일본 현지 협력으로 SK하이닉스 경쟁력"
-  ],
-  [
-   "2026-12-07T14:01:36.359168+09:00",
-   "사업 통신3사 허문다 문법 인사 경계 달라진"
-  ],
-  [
-   "2026-12-07T14:01:36.359168+09:00",
-   "3억 실거래가보다 국평 헬리오시티 나왔다 보름 매물 잠실엘스"
-  ],
   [
    "2026-12-07T14:11:25.333467+09:00",
    "한국정보인증 기대 폭풍 한컴위드 아톤 양자컴퓨팅 양자보안 상용화"
@@ -7199,9 +7175,25 @@
   [
    "2026-12-07T20:01:25.108057+09:00",
    "늘어나나 반도체 지역 얼마나 인재 양성 일자리"
+  ],
+  [
+   "2026-12-07T20:11:13.299772+09:00",
+   "체결 SK하이닉스 테스 매출의 공급계약"
+  ],
+  [
+   "2026-12-07T20:11:13.299772+09:00",
+   "농구장으로 겨울밤에도"
+  ],
+  [
+   "2026-12-07T20:11:13.299772+09:00",
+   "LG엔솔 전체 1년 이미 뚫리자 전에 먹통 됐는데"
+  ],
+  [
+   "2026-12-07T20:11:13.299772+09:00",
+   "게임 몇년씩 이겨도 한숨 기업들 허송세월 제재에 소송에"
   ]
  ],
- "last_run": "2026-12-07T20:01:47.642647+09:00",
+ "last_run": "2026-12-07T20:11:28.647784+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
