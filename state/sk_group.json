@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://weekly.chosun.com/news/articleView.html?idxno=60439",
-  "https://www.greened.kr/news/articleView.html?idxno=356512",
-  "http://www.fieldnews.kr/news/articleView.html?idxno=33673",
-  "https://www.topstarnews.net/news/articleView.html?idxno=16293353",
-  "https://www.busan.com/view/busan/view.php?code=2026120415453852908",
-  "https://www.etnews.com/20261204000314",
-  "http://www.thevaluenews.co.kr/news/view.php?idx=204056",
-  "https://www.news1.kr/it-science/internet-platform/6376702",
   "https://www.newsis.com/view/NISX20261204_0003896518",
   "https://www.pointdaily.co.kr/news/articleView.html?idxno=328758",
   "https://www.mydaily.co.kr/page/view/2026120416084609997",
@@ -2999,17 +2991,17 @@
   "https://www.polinews.co.kr/news/articleView.html?idxno=750121",
   "https://www.ppss.kr/news/articleView.html?idxno=325349",
   "https://www.thepublic.kr/news/articleView.html?idxno=330283",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732036"
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732036",
+  "https://www.medipana.com/news/articleView.html?idxno=423573",
+  "https://www.hani.co.kr/arti/economy/marketing/1290937.html",
+  "https://www.kbmaeil.com/article/20261207500741",
+  "https://www.hankyung.com/article/2026120750467",
+  "https://www.geconomy.co.kr/news/article.html?no=326646",
+  "https://www.jemin.com/news/articleView.html?idxno=850703",
+  "http://www.srtimes.kr/news/articleView.html?idxno=219677",
+  "https://www.sedaily.com/article/20123831"
  ],
  "seen_titles": [
-  "21만원찍었던삼전18만원대로추락…'오픈AI쇼크'에코스피5%급락",
-  "삼성전자·SK하이닉스,낸드시장서고부가경쟁…제품구성이실적가...",
-  "배터리3사,전기차라인전환해올해美ESS수조원계약…전력망환경...",
-  "삼성전자·SK하이닉스주가6%대급락…공매도5천억원돌파",
-  "수출1조달러를넘어…정부,'지속·상생·체감'신무역·통상비전발표",
-  "연말산타랠리이어질까…'금리·AI·외국인'변수로",
-  "[더밸류브리핑]오늘의우리금융소식...우리금융그룹·우리은행·우리...",
-  "'차단논란'피클대표입열었다…\"저희가부족한탓\"",
   "충남대반도체특성화사업단'운영위·1주기성과공유회'",
   "글로벌긴축종료에원화강세무게…내년1200원대가나",
   "[공식발표]美도전했던최준용의특별한선택!日이현중소속구단입...",
@@ -6001,7 +5993,15 @@
   "SK네트웍스,인천공항호텔·라운지에1876억원투자···수익성확보...",
   "[칼럼]봇물터진해킹…숫자놀음에저당잡힌국민의개인정보",
   "[따져보기]한준호성공신화,무엇이사실인가…조종사합격‧OTT경력‧...",
-  "산타오기전에계좌녹겠네…‘사탄랠리’현실되나?[이슈콘서트]"
+  "산타오기전에계좌녹겠네…‘사탄랠리’현실되나?[이슈콘서트]",
+  "빅파마가손내민K-바이오AI…글로벌경쟁력시험대",
+  "장비허가묶이고호남증설엔‘과잉딱지’…삼성·하이닉스의복잡해...",
+  "코스피5341출발해5223마감…반도체주약세",
+  "삼전닉스독주에도전장…\"中CXMT,지난달HBM3E양산시작\"",
+  "민형배시장,삼성전자·SK하이닉스출신전문가영입…기업별투자지원...",
+  "마이크론,투자의견하향…번스타인,D램·낸드가격정점가능성경고",
+  "SK이노·SKIET합병,'삼수'끝에추진재개…내년2월통합",
+  "“꾸준한복지가노사신뢰밑거름”"
  ],
  "recent_sigs": [
   [
@@ -7231,9 +7231,13 @@
   [
    "2026-12-07T18:41:06.480121+09:00",
    "오기 녹겠네 전에 되나 현실 계좌 사탄랠리 산타"
+  ],
+  [
+   "2026-12-07T18:51:11.089599+09:00",
+   "노사 복지가 밑거름 신뢰 꾸준한"
   ]
  ],
- "last_run": "2026-12-07T18:41:25.157803+09:00",
+ "last_run": "2026-12-07T18:51:16.922216+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
