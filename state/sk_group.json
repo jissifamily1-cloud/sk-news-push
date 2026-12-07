@@ -1,6 +1,5 @@
 {
  "seen_urls": [
-  "https://www.hani.co.kr/arti/economy/finance/1289094.html",
   "https://www.hani.co.kr/arti/opinion/column/1289086.html",
   "https://www.businesskorea.co.kr/news/articleView.html?idxno=282186",
   "https://www.hani.co.kr/arti/economy/finance/1289077.html",
@@ -2999,10 +2998,10 @@
   "https://biz.chosun.com/it-science/ict/2026/12/08/LGTZ7GCXJRB7TOKILIRU3Y52H4/",
   "https://www.hankyung.com/article/2026120749601",
   "https://magazine.hankyung.com/business/article/202612036857b",
-  "https://www.news1.kr/finance/general-stock/6378823"
+  "https://www.news1.kr/finance/general-stock/6378823",
+  "https://www.seoul.co.kr/news/economy/securities/2026/12/08/20261208500006?wlog_tag3=naver"
  ],
  "seen_titles": [
-  "SK증권제12호스팩,상장폐지사유발생으로주권매매거래정지",
   "곤두박질코스피에“현실감없어요”막막…개미자금80조‘매물벽’...",
   "다시4천피…우린모두한바탕꿈을꾼것인가[안선희칼럼]",
   "산림청,ESG우수사례공모전...트리플래닛최우수상",
@@ -6001,7 +6000,8 @@
   "SK하이닉스,‘자체연산HBM’설계검토…전력효율·발열문제잡는다",
   "급등,급등,또급등…외국인꽂힌'소보로'뭐길래",
   "AI가끌고금리가흔든다…2027년내돈어디에둘까[2027대전망]",
-  "기타법인홀로떠받치는'외기둥증시'…자사주매입90%는SK하닉"
+  "기타법인홀로떠받치는'외기둥증시'…자사주매입90%는SK하닉",
+  "[서울데이터랩]미국증시,기술주와반도체약세에일제히하락마감"
  ],
  "recent_sigs": [
   [
@@ -6087,9 +6087,13 @@
   [
    "2026-12-08T06:11:12.792808+09:00",
    "매입 외기둥 떠받치는 SK하닉 증시 자사주 홀로 기타법인"
+  ],
+  [
+   "2026-12-08T06:21:12.102073+09:00",
+   "일제히 기술주와 반도체 하락 미국 증시 약세에 마감"
   ]
  ],
- "last_run": "2026-12-08T06:11:51.686828+09:00",
+ "last_run": "2026-12-08T06:21:17.100886+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
