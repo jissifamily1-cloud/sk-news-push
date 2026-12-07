@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.nocutnews.co.kr/news/6613982",
-  "https://www.wolyo.co.kr/news/articleView.html?idxno=321172",
-  "https://www.mt.co.kr/society/2026/11/27/2026112719320810699",
-  "https://www.daejonilbo.com/news/articleView.html?idxno=2316802",
-  "https://www.segye.com/newsView/20261127513077?OutUrl=naver",
-  "https://www.kmib.co.kr/article/20261127500886",
-  "https://www.segye.com/newsView/20261127510207?OutUrl=naver",
-  "https://www.dailian.co.kr/news/view/1720768/?sc=Naver",
   "https://www.newsis.com/view/NISX20261127_0003886887",
   "http://www.srtimes.kr/news/articleView.html?idxno=218906",
   "https://www.yna.co.kr/view/AKR20261127129851004?input=1195m",
@@ -2999,17 +2991,17 @@
   "https://news.tf.co.kr/read/economy/2397687.htm",
   "https://www.newsis.com/view/NISX20261207_0003898720",
   "https://www.joongang.co.kr/article/25485267",
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=891100"
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=891100",
+  "https://www.techm.kr/news/articleView.html?idxno=158118",
+  "https://www.mk.co.kr/article/12227768",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4448342",
+  "http://www.newscape.co.kr/news/articleView.html?idxno=126358",
+  "https://www.m-i.kr/news/articleView.html?idxno=2025052",
+  "https://www.ajunews.com/view/20261207140425617",
+  "https://www.sedaily.com/article/20123615",
+  "https://www.dailian.co.kr/news/view/1724036/?sc=Naver"
  ],
  "seen_titles": [
-  "경찰,'한동훈자료유출의혹'압수수색9시간만종료(종합)",
-  "선관위특검,노태악자택두번째압수수색…휴대전화대상",
-  "경찰,'한동훈자료유출의혹'압수수색..9시간만에종료",
-  "선관위특검,'공추비의혹'노태악전위원장압수수색",
-  "특검,노태악휴대전화추가압수수색…공명선거추진활동비지급경위...",
-  "선관위특검,‘공추비부당지급의혹’노태악2차압수수색",
-  "주병기“사상최대수출에도공급망파급효과미미”…‘상생협력’...",
-  "선관위특검,'공추비부당지급의혹'노태악추가압수수색",
   "황교안'내란선동혐의'징역10년구형…내년1월28일선고(종합)",
   "대법원\"HD현대중공업재산정과징금127억원도과중\"…공정위처분또...",
   "'SNS계엄지지글'황교안에징역10년구형…1월28일선고(종합)",
@@ -6001,7 +5993,15 @@
   "잘나가던K-거래소,이억원취임1년여만에추락…'20%족쇄'에창업자...",
   "대전경찰'미용시술위장'프로포폴투여병원원장등50여명검거",
   "경찰,시험부정행위47건들여다본다…“공범·브로커까지수사”",
-  "음저협전직간부2명배임수재구속"
+  "음저협전직간부2명배임수재구속",
+  "고물가연말,지갑여는법이달라졌다...이커머스3사의'초세분화'승...",
+  "“녹색전환은규제아닌자산”...판교에서싹트는기후테크혁신‘...",
+  "신세계면세점,총수친인척여행사에특혜줬나…공정위현장조사",
+  "공정위,온라인거래시판매자의정보제공강화행정예고",
+  "장금상선,자본잠식오너2세회사에수천억내부거래...부당지원의혹...",
+  "경찰,시험부정행위47건수사…\"공범배후까지밝히겠다\"",
+  "경찰내년예산15조원…안심순찰대신설하고AI로봇집중투자",
+  "김종철경찰청장\"세종흉기난동사건,경찰단계서미흡한부분없었..."
  ],
  "recent_sigs": [
   [
@@ -6009,7 +6009,7 @@
    "쿠팡 아모레몰 에이블리 SK매직 에이스 다이소 코웨이"
   ]
  ],
- "last_run": "2026-12-07T14:21:07.577101+09:00",
+ "last_run": "2026-12-07T14:31:10.406036+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
