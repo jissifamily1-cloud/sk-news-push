@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.segye.com/newsView/20261112517172?OutUrl=naver",
-  "https://www.ekn.kr/web/view.php?key=20261112028318793",
-  "https://www.ajunews.com/view/20261112143945309",
-  "https://www.esgeconomy.com/news/articleView.html?idxno=17353",
-  "https://www.impacton.net/news/articleView.html?idxno=30654",
-  "https://www.hani.co.kr/arti/society/environment/1286916.html",
-  "https://www.newsian.co.kr/news/articleView.html?idxno=101098",
-  "https://www.obsnews.co.kr/news/articleView.html?idxno=1543450",
-  "http://www.thefirstmedia.net/news/articleView.html?idxno=213303",
   "https://www.lawtimes.co.kr/news/articleView.html?idxno=230063",
   "https://www.news1.kr/world/usa-canada/6369004",
   "https://www.newsworks.co.kr/news/articleView.html?idxno=904643",
@@ -2999,18 +2990,18 @@
   "https://www.news1.kr/economy/trend/6378551",
   "https://sports.donga.com/economy/article/all/20261207/135156006/1",
   "https://www.sedaily.com/article/20123670",
-  "https://www.tvreport.co.kr/music/article/1096773/"
+  "https://www.tvreport.co.kr/music/article/1096773/",
+  "http://www.dailypop.kr/news/articleView.html?idxno=105216",
+  "http://www.inews24.com/view/2034718",
+  "https://www.ekn.kr/web/view.php?key=20261207028269688",
+  "https://www.edaily.co.kr/News/Read?newsId=03024166645676224&mediaCodeNo=257",
+  "https://www.thepublic.kr/news/articleView.html?idxno=330264",
+  "https://news.mtn.co.kr/article/2026120715371011159",
+  "https://www.donga.com/news/Economy/article/all/20261207/135155693/1",
+  "http://www.celuvmedia.com/article.php?aid=1796624881532191007",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3774627"
  ],
  "seen_titles": [
-  "“그린워싱조장”vs“신뢰로키울시장”…한국형탄소시장공방",
-  "자발적탄소시장법제화두고공방…“그린워싱우려”vs“감축기술육...",
-  "그레타툰베리\"COP는그린워싱서커스\"…5년만에기후총회복귀해쓴...",
-  "정부\"자발적탄소크레딧,NDC·배출권거래제에활용안해\"",
-  "모닝스타,한국지속가능펀드2억5300만달러유출…글로벌은65억달러유...",
-  "기후소송누적3600건…‘온실가스감축’법정압박커진다",
-  "[금융픽]농협·농식품부,결혼이민여성농업교육성과공유外",
-  "[월드인프레임]튀르키예'COP31','원자력에너지원확대반대'시위",
-  "대신경제연구소,ESG공시넘어기업가치제고전략모색",
   "위반과무관한상품까지과징금?유통업계\"한건위반에도과징금엄청...",
   "美국무부,쿠팡제재에\"공정위가한미동맹훼손\"…대응검토",
   "[IT라운지]카카오'하도급우수공정위표창'·팀스파르타'AXPI체험'·...",
@@ -6001,7 +5992,16 @@
   "공정위,신세계면세점현장조사…총수친인척여행사특혜의혹",
   "호카‘미국보다10%비싸게’…노조가격개입의혹제기",
   "‘노태우일가비자금의혹’노소영,재차증인불출석예고…신고서...",
-  "음저협전직고위직2명,부당이익취득의혹끝에구속…협회\"엄중대..."
+  "음저협전직고위직2명,부당이익취득의혹끝에구속…협회\"엄중대...",
+  "셀트리온홀딩스,상표권사용료30.8%증가...순손실514억에도상표권으...",
+  "\"호카본사,한국서미국보다비싸게팔라압박\"",
+  "[박규빈의재무아나토미]합병앞둔진에어-에어부산·서울,마지막분...",
+  "총수친인척여행사에할인율우대…공정위,신세계면세점조사",
+  "공정위,신세계면세점현장조사착수…이명희총괄회장사촌여행사'할...",
+  "여수1호매듭에도…석화재편'연내시한'첩첩산중",
+  "영화·공연예매할때‘시야제한석’미리안내한다",
+  "음저협전사무총장·본부장구속…직무상권한사적이용의혹",
+  "대전경찰청,미용시술위장프로포폴불법투약병원장구속송치"
  ],
  "recent_sigs": [
   [
@@ -6009,7 +6009,7 @@
    "쿠팡 아모레몰 에이블리 SK매직 에이스 다이소 코웨이"
   ]
  ],
- "last_run": "2026-12-07T15:41:00.340557+09:00",
+ "last_run": "2026-12-07T15:51:05.809657+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
