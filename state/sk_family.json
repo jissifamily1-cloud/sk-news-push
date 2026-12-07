@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.daejonilbo.com/news/articleView.html?idxno=2315777",
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=904066",
-  "https://www.segye.com/newsView/20261123513099?OutUrl=naver",
-  "https://www.lawtimes.co.kr/news/articleView.html?idxno=229915",
-  "http://www.4th.kr/news/articleView.html?idxno=2122496",
   "https://www.sisajournal.com/news/articleView.html?idxno=394980",
   "https://www.cbci.co.kr/news/articleView.html?idxno=629875",
   "https://www.dailian.co.kr/news/view/1718582/?sc=Naver",
@@ -2999,14 +2994,14 @@
   "https://www.aitimes.com/news/articleView.html?idxno=215996",
   "http://www.inews24.com/view/2012053",
   "https://www.ddaily.co.kr/page/view/2026100609313260712",
-  "https://www.m-i.kr/news/articleView.html?idxno=2002387"
+  "https://www.m-i.kr/news/articleView.html?idxno=2002387",
+  "https://www.ziksir.com/news/articleView.html?idxno=156009",
+  "https://www.segye.com/newsView/20261207518330?OutUrl=naver",
+  "https://www.newsis.com/view/NISX20261207_0003899182",
+  "https://realty.chosun.com/site/data/html_dir/2026/12/07/2026120702540.html",
+  "https://www.segye.com/newsView/20261207515078?OutUrl=naver"
  ],
  "seen_titles": [
-  "최태원\"노소영에9440억전액지급\"…9년소송마침표찍나",
-  "\"AI시대,어떤직업보다어떤사람이될지물어야\"",
-  "최태원\"재산분할금9440억내겠다\"…'화해권고'신청",
-  "\"9440억전액내겠다\"최태원,화해권고신청…확정시9년다툼종결",
-  "[속보]최태원,재산분할재상고심‘화해권고’요청…9440억원전액지...",
   "최태원회장,\"재산분할금9,440억원내겠다\"…대법원에화해권고결정...",
   "최태원\"9440억원다주겠다\"..노소영과화해의사",
   "최태원,2440억원다툼접는다…9년소송마침표찍나",
@@ -6001,10 +5996,24 @@
   "헨켈,SEDEX2026서AI·HBM시대위한첨단패키징소재솔루션선보여",
   "헨켈,반도체대전서AI·HBM용첨단패키징소재선봬",
   "헨켈,SEDEX2026서AI·HBM용첨단패키징소재공개",
-  "[기획]AI중심리더십재정비…삼성기술쇄신·SK반도체올인"
+  "[기획]AI중심리더십재정비…삼성기술쇄신·SK반도체올인",
+  "[산업직썰]4대경제단체장내년초임기만료…재계,'리더십재편'본...",
+  "[법조브리핑]‘제자성폭행’혐의남경주,1심징역1년6개월에불복...",
+  "우리가곡,합창과관현악으로만나다…국립합창단공연",
+  "'지분0%'최태원장녀,SK그룹후계자될까…3대승계변수",
+  "日업체와접점강화하는반도체업계"
  ],
- "recent_sigs": [],
- "last_run": "2026-12-08T06:00:55.304625+09:00",
+ "recent_sigs": [
+  [
+   "2026-12-08T06:10:20.285223+09:00",
+   "접점 업계 반도체 업체와 강화하는"
+  ],
+  [
+   "2026-12-08T06:10:20.285223+09:00",
+   "될까 후계자 변수 승계 지분 장녀 3대"
+  ]
+ ],
+ "last_run": "2026-12-08T06:10:33.643677+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
