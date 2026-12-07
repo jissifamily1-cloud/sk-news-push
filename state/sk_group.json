@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ebn.co.kr/news/articleView.html?idxno=1733930",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3773119",
-  "https://www.ppss.kr/news/articleView.html?idxno=325032",
-  "https://www.yna.co.kr/view/AKR20261205026100011?input=1195m",
-  "https://www.mediapen.com/news/view/1142564",
   "http://www.stoo.com/article.php?aid=110228856672",
   "https://www.topstarnews.net/news/articleView.html?idxno=16294224",
   "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612050019&t=NN",
@@ -2999,14 +2994,14 @@
   "http://www.legaltimes.co.kr/news/articleView.html?idxno=97438",
   "http://www.newswell.co.kr/news/articleView.html?idxno=24279",
   "https://www.bloter.net/news/articleView.html?idxno=680600",
-  "https://news.tvchosun.com/site/data/html_dir/2026/12/08/2026120890044.html"
+  "https://news.tvchosun.com/site/data/html_dir/2026/12/08/2026120890044.html",
+  "https://economist.co.kr/article/view/ecn202612040026",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882133&plink=ORI&cooper=NAVER",
+  "http://www.press9.kr/news/articleView.html?idxno=87848",
+  "https://www.joongangenews.com/news/articleView.html?idxno=569535",
+  "https://www.mk.co.kr/article/12228480"
  ],
  "seen_titles": [
-  "트럼프,빅테크에전력망청구서252조원넘겼다…가온전선·효성중공...",
-  "[쿠팡사태1년,책임의무게를묻다]①쿠팡4236억vsSKT1348억vs듀오...",
-  "\"엔비디아보고서지연에오픈AI실적난항겹쳤다\"…뉴욕증시3대지수...",
-  "한국증시덮친AI충격,뉴욕까지강타…글로벌반도체주동반급락",
-  "[연합뉴스이시각헤드라인]-10:30",
   "건설업계'숙련공쟁탈전'…중견사는현장·대형사는첨단사업인재찾...",
   "'이한범선발출전'브루게,베베렌에1-2패배…벨기에컵16강탈락",
   "SK하이닉스美낸드공장철회,악재인가?",
@@ -6001,7 +5996,12 @@
   "[Special]'2026기업법무결산'",
   "외인들의반도체매도,언제쯤마무리될까[오인경의그·말·이]",
   "[디깅노트]티맵매각이던진'데이터안보기준세분화'과제",
-  "[뉴스뷰]AI칩규제,韓반도체에미칠영향은?"
+  "[뉴스뷰]AI칩규제,韓반도체에미칠영향은?",
+  "입사9년만에수펙스로…최윤정인사의의미는[서소문인사이트]",
+  "뉴욕증시,일제히하락…기술주약세테슬라10.4%↓",
+  "SKT,국산NPU서버40대도입…AI서비스적용확대",
+  "신영증권\"내년회사채순발행전환가능성\"",
+  "“5조가까이사더니벌써변심?”외국인,삼전닉스이틀새1.5조팔았..."
  ],
  "recent_sigs": [
   [
@@ -6551,9 +6551,17 @@
   [
    "2026-12-08T08:41:03.566745+09:00",
    "AI칩 영향은 반도체에 규제 미칠"
+  ],
+  [
+   "2026-12-08T08:42:38.048981+09:00",
+   "신영증권 가능성 순발행 회사채 내년"
+  ],
+  [
+   "2026-12-08T08:42:38.048981+09:00",
+   "외국인 가까이 팔았 삼전닉스 사더니 변심 이틀 5조 벌써"
   ]
  ],
- "last_run": "2026-12-08T08:41:34.979345+09:00",
+ "last_run": "2026-12-08T08:42:46.457619+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
