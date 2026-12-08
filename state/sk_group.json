@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.joongang.co.kr/article/25484995",
-  "https://www.dkilbo.com/news/articleView.html?idxno=563369",
-  "https://www.hani.co.kr/arti/economy/finance/1290417.html",
-  "https://www.ekn.kr/web/view.php?key=20261206029579394",
-  "http://www.metroseoul.co.kr/article/20261206500236",
-  "https://www.cnbnews.com/news/articleView.html?idxno=1026830",
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=905725",
-  "https://www.seoultimes.news/news/article.html?no=2000103147",
-  "https://www.news1.kr/photos/8249873",
-  "https://sports.donga.com/it/article/all/20261206/135149263/1",
   "http://www.popcornnews.net/news/articleView.html?idxno=142936",
   "http://www.rookie.co.kr/news/articleView.html?idxno=131863",
   "https://www.etnews.com/20261204000269",
@@ -2999,19 +2989,19 @@
   "http://www.popcornnews.net/news/articleView.html?idxno=143224",
   "https://www.energy-news.co.kr/news/articleView.html?idxno=230420",
   "http://www.medisobizanews.com/news/articleView.html?idxno=144947",
-  "https://www.tokenpost.kr/news/blockchain/451281"
+  "https://www.tokenpost.kr/news/blockchain/451281",
+  "https://www.g-enews.com/view.php?ud=202612081256322188fbbec65dfb_1",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=891472",
+  "https://www.newsworks.co.kr/news/articleView.html?idxno=905894",
+  "http://www.popcornnews.net/news/articleView.html?idxno=143230",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4448543",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512037",
+  "https://www.energy-news.co.kr/news/articleView.html?idxno=230411",
+  "https://weekly.hankooki.com/news/articleView.html?idxno=7197280",
+  "https://www.businesskorea.co.kr/news/articleView.html?idxno=283171",
+  "https://www.businesskorea.co.kr/news/articleView.html?idxno=283174"
  ],
  "seen_titles": [
-  "제약바이오업계,이번인사키워드는'30대발탁·전문가중용·AX'",
-  "“이때놓치면끔찍해집니다”부모님암걸리면해야할일",
-  "트리븐가흥㈜에스케이리츠,가흥1동에이웃돕기성금·쌀기탁",
-  "외국인5일째코스피‘사자’…“추세적반등”vs“약세장일시반등...",
-  "삼성·SK,고부가AI메모리에집중…구형D램틈새노리는중국",
-  "삼전닉스,조직개편마무리…1년만달라진반도체전략은?",
-  "수원시민협의회,광주-무안찾아이전사례벤치마킹",
-  "LG유플러스,관중1만명야구장서5GSA슬라이싱중계실증",
-  "사회적가치연구원,중국서SK사회성과인센티브10여년운영성과발표",
-  "핸드볼H리그개막선언하는곽노정총재",
   "“야구장1만관중속에서도생생하게”",
   "사회적가치측정·보상모델'SPC'10년성과,중국베이징글로벌포럼...",
   "시즌첫3연패빠진이규섭감독\"상대템포잡는게중요\"",
@@ -6001,7 +5991,17 @@
   "[분석]통신3사인사로미리보는2027년…통신은'현금'AI는'성장'",
   "렌탈2026년12월브랜드평판...코웨이,SK매직,롯데렌터카順",
   "명인제약,'라모스탈'저용량추가…뇌전증시장'촘촘그물망'",
-  "[로빈후드온체인]블룸에너지거래대금이하루만에4.9배로뛰어...어..."
+  "[로빈후드온체인]블룸에너지거래대금이하루만에4.9배로뛰어...어...",
+  "메모리값꺾여도삼성·SK하이닉스지갑연다…2029년설비투자242조원...",
+  "SKT,리벨리온AI서버40대도입…소버린AI경쟁력강화",
+  "[통신풍향계]SKT국산NPU'리벨서버'도입-한국의경영대상CX대상·KT...",
+  "SKT,국산NPU서버40대도입…AI추론인프라확대",
+  "RBA기대감속증시주시하며강세…국고3년4.3bp↓",
+  "공장자동화투자확대기대…포스코DX·이삭엔지니어링'훨훨'",
+  "글로벌자원안보위협,자원부족보다공급망이문제",
+  "내년'혁신형제약기업'재인증35社,탈락하면적용기준불투명?",
+  "[OpeningMarket]KOSPIReboundsAbove5,260AfterEarly2%PlungeAmid",
+  "LGEnergySolutionRestarts13of15GlobalPlantsAfterCyberattack"
  ],
  "recent_sigs": [
   [
@@ -7075,9 +7075,25 @@
   [
    "2026-12-08T12:51:20.628019+09:00",
    "뛰어 9배로 블룸에너지 하루 거래대금이 만에"
+  ],
+  [
+   "2026-12-08T13:01:18.058641+09:00",
+   "자원 위협 문제 글로벌 공급망이 부족보다 자원안보"
+  ],
+  [
+   "2026-12-08T13:01:18.058641+09:00",
+   "탈락하면 재인증 제약기업 혁신형 불투명 내년 적용기준"
+  ],
+  [
+   "2026-12-08T13:01:18.058641+09:00",
+   "Rebounds Amid After KOSPI Early Te Plunge Above"
+  ],
+  [
+   "2026-12-08T13:01:18.058641+09:00",
+   "Plants LG After Solution Global of Energy Cyberattack Restarts"
   ]
  ],
- "last_run": "2026-12-08T12:51:29.675256+09:00",
+ "last_run": "2026-12-08T13:01:31.610023+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
