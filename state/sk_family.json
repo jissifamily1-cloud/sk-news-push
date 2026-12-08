@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.joongang.co.kr/article/25481546",
-  "http://www.newswatch.kr/news/articleView.html?idxno=82036",
-  "https://www.spotvnews.co.kr/news/articleView.html?idxno=1021546",
-  "https://www.busan.com/view/busan/view.php?code=2026112416302553718",
   "https://www.kwnews.co.kr/article/20261124501350",
   "https://www.news1.kr/local/gyeonggi/6364595",
   "http://www.lkp.news/news/articleView.html?idxno=86436",
@@ -2999,13 +2995,13 @@
   "https://www.segye.com/newsView/20261209502209?OutUrl=naver",
   "https://www.news1.kr/local/daegu-gyeongbuk/6380443",
   "https://www.edaily.co.kr/News/Read?newsId=01669526645676880&mediaCodeNo=257",
-  "https://www.mk.co.kr/article/12229073"
+  "https://www.mk.co.kr/article/12229073",
+  "https://view.asiae.co.kr/article/2026120907135993564",
+  "https://kpenews.com/View.aspx?No=4349582",
+  "https://www.greened.kr/news/articleView.html?idxno=356849",
+  "https://biz.heraldcorp.com/article/10963234"
  ],
  "seen_titles": [
-  "'AI풀스택'굳히기나선최태원회장…올해'SKCEO세미나'서어떤메시...",
-  "돌아온젠슨황…韓반도체덮친'AI거품론'걷힐까",
-  "[마켓H]'젠슨황'컴백에…삼성전자·SK하이닉스장밋빛전망",
-  "‘노태우비자금의혹’노소영,증인불출석…법원과태료100만원부과",
   "'노태우비자금'노소영,공판전증인신문불출석…과태료100만원",
   "[삼전닉스는지금]AI성장서사되살린'젠슨황'귀환…HBM투톱반등...",
   "노소영,‘노태우비자금의혹’증인불출석...과태료100만원",
@@ -6001,7 +5997,11 @@
   "한국서화관,원로·중진작가240여명참여기획전개최",
   "대구서반도체배우고SK하이닉스취업…등록금전액지원추진",
   "HD현대·SK,취약계층아동주거개선확대…놀이방조성부터집수리까...",
-  "매경이전하는세상의지식(매-세-지,12월9일)"
+  "매경이전하는세상의지식(매-세-지,12월9일)",
+  "최태원\"취약계층주거환경개선,기업힘모아야시너지커져\"",
+  "HD현대,아동복지시설에새로운일상더한다..4년간전국73곳지원",
+  "[분석]이재용·최태원,내년1월7일광주행…한전변전소착공과맞물...",
+  "집수리부터놀이공간까지…최태원·정기선,취약아동지원확대"
  ],
  "recent_sigs": [
   [
@@ -6031,9 +6031,13 @@
   [
    "2026-12-09T07:10:20.574404+09:00",
    "12월 매경이 9일 전하는 세상의 지식"
+  ],
+  [
+   "2026-12-09T07:20:20.095550+09:00",
+   "확대 지원 취약아동 놀이공간까지 정기선 집수리부터"
   ]
  ],
- "last_run": "2026-12-09T07:10:36.780440+09:00",
+ "last_run": "2026-12-09T07:20:30.909502+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
