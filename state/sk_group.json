@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.greened.kr/news/articleView.html?idxno=356632",
-  "https://www.edaily.co.kr/News/Read?newsId=02374726645676224&mediaCodeNo=257",
-  "https://www.fetv.co.kr/news/articleView.html?idxno=314916",
-  "https://biz.chosun.com/it-science/ict/2026/12/07/RDULI5X3NRGMLJZZ3EQ7O2JW5Q/",
-  "https://www.cnbnews.com/news/articleView.html?idxno=1026916",
-  "https://www.cnbnews.com/news/articleView.html?idxno=1026898",
-  "https://nownews.seoul.co.kr/news/newsView.php?id=20261207601004&wlog_tag3=naver",
   "http://www.smarttimes.co.kr/news/articleView.html?idxno=51239",
   "https://www.ezyeconomy.com/news/articleView.html?idxno=242564",
   "https://www.job-post.co.kr/news/articleView.html?idxno=243411",
@@ -2999,16 +2992,16 @@
   "http://www.consumernews.co.kr/news/articleView.html?idxno=770032",
   "http://www.consumernews.co.kr/news/articleView.html?idxno=770011",
   "http://www.consumernews.co.kr/news/articleView.html?idxno=770023",
-  "http://www.consumernews.co.kr/news/articleView.html?idxno=769934"
+  "http://www.consumernews.co.kr/news/articleView.html?idxno=769934",
+  "https://www.news1.kr/world/usa-canada/6380435",
+  "https://www.news1.kr/world/usa-canada/6380434",
+  "http://www.inews24.com/view/2035324",
+  "https://www.news2day.co.kr/article/20261208500249",
+  "http://www.inews24.com/view/2035321",
+  "https://www.pressian.com/pages/articles/2026120906250820382",
+  "https://www.fnnews.com/news/202612090621333979"
  ],
  "seen_titles": [
-  "호남반도체메가클러스터‘삼전닉스’입주협약임박",
-  "트럼프'최대300%관세'압박…삼성·SK,미국추가투자저울질",
-  "(2027바뀌는제약·바이오)①CDMO법,기대보다‘부담’",
-  "SK네트웍스서비스,시선AI와AI부문비즈니스강화위해MOU체결",
-  "SK하이닉스,美·日·대만기술거점재편…AI메모리'공동개발'승부수",
-  "코스피,장중2%대하락딛고보합권…외인6400억‘팔자’",
-  "SK에코플랜트,지속가능경영성과국내외서잇따라인정",
   "SK텔레콤,연말연시로밍이벤트…baro첫이용고객에N페이1만포인...",
   "SK바이오팜,세노바메이트글로벌성장판키운다",
   "SK에코플랜트,CDP기후변화평가서A등급획득",
@@ -6001,7 +5994,14 @@
   "[2026증권10대뉴스]코스피9000찍고급락...'롤러코스피'에천당과...",
   "[2026한화그룹10대뉴스]재계5위도약...김동관·김동원·김동선3형...",
   "삼성물산·SK에코플랜트·삼성E&A반도체특수에'好好'...수주잔고올해...",
-  "SK이노베이션,'순차입금20조원미만'목표4년앞서도달…ROE5%는미..."
+  "SK이노베이션,'순차입금20조원미만'목표4년앞서도달…ROE5%는미...",
+  "[뉴욕마감]연준금리결정앞두고기술주반등…나스닥0.84%상승",
+  "美반도체지수0.65%하락…마이크론2%↓·SK하이닉스ADR2.45%↑",
+  "정부,5대그룹에새상생방안주문…협력사수익성개선초점",
+  "[N2포커스]류진‘3연임’vs최태원‘후임찾기’…양대경제단체리...",
+  "내년HBM4가격두배전망⋯범용D램·낸드는고점",
+  "추경호대구시장·최태원SK그룹회장만났다",
+  "[뉴욕증시]기술주,나흘만에반등…엔비디아,5일연속하락"
  ],
  "recent_sigs": [
   [
@@ -6119,9 +6119,29 @@
   [
    "2026-12-09T06:21:15.673070+09:00",
    "ROE 4년 순차입금 앞서 SK이노베이션 도달 20조 미만 목표"
+  ],
+  [
+   "2026-12-09T06:31:26.810393+09:00",
+   "협력사 정부 초점 주문 수익성 방안 그룹에 개선 상생 5대"
+  ],
+  [
+   "2026-12-09T06:31:26.810393+09:00",
+   "류진 3연임 후임 경제단체 양대 vs 찾기 최태원"
+  ],
+  [
+   "2026-12-09T06:31:26.810393+09:00",
+   "낸드는 전망 고점 HBM4 D램 내년 범용 가격"
+  ],
+  [
+   "2026-12-09T06:31:26.810393+09:00",
+   "SK그룹 추경호 대구시장 만났다 회장 최태원"
+  ],
+  [
+   "2026-12-09T06:31:26.810393+09:00",
+   "만에 엔비디아 나흘 5일 하락 반등 기술주 연속"
   ]
  ],
- "last_run": "2026-12-09T06:21:34.694033+09:00",
+ "last_run": "2026-12-09T06:31:43.759535+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
