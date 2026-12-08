@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511668",
-  "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5234975",
-  "https://www.kmib.co.kr/article/20261207500470",
-  "https://www.m-economynews.com/news/article.html?no=74073",
-  "http://www.newstomato.com/ReadNews.aspx?no=1323205&inflow=N",
-  "https://www.itdaily.kr/news/articleView.html?idxno=243501",
   "https://www.greened.kr/news/articleView.html?idxno=356632",
   "https://www.edaily.co.kr/News/Read?newsId=02374726645676224&mediaCodeNo=257",
   "https://www.fetv.co.kr/news/articleView.html?idxno=314916",
@@ -2999,15 +2993,15 @@
   "https://biz.chosun.com/it-science/ict/2026/12/09/HPJRGUYAEZAHXDXM3Y56M5QZIU/",
   "https://www.dailian.co.kr/news/view/1724676/?sc=Naver",
   "https://www.yna.co.kr/view/AKR20261208148500003?input=1195m",
-  "https://www.news1.kr/economy/idustry-trade/6380341"
+  "https://www.news1.kr/economy/idustry-trade/6380341",
+  "https://www.yna.co.kr/view/AKR20261208150800007?input=1195m",
+  "https://www.seoul.co.kr/news/economy/2026/12/09/20261209500004?wlog_tag3=naver",
+  "http://www.consumernews.co.kr/news/articleView.html?idxno=770032",
+  "http://www.consumernews.co.kr/news/articleView.html?idxno=770011",
+  "http://www.consumernews.co.kr/news/articleView.html?idxno=770023",
+  "http://www.consumernews.co.kr/news/articleView.html?idxno=769934"
  ],
  "seen_titles": [
-  "국경넘는반도체전쟁,전남광주의전략은",
-  "\"삼전닉스'변동성쇼크'오나\"…美금리전망3년만에최대혼란",
-  "[뉴스언박싱]세금으로달리는버스…서비스는제자리?",
-  "AI'5년차징크스'진입…옥석가리기에주식시장불안지속",
-  "양자보안전환에SI주폭발…케이씨에스·삼성SDS·LG씨엔에스왜뛰나...",
-  "한경연\"내년경제성장률3%후반\"…반도체빼면반토막",
   "호남반도체메가클러스터‘삼전닉스’입주협약임박",
   "트럼프'최대300%관세'압박…삼성·SK,미국추가투자저울질",
   "(2027바뀌는제약·바이오)①CDMO법,기대보다‘부담’",
@@ -6001,7 +5995,13 @@
   "삼성전자·SK하이닉스·마이크론,CES2027총출동…“HBM다음격전지...",
   "'수출1조달러저력'혁신기술로연결…2026코리아테크페스티벌개막",
   "2026코리아테크페스티벌서삼성디스플레이에은탑산업훈장",
-  "산업부'코리아테크페스티벌'…산업기술혁신성과한자리에"
+  "산업부'코리아테크페스티벌'…산업기술혁신성과한자리에",
+  "◇내일의경기(10일)",
+  "[서울데이터랩]미국증시,기술주강세에상승마감…나스닥0.84%·다우...",
+  "[2026증권10대뉴스]코스피9000찍고급락...'롤러코스피'에천당과...",
+  "[2026한화그룹10대뉴스]재계5위도약...김동관·김동원·김동선3형...",
+  "삼성물산·SK에코플랜트·삼성E&A반도체특수에'好好'...수주잔고올해...",
+  "SK이노베이션,'순차입금20조원미만'목표4년앞서도달…ROE5%는미..."
  ],
  "recent_sigs": [
   [
@@ -6095,9 +6095,33 @@
   [
    "2026-12-09T06:11:12.052428+09:00",
    "코리아테크페스티벌 산업부 혁신 성과 한자리에 산업기술"
+  ],
+  [
+   "2026-12-09T06:21:15.673070+09:00",
+   "경기 내일의 10일"
+  ],
+  [
+   "2026-12-09T06:21:15.673070+09:00",
+   "나스닥 다우 마감 강세에 기술주 미국 증시 상승"
+  ],
+  [
+   "2026-12-09T06:21:15.673070+09:00",
+   "코스피 찍고 급락 천당과 롤러코스피"
+  ],
+  [
+   "2026-12-09T06:21:15.673070+09:00",
+   "도약 3형 5위 김동관 김동선 재계 김동원"
+  ],
+  [
+   "2026-12-09T06:21:15.673070+09:00",
+   "수주잔고 반도체 특수에 SK에코플랜트 삼성물산 삼성E 올해"
+  ],
+  [
+   "2026-12-09T06:21:15.673070+09:00",
+   "ROE 4년 순차입금 앞서 SK이노베이션 도달 20조 미만 목표"
   ]
  ],
- "last_run": "2026-12-09T06:12:05.294648+09:00",
+ "last_run": "2026-12-09T06:21:34.694033+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
