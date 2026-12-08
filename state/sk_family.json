@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.startuptoday.co.kr/news/articleView.html?idxno=819966",
-  "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261124.99099007627",
-  "https://www.edaily.co.kr/News/Read?newsId=03614566645649000&mediaCodeNo=257",
-  "https://www.factin.co.kr/news/articleView.html?idxno=7427",
-  "https://www.newsis.com/view/NISX20261111_0003864245",
   "https://it.chosun.com/news/articleView.html?idxno=3000000001724",
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=886670",
   "https://www.chosun.com/national/court_law/2026/11/24/Z72XQLJZBJEUHDV2M3QZNB76QQ/",
@@ -2999,14 +2994,14 @@
   "https://www.kukinews.com/article/view/kuk202608250119",
   "http://www.jndn.com/article.php?aid=1787564027438361003",
   "https://www.newspim.com/news/view/20260824001186",
-  "https://www.polinews.co.kr/news/articleView.html?idxno=741093"
+  "https://www.polinews.co.kr/news/articleView.html?idxno=741093",
+  "https://www.segye.com/newsView/20261208518367?OutUrl=naver",
+  "http://www.joynews24.com/view/2029666",
+  "https://www.seoulfn.com/news/articleView.html?idxno=643759",
+  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003286585&CMPT_CD=P0010",
+  "http://www.inews24.com/view/2034495"
  ],
  "seen_titles": [
-  "국립합창단〈한국가곡의모든것〉,독창과합창으로듣는14곡",
-  "젠슨황복귀에삼성·SK하이닉스안도…HBM협력불확실성완화",
-  "노소영,'노태우비자금재판'증인불출석…과태료100만원",
-  "노소영,‘노태우비자금의혹’증인불출석…과태료100만원",
-  "노소영,'노태우비자금의혹'증인신문불출석…과태료100만원",
   "노소영,'노태우비자금의혹'증인불출석…중수청,구인여부도검토",
   "[의정브리핑]용인특례시의회문화복지위,도서관·문화·체육·관광분...",
   "공기업취업막막했던대학생들…한경대서합격전략찾는다",
@@ -6001,10 +5996,24 @@
   "SK하이닉스경영진광주군공항방문…반도체클러스터논의구체화",
   "SK하이닉스,광주군공항방문…반도체투자구체화",
   "SK하이닉스경영진,광주군공항현장방문…반도체부지점검",
-  "SK하이닉스경영진,한달만에광주군공항다시찾았다"
+  "SK하이닉스경영진,한달만에광주군공항다시찾았다",
+  "“불출석사유는허위”공소청,노소영에구인장발부요청…재판부는...",
+  "'13년째세계정상'한국펜싱,아시아유일대기록썼다",
+  "리스크도,단체장도'모두떼어낸다'···최태원,내년SK경영에역량...",
+  "회삿돈으로슈퍼카5대...이게다무죄가됩니다",
+  "'경영시험대'서'핵심먹거리'로⋯오너3세와함께큰바이오"
  ],
- "recent_sigs": [],
- "last_run": "2026-12-09T06:00:49.948691+09:00",
+ "recent_sigs": [
+  [
+   "2026-12-09T06:10:19.748992+09:00",
+   "요청 공소청 불출석 사유는 발부 노소영에 재판부는 허위 구인장"
+  ],
+  [
+   "2026-12-09T06:10:19.748992+09:00",
+   "핵심 경영 바이오 시험대 3세와 오너 함께 먹거리"
+  ]
+ ],
+ "last_run": "2026-12-09T06:10:33.582290+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
