@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "http://www.metroseoul.co.kr/article/20261124500562",
-  "https://www.mt.co.kr/society/2026/11/24/2026112415182940526",
-  "https://www.dailian.co.kr/news/view/1719051/?sc=Naver",
   "https://www.dailian.co.kr/news/view/1719129/?sc=Naver",
   "https://www.delighti.co.kr/news/articleView.html?idxno=125534",
   "https://www.edaily.co.kr/News/Read?newsId=04044246645649000&mediaCodeNo=257",
@@ -2999,12 +2996,12 @@
   "https://biz.heraldcorp.com/article/10963234",
   "https://www.fnnews.com/news/202612090723418019",
   "https://www.the-today.com/news/articleView.html?idxno=94816",
-  "https://view.asiae.co.kr/article/2026120907311023969"
+  "https://view.asiae.co.kr/article/2026120907311023969",
+  "http://www.econonews.co.kr/news/articleView.html?idxno=448390",
+  "https://www.sedaily.com/article/20124424",
+  "https://www.newsis.com/view/NISX20261209_0003901121"
  ],
  "seen_titles": [
-  "\"자사주사자마자젠슨황복귀\"…SK하이닉스사장,하루만에1.2억원벌...",
-  "노소영,'노태우비자금의혹'증인불출석‥과태료100만원",
-  "노소영,'노태우비자금'증인신문또불출석…과태료100만원",
   "젠슨황복귀에다시주목받는K기업'AI동맹'…협력2라운드",
   "노소영,부친비자금의혹증인신문불출석…法,과태료100만원부과",
   "[핫이슈]최태원,노소영에재산분할금9440억지급결정…9년소송마무...",
@@ -6001,7 +5998,10 @@
   "집수리부터놀이공간까지…최태원·정기선,취약아동지원확대",
   "정기선·최태원함께대구아동복지시설방문",
   "정기선,최태원과손잡고아동시설개선…HD현대4년째사회공헌",
-  "남종섭의장,8일대한불교조계종총무원장예방…\"화합상생위해노력..."
+  "남종섭의장,8일대한불교조계종총무원장예방…\"화합상생위해노력...",
+  "정기선HD현대회장,아동복지시설환경개선…\"아이들이더큰꿈키워가...",
+  "HD현대·대한상의,노후아동복지시설개선맞손",
+  "[대구·경북조간헤드라인]"
  ],
  "recent_sigs": [
   [
@@ -6039,9 +6039,13 @@
   [
    "2026-12-09T07:30:28.897493+09:00",
    "방문 아동복지시설 함께 대구 정기선"
+  ],
+  [
+   "2026-12-09T07:50:28.713830+09:00",
+   ""
   ]
  ],
- "last_run": "2026-12-09T07:40:27.727477+09:00",
+ "last_run": "2026-12-09T07:50:39.162229+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
