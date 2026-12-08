@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.edaily.co.kr/News/Read?newsId=04044246645649000&mediaCodeNo=257",
-  "https://www.dt.co.kr/article/12097000",
-  "https://www.ajunews.com/view/20261124170333062",
-  "https://news.jtbc.co.kr/article/NB12329602?influxDiv=NAVER",
-  "https://www.womentimes.co.kr/news/articleView.html?idxno=108223",
   "http://www.queen.co.kr/news/articleView.html?idxno=466871",
   "https://www.the-today.com/news/articleView.html?idxno=94041",
   "https://www.mk.co.kr/article/12217380",
@@ -2999,14 +2994,14 @@
   "https://www.sedaily.com/article/20124424",
   "https://www.newsis.com/view/NISX20261209_0003901121",
   "https://view.asiae.co.kr/article/2026120907535691546",
-  "https://kpenews.com/View.aspx?No=4349638"
+  "https://kpenews.com/View.aspx?No=4349638",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=891871",
+  "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990024.html",
+  "https://imnews.imbc.com/replay/2026/nwtoday/article/6872004_37012.html",
+  "https://www.thefairnews.co.kr/news/articleView.html?idxno=96996",
+  "https://www.yna.co.kr/view/AKR20261209018000011?input=1195m"
  ],
  "seen_titles": [
-  "[핫이슈]최태원,노소영에재산분할금9440억지급결정…9년소송마무...",
-  "21억못받았다던이무진,소송치르며\"큰레슨비냈다\"→입대연기까지...",
-  "부산과기대,부경원예농업협동조합과산학협력·취업활성화협약",
-  "[동정]강원특별자치도의회",
-  "경기도인권예산대폭삭감…도의회\"인권행정가능하겠나\"",
   "젠슨황복귀소식에SK하이닉스주가반등...최태원회장과쌓은협력...",
   "노소영재산분할금9440억원…세금은?[영상PICK]",
   "\"9440억다주겠다\"는최태원회장…어떤절차거치나",
@@ -6001,7 +5996,12 @@
   "HD현대·대한상의,노후아동복지시설개선맞손",
   "[대구·경북조간헤드라인]",
   "정기선HD현대회장,아동복지시설찾아\"더큰꿈키워가길\"",
-  "삼성전자·SK하이닉스호남산단1월협약..미국G20압박변수"
+  "삼성전자·SK하이닉스호남산단1월협약..미국G20압박변수",
+  "HD현대1%나눔재단,대구성림아동원에1억원…노후시설개선",
+  "[키워드NOW]노소영불출석",
+  "노소영\"아파서못간다\"더니‥칡캐고사파리여행",
+  "단일칩성능넘어'시스템통합역량'이승부처…최종현학술원\"한국...",
+  "[전국주요신문톱뉴스](9일조간)"
  ],
  "recent_sigs": [
   [
@@ -6043,9 +6043,13 @@
   [
    "2026-12-09T07:50:28.713830+09:00",
    ""
+  ],
+  [
+   "2026-12-09T08:10:18.797285+09:00",
+   "9일 조간"
   ]
  ],
- "last_run": "2026-12-09T08:00:46.221749+09:00",
+ "last_run": "2026-12-09T08:10:30.347787+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
