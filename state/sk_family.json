@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.kmib.co.kr/article/20261124502024",
-  "https://www.edaily.co.kr/News/Read?newsId=04231206645649000&mediaCodeNo=257",
-  "https://www.yna.co.kr/view/AKR20261124133051004?input=1195m",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8721243",
-  "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000561487",
-  "https://www.kbmaeil.com/article/20261124500755",
-  "https://www.lawtimes.co.kr/news/articleView.html?idxno=230010",
-  "http://www.inews24.com/view/2030009",
-  "https://www.pointdaily.co.kr/news/articleView.html?idxno=327271",
-  "https://www.womennews.co.kr/news/articleView.html?idxno=284893",
-  "https://news.jtbc.co.kr/article/NB12329593?influxDiv=NAVER",
   "http://www.yonhapnewstv.co.kr/news/MYH20261124211818j50",
   "https://www.hankookilbo.com/news/article/A2026112419440001991?did=NA",
   "https://www.seoul.co.kr/news/economy/industry/2026/11/25/20261125021001?wlog_tag3=naver",
@@ -2999,20 +2988,20 @@
   "https://mhnse.com/news/articleView.html?idxno=1730004",
   "https://www.bntnews.co.kr/article/view/bnt202612090097",
   "https://www.m-i.kr/news/articleView.html?idxno=2028732",
-  "https://www.pressian.com/pages/articles/2026120907225485715"
+  "https://www.pressian.com/pages/articles/2026120907225485715",
+  "https://www.g-enews.com/view.php?ud=20261209084032770724debea800_1",
+  "https://www.ajunews.com/view/20261209083850390",
+  "https://www.mt.co.kr/industry/2026/12/09/2026120908240644605",
+  "https://www.sidae.com/article/2026120908261618001",
+  "https://www.catholictimes.org/article/20261203500105",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16297000",
+  "https://www.yna.co.kr/view/AKR20261209028700007?input=1195m",
+  "https://www.ajunews.com/view/20261209084111426",
+  "https://www.etoday.co.kr/news/view/2658579",
+  "https://www.g-enews.com/view.php?ud=20261209083749142527fa31d75c_1",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=891900"
  ],
  "seen_titles": [
-  "부산과학기술대,부경원예농업협동조합과산학협력·취업활성화업무협...",
-  "최태원'재산분할금9440억전액지급'선회…9년소송마침표찍고경영...",
-  "돌아온젠슨황,커진트럼프입김…‘깐부’만으론안심못할K반도체",
-  "젠슨황복귀에삼성·SK안도…엔비디아딜레마남겼다",
-  "젠슨황복귀에안도하는K협력사…AI·반도체협력불확실성완화",
-  "“‘AI황제’젠슨황이돌아왔다”…엔비디아·삼성·SK,‘깐부동맹...",
-  "[김기자의한컷]손높이들었던젠슨황…11일만에다시잡은엔비디...",
-  "젠슨황귀환에힘받는K반도체…삼성·SK,AI동맹탄력기대",
-  "용인시의회,도서관·문화체육관광사업‘전반집중’점검",
-  "용인시의회,반도체산단상생부터시민생활안전까지집중점검···행...",
-  "노소영,'비자금의혹'증인불출석‥과태료100만원",
   "AI생태계동력얻었지만…트럼프의구명운동이‘독’될수도",
   "급한불껐지만…지배구조·당국조사·수익성검증과제산적",
   "노소영,'노태우비자금의혹'증인불출석…과태료100만원(종합)",
@@ -6001,7 +5990,18 @@
   "빅토르안,지도자첫데뷔…제자들에\"우리사실잃을게뭐가있냐\"(...",
   "스피드퀸빅토르안,데뷔전에초긴장",
   "남종섭경기도의회의장,불교문화유산연구소찾아불교계와환담",
-  "[기자의눈]속빈강정"
+  "[기자의눈]속빈강정",
+  "정기선HD현대회장,아동복지시설환경개선현장방문…“더큰꿈키...",
+  "최태원·정기선,취약계층아동주거환경개선에힘모은다",
+  "HD현대1%나눔재단,대한상의와아동복지시설환경개선활동",
+  "정기선회장,대구서HD현대나눔현장챙겨",
+  "아픈지구의목소리,아이들연극에담다",
+  "스피드퀸,국무총리배서빅토르안지도자데뷔",
+  "'밀라노금빛'여자쇼트트랙계주대표팀,ANOC어워즈수상",
+  "\"좋은칩만으론부족해\"…K-AI반도체미래전략은'시스템경쟁력'",
+  "최태원·정기선,취약계층아동보금자리개선지원…낡은집고치고놀...",
+  "HD현대·SK,취약계층아동주거환경개선…집수리지역넓힌다",
+  "정부,5대그룹에상생주문…'기업양극화'해법찾는다"
  ],
  "recent_sigs": [
   [
@@ -6055,9 +6055,13 @@
   [
    "2026-12-09T08:40:22.439003+09:00",
    "강정"
+  ],
+  [
+   "2026-12-09T08:50:19.636336+09:00",
+   "기업 정부 찾는다 해법 양극화 5대 그룹에 주문 상생"
   ]
  ],
- "last_run": "2026-12-09T08:40:33.138252+09:00",
+ "last_run": "2026-12-09T08:50:30.946023+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
