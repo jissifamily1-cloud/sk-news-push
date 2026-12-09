@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.sedaily.com/article/20118929",
-  "https://biz.chosun.com/notice/announce/2026/11/25/53EZOBIWM5H3BPGUL7QITONQRA/",
-  "https://www.news1.kr/society/court-prosecution/6366038",
   "https://www.todaykorea.co.kr/news/articleView.html?idxno=409211",
   "http://www.whitepaper.co.kr/news/articleView.html?idxno=269182",
   "https://www.mk.co.kr/article/12218438",
@@ -2999,12 +2996,12 @@
   "https://imnews.imbc.com/replay/2026/nwdesk/article/6872200_37004.html",
   "https://news.jtbc.co.kr/article/NB12332192?influxDiv=NAVER",
   "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553771906",
-  "https://www.usmbc.co.kr/NewsArticle/878000"
+  "https://www.usmbc.co.kr/NewsArticle/878000",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885601&plink=ORI&cooper=NAVER",
+  "https://www.idaegu.co.kr/news/articleView.html?idxno=567872",
+  "https://www.seoul.co.kr/news/economy/2026/12/09/20261209500303?wlog_tag3=naver"
  ],
  "seen_titles": [
-  "\"9440억신경전?\"최태원회장,노소영관장\"거부\"에\"착잡한심경\"[전...",
-  "2027년인사키워드'안정·쇄신'···반도체도불확실성대비한다",
-  "모경종의원,수도권매립지에2034년국제정원박람회개최제안",
   "SK하이닉스,2029년3분기첫‘메이드인USA’HBM4E공급한다",
   "최태원,대법에화해권고요청…노소영‘거부’",
   "최태원측,노소영화해권고요청거부에\"진정성의심·취지폄훼유감...",
@@ -6001,13 +5998,12 @@
   "쇼트트랙여자계주,ANOC'최우수팀'영예‥우리나라최초",
   "'16조투자'막는규제다푼다…'AI강국'도약속도전",
   "[오피셜]\"아직은퇴는아닌것같아요\"쇼트트랙여제최민정이이끈...",
-  "어린이특화의료원으로‥이번엔통과할까?"
+  "어린이특화의료원으로‥이번엔통과할까?",
+  "'밀라노금빛질주'한국쇼트트랙,'최우수여자팀'",
+  "유철균경북연구원장\"TK,인재중심산업구조로전환해야\"",
+  "공장로봇과전장로봇이한무대에…기술경영경제학회,‘피지컬AI’..."
  ],
  "recent_sigs": [
-  [
-   "2026-12-09T15:30:29.174568+09:00",
-   "삼성전자 발언 사장과 부회장 박승희 경청하는"
-  ],
   [
    "2026-12-09T16:20:27.182476+09:00",
    "성장 필요 따져야 질적 성장에 규제 보상 기업 득실 막는"
@@ -6095,9 +6091,17 @@
   [
    "2026-12-09T20:10:20.268323+09:00",
    "양성 서둘러야 뒷받침할 인재 대구 AI시티"
+  ],
+  [
+   "2026-12-09T21:30:32.055002+09:00",
+   "TK 유철균 경북연구원장 인재중심 산업구조로 전환해야"
+  ],
+  [
+   "2026-12-09T21:30:32.055002+09:00",
+   "전장 기술경영경제학회 AI 로봇이 공장 무대에 피지컬 로봇과"
   ]
  ],
- "last_run": "2026-12-09T21:20:28.685202+09:00",
+ "last_run": "2026-12-09T21:30:45.108371+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
