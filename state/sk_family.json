@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008862523&plink=ORI&cooper=NAVER",
-  "https://www.asiatoday.co.kr/kn/view.php?key=20261125010009601",
-  "https://www.tenasia.co.kr/article/2026112584364",
-  "https://www.the-today.com/news/articleView.html?idxno=94071",
-  "https://biz.sbs.co.kr/article_hub/20000348756?division=NAVER",
-  "https://www.mk.co.kr/article/12217910",
-  "https://www.insight.co.kr/news/583515",
-  "https://www.joongang.co.kr/article/25481789",
-  "https://www.imaeil.com/page/view/2026112511174346114",
   "https://biz.chosun.com/topics/law_firm/2026/11/25/55JQYRKYMRH3NLKXEKO7OOEB4A/",
   "https://www.hankyung.com/article/2026112591197",
   "https://www.greened.kr/news/articleView.html?idxno=354503",
@@ -2999,18 +2990,18 @@
   "http://www.consumernews.co.kr/news/articleView.html?idxno=770073",
   "http://www.newstomato.com/ReadNews.aspx?no=1323524&inflow=N",
   "https://www.chosun.com/economy/industry-company/2026/12/09/QKIVRQX2ONEBRA7MIYOCH3ZEZI/",
-  "https://www.pointdaily.co.kr/news/articleView.html?idxno=329268"
+  "https://www.pointdaily.co.kr/news/articleView.html?idxno=329268",
+  "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502435",
+  "https://sports.hankooki.com/news/articleView.html?idxno=6945037",
+  "https://www.m-i.kr/news/articleView.html?idxno=2028878",
+  "https://www.businessplus.kr/news/articleView.html?idxno=121177",
+  "https://www.donga.com/news/Sports/article/all/20261209/135166975/1",
+  "https://www.sedaily.com/article/20124559",
+  "http://www.4th.kr/news/articleView.html?idxno=2123770",
+  "https://www.news1.kr/industry/general-industry/6380700",
+  "https://www.eroun.net/news/articleView.html?idxno=98247"
  ],
  "seen_titles": [
-  "젠슨황엔비디아CEO,타운홀미팅서임직원에사과",
-  "최태원·정의선·신동빈,알짜사업판다···미래투자위해자산재편",
-  "최종현강원도의원,도립극단예산·지역서점활성화감액‘소극행정’...",
-  "제주장애인스포츠인권센터,'장애인스포츠이동권·접근권·안전권보장...",
-  "[코스피]5000회복,누가살렸나…증안펀드보다'AI황제'효과",
-  "'노태우비자금'노소영증인불출석…과태료100만원",
-  "용인특례시의회문화복지위,동백도서관대출공백대책·세리박위드용...",
-  "'노태우비자금의혹'노소영,증인신문불출석...과태료100만원",
-  "최민정,국대일일감독된다…전이경과맞대결성사(스피드퀸)",
   "[이슈]최태원,9440억마련했지만…정산부담은남았다",
   "\"李대통령초심날아가\"자주파반발…靑\"한미동맹-대북정책균형새엔...",
   "[단독]공소청,'노태우일가비자금'의혹노재헌대사소환통보",
@@ -6001,7 +5992,16 @@
   "최종현학술원\"한국AI반도체,칩넘어시스템경쟁력확보해야\"",
   "최종현학술원“한국AI반도체,시스템통합역량부족”",
   "최종현학술원“한국반도체,선수는있지만팀없어…기업들역량집...",
-  "[2026결산-재계]재계의선택...보상·투자·승계·빅딜"
+  "[2026결산-재계]재계의선택...보상·투자·승계·빅딜",
+  "HD현대1%나눔재단,아이들의꿈키우는공간조성",
+  "HD현대1%나눔재단,아동복지시설개선지원…정기선회장\"더쾌적한곳...",
+  "추경호대구시장,다함께나눔프로젝트참석…아동복지시설방문",
+  "HD현대정기선회장\"아이들이더쾌적한곳에서더큰꿈키워가길\"",
+  "밀라노올림픽‘금빛질주’쇼트트랙女대표팀,ANOC최우수여자팀...",
+  "“韓AI반도체,선수는있지만팀이없다”…전문가들‘시스템경쟁’...",
+  "AI반도체,칩성능넘어시스템경쟁…한국은'팀'이과제",
+  "최종현학술원\"韓AI반도체,칩아닌시스템으로승부해야\"",
+  "최종현학술원\"AI반도체,칩성능넘어시스템경쟁력확보해야\""
  ],
  "recent_sigs": [
   [
@@ -6101,7 +6101,7 @@
    "선택 승계 재계의 투자 보상 빅딜"
   ]
  ],
- "last_run": "2026-12-09T10:50:32.355869+09:00",
+ "last_run": "2026-12-09T11:00:44.948729+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
