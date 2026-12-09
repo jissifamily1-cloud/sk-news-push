@@ -1,6 +1,5 @@
 {
  "seen_urls": [
-  "https://www.bzeronews.com/news/articleView.html?idxno=819802",
   "https://www.joongangenews.com/news/articleView.html?idxno=531613",
   "https://www.dailian.co.kr/news/view/1665159/?sc=Naver",
   "https://www.newsworks.co.kr/news/articleView.html?idxno=846634",
@@ -2999,10 +2998,10 @@
   "https://www.thefairnews.co.kr/news/articleView.html?idxno=97038",
   "https://www.delighti.co.kr/news/articleView.html?idxno=126461",
   "https://www.yna.co.kr/view/AKR20261209047500003?input=1195m",
-  "http://www.efnews.co.kr/news/articleView.html?idxno=134641"
+  "http://www.efnews.co.kr/news/articleView.html?idxno=134641",
+  "https://news.bizwatch.co.kr/article/industry/2026/12/09/0011"
  ],
  "seen_titles": [
-  "배화여대,AI행정혁신우수사례공모전최우수상",
   "한동대,인도네시아국제심포지엄개최…AI시대교육혁신논의",
   "한동대,인니UI·JIU·코캠과'2026인니국제심포지엄'성료…AI시대...",
   "'대학혁신지원사업'성과점검…국회서지속가능한고등교육해법찾는...",
@@ -6001,10 +6000,11 @@
   "공적지원경계놓인청년학업잇는다…유한재단,민·관협력복지사...",
   "최종현학술원\"한국AI반도체,시스템경쟁력강화해야\"…미래전략제...",
   "\"한국반도체,선수는있지만팀이없어…시스템적경쟁력필요\"",
-  "최종현학술원\"한국AI반도체,선수는있지만팀이없다\"...도전자의전..."
+  "최종현학술원\"한국AI반도체,선수는있지만팀이없다\"...도전자의전...",
+  "최태원210억·최영근100억·최기원50억추가주식담보대출"
  ],
  "recent_sigs": [],
- "last_run": "2026-12-09T10:20:53.421633+09:00",
+ "last_run": "2026-12-09T10:30:56.768801+09:00",
  "initialized": true,
  "press_names": {
   "econonews.co.kr": "이코노뉴스",
@@ -6208,6 +6208,7 @@
   "newspenguin.com": "뉴스펭귄",
   "gokorea.kr": "공감신문",
   "kookbang.dema.mil.kr": "국방일보",
-  "womaneconomy.co.kr": "여성경제신문"
+  "womaneconomy.co.kr": "여성경제신문",
+  "news.bizwatch.co.kr": "news.bizwatch.co.kr"
  }
 }
