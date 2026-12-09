@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://kpenews.com/View.aspx?No=4337130",
-  "http://www.dailypop.kr/news/articleView.html?idxno=105183",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726860",
-  "https://www.news1.kr/society/incident-accident/6371463",
-  "https://www.gpkorea.com/news/articleView.html?idxno=149201",
-  "http://www.legaltimes.co.kr/news/articleView.html?idxno=97263",
-  "https://www.sedaily.com/article/20121056",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726861",
-  "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562388",
   "http://fpn119.co.kr/260284",
   "http://www.newswatch.kr/news/articleView.html?idxno=82148",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871288&plink=ORI&cooper=NAVER",
@@ -2999,18 +2990,18 @@
   "https://www.intn.co.kr/news/articleView.html?idxno=3000845",
   "https://www.wikitree.co.kr/articles/1181815",
   "https://www.seoul.co.kr/news/society/2026/12/09/20261209500251?wlog_tag3=naver",
-  "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990213.html"
+  "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990213.html",
+  "https://www.wikitree.co.kr/articles/1181838",
+  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091717587100692",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000002997",
+  "https://www.economytalk.kr/news/articleView.html?idxno=425802",
+  "https://daily.hankooki.com/news/articleView.html?idxno=1433940",
+  "https://weekly.hankooki.com/news/articleView.html?idxno=7198094",
+  "https://news.dealsitetv.com/articles/179858",
+  "https://www.dailian.co.kr/news/view/1725288/?sc=Naver",
+  "https://www.chosun.com/national/national_general/2026/12/09/5D6ZKP62TJCRVEQ2S4NPOWEYSE/"
  ],
  "seen_titles": [
-  "경쟁사는뛰고직원은불안..기로선두나무·위메이드빅딜",
-  "공정위,아이폰16AI과장광고제재절차…소비자단체,국내보상요구...",
-  "[전격시사]조계원더불어민주당대변인-“내란의밤국민이지켜주지...",
-  "'리트만점자'추정수용자,복역중수능기출문제집2권반입했다",
-  "신생아가습기,뜨거운증기대비한안전장치함께확인해야",
-  "[한국에서의주주행동주의사례⑤]영풍·MBKvs고려아연(2024년~)",
-  "반년만에국어7→2등급…리트만점자,교도소에서수능공부했나",
-  "[전격시사]신지호전국회의원-“당권파집단‘멘붕’상태…99.99%...",
-  "‘리트만점자’추정수용자,교도소에수능기출문제집2권반입",
   "[ISSUE]“무거운장비내려놓고편히쉬소서”…부천순직소방공무원...",
   "[초점]'오너4세'GS건설허윤홍,연임앞두고…'성과·사고'엇갈린성...",
   "[자막뉴스]출소6개월만의'성적수직상승'의비밀…이진우교도소반...",
@@ -6001,7 +5992,16 @@
   "\"공정위면밀한조사·분석거쳐OK금융그룹부당지원행위사건상정\"",
   "성북구여중생살해사건에대체왜'악귀'가등장했나…공소청이밝혀...",
   "‘10대살해’50대男구속기소…‘성매매·절도교사’전연인도재판...",
-  "\"전처가악귀됐다\"20대내연녀의가스라이팅…여중생살해한50대男"
+  "\"전처가악귀됐다\"20대내연녀의가스라이팅…여중생살해한50대男",
+  "[위키꿀팁]손님말못하는부탁,바구니하나로해결",
+  "무신사,CJ올리브영에재반박…“자율적선택이라면브랜드부담부터돌...",
+  "공정위,증권사6곳퇴직연금수익률담합의혹조사",
+  "'입점방해'공방불붙은올리브영·무신사…강요행위'실체입증'이...",
+  "무신사,올리브영'자율적선택'주장재반박…\"브랜드증언확보\"",
+  "공정위,대형증권사6곳현장조사…퇴직연금수익률담합정황포착",
+  "공정위,퇴직연금수익률담합혐의증권사6곳현장조사",
+  "'퇴직연금수익률담합했나'…공정위,6개증권사현장조사",
+  "경찰,피의자에게금품받은공소청수사관압수수색"
  ],
  "recent_sigs": [
   [
@@ -6013,7 +6013,7 @@
    "이사회 최다 제동 오너기업 안건"
   ]
  ],
- "last_run": "2026-12-09T17:10:58.815658+09:00",
+ "last_run": "2026-12-09T17:20:59.462716+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
