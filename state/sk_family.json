@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.fnnews.com/news/202611251117277676",
-  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611121523568760103133",
-  "https://www.ablenews.co.kr/news/articleView.html?idxno=234598",
-  "https://www.todaykorea.co.kr/news/articleView.html?idxno=409163",
-  "https://www.etoday.co.kr/news/view/2652734",
-  "https://www.mediapen.com/news/view/1139911",
-  "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000561558",
-  "https://www.sedaily.com/article/20118721",
   "https://www.ytn.co.kr/_ln/0103_202611251123557416",
   "https://www.dt.co.kr/article/12097123",
   "https://view.asiae.co.kr/article/2026112511215848876",
@@ -2999,17 +2991,17 @@
   "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065578619580614",
   "https://www.newsis.com/view/NISX20261209_0003901623",
   "http://www.sisacast.kr/news/articleView.html?idxno=102947",
-  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091039459110581"
+  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091039459110581",
+  "https://www.fntimes.com/html/view.php?ud=202612091114177787fa6b69a559_18",
+  "http://www.worktoday.co.kr/news/articleView.html?idxno=93482",
+  "https://www.kbmaeil.com/article/20261209500231",
+  "https://imnews.imbc.com/news/2026/sports/article/6872047_36946.html",
+  "https://www.g-enews.com/view.php?ud=20261209111506163827fa31d75c_1",
+  "http://www.ibulgyo.com/news/articleView.html?idxno=444964",
+  "https://www.econovill.com/news/articleView.html?idxno=760126",
+  "https://www.viva100.com/article/20261209500528"
  ],
  "seen_titles": [
-  "[속보]노소영\"최태원화해권고요청에부동의…상고취하하라\"",
-  "[속보]노소영측,‘화해권고신청’최태원측에“진정성있다면상...",
-  "[속보]노소영측\"최태원재산분할화해권고요청동의안해\"",
-  "원영식오션인더블유대표,사랑의열매'2026올해의아너'선정",
-  "원영식오션인더블유대표,사랑의열매'올해의아너'수상",
-  "[속보]노소영측,최태원‘9440억원화해권고’요청에“동의안해”",
-  "SK하이닉스,키옥시아선긋기에도지분유지..낸드판도주목",
-  "[속보]노소영\"최태원화해권고요청에부동의\"",
   "[속보]노소영측최태원'화해권고신청'에\"부동의…상고취하하라\"",
   "[속보]노소영측,최태원‘9440억원화해권고’요청에“동의안해…...",
   "[속보]노소영\"최태원화해권고요청에동의안해…상고취하하라\"",
@@ -6001,7 +5993,15 @@
   "\"선수는있지만팀이없다\"…한국AI반도체,엔비디아넘을해법은",
   "최태원·정기선,대구아동원찾았다…취약계층아동주거환경개선나...",
   "\"좋은칩만으론부족하다\"…최종현학술원,한국AI반도체시스템경쟁...",
-  "최태원ㆍ정기선,대구아동복지시설방문…취약계층주거환경개선"
+  "최태원ㆍ정기선,대구아동복지시설방문…취약계층주거환경개선",
+  "아동복지시설찾은HD현대정기선…\"아이들이더쾌적한곳에서더큰꿈...",
+  "정기선HD현대회장\"아이들이더쾌적한곳에서더큰꿈키워가길\"",
+  "추경호대구시장“기업나눔문화확산적극지원”",
+  "여자계주,ANOC어워즈수상‥최민정부터심석희까지",
+  "“AI반도체승부는칩이아니라시스템…韓,엮는힘키워야”",
+  "총무원장스님,남종섭의장에\"불교전통유산보존·계승은책무\"",
+  "최종현학술원\"AI반도체경쟁핵심,속도보다통합시스템구축\"",
+  "최태원•정기선“힘합치면효과더커”⋯SK•HD현대,취약계층아동..."
  ],
  "recent_sigs": [
   [
@@ -6101,7 +6101,7 @@
    "선택 승계 재계의 투자 보상 빅딜"
   ]
  ],
- "last_run": "2026-12-09T11:10:31.742485+09:00",
+ "last_run": "2026-12-09T11:20:32.909068+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
