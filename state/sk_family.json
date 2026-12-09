@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=507986",
-  "https://imnews.imbc.com/replay/2026/nw1400/article/6868480_36974.html",
-  "https://www.koreareport.co.kr/news/articleView.html?idxno=55146",
-  "http://enews.imbc.com/News/RetrieveNewsInfo/526022",
-  "https://www.newsis.com/view/NISX20261125_0003883003",
-  "https://view.asiae.co.kr/article/2026112515483191542",
-  "https://www.newsis.com/view/NISX20261125_0003883045",
-  "https://www.news1.kr/society/court-prosecution/6365838",
-  "https://www.edaily.co.kr/News/Read?newsId=03299686645649328&mediaCodeNo=257",
-  "http://www.biztribune.co.kr/news/articleView.html?idxno=363179",
   "https://biz.chosun.com/topics/law_firm/2026/11/25/UDJOKEP3PJDGNDS47ZQYOHHDSE/",
   "https://www.etoday.co.kr/news/view/2652893",
   "https://www.khan.co.kr/article/202611251539001",
@@ -2999,19 +2989,19 @@
   "http://www.worktoday.co.kr/news/articleView.html?idxno=93512",
   "https://www.mk.co.kr/article/12230089",
   "https://economist.co.kr/article/view/ecn202612090051",
-  "https://news.tf.co.kr/read/economy/2399059.htm"
+  "https://news.tf.co.kr/read/economy/2399059.htm",
+  "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950386.html",
+  "http://www.whitepaper.co.kr/news/articleView.html?idxno=269614",
+  "https://www.kyosu.net/news/articleView.html?idxno=213481",
+  "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502582",
+  "https://www.cstimes.com/news/articleView.html?idxno=731311",
+  "https://www.jasm.co.kr/news/view/327873/?sc=Naver",
+  "https://www.inews365.com/news/article.html?no=947374",
+  "http://www.newstomato.com/ReadNews.aspx?no=1323630&inflow=N",
+  "https://www.businesspost.co.kr/BP?command=article_view&num=454098",
+  "https://www.moneystorm.kr/news/articleView.html?idxno=9377"
  ],
  "seen_titles": [
-  "[속보]최태원측,노소영화해권고요청거부에\"진정성의심유감\"",
-  "[속보]최태원측\"노소영진정성의심에유감…원만한해결찾겠다\"",
-  "'V리그데뷔'호키,1라운드MVP선정…여자부최정민도첫수상",
-  "노소영,최태원화해권고요청거부…\"진정성있다면상고취하\"外[오...",
-  "노소영,최태원회장에'상고취하'요구—9천440억원재산분할소송...",
-  "[속보]최태원측,노소영화해권고거부에“진정성폄훼유감”",
-  "[속보]최태원측,노소영화해권고요청거부에“진정성의심유감”",
-  "노소영\"다줄거면상고취하\"…최태원에거부",
-  "최태원'9440억'제안…노소영은판결확정요구",
-  "용인특례시의회문화복지위원회,3개구보건소행정사무감사",
   "최태원측,노소영'화해권고거부'에유감...\"동의땐금주에도종결\"",
   "노소영,SK최태원화해권고요청거부…\"진정성있다면상고취하해야...",
   "[이슈+]최태원9940억다주겠다는데‥노소영은거절,왜?",
@@ -6001,7 +5991,17 @@
   "최태원\"기업성장막는규제구조바꿔야…질적성장에보상필요\"",
   "최태원“기업커질수록강한규제”...자산규모차등규제개선해야",
   "최태원“자산규모로대기업정의하는방식옳지않아…질적성장에보...",
-  "최태원\"기업규제득실따져야\"…성장부담완화촉구"
+  "최태원\"기업규제득실따져야\"…성장부담완화촉구",
+  "최태원,성장꺼리는피터팬증후군에일침…\"기업규모별차등규제...",
+  "최태원\"자산규모로대기업정의옳지않아\"규제개편촉구",
+  "머리맞댄대한상의·대구권대학총장들…\"기업현장공유·대학AI전...",
+  "최진식중견련회장\"성장사다리복원해야글로벌선도기업나온다\"",
+  "최태원\"성장할수록지원축소하고규제늘어\"…자산기준대기업정의...",
+  "최태원\"자산규모로대기업정의바꿔야…규제효과분석필요\"",
+  "63회무역의날,충북수출기업과무역인'화합의장'",
+  "최태원“자산규모로대기업정의…옳지않아”",
+  "최태원대한상의회장기업규제손질촉구,\"자산으로대기업정의옳...",
+  "[비즈인사이트]최태원\"반도체빼면성장률2%남짓\"…기업클수록규..."
  ],
  "recent_sigs": [
   [
@@ -6067,9 +6067,13 @@
   [
    "2026-12-09T17:00:37.973588+09:00",
    "태원이 방파제 벌써 소진 20조원 샀어"
+  ],
+  [
+   "2026-12-09T17:20:18.950870+09:00",
+   "남짓 반도체 기업 성장률 클수록 빼면"
   ]
  ],
- "last_run": "2026-12-09T17:10:32.359347+09:00",
+ "last_run": "2026-12-09T17:20:33.400884+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
