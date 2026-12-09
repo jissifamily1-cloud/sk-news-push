@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newsis.com/view/NISX20261125_0003882673",
-  "https://news.tf.co.kr/read/life/2393374.htm",
-  "https://www.mdtoday.co.kr/news/articleView.html?idxno=627696",
-  "http://www.newstomato.com/ReadNews.aspx?no=1321845&inflow=N",
-  "https://www.obsnews.co.kr/news/articleView.html?idxno=1544925",
-  "https://www.thereport.co.kr/news/articleView.html?idxno=93727",
   "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=923049",
   "https://www.seoul.co.kr/news/society/law/2026/11/25/20261125500250?wlog_tag3=naver",
   "http://www.iminju.net/news/articleView.html?idxno=173080",
@@ -2999,15 +2993,15 @@
   "https://www.kyeonggi.com/article/20261209580585",
   "https://news.skbroadband.com/news/articleView.html?idxno=245577",
   "https://www.dongponews.net/news/articleView.html?idxno=62191",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=305952"
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=305952",
+  "https://www.socialvalue.kr/news/view/1065605261074502",
+  "http://www.jndn.com/article.php?aid=1796808637444679011",
+  "https://www.nspna.com/news/?newsid=839889",
+  "https://www.hankyung.com/article/2026120900561",
+  "https://www.eroun.net/news/articleView.html?idxno=98155",
+  "https://www.ccdn.co.kr/news/articleView.html?idxno=1116670"
  ],
  "seen_titles": [
-  "최태원측,화해권고거부에\"착잡한심경…원만한해결노력할것\"",
-  "노소영화해권고요청거부에…최태원측\"진정성의심유감\"",
-  "최태원회장,노소영측화해거부에\"진정성폄훼유감…원만한해결...",
-  "[충남도의회브리핑2]‘제2차수도권공공기관지방이전’충남우선...",
-  "횡성군,안흥·공근·강림의용소방대에순찰차량3대지원",
-  "횡성군,의용소방대순찰차량3대전달…1억2000만원투입",
   "\"시간당30㎜이상,하루강우량160㎜이상일때주민대피\"",
   "최태원측\"대승적취지화해권고폄훼에깊은유감\"",
   "노소영,최태원화해권고거부…\"상고취하하라\"",
@@ -6001,7 +5995,13 @@
   "최종현경기도의원,전국광역단체최초도립동물병원설립방안모색...",
   "추경호시장'러브콜'·최태원회장\"과감한도전필요\"",
   "최태원,\"대기업평가기준바꿔야\"...매출·자산에서질적성장으로",
-  "최태원회장\"국민경제에도움되는성장기업에규제를더완화해야\""
+  "최태원회장\"국민경제에도움되는성장기업에규제를더완화해야\"",
+  "최태원“자산규모로대기업구분재검토”…기업성장막는‘계단식...",
+  "적십자전남광주지사RCY위원회,신규위원위촉·감사패",
+  "[의회브리핑]경기도의회,제12대전반기의회사편찬위출범…2027년12...",
+  "HD현대·SK,취약층아동주거개선확대",
+  "추경호대구시장,최태원SK그룹회장만나대구투자확대요청",
+  "충북수출신기록행진...역대최대실적'자축'"
  ],
  "recent_sigs": [
   [
@@ -6107,9 +6107,13 @@
   [
    "2026-12-09T18:30:30.814957+09:00",
    "회장 국민경제에 완화해야 기업에 성장 도움되는 규제를"
+  ],
+  [
+   "2026-12-09T18:40:19.148507+09:00",
+   "자축 충북 실적 역대 신기록 수출 행진"
   ]
  ],
- "last_run": "2026-12-09T18:30:46.357515+09:00",
+ "last_run": "2026-12-09T18:40:33.718870+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
@@ -6516,6 +6520,7 @@
   "bzeronews.com": "공뉴스",
   "livesnews.com": "라이브뉴스",
   "ccdailynews.com": "충청일보",
-  "news.skbroadband.com": "B tv news"
+  "news.skbroadband.com": "B tv news",
+  "ccdn.co.kr": "충청매일"
  }
 }
