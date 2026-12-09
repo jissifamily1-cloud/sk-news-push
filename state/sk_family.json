@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://news.tf.co.kr/read/life/2393037.htm",
-  "http://www.metroseoul.co.kr/article/20261124500751",
-  "http://www.joseilbo.com/news/news_read.php?uid=580387&class=32",
-  "http://enews.imbc.com/News/RetrieveNewsInfo/525962",
-  "https://www.the-today.com/news/articleView.html?idxno=94068",
-  "https://www.news1.kr/politics/president/6365187",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008862523&plink=ORI&cooper=NAVER",
   "https://www.asiatoday.co.kr/kn/view.php?key=20261125010009601",
   "https://www.tenasia.co.kr/article/2026112584364",
@@ -2999,15 +2993,15 @@
   "https://www.jnilbo.com/news/articleView.html?idxno=90000091465",
   "http://www.seouleconews.com/news/articleView.html?idxno=94971",
   "http://www.consumernews.co.kr/news/articleView.html?idxno=770079",
-  "https://www.ekn.kr/web/view.php?key=20261209026180409"
+  "https://www.ekn.kr/web/view.php?key=20261209026180409",
+  "https://www.inthenews.co.kr/news/article.html?no=95663",
+  "https://www.newsis.com/view/NISX20261209_0003901549",
+  "http://www.consumernews.co.kr/news/articleView.html?idxno=770073",
+  "http://www.newstomato.com/ReadNews.aspx?no=1323524&inflow=N",
+  "https://www.chosun.com/economy/industry-company/2026/12/09/QKIVRQX2ONEBRA7MIYOCH3ZEZI/",
+  "https://www.pointdaily.co.kr/news/articleView.html?idxno=329268"
  ],
  "seen_titles": [
-  "[류준형의시선전환]세계최강일군한국기업,이제오너리더십힘실...",
-  "딘딘,어머니'미우새'하차속사정최초공개..\"母보다먼저통보받아...",
-  "'스피드퀸'최민정·전이경맞대결",
-  "스피드퀸최민정,국대일일감독출격",
-  "전이경,최민정과'감독대감독'맞대결…\"너네다엄살이냐\"('스피드...",
-  "'쇼트트랙간판'최민정,일일감독된다[스피드퀸]",
   "젠슨황엔비디아CEO,타운홀미팅서임직원에사과",
   "최태원·정의선·신동빈,알짜사업판다···미래투자위해자산재편",
   "최종현강원도의원,도립극단예산·지역서점활성화감액‘소극행정’...",
@@ -6001,7 +5995,13 @@
   "한국여자쇼트트랙계주팀,2026ANOC어워즈최우수여자팀선정",
   "SK그룹,AI투자넘어수익창출로…CEO50여명머리맞댄다",
   "이재용·최태원,내년1월7일광주행유력…호남메가프로젝트속도",
-  "최태원,수도권·호남·영남잇는다…AI산업기반확장"
+  "최태원,수도권·호남·영남잇는다…AI산업기반확장",
+  "HD현대1%나눔재단·대한상의,아동복지시설환경개선나서",
+  "'올림픽금빛질주'여자쇼트트랙계주대표팀,ANOC어워즈수상",
+  "최종현학술원\"한국AI반도체,칩넘어시스템경쟁력확보해야\"",
+  "최종현학술원“한국AI반도체,시스템통합역량부족”",
+  "최종현학술원“한국반도체,선수는있지만팀없어…기업들역량집...",
+  "[2026결산-재계]재계의선택...보상·투자·승계·빅딜"
  ],
  "recent_sigs": [
   [
@@ -6095,9 +6095,13 @@
   [
    "2026-12-09T10:40:20.232137+09:00",
    "확장 AI 잇는다 수도권 산업기반 영남 호남"
+  ],
+  [
+   "2026-12-09T10:50:19.753656+09:00",
+   "선택 승계 재계의 투자 보상 빅딜"
   ]
  ],
- "last_run": "2026-12-09T10:40:34.357266+09:00",
+ "last_run": "2026-12-09T10:50:32.355869+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
