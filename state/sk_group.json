@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.startuptoday.co.kr/news/articleView.html?idxno=821112",
-  "https://m.sports.naver.com/basketball/article/065/0000305786",
-  "https://www.sportsworldi.com/newsView/20261207517194",
-  "https://www.nbntv.co.kr/news/articleView.html?idxno=4028564",
-  "http://www.inews24.com/view/2034821",
   "https://www.namdonews.com/news/articleView.html?idxno=931586",
   "https://biz.heraldcorp.com/article/10961733",
   "https://www.dt.co.kr/article/12099383",
@@ -2999,14 +2994,14 @@
   "http://www.kjdaily.com/article.php?aid=1796787726694934276",
   "https://www.tokenpost.kr/news/blockchain/451873",
   "https://dealsite.co.kr/articles/174356",
-  "http://www.nongaek.com/news/articleView.html?idxno=97787"
+  "http://www.nongaek.com/news/articleView.html?idxno=97787",
+  "https://sateconomy.co.kr/news/view/1065582348033542",
+  "https://sateconomy.co.kr/news/view/1065580978231480",
+  "http://www.kjdaily.com/article.php?aid=1796787321694935276",
+  "https://www.newstopkorea.com/ko-kr/articles/49608",
+  "http://www.smedaily.co.kr/news/articleView.html?idxno=367259"
  ],
  "seen_titles": [
-  "中메모리추격빨라졌다…CXMT,예상깨고HBM3E수율40%",
-  "중국메모리의반격시작됐나…SK하이닉스·삼성전자기술격차시험대",
-  "‘슈퍼사이클’낙수효과있다는데…‘삼전닉스’밖은여전히한파",
-  "그늘드리우는'반도체슈퍼사이클'…오픈AI·엔비디아·솔리다임연이...",
-  "[심층]'증시구원투수'증안펀드,증권사연말곳간도채울까",
   "[웜업터뷰]조상현감독이강조한것“시작부터우리걸해야한다”",
   "‘농구꿈나무들과함께한하루’SK,서울시교육청과재능기부행사",
   "SK에코플랜트,지속가능경영전문평가기관으로부터성과호평",
@@ -6001,25 +5996,14 @@
   "삼성전자거래6.77%↓·SK하이닉스34.46%↓…현대모비스4배로",
   "[로빈후드온체인]릴슈럽거래대금이하루만에12배로뛰어...스페이...",
   "삼전닉스목표주가줄하향…2028년공급확대경고",
-  "SK하이닉스,'떼돈'벌이오래갈듯…최고신용등급'AAA'도눈앞"
+  "SK하이닉스,'떼돈'벌이오래갈듯…최고신용등급'AAA'도눈앞",
+  "[포토]SK텔레콤,‘6G비전페스트2026’서AI기지국기반산업안전...",
+  "[포토]‘6G비전페스트2026’…배경훈·박찬대·통신3사대표한자리...",
+  "삼성공조상한가·케이엔솔20%급등…냉각주강세",
+  "HB인베스트,80억투자한피지티IPO…지분가치최대125억",
+  "해커에뚫린클라우드…전산업비상"
  ],
  "recent_sigs": [
-  [
-   "2026-12-09T06:51:12.908439+09:00",
-   "셧다운이 제조업 보안 격차 LG엔솔 드러낸"
-  ],
-  [
-   "2026-12-09T06:51:12.908439+09:00",
-   "LG유플러스 KT 1위 SK텔레콤 12월 상장기업 뒤쫓 통신"
-  ],
-  [
-   "2026-12-09T06:51:12.908439+09:00",
-   "제한 경계감 기술주 반등에도 상승폭 FOMC 코스피"
-  ],
-  [
-   "2026-12-09T06:51:12.908439+09:00",
-   "코스피에 우군될듯 MS 바닥 뉴욕증시 다지는 반등한"
-  ],
   [
    "2026-12-09T07:01:38.128286+09:00",
    "to bring convenience businesses govern consumers AI headaches agents"
@@ -7023,9 +7007,17 @@
   [
    "2026-12-09T12:51:11.658544+09:00",
    "갈듯 신용등급 SK하이닉스 눈앞 최고 오래 벌이 AAA 떼돈"
+  ],
+  [
+   "2026-12-09T13:01:26.179458+09:00",
+   "IPO 지분가치 125억 HB인베스트 투자한 80억 피지티"
+  ],
+  [
+   "2026-12-09T13:01:26.179458+09:00",
+   "비상 전산업 뚫린 해커에 클라우드"
   ]
  ],
- "last_run": "2026-12-09T12:51:27.577166+09:00",
+ "last_run": "2026-12-09T13:01:34.323792+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
