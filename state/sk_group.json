@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.datanet.co.kr/news/articleView.html?idxno=300988",
-  "https://www.ajunews.com/view/20261208081358246",
-  "https://www.epnc.co.kr/news/articleView.html?idxno=410874",
-  "http://www.seouleconews.com/news/articleView.html?idxno=95504",
-  "https://www.edaily.co.kr/News/Read?newsId=02246806645676552&mediaCodeNo=257",
-  "https://www.mk.co.kr/article/12228579",
   "https://www.viva100.com/article/20261208500341",
   "https://dealsite.co.kr/articles/174137",
   "https://www.imaeil.com/page/view/2026120810031295066",
@@ -2999,15 +2993,15 @@
   "http://www.sisacast.kr/news/articleView.html?idxno=102995",
   "https://www.incheonilbo.com/news/articleView.html?idxno=1339043",
   "https://www.idaegu.co.kr/news/articleView.html?idxno=567837",
-  "https://www.hankyung.com/article/2026120993076"
+  "https://www.hankyung.com/article/2026120993076",
+  "https://www.kfenews.co.kr/news/articleView.html?idxno=669700",
+  "http://www.yonhapnewstv.co.kr/news/MYH20261209201649qW2",
+  "https://www.khan.co.kr/article/202612092016015",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=892350",
+  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086239",
+  "http://www.cctimes.kr/news/articleView.html?idxno=941583"
  ],
  "seen_titles": [
-  "국산AI칩활용본격화…SKT,리벨리온NPU심는다",
-  "\"저리대출부터수출보증까지\"…SK하이닉스,협력사금융지원확대",
-  "[개장시황]코스피,반도체고점우려에2%대하락출발…장중상승전...",
-  "자사주소각의무화9개월…상장사75%한주도안없앴다",
-  "제논,'제6회AI익스피리언스데이'개최···\"AI로일하는조직으로...",
-  "\"AI를현실로만드는6G\"…과기정통부,6G비전페스트개최",
   "中YMTC,낸드출하량세계3위굳혔다…키옥시아·마이크론추월",
   "코스피,美AI주급락영향에도상승세…삼전닉스1%대약세",
   "배경훈\"6G는AI확산핵심인프라\"…차세대기술한자리에",
@@ -6001,37 +5995,15 @@
   "[경제돋보기]AI3대강국꿈꾸는한국,어디까지왔을까",
   "[경기반도체RE100의길]3.'제약해소'지방정부역할중요",
   "[사설]'AI시티대구'뒷받침할인재양성서둘러야",
-  "\"하이닉스팔고삼성전자사라\"…연말주가올릴숨은매수세[분석+]"
+  "\"하이닉스팔고삼성전자사라\"…연말주가올릴숨은매수세[분석+]",
+  "SK증권,한국의경영대상ESG부문대상",
+  "코스피,1%대하락마감…'슈퍼목요일'경계감",
+  "오픈AI한국대표에정기현씨",
+  "이상일용인특례시장,경강선연장신규사업반영촉구…JTX연계추진",
+  "이상일용인특례시장경강선연장신규사업반영건의",
+  "충북71개사수출의탑…400억불견인"
  ],
  "recent_sigs": [
-  [
-   "2026-12-09T14:11:13.059297+09:00",
-   "예상보다 메모리 추격 HBM 빠르다 초격차 시험대"
-  ],
-  [
-   "2026-12-09T14:11:13.059297+09:00",
-   "현대차 이어진다 조선 저평가 진단에 반사이익 기아 원화"
-  ],
-  [
-   "2026-12-09T14:11:13.059297+09:00",
-   "만들자 출입증을 AI비서들의"
-  ],
-  [
-   "2026-12-09T14:11:13.059297+09:00",
-   "트였다 리밸런싱 지분 매각 인천석화 숨통"
-  ],
-  [
-   "2026-12-09T14:11:13.059297+09:00",
-   "선점 효성중공업 경쟁 변압기 기술 반도체 4년 시장 선점한"
-  ],
-  [
-   "2026-12-09T14:11:13.059297+09:00",
-   "구글 월드컵도 정체는 올해 한국 1위 꺾은 검색어 휩쓴"
-  ],
-  [
-   "2026-12-09T14:11:13.059297+09:00",
-   "건전성 관리는 우리투자증권 날개 1조원 IB 숙제 수혈에"
-  ],
   [
    "2026-12-09T14:22:35.241421+09:00",
    "내년 보다 한국 포인트 성장률 전망 낮아 한은"
@@ -6975,9 +6947,13 @@
   [
    "2026-12-09T20:11:10.369702+09:00",
    "삼성전자 숨은 하이닉스 매수세 팔고 사라 연말 주가 올릴"
+  ],
+  [
+   "2026-12-09T20:21:06.758945+09:00",
+   "400억불 충북 견인 수출의 71개사"
   ]
  ],
- "last_run": "2026-12-09T20:11:28.973984+09:00",
+ "last_run": "2026-12-09T20:21:13.037628+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
