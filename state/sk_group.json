@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.dailian.co.kr/news/view/1724911/?sc=Naver",
-  "https://www.daejonilbo.com/news/articleView.html?idxno=2319471",
-  "https://www.dailian.co.kr/news/view/1724935/?sc=Naver",
-  "https://www.peoplewatch.co.kr/article/view/ppw202612090005",
-  "https://www.asiatoday.co.kr/kn/view.php?key=20261209010003363",
   "https://www.jnilbo.com/news/articleView.html?idxno=90000091410",
   "https://www.nextdaily.co.kr/news/articleView.html?idxno=255821",
   "https://www.mt.co.kr/tech/2026/12/09/2026120908552834285",
@@ -2999,14 +2994,14 @@
   "https://www.the-today.com/news/articleView.html?idxno=94906",
   "https://daily.hankooki.com/news/articleView.html?idxno=1434462",
   "https://www.businesspost.co.kr/BP?command=article_view&num=454233",
-  "https://www.the-today.com/news/articleView.html?idxno=94905"
+  "https://www.the-today.com/news/articleView.html?idxno=94905",
+  "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024682",
+  "https://www.thebigdata.co.kr/view.php?ud=202612101623375140d0a8833aad_23",
+  "https://www.nocutnews.co.kr/news/6620344",
+  "https://www.jnilbo.com/news/articleView.html?idxno=90000092144",
+  "https://www.incheonilbo.com/news/articleView.html?idxno=1339120"
  ],
  "seen_titles": [
-  "코스피,FOMC앞두고장초반약세…코스닥1%대↓",
-  "코스피,美금리결정앞두고‘제동’…외인·기관매도[시황]",
-  "코스피,외국인·기관매도에1.8%하락출발…삼성전자·SK하이닉스약...",
-  "\"한국AI반도체,선수는있지만팀이없다...엔비디아넘으려면\"",
-  "영업보다기술…대기업임원지형이바뀌었다",
   "부천대장산단조성순항…SK이노베이션·하이닉스R&D센터건축허가...",
   "코스피,'슈퍼목요일'앞두고약세…삼성전자·SK하이닉스동반하락",
   "SKT,6G무대서'AI품은통신망'기술력과시",
@@ -6001,7 +5996,12 @@
   "[NZSIINDEX]2026년12월9일…코스피5,260선하락,미국증시혼조세,...",
   "SK하이닉스,말레이시아에메모리후공정설비구축",
   "SK하이닉스,말레이시아에범용메모리후공정생산시설구축추진",
-  "최태원재산분할과별개…SK300억유입의혹재부상"
+  "최태원재산분할과별개…SK300억유입의혹재부상",
+  "[오피셜]'카타르월드컵16강주역'파울루벤투감독,한국전격컴백...",
+  "Sh수협은행,가산디지털금융센터더블역세권이전...11월'지점'관심도...",
+  "SK하이닉스,말레이시아에범용메모리후공정공장신설",
+  "2030년6월첫웨이퍼…호남반도체,초기용수는댐에서",
+  "[포토]\"농촌생명수지키자\""
  ],
  "recent_sigs": [
   [
@@ -7015,9 +7015,13 @@
   [
    "2026-12-10T20:01:26.483879+09:00",
    "별개 유입 재산분할과 의혹 300억 재부상 최태원"
+  ],
+  [
+   "2026-12-10T20:11:04.868547+09:00",
+   "지키자 생명수 농촌"
   ]
  ],
- "last_run": "2026-12-10T20:01:32.633350+09:00",
+ "last_run": "2026-12-10T20:11:10.370434+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
