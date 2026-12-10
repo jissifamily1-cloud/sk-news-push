@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "http://www.consumernews.co.kr/news/articleView.html?idxno=770042",
-  "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723518",
-  "https://www.sedaily.com/article/20124320",
-  "https://www.fnnews.com/news/202612081818278894",
-  "https://www.fnnews.com/news/202612081818033320",
-  "https://www.todayeconomic.com/news/article.html?no=33196",
   "https://www.ajunews.com/view/20261208155334200",
   "https://www.ajunews.com/view/20261208154431141",
   "http://www.gndomin.com/news/articleView.html?idxno=500213",
@@ -2999,15 +2993,15 @@
   "https://www.yna.co.kr/view/AKR20261210110300073?input=1195m",
   "https://www.impacton.net/news/articleView.html?idxno=31060",
   "https://www.fnnews.com/news/202612101314372926",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721895"
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721895",
+  "https://news.skbroadband.com/news/articleView.html?idxno=245429",
+  "http://www.newsprime.co.kr/news/article.html?no=758661",
+  "https://www.edaily.co.kr/News/Read?newsId=02965126645677208&mediaCodeNo=257",
+  "https://www.mk.co.kr/article/12230900",
+  "https://www.mk.co.kr/article/12230912",
+  "http://www.the-biz.co.kr/news/articleView.html?idxno=733200"
  ],
  "seen_titles": [
-  "[속보]'2026KBO골든글러브'유격수부문SSG박성한",
-  "SK하이닉스,中충칭법인지분매각설일축",
-  "SK하이닉스,협력사금융지원강화...대출문턱낮추고자금부담줄인...",
-  "최태원대한상의회장,대구상의서지역대학과AI인재양성협력모색",
-  "AI비관론커진월가…반도체눈높이줄줄이낮춰",
-  "증시반등시그널?ELW하루거래액한달새2배뛰었다",
   "서울·상하이미래산업맞손…오세훈,현지韓기업지원사격",
   "SK하이닉스고점때판ELS,16일만기평가…이대로면원금절반손실",
   "中HBM3E추격따돌리는삼성·SK…1년주기세대교체가속",
@@ -6001,7 +5995,13 @@
   "SK하이닉스,日도쿄대서첫테크세미나…韓日첨단기술교류확대",
   "물사용량공개하고전력망비용직접부담…美데이터센터연합,회원...",
   "美NIST양자내성암호검증확인,국내3사는?",
-  "메모리값꺾이면아이폰·맥도싸질까…애플가격인하가능성은"
+  "메모리값꺾이면아이폰·맥도싸질까…애플가격인하가능성은",
+  "최태원회장대구시청방문…AI인재육성등논의",
+  "아크릴,'美나스닥상장사'넷앱·크레도와AI데이터센터통합플랫폼...",
+  "코스피,3%대상승출발후상승폭축소…외인'팔자'전환",
+  "SK텔레콤,노타와AI모델20%경량화…첫응답속도17%개선해",
+  "美평가기관“단일종목·레버리지,올해나온최악의ETF”",
+  "외인·기관매도세,SK하이닉스에쏠렸다…한종목빼면코스피순매수"
  ],
  "recent_sigs": [
   [
@@ -6891,9 +6891,17 @@
   [
    "2026-12-10T13:31:21.633329+09:00",
    "인하 맥도 아이폰 싸질까 가능성은 꺾이면 메모리값 가격 애플"
+  ],
+  [
+   "2026-12-10T13:41:03.048540+09:00",
+   "평가기관 단일종목 ETF 올해 나온 레버리지 최악의"
+  ],
+  [
+   "2026-12-10T13:41:03.048540+09:00",
+   "종목 외인 빼면 매도세 코스피 순매수 SK하이닉스에 기관 쏠렸다"
   ]
  ],
- "last_run": "2026-12-10T13:31:42.971222+09:00",
+ "last_run": "2026-12-10T13:41:11.829756+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
