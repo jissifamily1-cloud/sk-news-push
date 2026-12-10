@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ytn.co.kr/_ln/0103_202612012148215556",
-  "https://www.news1.kr/local/gyeonggi/6372606",
-  "https://www.newsis.com/view/NISX20261201_0003891469",
-  "https://www.newsis.com/view/NISX20261201_0003889834",
-  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065617318224134",
   "https://www.fntoday.co.kr/news/articleView.html?idxno=400119",
   "https://www.esgeconomy.com/news/articleView.html?idxno=17529",
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8721170",
@@ -2999,14 +2994,14 @@
   "https://www.newsis.com/view/NISX20261210_0003903224",
   "https://www.etnews.com/20261210000194",
   "http://www.newsroad.co.kr/news/articleView.html?idxno=69274",
-  "https://www.segye.com/newsView/20261210507171?OutUrl=naver"
+  "https://www.segye.com/newsView/20261210507171?OutUrl=naver",
+  "http://www.newswatch.kr/news/articleView.html?idxno=82297",
+  "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723347",
+  "https://www.youthdaily.co.kr/news/article.html?no=231038",
+  "https://view.asiae.co.kr/article/2026121009144688319",
+  "https://www.joongang.co.kr/article/25486314"
  ],
  "seen_titles": [
-  "경찰,'서버폐기'황태선전KT보안실장등2명송치",
-  "'해킹서버고의폐기'전KT정보보안실장,검찰송치",
-  "'정원오후원금강요의혹'서울지하철간부들직위해제",
-  "\"아직얼굴도못봤는데\"…입사전회사에택배부터보낸신입",
-  "롯데하이마트,연말가전수요공략…징글부활·멤버십강화로고객접...",
   "한국AI거버넌스교육원최재용원장,'대한민국국민이알아야할AI윤리...",
   "아시아기관투자자,탄소감축넘어기업'기후전환능력'에투자한다",
   "유엔기후총회(COP31)‘빈손’폐막…네팔대홍수보상‘먼길’[취재...",
@@ -6001,7 +5996,12 @@
   "위철환선관위원장대행,'공추비의혹'특검참고인출석…묵묵부답",
   "이마트24,겨울딸기디저트5종순차출시…연말수요겨냥",
   "공정위,여전사약관30개불공정조항적발…금융소비자책임떠넘기기...",
-  "인천공항세관,불법리프팅의료기기밀수업자적발"
+  "인천공항세관,불법리프팅의료기기밀수업자적발",
+  "[핫이슈]CJ올리브영,무신사충돌에…과거제재'파묘'",
+  "[증권사경영리포트]'BK·WM편중'신한증권···IB·S&T수익고도화...",
+  "공정위,카드·캐피탈불공정약관30개적발…일방적책임면제·연회비...",
+  "여야극한대치에공정위‘민생입법’유탄…과징금상향'연내처리...",
+  "日치과총격…권총든85세韓국적환자,2달전부터치료불만"
  ],
  "recent_sigs": [
   [
@@ -6009,7 +6009,7 @@
    "올리자니 요금 걱정 풀리는 티빙 동결 가입자 이탈 웨이브"
   ]
  ],
- "last_run": "2026-12-10T11:01:14.421103+09:00",
+ "last_run": "2026-12-10T11:11:06.181953+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
