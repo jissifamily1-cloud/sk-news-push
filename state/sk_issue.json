@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8721170",
-  "https://www.businesspost.co.kr/BP?command=article_view&num=452789",
-  "https://www.esgeconomy.com/news/articleView.html?idxno=17521",
-  "https://www.etoday.co.kr/news/view/2650015",
-  "https://www.newspenguin.com/news/articleView.html?idxno=22483",
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=888074",
-  "https://www.segye.com/newsView/20261201516474?OutUrl=naver",
-  "http://www.rightknow.co.kr/news/articleView.html?idxno=35512",
-  "https://www.munhwa.com/article/11635530",
   "https://www.ytn.co.kr/_ln/0103_202612020524422287",
   "https://www.donga.com/news/Society/article/all/20261202/135125446/2",
   "https://www.hankookilbo.com/news/article/A2026120113570000421?did=NA",
@@ -2999,18 +2990,18 @@
   "https://view.asiae.co.kr/article/2026121009144688319",
   "https://www.joongang.co.kr/article/25486314",
   "http://www.inews24.com/view/2035939",
-  "https://www.newsworker.co.kr/news/articleView.html?idxno=518947"
+  "https://www.newsworker.co.kr/news/articleView.html?idxno=518947",
+  "https://www.pointe.co.kr/news/articleView.html?idxno=89147",
+  "http://www.koreastocknews.com/news/articleView.html?idxno=122784",
+  "http://www.nongaek.com/news/articleView.html?idxno=97796",
+  "https://www.joongangenews.com/news/articleView.html?idxno=570227",
+  "https://www.newsq.co.kr/news/articleView.html?idxno=501270",
+  "https://dgmbc.com/NewsArticle/878101",
+  "https://lawtalknews.co.kr/article/666779HY4K19",
+  "https://www.mt.co.kr/society/2026/12/10/2026121010224622877",
+  "https://news.tvchosun.com/site/data/html_dir/2026/12/10/2026121090117.html"
  ],
  "seen_titles": [
-  "유엔기후총회(COP31)‘빈손’폐막…네팔대홍수보상‘먼길’[취재...",
-  "당정'ESG공시의무화'연내입법추진,국회심사재개에적용범위·...",
-  "COP31합의불발요인된탄소포집논란...적응재원쟁점은?",
-  "푸아드칸“ESG검증,회계사독점안돼⋯전문가참여넓혀야”[인터...",
-  "\"빈손폐막COP31,약속도이행도없는껍데기\"",
-  "[호반Watch⑥]'벌떼입찰·일감몰아주기'꼬리표…김민성시험대",
-  "[경제단신]삼성전자플랙트그룹,MS어워드수상외",
-  "[RTK만평]4조원마일리지,얼마나사라졌는지는깜깜이",
-  "전광훈목사또구속갈림길…“교회돈102억,자유통일당에흘러갔나...",
   "[단독]'박하사사건'기대보다더딘수사...유족은'애간장'",
   "외국인인척연기…명품짝퉁단속도진화",
   "\"총성없는전쟁이었다\"…내란특검두특검보가돌아본'단죄의2년'[12...",
@@ -6001,7 +5992,16 @@
   "여야극한대치에공정위‘민생입법’유탄…과징금상향'연내처리...",
   "日치과총격…권총든85세韓국적환자,2달전부터치료불만",
   "SM·태영·사조공익법인공시오류…계열임원'아님',관계'이사장'",
-  "공정위,대형증권사6곳퇴직연금담합의혹현장조사…4곳은이달1년..."
+  "공정위,대형증권사6곳퇴직연금담합의혹현장조사…4곳은이달1년...",
+  "\"어떠한사유로든책임없다\"카드·캐피탈배짱약관30개적발…공정...",
+  "크라운제과,2년넘게과자값통제해공정위제재",
+  "엠디엠,딸회사에돈과일감전폭적'백업'…회사대물림행보?",
+  "카드·캐피탈사'배짱약관'제동...회사잘못에도고객에책임떠넘겨",
+  "무신사VS올리브영,갈등격화이유는?[뉴스Q]",
+  "'온라인최저판매가강제'크라운제과에과징금9,800만원",
+  "청산염에예비시어머니목숨잃어,30대여성1심무죄…공소청,항소...",
+  "'예비시모청산염살해'30대,무기징역구형…1심무죄뒤집힐까",
+  "'저가임플란트'광고로환자불법알선…경찰,치과·광고대행사200여..."
  ],
  "recent_sigs": [
   [
@@ -6009,7 +6009,7 @@
    "올리자니 요금 걱정 풀리는 티빙 동결 가입자 이탈 웨이브"
   ]
  ],
- "last_run": "2026-12-10T11:21:12.943711+09:00",
+ "last_run": "2026-12-10T11:31:09.012739+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
