@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=305808",
-  "https://www.yna.co.kr/view/AKR20261209077900008?input=1195m",
-  "https://www.newsis.com/view/NISX20261209_0003901623",
-  "http://www.sisacast.kr/news/articleView.html?idxno=102947",
-  "https://www.m-economynews.com/news/article.html?no=74171",
-  "https://www.industrynews.co.kr/news/articleView.html?idxno=91123",
-  "https://www.esgeconomy.com/news/articleView.html?idxno=17700",
-  "https://www.etnews.com/20261209000182",
-  "https://www.mstoday.co.kr/news/articleView.html?idxno=200734",
   "http://www.sisacast.kr/news/articleView.html?idxno=102949",
   "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950129.html",
   "https://www.eroun.net/news/articleView.html?idxno=98253",
@@ -2999,17 +2990,18 @@
   "https://www.dailypharm.com/user/news/345608?REFERER=NP",
   "https://www.sedaily.com/article/20125393",
   "https://www.hankyung.com/article/2026121027251",
-  "https://www.news1.kr/finance/general-stock/6383017"
+  "https://www.news1.kr/finance/general-stock/6383017",
+  "http://www.4th.kr/news/articleView.html?idxno=2123947",
+  "https://n.news.naver.com/mnews/article/077/0007264384",
+  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612090959126160561",
+  "https://n.news.naver.com/mnews/article/077/0007264397",
+  "https://www.yna.co.kr/view/AKR20261210193500007?input=1195m",
+  "https://www.yna.co.kr/view/AKR20261210193800007?input=1195m",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4449074",
+  "https://www.g-enews.com/view.php?ud=2026121106083714632bd56fbc3c_1",
+  "https://www.yna.co.kr/view/AKR20261210196900002?input=1195m"
  ],
  "seen_titles": [
-  "\"선수는있지만팀이없다\"…한국AI반도체,엔비디아넘을해법은",
-  "SK하이닉스·SKT·네이버40%돌파…30대그룹기술·연구임원급증",
-  "[게시판]SK증권,한국의경영대상ESG경영부문대상수상",
-  "최태원·정기선,대구아동원찾았다…취약계층아동주거환경개선나...",
-  "\"좋은칩만으론부족하다\"…최종현학술원,한국AI반도체시스템경쟁...",
-  "대기업17곳·딥테크스타트업77곳손잡고395억투자유치",
-  "30대그룹임원순증분59%가기술·연구…영업·마케팅제치고2위",
-  "엔지니어전성시대...30대그룹기술·연구임원10년간42%↑",
   "SK인텔릭스,폐플라스틱활용우산400여개제작…지역사회기부",
   "정부,16.4조투자빗장푼다…AI·반도체속도전",
   "SK인텔릭스,구성원200명참여'업사이클링우산'400개제작",
@@ -6001,7 +5993,15 @@
   "종근당,스타틴·에제생산확대…저용량위수탁까지거점넓혀",
   "HBM은韓·美,범용메모리는동남아…SK하이닉스의후공정재편[biz-플...",
   "'삼전닉스때문에우리만피봤다'…단단히뿔난이동네",
-  "'산타노쇼'우려되는연말증시…반등이끌수급,올핸'개미'차례"
+  "'산타노쇼'우려되는연말증시…반등이끌수급,올핸'개미'차례",
+  "뉴욕증시3%대폭락...AI투자위축·인플레공포",
+  "BulgariaEuropaLeagueSoccer",
+  "차세대전력ㆍ냉각기술선점…건설업계,AI데이터센터수주승부수",
+  "◇오늘의경기(11일)",
+  "◇내일의경기(12·13일)",
+  "[뉴욕증시-1보]AI자금난·추가긴축공포에급락…다우3.13%↓",
+  "LG에너지솔루션복구이후번진보안재점검…오창모공장제어모델시...",
+  "[OECD30년]③성장신화넘어다음30년…한국경제대전환과제"
  ],
  "recent_sigs": [
   [
@@ -6087,9 +6087,37 @@
   [
    "2026-12-11T06:11:21.035415+09:00",
    "개미 수급 산타 노쇼 올핸 증시 반등 차례 이끌 연말 우려되는"
+  ],
+  [
+   "2026-12-11T06:21:12.993425+09:00",
+   "냉각 건설업계 전력 AI 승부수 선점 기술 차세대 데이터센터 수주"
+  ],
+  [
+   "2026-12-11T06:21:12.993425+09:00",
+   "Soccer League Europa Bulgaria"
+  ],
+  [
+   "2026-12-11T06:21:12.993425+09:00",
+   "오늘의 경기 11일"
+  ],
+  [
+   "2026-12-11T06:21:12.993425+09:00",
+   "경기 13일 내일의"
+  ],
+  [
+   "2026-12-11T06:21:12.993425+09:00",
+   "긴축 추가 다우 급락 AI 자금난 공포에"
+  ],
+  [
+   "2026-12-11T06:21:12.993425+09:00",
+   "보안 복구 LG에너지솔루션 번진 재점검 모델 오창 이후 모공장 제어"
+  ],
+  [
+   "2026-12-11T06:21:12.993425+09:00",
+   "성장 한국 경제 과제 넘어 대전환 신화 다음 30년"
   ]
  ],
- "last_run": "2026-12-11T06:11:52.833204+09:00",
+ "last_run": "2026-12-11T06:21:34.221415+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
