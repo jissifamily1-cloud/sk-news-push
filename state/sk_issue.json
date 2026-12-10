@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://mpmbc.co.kr/NewsArticle/1548219",
-  "https://www.mt.co.kr/policy/2026/12/01/2026120110502881701",
-  "http://www.tongilnews.com/news/articleView.html?idxno=218421",
   "https://www.ytn.co.kr/_ln/0103_202612012148215556",
   "https://www.news1.kr/local/gyeonggi/6372606",
   "https://www.newsis.com/view/NISX20261201_0003891469",
@@ -2999,12 +2996,12 @@
   "https://news.jtbc.co.kr/article/NB12332287?influxDiv=NAVER",
   "https://biz.sbs.co.kr/article_hub/20000351919?division=NAVER",
   "https://www.viva100.com/article/20261210500383",
-  "https://www.newsis.com/view/NISX20261210_0003903224"
+  "https://www.newsis.com/view/NISX20261210_0003903224",
+  "https://www.etnews.com/20261210000194",
+  "http://www.newsroad.co.kr/news/articleView.html?idxno=69274",
+  "https://www.segye.com/newsView/20261210507171?OutUrl=naver"
  ],
  "seen_titles": [
-  "\"눈빛교환했다고간첩으로몰아\"..국가보안법폐지촉구",
-  "농식품부국립종자원장등19개개방형직위채용",
-  "\"적대와낙인의시대를끝내고,국가보안법을폐지하자!\"",
   "경찰,'서버폐기'황태선전KT보안실장등2명송치",
   "'해킹서버고의폐기'전KT정보보안실장,검찰송치",
   "'정원오후원금강요의혹'서울지하철간부들직위해제",
@@ -6001,7 +5998,10 @@
   "'피습자작극'정이한전후보에이어아버지도재판행…선거법위반기...",
   "검증안된'중고울쎄라'…23억원상당밀수적발",
   "23억원대불법울쎄라밀수적발…의료기기1615점국내유입시도",
-  "위철환선관위원장대행,'공추비의혹'특검참고인출석…묵묵부답"
+  "위철환선관위원장대행,'공추비의혹'특검참고인출석…묵묵부답",
+  "이마트24,겨울딸기디저트5종순차출시…연말수요겨냥",
+  "공정위,여전사약관30개불공정조항적발…금융소비자책임떠넘기기...",
+  "인천공항세관,불법리프팅의료기기밀수업자적발"
  ],
  "recent_sigs": [
   [
@@ -6009,7 +6009,7 @@
    "올리자니 요금 걱정 풀리는 티빙 동결 가입자 이탈 웨이브"
   ]
  ],
- "last_run": "2026-12-10T10:50:57.391647+09:00",
+ "last_run": "2026-12-10T11:01:14.421103+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
