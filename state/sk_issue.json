@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.kyeonggi.com/article/20261202580273",
-  "https://www.newsquest.co.kr/news/articleView.html?idxno=306342",
-  "https://www.livebiz.today/news/articleView.html?idxno=207170",
-  "http://www.inews24.com/view/2032997",
-  "http://www.inews24.com/view/2032963",
-  "http://www.smarttimes.co.kr/news/articleView.html?idxno=51113",
   "https://www.jasm.co.kr/news/view/327196/?sc=Naver",
   "https://www.sedaily.com/article/20121784",
   "https://cc.newdaily.co.kr/site/data/html/2026/12/02/2026120250204.html",
@@ -2999,15 +2993,15 @@
   "https://www.dailian.co.kr/news/view/1726312/?sc=Naver",
   "https://www.news1.kr/world/europe/6384099",
   "https://www.apnews.kr/news/articleView.html?idxno=3054075",
-  "http://www.4th.kr/news/articleView.html?idxno=2123986"
+  "http://www.4th.kr/news/articleView.html?idxno=2123986",
+  "https://www.kukinews.com/article/view/kuk202612110056?mtm_campaign=naver",
+  "https://www.swtvnews.com/news/newsview.php?ncode=1065593072262840",
+  "https://www.polinews.co.kr/news/articleView.html?idxno=750562",
+  "https://www.fntimes.com/html/view.php?ud=20261211145258749179ad43907_18",
+  "https://www.hankyung.com/article/202612114593g",
+  "http://www.ggmedinews.com/news/articleView.html?idxno=7119"
  ],
  "seen_titles": [
-  "공정위,납품대금선지급하며이자떼간하나로마트에과징금42억부과",
-  "결제하자마자사라진'취소버튼'…오타마톤판매사하미글로벌,다크패...",
-  "납품대금선지급하며이자떼가고자사물류센터미이용업체에수수료...",
-  "경기도,가맹점주단체활동이유로불이익의혹…교육서비스가맹본부...",
-  "상장사임원·PEF'결탁'⋯'미공개M&A'정보200억부당이득",
-  "M&A미공개정보로200억대'한탕'…상장사·PEF임원등11명적발",
   "상장사임원등M&A정보로200억대부당이득…11명적발",
   "인수정보미리알고성호전자주식매수…회사·PEF임원등200억대부...",
   "한날피고인된전·현직충북지사,시민단체\"부끄럽고참담\"",
@@ -6001,7 +5995,13 @@
   "소비자중심경영기업272곳…공정위,올해118곳지정",
   "우크라중앙은행총재사임…젤렌스키와갈등속독립성논란",
   "삼성'3900억반도체기술'빼돌려하이닉스납품시도…中진출도노렸...",
-  "가습기살균제참사SK·애경전대표파기환송심무죄"
+  "가습기살균제참사SK·애경전대표파기환송심무죄",
+  "CCM기업118곳신규·갱신지정…성북구도시관리공단등대통령표창",
+  "동서식품,소비자중심경영사업자3회연속지정",
+  "[2026유통입법결산①]납품대금은35일,배달수수료상한은왜해넘...",
+  "국고채이어퇴직연금'핀셋'…비상등켜진증권사들",
+  "\"하이닉스납품위해가짜명함도…\"대형로펌대표'구속기소'",
+  "\"가중되는의료분쟁·면허취소사례소개…초기대응과'의료사고특례..."
  ],
  "recent_sigs": [
   [
@@ -6013,7 +6013,7 @@
    "무죄 SK케미칼 살균제 대표 확정 애경산업"
   ]
  ],
- "last_run": "2026-12-11T15:10:58.134882+09:00",
+ "last_run": "2026-12-11T15:21:01.595779+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
