@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.aitimes.kr/news/articleView.html?idxno=43120",
-  "http://www.newsfc.co.kr/news/articleView.html?idxno=83079",
-  "https://www.ppss.kr/news/articleView.html?idxno=325745",
-  "https://www.getnews.co.kr/news/articleView.html?idxno=890143",
-  "https://www.100ssd.co.kr/news/articleView.html?idxno=215237",
-  "https://www.pointdaily.co.kr/news/articleView.html?idxno=329335",
-  "https://sports.donga.com/it/article/all/20261209/135168141/1",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512659",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000002987",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721639",
   "https://www.businesspost.co.kr/BP?command=article_view&num=454081",
   "https://www.etoday.co.kr/news/view/2658958",
   "https://www.mt.co.kr/policy/2026/12/09/2026120916334647701",
@@ -2999,19 +2989,19 @@
   "https://www.job-post.co.kr/news/articleView.html?idxno=244642",
   "https://vop.co.kr/A00001698008.html",
   "https://www.kyosu.net/news/articleView.html?idxno=213690",
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=893128"
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=893128",
+  "https://byline.network/?p=9004111222631613",
+  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086522",
+  "https://www.intn.co.kr/news/articleView.html?idxno=3000908",
+  "https://www.ddaily.co.kr/page/view/2026121111411144891",
+  "https://www.newstnt.com/news/articleView.html?idxno=733674",
+  "https://www.newsis.com/view/NISX20261211_0003905399",
+  "https://www.s-journal.co.kr/news/articleView.html?idxno=46241",
+  "https://www.sisajournal-e.com/news/articleView.html?idxno=425723",
+  "http://www.newstomato.com/ReadNews.aspx?no=1323859&inflow=N",
+  "https://www.job-post.co.kr/news/articleView.html?idxno=244658"
  ],
  "seen_titles": [
-  "반도체넘어냉각·에너지까지…삼성,AIDC토털솔루션기업도약",
-  "한국AI반도체,\"선수는있지만팀이없다\"…최종현학술원,칩넘어시...",
-  "'슈퍼목요일'앞두고코스피5260선...美FOMC기준금리발표주목",
-  "코스피,'슈퍼목요일'앞두고1.27%하락…외국인·기관1조3천억원매...",
-  "코스피,'슈퍼목요일'하루앞두고1%대↓…코스닥약보합",
-  "SK인텔릭스,구성원참여형'친환경봉사활동'전개…업사이클링우산...",
-  "'반도체쏠림'에흔들리는코스피,순환매가해법이다",
-  "“6G미래상공개”…이통사,AI네트워크경쟁",
-  "PBR0.8배미만기업겨냥…SK·삼성물산주주환원확대기대",
-  "200㎞밖로봇과가위바위보…AI품은6G[현장]",
   "통신망타고현실로나온AI…통신3사,미래6G청사진공개",
   "SK이노베이션,자회사SK인천석유화학지분50%비톨에매각추진",
   "메모리반도체‘슈퍼사이클’에먹구름…AI투자둔화우려확산",
@@ -6001,7 +5991,17 @@
   "SK하이닉스,120만원밑돌아…거래대금2조원넘어",
   "절대농지풀고기업에토지수용권한까지...초광역특구법에쏟아진우...",
   "한양대,2027학년도정시박람회현장",
-  "칩받기도전에돈부터…뒤바뀐반도체권력"
+  "칩받기도전에돈부터…뒤바뀐반도체권력",
+  "인핸스,AI에이전트운영체제‘AgentOS’GS인증1등급획득",
+  "[SK역할추적]①최태원글로벌AI협력·추형욱동남아사업…장용호...",
+  "미래에셋,'TIGER200커버드콜액티브'첫분배금주당188원지급",
+  "삼성반도체기술빼돌려SK하이닉스납품·중국진출구상까지…대형...",
+  "[특징주]외국인해성옵틱스·기관NH투자증권순매수…대한광통신은'...",
+  "에스엠국일,대진기계인수본계약체결…370억규모",
+  "해양쓰레기150포대수거…Sh수협은행,궁평항서바다살리기나섰다",
+  "[2026IT결산⑤]해킹후무선전쟁2년차···1월에뺏긴가입자못되...",
+  "삼성·SK,‘후공정조직’개편…패키징‘전쟁’",
+  "SK스퀘어,70만원아래로…장중낙폭7.66%"
  ],
  "recent_sigs": [
   [
@@ -6915,9 +6915,29 @@
   [
    "2026-12-11T13:51:12.027123+09:00",
    "전에 반도체 돈부터 권력 뒤바뀐 받기도"
+  ],
+  [
+   "2026-12-11T14:01:27.971121+09:00",
+   "에스엠국일 인수 대진기계 370억 체결 규모 본계약"
+  ],
+  [
+   "2026-12-11T14:01:27.971121+09:00",
+   "궁평항서 바다 수거 나섰다 살리기 해양쓰레기 150포대 Sh수협은행"
+  ],
+  [
+   "2026-12-11T14:01:27.971121+09:00",
+   "전쟁 뺏긴 무선 가입자 2년 해킹 1월에"
+  ],
+  [
+   "2026-12-11T14:01:27.971121+09:00",
+   "전쟁 패키징 후공정 개편 삼성"
+  ],
+  [
+   "2026-12-11T14:01:27.971121+09:00",
+   "아래로 SK스퀘어 낙폭 장중 70만원"
   ]
  ],
- "last_run": "2026-12-11T13:51:30.003454+09:00",
+ "last_run": "2026-12-11T14:01:44.412378+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
