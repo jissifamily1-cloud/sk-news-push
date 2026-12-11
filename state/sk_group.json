@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074858",
-  "https://www.fetv.co.kr/news/articleView.html?idxno=315126",
-  "http://www.ftoday.co.kr/news/articleView.html?idxno=371699",
-  "https://www.womentimes.co.kr/news/articleView.html?idxno=108697",
   "https://biz.heraldcorp.com/article/10965115",
   "https://www.cstimes.com/news/articleView.html?idxno=731429",
   "https://www.bizwork.co.kr/news/articleView.html?idxno=421650",
@@ -2999,13 +2995,13 @@
   "https://www.mt.co.kr/industry/2026/12/12/2026121109570819810",
   "https://www.jemin.com/news/articleView.html?idxno=851327",
   "https://www.sedaily.com/article/20125873",
-  "https://www.womennews.co.kr/news/articleView.html?idxno=285615"
+  "https://www.womennews.co.kr/news/articleView.html?idxno=285615",
+  "https://www.gpkorea.com/news/articleView.html?idxno=149501",
+  "http://www.joseilbo.com/news/news_read.php?uid=581658&class=42",
+  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065565102335778",
+  "https://www.sedaily.com/article/20125828"
  ],
  "seen_titles": [
-  "삼성물산주거플랫폼‘홈닉’,도입건설사25곳으로확대…대광건영...",
-  "AI인프라‘정점론’흔든브로드컴…AI반도체매출3배,삼성·SK도강...",
-  "라우프,SKT와진행한독립운동가추모캠페인으로디지털광고대상수...",
-  "삼성물산,대광건영과홈닉협약…도입사1년새두배",
   "SKT,노타와'A.XK2'경량화…\"AI응답속도·처리효율↑\"",
   "SKT,독자파운데이션'A.XK2'경량화추진...AI응답속도·처리효율...",
   "매파연준에도달리는코스피…美반도체주훈풍에5400선회복[투자360...",
@@ -6001,7 +5997,11 @@
   "HBM만으론부족하다…AI시대낸드의재발견[이슈속으로]",
   "마이크론,자사주매입규제해제에주목…351억달러규모주주환원여...",
   "네타냐후퇴진에유가6%급락...나스닥,반발매수에1%↑[데일리국제...",
-  "뉴욕증시,기술주반발매수유입혼조마감…나스닥1.1%↑"
+  "뉴욕증시,기술주반발매수유입혼조마감…나스닥1.1%↑",
+  "리센느,40주년'KBS연예대상'뜬다…인순이·성시경과나란히",
+  "반도체저가매수에나스닥1%대상승…유나이티드10%·브로드컴8%↑",
+  "뉴욕증시반도체4.24%급반등·유가77달러선추락…국내증시반도체·...",
+  "“10억싸게강남입성”…경매로눈돌리는강남갈아타기수요[집슐..."
  ],
  "recent_sigs": [
   [
@@ -6203,9 +6203,13 @@
   [
    "2026-12-12T07:21:13.337231+09:00",
    "뉴욕증시 유입 나스닥 혼조마감 기술주 반발매수"
+  ],
+  [
+   "2026-12-12T07:31:35.707026+09:00",
+   "입성 갈아타기 수요 돌리는 강남 집슐 10억 경매로 싸게"
   ]
  ],
- "last_run": "2026-12-12T07:21:18.922177+09:00",
+ "last_run": "2026-12-12T07:31:40.884870+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
