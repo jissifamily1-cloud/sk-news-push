@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.cnbnews.com/news/articleView.html?idxno=1012541",
-  "http://news.lghellovision.net/news/articleView.html?idxno=552137",
-  "https://www.newspim.com/news/view/20261126001072",
-  "https://www.newsinside.kr/news/articleView.html?idxno=5049205",
-  "https://www.mydaily.co.kr/page/view/2026091108292675160",
-  "https://www.sidae.com/article/2026112307470539205",
-  "https://www.ziksir.com/news/articleView.html?idxno=154799",
-  "https://www.seoul.co.kr/news/society/accident/2026/11/26/20261126500238?wlog_tag3=naver",
-  "https://www.slist.kr/news/articleView.html?idxno=785193",
-  "https://www.hankyung.com/article/202611273646g",
-  "https://biz.heraldcorp.com/article/10951123",
   "http://www.enewstoday.co.kr/news/articleView.html?idxno=2497473",
   "https://view.asiae.co.kr/article/2026112708214664313",
   "https://www.apnews.kr/news/articleView.html?idxno=3053618",
@@ -2999,20 +2988,20 @@
   "https://www.edaily.co.kr/News/Read?newsId=03437446645677536&mediaCodeNo=257",
   "https://www.edaily.co.kr/News/Read?newsId=03568646645677536&mediaCodeNo=257",
   "https://www.etoday.co.kr/news/view/2659963",
-  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612111601087920976"
+  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612111601087920976",
+  "https://www.newspim.com/news/view/20261211000980",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=306443",
+  "https://news.mtn.co.kr/article/2026121116441315196",
+  "https://www.yna.co.kr/view/AKR20261211142800002?input=1195m",
+  "https://www.mk.co.kr/article/12232127",
+  "https://www.mk.co.kr/article/12232125",
+  "https://news.unn.net/news/articleView.html?idxno=602394",
+  "https://daily.hankooki.com/news/articleView.html?idxno=1434825",
+  "https://www.mt.co.kr/industry/2026/12/11/2026121116504595657",
+  "https://www.mt.co.kr/industry/2026/12/11/2026121115011973677",
+  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086574"
  ],
  "seen_titles": [
-  "[전남광주소식]SK하이닉스광주군공항현장방문·담양군'첨단4지구...",
-  "전남광주,SK하이닉스경영진광주군공항직접둘러봤다",
-  "SK하이닉스경영진,광주군공항재방문···반도체투자실행논의",
-  "[이슈]SK하이닉스,광주군공항현장전격방문…반도체클러스터가속...",
-  "SK하이닉스경영진,광주군공항전격방문…호남권반도체클러스터'...",
-  "SK하이닉스경영진,광주군공항방문…호남반도체팹조성점검",
-  "SK하이닉스,광주군공항또찾았다…호남반도체클러스터투자‘현장...",
-  "SK하이닉스경영진,광주군공항방문…반도체부지점검",
-  "“속도전아닌전격전”SK하이닉스경영진,호남권반도체부지점검",
-  "SK하이닉스,광주군공항점검…반도체클러스터가속화",
-  "SK하이닉스경영진,광주군공항전격방문…반도체클러스터'가속'",
   "SK하이닉스,광주군공항전격방문…반도체클러스터'가속도'",
   "SK하이닉스,광주군공항찾아반도체집적단지논의",
   "국립대39곳양성평등평가…제주대·국립경국대·공주교대시상",
@@ -6001,7 +5990,18 @@
   "최태원,AI거품론일축…\"메모리반도체수요지속증가\"",
   "신현송\"주요국과반드시같은속도로금리올리는건아냐\"…최태원\"...",
   "최태원\"글로벌긴축속도,한은도동참하나\"⋯신현송\"꼭그렇진않아...",
-  "한은,“AI응용기업5년새29곳서124곳…시총은반도체가88%”"
+  "한은,“AI응용기업5년새29곳서124곳…시총은반도체가88%”",
+  "최태원\"AI와공조어디까지,완벽모델찾기보다시행착오거쳐야\"",
+  "[AI시대대담]재계·금융사령탑\"메모리수요무궁무진...이제'수익거...",
+  "최태원대한상의회장\"메모리반도체수요견고할수밖에없어\"",
+  "최태원금리인상질문에신현송\"집무실에호미뒀다\"(종합)",
+  "‘지능프리미엄’의붕괴…무엇이격차를만드나[신간]",
+  "“작심삼일,의지부족탓아니다”[신간]",
+  "김정옥이사장60억원희사로건국대새얼굴'영산그랜드홀'개관",
+  "최태원회장\"AI무궁무진한수요지속될것\"",
+  "'최태원의질문'오는16일출간…AI전략구상등담길듯",
+  "최태원\"AI수요무궁무진,메모리수요견조할수밖에없다\"",
+  "[SK역할추적]②최윤정그룹R&D지원·황용민AI사업…조동연독자..."
  ],
  "recent_sigs": [
   [
@@ -6051,9 +6051,13 @@
   [
    "2026-12-11T16:40:20.140771+09:00",
    "AI 지속 일축 증가 반도체 수요 메모리 거품론"
+  ],
+  [
+   "2026-12-11T17:00:36.135738+09:00",
+   "조동연 사업 독자 황용민 AI 지원"
   ]
  ],
- "last_run": "2026-12-11T16:50:29.088951+09:00",
+ "last_run": "2026-12-11T17:00:48.681405+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
