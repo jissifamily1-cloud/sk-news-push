@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.yna.co.kr/view/AKR20261202146200004?input=1195m",
-  "https://www.hdhy.co.kr/news/articleView.html?idxno=35794",
-  "https://www.newsway.co.kr/news/view?ud=2026120215503159719",
-  "https://www.nbntv.co.kr/news/articleView.html?idxno=4028320",
-  "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042913",
-  "https://www.starnewskorea.com/star/2026/12/02/2026120215353799902",
-  "https://www.newspost.kr/news/articleView.html?idxno=228040",
   "https://www.bntnews.co.kr/article/view/bnt202612020048",
   "https://www.fnnews.com/news/202612021237187103",
   "https://www.edaily.co.kr/News/Read?newsId=03647366645674584&mediaCodeNo=257",
@@ -2999,16 +2992,16 @@
   "https://www.sedaily.com/article/20125722",
   "https://www.busan.com/view/busan/view.php?code=2026121117124862331",
   "https://www.segye.com/newsView/20261211512921?OutUrl=naver",
-  "https://biz.chosun.com/topics/law_firm/2026/12/11/WRGI2CVJCZEUTLEIB6N5ZMMQIA/"
+  "https://biz.chosun.com/topics/law_firm/2026/12/11/WRGI2CVJCZEUTLEIB6N5ZMMQIA/",
+  "https://www.fashionbiz.co.kr/article/231802",
+  "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526375",
+  "https://news.bbsi.co.kr/news/articleView.html?idxno=4124329",
+  "http://www.newslock.co.kr/news/articleView.html?idxno=142374",
+  "https://www.news1.kr/local/gwangju-jeonnam/6384400",
+  "https://www.nocutnews.co.kr/news/6620667",
+  "https://www.ytn.co.kr/_ln/0103_202612111720114741"
  ],
  "seen_titles": [
-  "현직검사\"개정형소법,영장신청권침해\"권한쟁의심판청구",
-  "해경,해수부주요부서2곳압수수색",
-  "넥슨게임즈,디나미스원추가고소검토…개발자료유출공방",
-  "성호전자전·현직직원2명조사대상…대주주일가는혐의자명단에...",
-  "안철수,응급실압수수색때환자안전보장법안발의",
-  "'해외도피중출산'황하나,아이질문에\"잘크고있다\"..남편과마약...",
-  "성호전자,M&A미공개정보로200억원대부당이득…임원·PEF관계자적발",
   "[단독]캐시워크돈버는퀴즈정답12월2일",
   "우리銀,녹색여신2조원돌파...\"연간온실가스3만톤감축효과\"",
   "지분제한에막힌거래소빅딜…금가분리완화후규제‘자가당착’",
@@ -6001,7 +5994,14 @@
   "‘가습기살균제사태’SK케미칼·애경산업전대표,파기환송심무죄",
   "‘가습기살균제’SK케미칼·애경전대표파기환송심무죄…“인과관...",
   "‘가습기살균제’SK케미칼·애경前대표파기환송심서무죄",
-  "가습기살균제SK케미칼·애경前대표,파기환송심도무죄…法“옥시..."
+  "가습기살균제SK케미칼·애경前대표,파기환송심도무죄…法“옥시...",
+  "[해외리포트]디지털제품여권(DPP)발표눈앞···패션업계챌린지는...",
+  "뷰티왕좌놓고격돌한올리브영vs무신사…'입점방해'의혹에공정경...",
+  "공정위,2026년소비자중심경영우수기업포상수여",
+  "공정위,아디다스대리점법위반적발…과징금2억5500만원부과",
+  "장세일영광군수'딸금품수수'불송치…직권남용혐의송치예정",
+  "'가습기살균제'SK케미칼·애경전대표무죄…\"인과관계입증부족\"",
+  "'가습기살균제'SK케미칼·애경산업전대표파기환송심무죄"
  ],
  "recent_sigs": [
   [
@@ -6013,7 +6013,7 @@
    "파기환송심 면죄부 경영진 내고도 가습기살균제 98명 애경 사상자"
   ]
  ],
- "last_run": "2026-12-11T17:21:03.782666+09:00",
+ "last_run": "2026-12-11T17:31:13.410918+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
