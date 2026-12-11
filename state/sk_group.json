@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.greened.kr/news/articleView.html?idxno=357002",
-  "https://www.public25.com/news/articleView.html?idxno=60021",
-  "https://www.nocutnews.co.kr/news/6619705",
-  "http://www.newsroad.co.kr/news/articleView.html?idxno=69244",
-  "https://www.m-economynews.com/news/article.html?no=74212",
-  "https://www.news1.kr/industry/general-industry/6381614",
   "https://www.newsis.com/view/NISX20261210_0003902857",
   "https://www.getnews.co.kr/news/articleView.html?idxno=890183",
   "https://www.sidae.com/article/2026121007281059243",
@@ -2999,15 +2993,15 @@
   "https://www.starnewskorea.com/sports/2026/12/11/2026121119494826414",
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736724",
   "https://news.tvchosun.com/site/data/html_dir/2026/12/11/2026121190273.html",
-  "http://www.wemakenews.co.kr/news/view.php?no=27076"
+  "http://www.wemakenews.co.kr/news/view.php?no=27076",
+  "https://www.starnewskorea.com/sports/2026/12/11/2026121120012172696",
+  "https://www.obsnews.co.kr/news/articleView.html?idxno=1546848",
+  "https://www.energy-news.co.kr/news/articleView.html?idxno=230557",
+  "https://www.newscj.com/news/articleView.html?idxno=3456854",
+  "https://www.newsis.com/view/NISX20261211_0003906114",
+  "http://www.inews24.com/view/2036659"
  ],
  "seen_titles": [
-  "최용철소방청장“판교데이터센터화재안전현장점검”",
-  "[KFT모닝브리프]2026.12.10—오늘꼭알아야할국내외경제뉴스",
-  "최태원\"자산규모하나로대기업정의옳지않아\"…류진\"스케일업지...",
-  "뉴욕증시,美연준기준금리0.25%p인상혼조세...국제유가WTI0.34%↓",
-  "한준호청문회'D-Day'…거짓말논란뚫어낼까[오늘아침]",
-  "\"자사주매입족쇄풀렸다\"마이크론11%급등…반도체주일제히들썩",
   "뉴욕증시,연준금리인상에도혼조마감...마이크론11.1%급등",
   "美반도체보안지침개정…삼성·SK하이닉스공급망관리'과제'",
   "[오늘의증시]'슈퍼목요일'밝았다…美반도체훈풍에코스피반등기...",
@@ -6001,29 +5995,15 @@
   "[포토]박기량,김인영과호이짜프로젝트",
   "프로야구삼성,구자욱보상선수로좌완박시후지명",
   "\"삼전닉스버티면전원주처럼된다\"전문가의조언은",
-  "페이코·티딜이어기아샵까지…NHN보안망줄줄이뚫렸다"
+  "페이코·티딜이어기아샵까지…NHN보안망줄줄이뚫렸다",
+  "[포토]허훈'머리를써야해'",
+  "[비즈투데이]SK하이닉스,말레이시아에후공정거점추진",
+  "주유소기름값30주연속내려…휘발유-1.2원,경유-0.6원↓",
+  "두산家5세박상수·박상우,나란히상무승진",
+  "\"삼전닉스절대팔지마라\"…3억날려본전문가의조언",
+  "'해동기술상'문혁수LG이노텍사장\"부품넘어글로벌솔루션기업으로..."
  ],
  "recent_sigs": [
-  [
-   "2026-12-11T14:01:27.971121+09:00",
-   "에스엠국일 인수 대진기계 370억 체결 규모 본계약"
-  ],
-  [
-   "2026-12-11T14:01:27.971121+09:00",
-   "궁평항서 바다 수거 나섰다 살리기 해양쓰레기 150포대 Sh수협은행"
-  ],
-  [
-   "2026-12-11T14:01:27.971121+09:00",
-   "전쟁 뺏긴 무선 가입자 2년 해킹 1월에"
-  ],
-  [
-   "2026-12-11T14:01:27.971121+09:00",
-   "전쟁 패키징 후공정 개편 삼성"
-  ],
-  [
-   "2026-12-11T14:01:27.971121+09:00",
-   "아래로 SK스퀘어 낙폭 장중 70만원"
-  ],
   [
    "2026-12-11T14:11:04.193634+09:00",
    "지원 해양수도 선박 정착 3중 금융 퍼즐 해사법원까지 부산"
@@ -6815,9 +6795,17 @@
   [
    "2026-12-11T20:01:25.611327+09:00",
    "기아샵까지 NHN 줄줄이 티딜 이어 보안망 뚫렸다 페이코"
+  ],
+  [
+   "2026-12-11T20:11:02.096093+09:00",
+   "3억 조언 날려본 팔지 절대 전문가의 마라 삼전닉스"
+  ],
+  [
+   "2026-12-11T20:11:02.096093+09:00",
+   "LG이노텍 기업으로 넘어 솔루션 문혁수 부품 사장 글로벌 해동기술상"
   ]
  ],
- "last_run": "2026-12-11T20:01:33.076179+09:00",
+ "last_run": "2026-12-11T20:11:10.676310+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
