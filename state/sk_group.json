@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "http://www.spochoo.com/news/articleView.html?idxno=132873",
-  "https://www.job-post.co.kr/news/articleView.html?idxno=244285",
-  "https://www.mydaily.co.kr/page/view/2026121010112834683",
-  "https://mhnse.com/news/articleView.html?idxno=1731753",
-  "http://www.4th.kr/news/articleView.html?idxno=2123851",
-  "https://www.sisaon.co.kr/news/articleView.html?idxno=206835",
-  "https://www.todaykorea.co.kr/news/articleView.html?idxno=409986",
-  "https://biz.heraldcorp.com/article/10965150",
   "https://www.cnbnews.com/news/articleView.html?idxno=1027515",
   "http://www.4th.kr/news/articleView.html?idxno=2123849",
   "https://www.epnc.co.kr/news/articleView.html?idxno=411019",
@@ -2999,17 +2991,17 @@
   "https://www.newsis.com/view/NISX20261211_0003904824",
   "https://biz.sbs.co.kr/article_hub/20000352029?division=NAVER",
   "https://view.asiae.co.kr/article/2026121110490323374",
-  "https://www.yna.co.kr/view/AKR20261210162400065?input=1195m"
+  "https://www.yna.co.kr/view/AKR20261210162400065?input=1195m",
+  "http://www.osen.co.kr/article/G1112922408",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=892437",
+  "https://www.dt.co.kr/article/12100221",
+  "https://www.seoulfn.com/news/articleView.html?idxno=645627",
+  "https://www.slist.kr/news/articleView.html?idxno=789196",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4449286",
+  "https://www.news1.kr/realestate/general/6384084",
+  "https://www.seoulfn.com/news/articleView.html?idxno=645349"
  ],
  "seen_titles": [
-  "[건설브리핑]삼성물산·롯데건설·현대건설·DL이앤씨",
-  "SK,15일KT전서클로즈유어아이즈시투실시",
-  "\"문학에서마지막시즌,좋은추억으로남을수있게\"…SSG선수단이택...",
-  "[N잡앱테크]신한쏠퀴즈,12월10일오늘의퀴즈정답",
-  "[공식발표]'구자욱영입'SSG랜더스,최정에게주장완장맡겼다...\"문학...",
-  "'17년차'특수교사,아동학대고소…\"팔이물려도,머리가뜯겨도기다...",
-  "AI개발넘어유통시장선점경쟁…통신사새먹거리부상",
-  "SK어스온,독거노인돌봄공로로복지부장관표창…HJ중공업,친환경컨...",
   "[투데이's특징주]SK케미칼,자사주소각결정에6%대강세",
   "주유소사장님도전기차충전사업나선다…SK시그넷,주유소협회와맞손",
   "삼성물산주거플랫폼'홈닉',25개건설사도입",
@@ -6001,7 +5993,15 @@
   "\"지역취약층에온기를\"…SK바사,방한용품전달",
   "LG엔솔멈춘해킹…반도체·車도셧다운공포",
   "[칩톡]\"박리다매인줄알았는데\"…삼성·SK가떼어준일감에'귀한몸'...",
-  "부천FC,K리그1진출첫해에관중·후원도동반성장"
+  "부천FC,K리그1진출첫해에관중·후원도동반성장",
+  "구자욱308억이적이런후폭풍이!아끼던후배와생이별날벼락→삼성...",
+  "에이투시스,K-AI얼라이언스합류",
+  "마이크론,차량AI용D램샘플내놔…주가급등",
+  "[뉴욕증시]기술주반등'혼조',반도체4%↑···유가급락·항공주'훨...",
+  "부천FC,창단첫해성과공개...홈관중68%증가",
+  "매크로이벤트넘겼지만'불확실성'여전…오라클·마이크론실적'변수...",
+  "태국고속도로부터부르즈할리파까지…한눈에보는해외건설60년",
+  "中CXMT,HBM3E양산···韓반도체,진짜위협은'공급망자립'"
  ],
  "recent_sigs": [
   [
@@ -6259,9 +6259,21 @@
   [
    "2026-12-12T08:11:08.053276+09:00",
    "관중 동반 성장 K리그1 첫해에 부천FC 진출 후원도"
+  ],
+  [
+   "2026-12-12T08:21:04.302916+09:00",
+   "여전 변수 이벤트 불확실성 마이크론 넘겼지만 매크로 오라클 실적"
+  ],
+  [
+   "2026-12-12T08:21:04.302916+09:00",
+   "해외건설 한눈에 부르즈 60년 보는 태국 고속도로부터 할리파까지"
+  ],
+  [
+   "2026-12-12T08:21:04.302916+09:00",
+   "공급망 자립 진짜 CXMT 위협은 반도체 HBM3E 양산"
   ]
  ],
- "last_run": "2026-12-12T08:11:36.735325+09:00",
+ "last_run": "2026-12-12T08:21:14.920574+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
