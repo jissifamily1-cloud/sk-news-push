@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065586415880549",
-  "https://www.hinews.co.kr/view.php?ud=202612021314267213cd8b879b3c_48",
-  "http://www.thevaluenews.co.kr/news/view.php?idx=203922",
   "http://www.newsdream.kr/news/articleView.html?idxno=123495",
   "https://www.imaeil.com/page/view/2026120213125643275",
   "https://www.newsway.co.kr/news/view?ud=2026120212051354132",
@@ -2999,12 +2996,12 @@
   "https://www.mt.co.kr/society/2026/12/11/2026121107313255286",
   "https://www.fntoday.co.kr/news/articleView.html?idxno=405934",
   "http://www.yangsanilbo.com/news/articleView.html?idxno=129484",
-  "https://www.the-today.com/news/articleView.html?idxno=94928"
+  "https://www.the-today.com/news/articleView.html?idxno=94928",
+  "https://www.koreareport.co.kr/news/articleView.html?idxno=55805",
+  "https://www.ppss.kr/news/articleView.html?idxno=325920",
+  "https://www.the-today.com/news/articleView.html?idxno=94931"
  ],
  "seen_titles": [
-  "우리銀,녹색여신2조↑…저탄소전환금융지원확대",
-  "법한줄고쳐'18세이사'허용…민법·감독공백은그대로두고재단...",
-  "[유통레이더]CJ제일제당·매일유업·한샘,브랜드신뢰강화…광고대...",
   "한샘,'2026년도동반성장지수평가'우수등급획득…\"가구업계최초7...",
   "하나로마트운영농협유통,납품업체상대'갑질'로과징금42억",
   "M&A내부정보로200억대부당이득…상장사·PEF임원등11명적발",
@@ -6001,10 +5998,18 @@
   "\"키우고싶어\"12세임신중절시킨20대…\"만난적없어\"우기더니결국",
   "백신진실규명유족협의회\"분향소강제철거는공권력폭거…정부는진...",
   "소청과전공의가뭄지속…양부대1명지원'위안'",
-  "[분석]미전쟁부가의결권전부행사하는JV,고려아연10.59%주주…이..."
+  "[분석]미전쟁부가의결권전부행사하는JV,고려아연10.59%주주…이...",
+  "롯데·한화·DL통합법인설립본격화...석화여수산단첫사업재편돌입",
+  "불법촬영물반포,1명에게전송해도처벌가능…반포와제공의법적차이...",
+  "수사시한D-19…최태원빠진노태우비자금수사(1부)"
  ],
- "recent_sigs": [],
- "last_run": "2026-12-11T08:50:56.550391+09:00",
+ "recent_sigs": [
+  [
+   "2026-12-11T09:01:18.020511+09:00",
+   "빠진 최태원 노태우 1부 수사 수사시한 비자금"
+  ]
+ ],
+ "last_run": "2026-12-11T09:01:24.622200+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
