@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "http://www.4th.kr/news/articleView.html?idxno=2123812",
-  "https://www.straightnews.co.kr/news/articleView.html?idxno=317343",
-  "http://www.fieldnews.kr/news/articleView.html?idxno=33776",
-  "http://www.rookie.co.kr/news/articleView.html?idxno=132046",
-  "https://www.hankyung.com/article/202612099638i",
-  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612041342056480101914",
-  "http://www.finomy.com/news/articleView.html?idxno=269412",
-  "https://www.pointdaily.co.kr/news/articleView.html?idxno=329355",
   "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005980421",
   "https://www.datasom.co.kr/news/articleView.html?idxno=211211",
   "https://www.newsway.co.kr/news/view?ud=2026120916275461963",
@@ -2999,17 +2991,17 @@
   "https://www.straightnews.co.kr/news/articleView.html?idxno=317518",
   "https://www.seoul.co.kr/news/economy/securities/2026/12/11/20261211500124?wlog_tag3=naver",
   "https://www.hankyung.com/article/202612102092r",
-  "https://www.tokenpost.kr/news/blockchain/453312"
+  "https://www.tokenpost.kr/news/blockchain/453312",
+  "https://www.ddaily.co.kr/page/view/2026121112084281673",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003150",
+  "https://www.womentimes.co.kr/news/articleView.html?idxno=108756",
+  "https://www.newscj.com/news/articleView.html?idxno=3456736",
+  "http://www.smedaily.co.kr/news/articleView.html?idxno=367413",
+  "http://www.the-biz.co.kr/news/articleView.html?idxno=733288",
+  "http://www.00news.co.kr/news/articleView.html?idxno=108791",
+  "https://dailypharm.com/user/news/345636?REFERER=NP"
  ],
  "seen_titles": [
-  "미국반도체법안공개…삼성·SK중국공장은예외",
-  "AI면접,정답보다문제해결과정본다..실무역량평가변화",
-  "SK하이닉스배후수요품은'하이닉스신도시'첫분양…라온건설,564가...",
-  "이상일용인시장,경강선연장'추가검토아닌신규사업으로'…국토부...",
-  "[D리그]연승행진사수한에이스의책임감...그럼에도반성부터남긴...",
-  "오늘의프리미엄9콘텐츠다이제스트(12월9일)",
-  "[더벨][동성케미컬동반성장전략]자회사배당금확대,바뀌는재원활...",
-  "[증시in&put]코스피,美FOMC경계감에1%대↓···5260선마감",
   "삼성전자,SKT·KT와산업현장서피지컬AI실증…6G기술개발속도",
   "미국방수권법안에반도체3법…삼성·SK기존중국내공장예외",
   "삼성전자,석유화학공장·조선소서로봇통신검증",
@@ -6001,7 +5993,15 @@
   "로베코운용\"메모리비중큰한국,액티브운용·분산투자중요\"",
   "“140층다왔는데”다시‘110만닉스’…외국인은‘3조투척’하고...",
   "조셉배\"AI병목,전력서자본으로…데이터센터옥석가릴때\"",
-  "[로빈후드온체인]아이셰어즈실버트러스트토큰이17만달러어치새로..."
+  "[로빈후드온체인]아이셰어즈실버트러스트토큰이17만달러어치새로...",
+  "배경훈부총리“‘모두의AI’내년본격확산”…전국민AI경진대회...",
+  "역대급수출무색…AI자금난우려에삼전닉스급락",
+  "노후설비폐쇄등'여수1호프로젝트'개시...석유화학구조재편본격...",
+  "삼성3900억반도체이송기술빼돌린대륙아주前대표구속기소",
+  "삼성SDI·SK온\"헝가리공장이전없다\"",
+  "성장둔화한통신장비시장…삼성전자·노키아,로봇서기회모색",
+  "[공공돋보기]디지털강국의얇은방패",
+  "의수협,'제약!무역인의밤'…200여명한자리에"
  ],
  "recent_sigs": [
   [
@@ -7011,9 +7011,25 @@
   [
    "2026-12-11T12:51:08.516789+09:00",
    "트러스트 토큰이 17만달러어치 새로 실버 아이셰어즈"
+  ],
+  [
+   "2026-12-11T13:01:26.495169+09:00",
+   "헝가리 SK온 이전 삼성SDI 없다 공장"
+  ],
+  [
+   "2026-12-11T13:01:26.495169+09:00",
+   "모색 둔화한 성장 노키아 로봇서 기회 통신장비시장 삼성전자"
+  ],
+  [
+   "2026-12-11T13:01:26.495169+09:00",
+   "강국의 얇은 방패 디지털"
+  ],
+  [
+   "2026-12-11T13:01:26.495169+09:00",
+   "무역인의 의수협 200여명 한자리에 제약"
   ]
  ],
- "last_run": "2026-12-11T12:51:22.078169+09:00",
+ "last_run": "2026-12-11T13:01:39.983617+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
