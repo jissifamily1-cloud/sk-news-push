@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.sentv.co.kr/article/view/sentv202612020148",
-  "https://www.naeil.com/news/read/610940",
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8728219",
   "https://www.m-i.kr/news/articleView.html?idxno=2026142",
   "https://www.hankookilbo.com/news/article/A2026120211410002634?did=NA",
@@ -2999,11 +2997,11 @@
   "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086473",
   "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086472",
   "https://it.chosun.com/news/articleView.html?idxno=3000000003148",
-  "https://www.ddaily.co.kr/page/view/2026121111411144891"
+  "https://www.ddaily.co.kr/page/view/2026121111411144891",
+  "https://dailymedi.com/news/news_view.php?wr_id=943598",
+  "http://www.yonhapnewstv.co.kr/news/AKR20261211140606tp8"
  ],
  "seen_titles": [
-  "계약갱신7일만에해지…호카노조,공정위조사촉구",
-  "조이웍스노조,데커스·이랜드공정위조사촉구",
   "공정위,주요엘리베이터업체현장조사…신규설치입찰담합의혹",
   "공정위,주요승강기업체현장조사…담합의혹",
   "납품업체에선지급이자떼며'갑질'한농협유통,과징금42억철퇴",
@@ -6001,7 +5999,9 @@
   "[컴투스리스크]확률정보관리·이용자감소…신작운영부담까지",
   "[위메이드리스크]확률오류에이용자감소…신작지연·개발사파산...",
   "삼성반도체기술유출…대형로펌前대표구속기소",
-  "삼성반도체기술빼돌려SK하이닉스납품·중국진출구상까지…대형..."
+  "삼성반도체기술빼돌려SK하이닉스납품·중국진출구상까지…대형...",
+  "울쎄라등23억원대'의료기기밀수'적발",
+  "피의자에게계좌거래내역넘겨…서울관악서소속경찰관압수수색"
  ],
  "recent_sigs": [
   [
@@ -6013,7 +6013,7 @@
    "반도체 대형로펌 기술 삼성 대표 핵심설비 3명 구속기소 빼돌린"
   ]
  ],
- "last_run": "2026-12-11T14:01:19.991470+09:00",
+ "last_run": "2026-12-11T14:10:55.799668+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
