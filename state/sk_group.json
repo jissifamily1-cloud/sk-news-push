@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.sedaily.com/article/20125054",
-  "https://www.ngonews.kr/news/articleView.html?idxno=245666",
-  "https://econotimes.com/Bitdeer-Leads-Listed-Neocloud-Stocks-as-Several-Crypto-Shares-Gain-1784960",
   "https://zdnet.co.kr/view/?no=20261210103857",
   "https://www.wsobi.com/news/articleView.html?idxno=400355",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512871",
@@ -2999,12 +2996,12 @@
   "http://www.osen.co.kr/article/G1112922422",
   "https://www.seoulfn.com/news/articleView.html?idxno=645492",
   "https://www.seoulfn.com/news/articleView.html?idxno=645469",
-  "https://www.segye.com/newsView/20261211509308?OutUrl=naver"
+  "https://www.segye.com/newsView/20261211509308?OutUrl=naver",
+  "http://www.sisafocus.co.kr/news/articleView.html?idxno=368872",
+  "https://www.newscj.com/news/articleView.html?idxno=3456902",
+  "http://www.kjdaily.com/article.php?aid=1797038961695196276"
  ],
  "seen_titles": [
-  "SK하이닉스주가버팀목사라지나…20조자사주매입막바지[칩칩폭폭...",
-  "삼성물산'홈닉'도입건설사25곳으로확장…IoT주거서비스확대",
-  "반도체다음은‘AI냉각’…삼성전자,美모덱서스19조원에전격인수",
   "[통신업계소식]KT,LG유플러스,SKT",
   "BitdeerLeadsListedNeocloudStocksasSeveralCryptoSharesGain",
   "SKB,사업분할후연매출4조이상…2030년5조목표",
@@ -6001,7 +5998,10 @@
   "308억구자욱떠나보낸삼성,왜타자아닌투수였나…‘124승레전드’...",
   "[기자수첩]증시활성화정책의성적표",
   "울산석화사업재편은'내년하반기'?···샤힌원가경쟁력·공급안정...",
-  "이재용아들부터최태원딸까지,입영명문가된한국재벌가"
+  "이재용아들부터최태원딸까지,입영명문가된한국재벌가",
+  "[동향]쇼핑·배달·여행까지'AI비서'시대…편익속소비자보호과제",
+  "주말서울도심대규모집회에겨울축제까지…곳곳혼잡예상",
+  "엔비디아·테슬라순매수…속슬(SOXL)대규모순매도"
  ],
  "recent_sigs": [
   [
@@ -6383,9 +6383,17 @@
   [
    "2026-12-12T10:21:03.208806+09:00",
    "울산 하반기 내년 사업재편은 원가 석화 경쟁력 공급 샤힌 안정"
+  ],
+  [
+   "2026-12-12T10:41:04.279199+09:00",
+   "집회에 겨울축제까지 곳곳 예상 서울 주말 도심 혼잡 대규모"
+  ],
+  [
+   "2026-12-12T10:41:04.279199+09:00",
+   "속슬 순매도 테슬라 순매수 SOXL 엔비디아 대규모"
   ]
  ],
- "last_run": "2026-12-12T10:31:15.630681+09:00",
+ "last_run": "2026-12-12T10:41:12.496229+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
