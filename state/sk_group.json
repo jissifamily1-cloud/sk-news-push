@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.itbiznews.com/news/articleView.html?idxno=234320",
-  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612080929021960101661",
   "https://www.dailysecu.com/news/articleView.html?idxno=210134",
   "https://www.etnews.com/20261210000255",
   "https://www.naeil.com/news/read/611917",
@@ -2999,11 +2997,11 @@
   "https://www.edaily.co.kr/News/Read?newsId=01144726645678192&mediaCodeNo=257",
   "https://www.yna.co.kr/view/AKR20261212031800007?input=1195m",
   "https://www.news1.kr/it-science/cc-newmedia/6378610",
-  "https://basketkorea.com/news/newsview.php?ncode=1065611208560259"
+  "https://basketkorea.com/news/newsview.php?ncode=1065611208560259",
+  "https://news.tvchosun.com/site/data/html_dir/2026/12/13/2026121390005.html",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3780317"
  ],
  "seen_titles": [
-  "[단독]러시아1위통신사MTS“한국6G·AI방향인상적…삼성·SKT·KT...",
-  "코스피,3%급등출발후상승폭축소…외국인매도전환에5370선",
   "AI응답속도·처리효율성개선…SKT·노타,독파모'A.XK2'경량화",
   "[더벨]돌아온김상태전신한증권사장,한국자산평가지휘봉",
   "[박나룡보안칼럼]지금의한계,정보보호의새로운전환점필요",
@@ -6001,7 +5999,9 @@
   "SK케미칼,미로데나필3상13년만공개…아리바이오치매약美허가연결...",
   "[프로축구결산]④14개팀·슈퍼매치·벤투…더볼맛날2027K리그1",
   "'요고'있는데또'냅냅'…KT,새통신브랜드띄우는이유",
-  "[BK프리뷰]‘베즐리복귀’현대모비스vs‘김선형합류’KT"
+  "[BK프리뷰]‘베즐리복귀’현대모비스vs‘김선형합류’KT",
+  "반도체수출244%늘었는데주가는폭락…삼전닉스시총비중,7개월만...",
+  "전국민무료국산AI비서3종15일동시출격"
  ],
  "recent_sigs": [
   [
@@ -6199,9 +6199,13 @@
   [
    "2026-12-13T08:21:08.115466+09:00",
    "복귀 KT 합류 베즐리 김선형 현대모비스 vs"
+  ],
+  [
+   "2026-12-13T08:31:21.116883+09:00",
+   "AI 출격 무료 3종 동시 15일 비서 국산 국민"
   ]
  ],
- "last_run": "2026-12-13T08:21:17.648828+09:00",
+ "last_run": "2026-12-13T08:31:27.050910+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
