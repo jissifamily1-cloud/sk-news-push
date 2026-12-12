@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://kbench.com/?q=node%2F284051",
-  "https://www.incheonilbo.com/news/articleView.html?idxno=1339065",
-  "https://www.heraldmuse.com/article/10965241",
-  "https://www.newsis.com/view/NISX20261210_0003903253",
   "https://www.ddaily.co.kr/page/view/2026121010590278947",
   "https://www.joongangenews.com/news/articleView.html?idxno=570089",
   "https://sateconomy.co.kr/news/view/1065573085655294",
@@ -2999,13 +2995,13 @@
   "https://www.mediatoday.co.kr/news/articleView.html?idxno=339038",
   "https://www.kpinews.kr/newsView/1065579599826710",
   "https://www.jnilbo.com/news/articleView.html?idxno=90000092582",
-  "https://www.dailian.co.kr/news/view/1726561/?sc=Naver"
+  "https://www.dailian.co.kr/news/view/1726561/?sc=Naver",
+  "https://www.starnewskorea.com/sports/2026/12/12/2026121209285164857",
+  "https://www.thescoop.co.kr/news/articleView.html?idxno=312630",
+  "https://www.koreareport.co.kr/news/articleView.html?idxno=55854",
+  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293712&CMPT_CD=P0010"
  ],
  "seen_titles": [
-  "상투잡고쏟아진'코리아TDF'…노후자금도흔들",
-  "김미경수원시의장,나눔·공동주택·안전현장목소리청취",
-  "삼성,DRAM가격4분기연속인상…4분기에도20%올려",
-  "이상일용인특례시장\"정부가중부권광역급행철도(JTX)추진하려면경...",
   "‘맛잘알’성시경,‘팔로워345만’日스타타나마리아와만났다..2...",
   "SSG최정,새시즌주장맡는다…\"문학마지막시즌에좋은추억남기겠...",
   "SKT,AI모델군살뺐다…응답속도·처리량개선",
@@ -6001,7 +5997,11 @@
   "구글에서많이쓴검색어'오디세이''홍명보''제미나이'",
   "낸드가격한주새20%급락…삼성·SK하이닉스증설축소검토설",
   "신가동재개발29일시공사선정…호남첫래미안관심",
-  "마이크론,차량용LPDDR6샘플출하…주가6.6%반등"
+  "마이크론,차량용LPDDR6샘플출하…주가6.6%반등",
+  "'현금5억대신ERA6.17좌완'삼성이부진했던박시후택한이유,이승...",
+  "'AI데이터센터'발폭락장…삼전닉스에서안랩으로향한시선[주간증시...",
+  "뉴욕증시,반도체주반등에나스닥1.1%상승",
+  "구자욱의마지막이별선물,삼성은왜현금대신박시후였나"
  ],
  "recent_sigs": [
   [
@@ -6431,9 +6431,13 @@
   [
    "2026-12-12T11:31:16.226825+09:00",
    "재개발 선정 시공사 29일 호남 관심 래미안 신가동"
+  ],
+  [
+   "2026-12-12T11:51:11.498078+09:00",
+   "대신 마지막 구자욱의 이별 박시후였나 선물 현금 삼성은"
   ]
  ],
- "last_run": "2026-12-12T11:41:20.689421+09:00",
+ "last_run": "2026-12-12T11:51:17.377741+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
