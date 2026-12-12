@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newscj.com/news/articleView.html?idxno=3456245",
-  "https://www.fnnews.com/news/202612101019386623",
   "https://view.asiae.co.kr/article/2026121010194430757",
   "http://www.4th.kr/news/articleView.html?idxno=2123857",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512804",
@@ -2999,11 +2997,11 @@
   "https://www.mediapen.com/news/view/1144363",
   "http://www.opinionnews.co.kr/news/articleView.html?idxno=148214",
   "https://www.globale.co.kr/news/articleView.html?idxno=42207",
-  "https://www.topstarnews.net/news/articleView.html?idxno=16299400"
+  "https://www.topstarnews.net/news/articleView.html?idxno=16299400",
+  "https://www.thepublic.kr/news/articleView.html?idxno=331153",
+  "https://www.thepublic.kr/news/articleView.html?idxno=330898"
  ],
  "seen_titles": [
-  "SK텔레콤,독자AI모델경량화...첫응답시간17%단축",
-  "SK어스온,10년간이어온꾸준한독거노인돌봄...복지부장관표창영예",
   "채상욱\"삼성전자·SK하이닉스자사주매입…2027년증시반전동력될...",
   "코스피1%대올라5300선…삼성전자·SK하이닉스동반상승[fn오전시황...",
   "\"주유소사업자가직접전기차충전소운영\"…주유소협회-SK시그넷MOU",
@@ -6001,7 +5999,9 @@
   "[김이코의시장분석]외국인투자자,국내증시엑소더스…이유는?",
   "[위클리PICK3]코레일파업극적철회부터美'AI자금난'영향코스피...",
   "뉴욕증시,유가7%대급락·반도체급등에혼조",
-  "챗GPTGPT-6.3·메타뮤즈…AI가사람대신일하는시대열렸다"
+  "챗GPTGPT-6.3·메타뮤즈…AI가사람대신일하는시대열렸다",
+  "[집중분석]'페트로달러'에서'반도체달러'로…환율끌어내리는반도...",
+  "SK텔레콤,노타와협업해독자AI모델'A.XK2'추론효율고도화"
  ],
  "recent_sigs": [
   [
@@ -6339,9 +6339,17 @@
   [
    "2026-12-12T09:41:05.099984+09:00",
    "일하는 GPT 메타 AI가 사람 열렸다 대신 시대 뮤즈 챗GPT"
+  ],
+  [
+   "2026-12-12T09:51:16.500422+09:00",
+   "환율 끌어내리는 에서 반도체 달러 페트로 반도"
+  ],
+  [
+   "2026-12-12T09:51:16.500422+09:00",
+   "추론 K2 협업해 고도화 노타와 효율 모델 SK텔레콤 AI 독자"
   ]
  ],
- "last_run": "2026-12-12T09:41:10.581884+09:00",
+ "last_run": "2026-12-12T09:51:24.751454+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
