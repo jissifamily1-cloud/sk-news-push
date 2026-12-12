@@ -1,6 +1,5 @@
 {
  "seen_urls": [
-  "https://www.businesskorea.co.kr/news/articleView.html?idxno=283393",
   "https://www.besteleven.com/news/articleView.html?idxno=314791",
   "https://www.newdaily.co.kr/site/data/html/2026/12/10/2026121050133.html",
   "https://www.hankookilbo.com/news/article/A2026121009580005724?did=NA",
@@ -2999,10 +2998,10 @@
   "http://www.spochoo.com/news/articleView.html?idxno=132933",
   "https://www.newsis.com/view/NISX20261212_0003906511",
   "https://zdnet.co.kr/view/?no=20261212212202",
-  "https://www.ajunews.com/view/20261212205257992"
+  "https://www.ajunews.com/view/20261212205257992",
+  "http://coinreaders.com/278262"
  ],
  "seen_titles": [
-  "[해성디에스인사이드]③최영식대표,기판키운다더니…매출편중여...",
   "경기남부금연지원센터,금연사업협의체회의개최...지역사회협력강...",
   "[OpeningMarket]KOSPISurgesPast5,400onFedRelief",
   "\"앞으로도이런방식으로경기해야\"…UCL16강직행불투명에도경기력...",
@@ -6001,7 +6000,8 @@
   "구자욱잃은삼성,외야거포대신젊은좌완택했다…'최근2년간96경...",
   "핸드볼인천도시공사,충남도청꺾고H리그개막3경기만에첫승",
   "[안광섭AI진테제]손안의에이전트전쟁,누가승자일까",
-  "[오늘의뉴스종합]대법원장탄핵놓고여야충돌…국힘\"즉각기각\"·..."
+  "[오늘의뉴스종합]대법원장탄핵놓고여야충돌…국힘\"즉각기각\"·...",
+  "[서학개미레이더]마이크론주가160%뛴뒤…‘슈퍼위크’시험대"
  ],
  "recent_sigs": [
   [
@@ -6135,9 +6135,13 @@
   [
    "2026-12-12T21:35:52.758791+09:00",
    "기각 즉각 충돌 국힘 놓고 대법원장 여야 탄핵"
+  ],
+  [
+   "2026-12-12T21:51:01.449288+09:00",
+   "주가 시험대 슈퍼 위크 마이크론"
   ]
  ],
- "last_run": "2026-12-12T21:41:09.686643+09:00",
+ "last_run": "2026-12-12T21:51:07.337493+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
