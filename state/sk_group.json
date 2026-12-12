@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newspim.com/news/view/20261210000501",
-  "https://www.slist.kr/news/articleView.html?idxno=788739",
   "https://www.boannews.com/news/articleView.html?idxno=147904",
   "https://www.newspim.com/news/view/20261209001287",
   "https://www.epnc.co.kr/news/articleView.html?idxno=411021",
@@ -2999,11 +2997,11 @@
   "https://www.dentalnews.or.kr/news/article.html?no=48957",
   "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553779157",
   "https://it.chosun.com/news/articleView.html?idxno=3000000003238",
-  "https://www.fnnews.com/news/202612121318516103"
+  "https://www.fnnews.com/news/202612121318516103",
+  "https://www.newscj.com/news/articleView.html?idxno=3456926",
+  "https://www.sedaily.com/article/20125902"
  ],
  "seen_titles": [
-  "로옴,엣지AI도입지원하는'Solist-AI'스타터키트출시",
-  "(토마토칼럼)AI가다했다",
   "임문영\"모두의AI생각보다잘나와...국민보급과정서사용법교육필...",
   "'실화탐사대'코스피9000찍고폭락…15억수익냈던투자자,10억날린...",
   "강북구,강북경찰서·SK쉴더스와함께범죄피해자홈보안서비스지원",
@@ -6001,13 +5999,11 @@
   "전남치과의사회,신인식고문변호사위촉",
   "\"이렇게갑작스럽게작별인사를\"…'308억구자욱보상선수'박시후,SSG...",
   "BNK금융,자회사5곳대표후보확정",
-  "\"하이닉스8%폭락에못버티고팔았는데\"…국장문닫자터진美반도..."
+  "\"하이닉스8%폭락에못버티고팔았는데\"…국장문닫자터진美반도...",
+  "[야구]삼성,SSG와FA계약한구자욱보상선수로박시후지명",
+  "헤지펀드발빼는AIDC,지출40%줄인다는데[트럼프스톡커]"
  ],
  "recent_sigs": [
-  [
-   "2026-12-12T07:31:35.707026+09:00",
-   "입성 갈아타기 수요 돌리는 강남 집슐 10억 경매로 싸게"
-  ],
   [
    "2026-12-12T07:41:13.792408+09:00",
    "톨렌티노 7위로 3위 내려앉히며 KCC 바로 안영준 복귀하니"
@@ -6271,9 +6267,13 @@
   [
    "2026-12-12T13:31:21.928256+09:00",
    "하이닉스 반도 팔았는데 버티고 폭락에 터진 닫자 국장"
+  ],
+  [
+   "2026-12-12T13:41:07.655155+09:00",
+   "헤지펀드 지출 줄인다는데 AIDC 빼는"
   ]
  ],
- "last_run": "2026-12-12T13:31:30.147798+09:00",
+ "last_run": "2026-12-12T13:41:13.189044+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
