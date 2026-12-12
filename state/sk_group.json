@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.businesskorea.co.kr/news/articleView.html?idxno=283410",
-  "https://weekly.hankooki.com/news/articleView.html?idxno=7196866",
-  "http://www.kjdaily.com/article.php?aid=1796875001695066276",
-  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612101240275430789",
   "https://www.etoday.co.kr/news/view/2659207",
   "https://news.tf.co.kr/read/economy/2399433.htm",
   "https://www.ekn.kr/web/view.php?key=20261210022080935",
@@ -2999,13 +2995,13 @@
   "https://www.gukjenews.com/news/articleView.html?idxno=3780317",
   "http://www.popcornnews.net/news/articleView.html?idxno=143868",
   "https://www.edaily.co.kr/News/Read?newsId=01174246645678192&mediaCodeNo=257",
-  "https://www.tokenpost.kr/news/insights/454102"
+  "https://www.tokenpost.kr/news/insights/454102",
+  "http://www.yonhapnewstv.co.kr/news/MYH202612130843127Qz",
+  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094265",
+  "https://econotimes.com/SK-hynix-Wins-Asia-Pacific-Semiconductor-Award-for-Second-Straight-Year-1786053",
+  "http://coinreaders.com/278300"
  ],
  "seen_titles": [
-  "[6G비전페스트2026]에릭슨·노키아·화웨이총출동…韓협력모색",
-  "두코바니원전새시공사선정본격화",
-  "China'sAIChipAmbitionsHitaManufacturingWall",
-  "[백투더주간한국]1978년'빈사의증시'한탄...요즘도똑같네",
   "아톤·크라우드웍스회전율50%이상…보안·AI주거래활발",
   "[텔코NOW]SKTㆍKTㆍLGU+",
   "[특징주]삼성전기,美반도체주급등에3%대강세",
@@ -6001,7 +5997,11 @@
   "전국민무료국산AI비서3종15일동시출격",
   "\"이용이력적은서비스도정밀추천\"…SKTAI논문,국제학회잇단채...",
   "SKT,AI맞춤추천기술로구매전환율50%↑",
-  "[온체인주식선물]SK하이닉스,정규장종가보다3.88%웃돈"
+  "[온체인주식선물]SK하이닉스,정규장종가보다3.88%웃돈",
+  "연말'산타랠리'올까…AI불안·美긴축에안갯속",
+  "강북구,공중케이블정비4년연속최고등급…우수사업자표창",
+  "SKhynixWinsAsia-PacificSemiconductorAwardforSecondStraightYe",
+  "[서학개미생존공식]오라클부도확률29%…서학개미인버스로갈아탔..."
  ],
  "recent_sigs": [
   [
@@ -6211,9 +6211,21 @@
   [
    "2026-12-13T08:41:03.733912+09:00",
    "SK하이닉스 종가보다 웃돈 정규장"
+  ],
+  [
+   "2026-12-13T08:51:04.616248+09:00",
+   "우수사업자 표창 4년 정비 강북구 공중케이블 등급 연속 최고"
+  ],
+  [
+   "2026-12-13T08:51:04.616248+09:00",
+   "Asia Year Straight Second Pacific hynix Wins Award Semiconductor for"
+  ],
+  [
+   "2026-12-13T08:51:04.616248+09:00",
+   "오라클 갈아탔 서학개미 인버스로 확률 부도"
   ]
  ],
- "last_run": "2026-12-13T08:41:12.601925+09:00",
+ "last_run": "2026-12-13T08:51:15.736469+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
