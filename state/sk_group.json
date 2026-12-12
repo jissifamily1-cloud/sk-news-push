@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.dailysecu.com/news/articleView.html?idxno=210134",
-  "https://www.etnews.com/20261210000255",
-  "https://www.naeil.com/news/read/611917",
   "https://www.businesskorea.co.kr/news/articleView.html?idxno=283410",
   "https://weekly.hankooki.com/news/articleView.html?idxno=7196866",
   "http://www.kjdaily.com/article.php?aid=1796875001695066276",
@@ -2999,12 +2996,12 @@
   "https://www.news1.kr/it-science/cc-newmedia/6378610",
   "https://basketkorea.com/news/newsview.php?ncode=1065611208560259",
   "https://news.tvchosun.com/site/data/html_dir/2026/12/13/2026121390005.html",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3780317"
+  "https://www.gukjenews.com/news/articleView.html?idxno=3780317",
+  "http://www.popcornnews.net/news/articleView.html?idxno=143868",
+  "https://www.edaily.co.kr/News/Read?newsId=01174246645678192&mediaCodeNo=257",
+  "https://www.tokenpost.kr/news/insights/454102"
  ],
  "seen_titles": [
-  "AI응답속도·처리효율성개선…SKT·노타,독파모'A.XK2'경량화",
-  "[더벨]돌아온김상태전신한증권사장,한국자산평가지휘봉",
-  "[박나룡보안칼럼]지금의한계,정보보호의새로운전환점필요",
   "[6G비전페스트2026]에릭슨·노키아·화웨이총출동…韓협력모색",
   "두코바니원전새시공사선정본격화",
   "China'sAIChipAmbitionsHitaManufacturingWall",
@@ -6001,7 +5998,10 @@
   "'요고'있는데또'냅냅'…KT,새통신브랜드띄우는이유",
   "[BK프리뷰]‘베즐리복귀’현대모비스vs‘김선형합류’KT",
   "반도체수출244%늘었는데주가는폭락…삼전닉스시총비중,7개월만...",
-  "전국민무료국산AI비서3종15일동시출격"
+  "전국민무료국산AI비서3종15일동시출격",
+  "\"이용이력적은서비스도정밀추천\"…SKTAI논문,국제학회잇단채...",
+  "SKT,AI맞춤추천기술로구매전환율50%↑",
+  "[온체인주식선물]SK하이닉스,정규장종가보다3.88%웃돈"
  ],
  "recent_sigs": [
   [
@@ -6203,9 +6203,17 @@
   [
    "2026-12-13T08:31:21.116883+09:00",
    "AI 출격 무료 3종 동시 15일 비서 국산 국민"
+  ],
+  [
+   "2026-12-13T08:41:03.733912+09:00",
+   "맞춤 SKT 구매 추천 AI 전환율 기술로"
+  ],
+  [
+   "2026-12-13T08:41:03.733912+09:00",
+   "SK하이닉스 종가보다 웃돈 정규장"
   ]
  ],
- "last_run": "2026-12-13T08:31:27.050910+09:00",
+ "last_run": "2026-12-13T08:41:12.601925+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
