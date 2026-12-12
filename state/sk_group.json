@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.fnnews.com/news/202612100925333832",
-  "https://bizhankook.com/articles/yang-seung-jo-honam-semiconductor-cluster.html",
-  "https://www.the-pr.co.kr/news/articleView.html?idxno=63698",
-  "http://coinreaders.com/277614",
-  "https://www.mk.co.kr/article/12230803",
-  "https://www.viva100.com/article/20261210500373",
   "https://www.news1.kr/finance/general-stock/6382384",
   "https://view.asiae.co.kr/article/2026121010552786151",
   "https://www.sportsseoul.com/news/read/1655625",
@@ -2999,15 +2993,15 @@
   "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086669",
   "https://www.wolyo.co.kr/news/articleView.html?idxno=322043",
   "https://www.hankyung.com/article/2026121148396",
-  "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024937"
+  "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024937",
+  "https://www.gokorea.kr/news/articleView.html?idxno=889051",
+  "https://www.viva100.com/article/20261212500171",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16299547",
+  "https://www.yna.co.kr/view/AKR20261212037000007?input=1195m",
+  "http://coinreaders.com/278230",
+  "https://www.seoulfn.com/news/articleView.html?idxno=645575"
  ],
  "seen_titles": [
-  "삼성물산‘홈닉’,대광건영과맞손…2년만에협력건설사25곳으로확...",
-  "요금동결풀리는티빙·웨이브…내년요금인상가능성은[엔터코노미...",
-  "현대모비스,협력사3000억원우대보증…상생무역금융재원5.5조원",
-  "'낙하산논란'양승조수자원공사사장,호남반도체클러스터집중까...",
-  "SKT'A.XK2',노타만나가벼워졌다…첫응답시간17%단축",
-  "‘비트코인팔아앤트로픽샀나’…ETF환매증거없다",
   "SKinnovation,VitoldiscussIncheonunitstakesale:Sources",
   "美FOMC에네마녀의날까지…연말증시외국인수급시험대",
   "외국인매도전환에코스피상승폭축소…5300선등락[장중시황]",
@@ -6001,13 +5995,15 @@
   "[분석]코스피5%폭락개미2조3천억받아낸'검은금요일'대출이자까지...",
   "\"자전거타는펠리컨그려줘\"요청에모티프·KTAI는엉망진창,LG엑사...",
   "110조증발한ETF시장…상장폐지몰린'이상품'[이수의ETF줌인]",
-  "\"갑작스럽게작별인사드립니다\"삼성이찍은구자욱보상선수,이렇게..."
+  "\"갑작스럽게작별인사드립니다\"삼성이찍은구자욱보상선수,이렇게...",
+  "네이버,AI에이전트'버드'연내출시…'피클·뮤즈'와맞대결",
+  "전·현직미상무장관반도체·장비대중수출책임공방",
+  "젠슨황GPU임대선언…삼성전자·SK하이닉스에미칠영향은?",
+  "인천도시공사,핸드볼H리그서충남도청꺾고첫승리",
+  "[서학개미레이더]브로드컴주가8.7%반등…코스피는외인2.7조에털...",
+  "[OECD가입30년下]수출5.5배···성장의과실은어디로갔나"
  ],
  "recent_sigs": [
-  [
-   "2026-12-12T09:41:05.099984+09:00",
-   "일하는 GPT 메타 AI가 사람 열렸다 대신 시대 뮤즈 챗GPT"
-  ],
   [
    "2026-12-12T09:51:16.500422+09:00",
    "환율 끌어내리는 에서 반도체 달러 페트로 반도"
@@ -6195,9 +6191,29 @@
   [
    "2026-12-12T15:11:03.790562+09:00",
    "상품 110조 몰린 시장 상장폐지 ETF 증발한"
+  ],
+  [
+   "2026-12-12T15:51:04.429454+09:00",
+   "반도체 장관 대중 수출 책임 공방 장비 상무 현직"
+  ],
+  [
+   "2026-12-12T15:51:04.429454+09:00",
+   "SK하이닉스에 젠슨 선언 임대 영향은 미칠 삼성전자 GPU"
+  ],
+  [
+   "2026-12-12T15:51:04.429454+09:00",
+   "승리 H리그서 충남도청 핸드볼 인천도시공사 꺾고"
+  ],
+  [
+   "2026-12-12T15:51:04.429454+09:00",
+   "반등 코스피는 7조에 브로드컴 주가 외인"
+  ],
+  [
+   "2026-12-12T15:51:04.429454+09:00",
+   "성장의 수출 5배 갔나 과실은 어디로"
   ]
  ],
- "last_run": "2026-12-12T15:41:06.116938+09:00",
+ "last_run": "2026-12-12T15:51:20.652804+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
