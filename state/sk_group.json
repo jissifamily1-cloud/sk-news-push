@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "http://www.kjdaily.com/article.php?aid=1796873602695064276",
-  "https://www.newscj.com/news/articleView.html?idxno=3456303",
   "https://dealsite.co.kr/articles/174432",
   "http://www.ddanzi.com/901424983",
   "https://www.veritas-a.com/news/articleView.html?idxno=642128",
@@ -2999,11 +2997,11 @@
   "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262082",
   "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612130001&t=NN",
   "https://www.livebiz.today/news/articleView.html?idxno=207549",
-  "https://www.metroseoul.co.kr/article/20261210500812"
+  "https://www.metroseoul.co.kr/article/20261210500812",
+  "https://www.edaily.co.kr/News/Read?newsId=01134886645678192&mediaCodeNo=257",
+  "https://www.autodaily.co.kr/news/articleView.html?idxno=602981"
  ],
  "seen_titles": [
-  "FITI,제주폐의류·섬유자원순환활성화위한간담회개최",
-  "관리비확인부터헬스장예약까지…아파트생활이달라진다",
   "삼성전자·SK하이닉스합산거래대금48.47%↑",
   "[통신View]모델효율화부터상생·구독까지'AI생태계확장'총력전",
   "브로드컴AI매출245%급증…삼전·하이닉스볕드나",
@@ -6001,7 +5999,9 @@
   "\"크리스마스호텔어디갈까\"···객실엔산타,트리앞에선인생샷",
   "개미들속타는연말증시…반등신호켜졌다",
   "삼성갤럭시,대한민국100대브랜드16년연속1위...2·3위는카카오톡...",
-  "SK하이닉스‘20조매수’끝난다…글로벌IB도韓반도체‘신중론’"
+  "SK하이닉스‘20조매수’끝난다…글로벌IB도韓반도체‘신중론’",
+  "해커는못잡고기업만때리나…'과징금만능주의'의함정[김현아의IT...",
+  "아마존,삼성·SK하이닉스와차세대AI칩용HBM공급협상"
  ],
  "recent_sigs": [
   [
@@ -6147,9 +6147,17 @@
   [
    "2026-12-13T07:31:16.066621+09:00",
    "반도체 신중론 SK하이닉스 20조 IB도 글로벌 매수 끝난다"
+  ],
+  [
+   "2026-12-13T07:51:16.882871+09:00",
+   "때리나 기업만 해커는 만능주의 IT 김현아의 과징금 잡고 함정"
+  ],
+  [
+   "2026-12-13T07:51:16.882871+09:00",
+   "공급 AI SK하이닉스와 삼성 칩용 차세대 아마존 협상 HBM"
   ]
  ],
- "last_run": "2026-12-13T07:41:09.359056+09:00",
+ "last_run": "2026-12-13T07:51:24.932239+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
