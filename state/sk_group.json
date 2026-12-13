@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://news.tf.co.kr/read/economy/2399545.htm",
-  "https://www.businesspost.co.kr/BP?command=article_view&num=454171",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512966",
-  "http://www.biztribune.co.kr/news/articleView.html?idxno=364112",
-  "https://www.m-i.kr/news/articleView.html?idxno=2029577",
-  "https://www.ajunews.com/view/20261210140249135",
-  "https://www.m-i.kr/news/articleView.html?idxno=2029601",
-  "https://www.viva100.com/article/20261210500852",
   "http://www.smedaily.co.kr/news/articleView.html?idxno=367353",
   "https://www.ksg.co.kr/news/main_newsView.jsp?pNum=148698",
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4448991",
@@ -2999,17 +2991,17 @@
   "https://www.nextdaily.co.kr/news/articleView.html?idxno=255961",
   "https://biz.chosun.com/it-science/ict/2026/12/13/KQHQSIRXOVBE5OVLFUAGS3SNJY/",
   "https://www.asiatime.co.kr/article/20261213500030",
-  "https://www.dt.co.kr/article/12100292"
+  "https://www.dt.co.kr/article/12100292",
+  "https://m.skyedaily.com/news_view.html?ID=316124",
+  "https://www.metroseoul.co.kr/article/20261213500111",
+  "http://www.worktoday.co.kr/news/articleView.html?idxno=93691",
+  "https://www.sisajournal.com/news/articleView.html?idxno=397367",
+  "https://www.dt.co.kr/article/12100296",
+  "https://www.g-enews.com/view.php?ud=202612131021432917112616b072_1",
+  "https://www.fnnews.com/news/202612131040168243",
+  "https://www.thelec.kr/news/articleView.html?idxno=66750"
  ],
  "seen_titles": [
-  "닷츠,피클이어...메타AI비서'뮤즈'도한국출시",
-  "삼성물산홈닉,도입건설사25곳으로확대…아파트생활서비스통합",
-  "SKT,노타와'A.XK2'경량화모델공개…첫응답시간17.2%단축",
-  "메타AI에이전트'뮤즈'어설픈한국상륙,승차권예매요청에\"진행할...",
-  "배당·자사주소각확대기대…코리아밸류업관련주'고공행진'",
-  "삼성물산홈닉,협업건설사25곳으로확대…대광건영도도입",
-  "삼아알미늄ㆍ효성등코스피200새얼굴11곳'상승'",
-  "노무라,코스피전망치1만접었다…7500~8000으로하향",
   "반도체인프라비용최대100%지원…지자체유치전가열",
   "‘EUV레이저’강자獨트럼프,‘CPO·다이아몬드’로반도체미래공...",
   "삼성물산'홈닉',건설사25곳도입…1년새두배",
@@ -6001,7 +5993,15 @@
   "SKT,초개인화AI추천기술올해국제AI학회4곳서성과",
   "SK하이닉스,GSA반도체기업상2년연속수상…HBM4·AI메모리성과",
   "SKT,AI추천기술세계학회서잇단성과…초개인화경쟁력입증",
-  "[단독]이재용15조날릴때조정호‘2조’불렸다…‘메리츠모델’자..."
+  "[단독]이재용15조날릴때조정호‘2조’불렸다…‘메리츠모델’자...",
+  "직장인선호기업‘네카라쿠배’보다‘삼전닉스’",
+  "SKT,글로벌무대서초개인화AI추천기술경쟁력입증",
+  "SK하이닉스,글로벌반도체기업상2년연속수상…AI메모리리더십...",
+  "반도체수출신기록에도…외국인,하루에삼전·닉스1.8조던졌다",
+  "SK하이닉스,HBM독주‘흔들’…삼성전자점유율35%‘한자릿수격차...",
+  "SK하이닉스,HBM넘어AI메모리로…글로벌기술경쟁력인정",
+  "\"화요일과금요일새벽이두렵다\"…삼전·하이닉스개미들앞에놓인운...",
+  "에스엠국일,대진기계370억원에인수"
  ],
  "recent_sigs": [
   [
@@ -6371,9 +6371,17 @@
   [
    "2026-12-13T10:51:07.256123+09:00",
    "불렸다 2조 모델 메리츠 날릴 15조 이재용 조정호"
+  ],
+  [
+   "2026-12-13T11:01:18.850289+09:00",
+   "개미들 화요일과 하이닉스 삼전 놓인 금요일 새벽이 두렵다 앞에"
+  ],
+  [
+   "2026-12-13T11:01:18.850289+09:00",
+   "대진기계 370억원에 에스엠국일 인수"
   ]
  ],
- "last_run": "2026-12-13T10:51:13.067977+09:00",
+ "last_run": "2026-12-13T11:01:27.523129+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
