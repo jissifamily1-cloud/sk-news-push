@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4449017",
-  "https://www.news1.kr/it-science/internet-platform/6382950",
-  "https://www.newspim.com/news/view/20261210001116",
-  "https://www.dt.co.kr/article/12100047",
-  "https://www.ytn.co.kr/_ln/0102_202612101612128432",
-  "https://www.hankyung.com/article/202612102299i",
-  "https://www.topstarnews.net/news/articleView.html?idxno=16298178",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513045",
   "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612080939359360106879",
   "https://www.wikitree.co.kr/articles/1182172",
   "https://www.newsway.co.kr/news/view?ud=2026121015261114219",
@@ -2999,17 +2991,17 @@
   "https://www.news1.kr/photos/8261117",
   "https://www.news1.kr/photos/8261119",
   "https://www.news1.kr/photos/8261118",
-  "http://www.4th.kr/news/articleView.html?idxno=2124062"
+  "http://www.4th.kr/news/articleView.html?idxno=2124062",
+  "http://www.osen.co.kr/article/G1112922821",
+  "http://www.osen.co.kr/article/G1112922823",
+  "http://www.osen.co.kr/article/G1112922819",
+  "http://www.osen.co.kr/article/G1112922820",
+  "http://www.osen.co.kr/article/G1112922822",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3772002",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4449343",
+  "https://www.ebn.co.kr/news/articleView.html?idxno=1734476"
  ],
  "seen_titles": [
-  "코스피,반도체주강세에1.71%올라5350선회복...삼성전자·SK하이닉스...",
-  "코스피1.71%상승마감…외국인5일연속순매도",
-  "[증시-마감]코스피,美금리인상에도1%대상승…5,351.09마감",
-  "김창봉심사위원장\"AI기술보유보다산업현장변화가중요\"",
-  "[프로축구]전북현대,'월드컵16강신화'벤투감독선임...4년만에한...",
-  "美반도체훈풍에코스피1.71%반등…5350선회복",
-  "미기준금리인상에도코스피·코스닥상승마감",
-  "오늘의프리미엄9콘텐츠다이제스트(12월10일)",
   "파울루벤투,전북현대감독선임오피셜…부임설현실로",
   "연준금리올리자리츠주흔들…배당매력까지약해지나",
   "[더벨][ELSMonthly]조기상환'뚝'…ELB가발행버팀목",
@@ -6001,7 +5993,15 @@
   "치열한대결",
   "치열한골밑다툼",
   "슛날리는힉스",
-  "HBM1위SK하이닉스,GSA2연패…삼성과격차는9%p로"
+  "HBM1위SK하이닉스,GSA2연패…삼성과격차는9%p로",
+  "[사진]힉스,'이건내공이야'",
+  "[사진]토마스,'잡았다'",
+  "[사진]톨렌티노,'마음이너무급했나'",
+  "[사진]고찬유,'환호하는슈퍼루키'",
+  "[사진]문유현,'고감도3점슛'",
+  "[영리포]AI가정답내놓는시대…청년이찾아야할것은'자신만의질문...",
+  "삼성전자,HBM점유율35%로상승…SK하이닉스와격차9%p로축소",
+  "[주간증시전망]코스피5000버티기…오라클·마이크론에쏠린눈"
  ],
  "recent_sigs": [
   [
@@ -6439,9 +6439,13 @@
   [
    "2026-12-13T15:11:08.344041+09:00",
    "p로 HBM SK하이닉스 GSA 1위 삼성과 격차는 2연패"
+  ],
+  [
+   "2026-12-13T15:21:06.633145+09:00",
+   "쏠린 코스피 오라클 마이크론에 버티기"
   ]
  ],
- "last_run": "2026-12-13T15:11:27.589888+09:00",
+ "last_run": "2026-12-13T15:21:12.421178+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
