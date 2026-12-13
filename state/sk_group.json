@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://ilyo.co.kr/?ac=article_view&entry_id=514016",
-  "https://biz.heraldcorp.com/article/10965634",
-  "https://www.etoday.co.kr/news/view/2658579",
-  "https://www.g-enews.com/view.php?ud=20261209083749142527fa31d75c_1",
-  "https://www.donga.com/news/It/article/all/20261210/135179457/1",
-  "https://www.getnews.co.kr/news/articleView.html?idxno=890324",
   "https://www.suhyupnews.co.kr/news/articleView.html?idxno=40986",
   "https://www.newsis.com/view/NISX20261210_0003904341",
   "https://www.mt.co.kr/industry/2026/12/10/2026121017381097122",
@@ -2999,15 +2993,15 @@
   "https://www.sedaily.com/article/20126092",
   "https://www.sedaily.com/article/20126068",
   "https://www.mt.co.kr/stock/2026/12/13/2026121316363268610",
-  "https://biz.heraldcorp.com/article/10966979"
+  "https://biz.heraldcorp.com/article/10966979",
+  "https://www.hankyung.com/article/2026121367991",
+  "https://www.seoul.co.kr/news/economy/2026/12/13/20261213500097?wlog_tag3=naver",
+  "https://www.ziksir.com/news/articleView.html?idxno=156788",
+  "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005170",
+  "https://www.sedaily.com/article/20126120",
+  "https://www.newscj.com/news/articleView.html?idxno=3457130"
  ],
  "seen_titles": [
-  "아산배방지하차도사업비증가에'제동'",
-  "[단독]‘日독점’반도체유리병…SK하이닉스가국산화",
-  "벤투·이정효·김기동,왕좌를둘러싼지략대결[K리그]",
-  "자연스러운'체험마케팅'노린다…'렌터카'로반전꾀하는중국전기차",
-  "마이크론에무슨일이?…‘171조주주환원’기대에주가11%급등[투자...",
-  "최태원·정기선,취약계층아동보금자리개선지원…낡은집고치고놀...",
   "HD현대·SK,취약계층아동주거환경개선…집수리지역넓힌다",
   "SKT,노타와‘A.XK2’경량화…첫응답시간17.2%줄였다",
   "Sh수협은행,'가산디지털금융센터'이전오픈…\"접근성·편의성제고\"",
@@ -6001,17 +5995,15 @@
   "토종NPU3사경쟁2라운드…양산·수출통한성과‘시험대’",
   "내년금융채만기350조…주담대금리더오른다",
   "급락장에서도'불기둥'예상적중한리포트",
-  "“AI시대의승자,아직모른다”…지금은주식비중늘려야할때[투자..."
+  "“AI시대의승자,아직모른다”…지금은주식비중늘려야할때[투자...",
+  "삼성전자,토종AI칩기업'리벨리온'에3000억지분투자",
+  "전남광주,반도체팹·AI데이터센터·냉각장비제조공장까지한곳에‘...",
+  "삼성전자·SK하이닉스·마이크론,내년HBM4매출비중두자릿수전망",
+  "'두산家5세'사촌의동행…반도체·미래동력확보시험대",
+  "산업대전환엔수천조필요…“싱가포르식모델로빅머니잡아야”[시...",
+  "[정치평론]AI시대전쟁,워머신이다가온다"
  ],
  "recent_sigs": [
-  [
-   "2026-12-13T11:51:09.580087+09:00",
-   "파리나무십자가 공연 수원SK아트리움 소년합창단 4시 오후 13일 무대"
-  ],
-  [
-   "2026-12-13T11:51:09.580087+09:00",
-   "High Jay Mr IPO Like Lagged Valuation Ritter Have Anthropic IPOs"
-  ],
   [
    "2026-12-13T12:01:20.919991+09:00",
    "불확실성 코스피 소화 방향성 실적 탐색 금리"
@@ -6607,9 +6599,17 @@
   [
    "2026-12-13T17:51:08.536488+09:00",
    "모른다 승자 지금은 비중 투자 AI 시대의 아직 늘려야 주식"
+  ],
+  [
+   "2026-12-13T18:01:18.593013+09:00",
+   "빅머니 싱가포르식 잡아야 필요 수천조 모델로 대전환엔 산업"
+  ],
+  [
+   "2026-12-13T18:01:18.593013+09:00",
+   "AI 전쟁 시대 머신이 다가온다"
   ]
  ],
- "last_run": "2026-12-13T17:51:30.245488+09:00",
+ "last_run": "2026-12-13T18:01:27.293378+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
