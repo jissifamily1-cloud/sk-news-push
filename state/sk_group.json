@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503076",
-  "http://www.issuenbiz.com/news/articleView.html?idxno=82523",
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=906276",
-  "https://www.hankookilbo.com/news/article/A2026121015480004250?did=NA",
-  "https://www.fetv.co.kr/news/articleView.html?idxno=315163",
-  "https://www.donga.com/news/Economy/article/all/20261210/135177461/1",
-  "https://www.moneystorm.kr/news/articleView.html?idxno=9423",
-  "https://jp.yna.co.kr/view/AJP20261210003100882?input=1728m",
   "http://www.4th.kr/news/articleView.html?idxno=2123912",
   "https://www.newsq.co.kr/news/articleView.html?idxno=501245",
   "https://www.wikileaks-kr.org/news/articleView.html?idxno=196106",
@@ -2999,17 +2991,17 @@
   "https://www.news1.kr/photos/8261155",
   "https://www.news1.kr/photos/8261154",
   "https://www.news1.kr/photos/8261153",
-  "https://www.yeongnam.com/web/view.php?key=20261213029366297"
+  "https://www.yeongnam.com/web/view.php?key=20261213029366297",
+  "https://zdnet.co.kr/view/?no=20261213154751",
+  "https://www.wolyo.co.kr/news/articleView.html?idxno=322065",
+  "https://www.fnnews.com/news/202612131538576207",
+  "https://www.sedaily.com/article/20126027",
+  "https://www.dt.co.kr/article/12100354",
+  "http://www.inews24.com/view/2036788",
+  "https://www.metroseoul.co.kr/article/20261213500550",
+  "https://www.wikitree.co.kr/articles/1182838"
  ],
  "seen_titles": [
-  "브로드컴'호재'·FOMC'소화'반도체주↑⋯코스피'5350선'회복",
-  "양시장1%대상승마감…외국인은여전히매도",
-  "\"AI시대,기업성장공식이바뀐다\"···이뉴스투데이'비전포럼'개최",
-  "AI시대데이터센터유치경쟁…전력·입지확보가관건",
-  "매파적FOMC에도코스피5300선회복…브로드컴호실적에반도체'반등'",
-  "'삼전·닉스'올해여윳돈363조원…\"내수파급효과는제한적\"",
-  "SK㈜,MSCIESG평가서5년연속최고등급",
-  "움츠렸던반도체株에다시훈풍…브로드컴·마이크론이견인",
   "[증시프리즘]美반도체훈풍에코스피5,350선회복…외국인은5일째팔...",
   "SKハイニックスが東大でセミナー開催日本との先端技術交流拡大へ",
   "홈쇼핑이미홍수인데…데이터홈쇼핑또만드나",
@@ -6001,17 +5993,17 @@
   "슛날리는표승빈",
   "치열한볼쟁탈전",
   "SK나이츠·안양정관장,치열한경기",
-  "2027K리그114개구단확정…대구FC·수원삼성·수원FC합류"
+  "2027K리그114개구단확정…대구FC·수원삼성·수원FC합류",
+  "[ZD브리핑]전국민이함께쓰는'모두의AI'15일나온다",
+  "삼성전자,SK하이닉스맹추격…HBM점유율격차9%p",
+  "UNIST,동남권지역자율R&D착수…딥테크신규과제발굴",
+  "삼성전자,HBM점유율35%로‘껑충’…2등과격차9%P",
+  "美,수입배터리·ESS고율관세만지작…중국공급망정조준",
+  "가습기살균제참사,상당한과학증거있는데법은'무죄'[지금은과학...",
+  "스타링크·아마존공세에한국저궤도위성통신위협",
+  "기아제치고왕좌탈환한'이곳'…브랜드평판지수1위돌파한비결은?"
  ],
  "recent_sigs": [
-  [
-   "2026-12-13T09:41:23.605088+09:00",
-   "자사주 역대 상장사 소각 배경은 매입"
-  ],
-  [
-   "2026-12-13T09:41:23.605088+09:00",
-   "투자 배당기준일 배당주 연말 필수 달라졌다 확인"
-  ],
   [
    "2026-12-13T09:51:07.838781+09:00",
    "손잡았다 석화 가속페달 한화 롯데 구조조정 DL"
@@ -6459,9 +6451,21 @@
   [
    "2026-12-13T15:41:04.016558+09:00",
    "K리그1 수원FC 삼성 대구FC 수원 합류 구단 14개 확정"
+  ],
+  [
+   "2026-12-13T15:51:04.376124+09:00",
+   "참사 법은 있는데 증거 과학 가습기살균제 지금은 상당한 무죄"
+  ],
+  [
+   "2026-12-13T15:51:04.376124+09:00",
+   "저궤도 아마존 위협 스타링크 공세에 한국 위성통신"
+  ],
+  [
+   "2026-12-13T15:51:04.376124+09:00",
+   "브랜드평판지수 기아 탈환한 비결은 1위 이곳 왕좌 제치고 돌파한"
   ]
  ],
- "last_run": "2026-12-13T15:41:20.430985+09:00",
+ "last_run": "2026-12-13T15:51:15.654463+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
