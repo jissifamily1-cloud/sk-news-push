@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612100137&t=NN",
-  "https://basketkorea.com/news/newsview.php?ncode=1065615448722683",
-  "http://www.e2news.com/news/articleView.html?idxno=336976",
-  "https://www.getnews.co.kr/news/articleView.html?idxno=890254",
-  "https://www.news2day.co.kr/article/20261206500031",
-  "https://www.joongangenews.com/news/articleView.html?idxno=570284",
-  "https://www.bloter.net/news/articleView.html?idxno=680959",
-  "https://biz.sbs.co.kr/article_hub/20000351923?division=NAVER",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512988",
   "https://zdnet.co.kr/view/?no=20261210143413",
   "https://zdnet.co.kr/view/?no=20261210144202",
@@ -2999,17 +2991,17 @@
   "http://www.breaknews.com/1257969",
   "https://www.thepublic.kr/news/articleView.html?idxno=329882",
   "https://www.newsis.com/view/NISX20261213_0003906695",
-  "https://www.getnews.co.kr/news/articleView.html?idxno=890512"
+  "https://www.getnews.co.kr/news/articleView.html?idxno=890512",
+  "https://www.mydaily.co.kr/page/view/2026121311055366015",
+  "https://www.datanet.co.kr/news/articleView.html?idxno=301125",
+  "http://www.whitepaper.co.kr/news/articleView.html?idxno=269699",
+  "https://www.busan.com/view/busan/view.php?code=2026121310491110877",
+  "https://www.getnews.co.kr/news/articleView.html?idxno=890515",
+  "https://m.skyedaily.com/news_view.html?ID=316129",
+  "https://www.jemin.com/news/articleView.html?idxno=851560",
+  "https://www.chosun.com/english/long-reads-en/2026/12/13/EQKSNY33HFFKNHDSM74H5FXLI4/"
  ],
  "seen_titles": [
-  "ChipboomtodriveKorea's4%growthin2027,butstructuralrisksloom",
-  "빚내서배당하던리츠,상환부담6조원대로확대···재무구조·환원'...",
-  "\"3개월내8쳔피\"내다봤는데…한달새달라진기류",
-  "[KBL2라운드리뷰]부상병동으로변한SK,이들의결과는?",
-  "SK어스온,독거노인사회적고립해소앞장",
-  "'한일경제연대전도사'상의최태원號LNG'공구'파격제안‥\"양국10%...",
-  "[재계인사이드]호텔은왜10대그룹의필수사업이됐을까",
-  "삼성전자·SK하이닉스부터현대차·LG·두산까지…엔비디아,한국산업계...",
   "[SK석화리밸런싱]①인천석화매각추진…변수는6000억영구채",
   "다음달부터토스서SBI저축은행·12개증권사자동이체막힌다",
   "변압기이어ESS까지판커졌다…HD현대일렉트릭·디케이티수주훈풍",
@@ -6001,7 +5993,15 @@
   "추경호와최태원의만남\"시원하진않았지만후속협의창구는마련\"",
   "최태원장녀최윤정,SK수펙스합류…신규임원30%1980년대생",
   "\"오너5세까지전면에\"…재계90년대생'임원'이온다",
-  "삼전닉스시총,7개월만에최저...관건은반도체회복여부"
+  "삼전닉스시총,7개월만에최저...관건은반도체회복여부",
+  "'미래국가대표일까?'프로농구정관장,'연고지'안양초대형유망주...",
+  "에이투시스,'K-AI얼라이언스'합류···AI에이전트인프라고도화...",
+  "SK하이닉스,'GSA2026어워즈'아태반도체기업상…2년연속수상",
+  "이용이력적어도맞춤추천…SKT국제학회서잇단성과",
+  "개인투자자,14개월간100조이상ETF순매수...최단기간기록",
+  "SK하이닉스,GSA어워즈아·태부문2년연속수상",
+  "파리나무십자가소년합창단,13일수원SK아트리움무대…오후4시공연",
+  "‘Mr.IPO’JayRitter:High-ValuationIPOsLikeAnthropicHaveLaggedM"
  ],
  "recent_sigs": [
   [
@@ -6443,9 +6443,17 @@
   [
    "2026-12-13T11:31:20.165766+09:00",
    "톺아보기 재벌가 가는 파병 삼성4세 병역"
+  ],
+  [
+   "2026-12-13T11:51:09.580087+09:00",
+   "파리나무십자가 공연 수원SK아트리움 소년합창단 4시 오후 13일 무대"
+  ],
+  [
+   "2026-12-13T11:51:09.580087+09:00",
+   "High Jay Mr IPO Like Lagged Valuation Ritter Have Anthropic IPOs"
   ]
  ],
- "last_run": "2026-12-13T11:41:12.058974+09:00",
+ "last_run": "2026-12-13T11:51:17.731866+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
