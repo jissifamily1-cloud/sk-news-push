@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newdaily.co.kr/site/data/html/2026/11/29/2026112950008.html",
-  "https://www.thefairnews.co.kr/news/articleView.html?idxno=95864",
-  "https://www.newsway.co.kr/news/view?ud=2026112715350217790",
-  "https://www.viva100.com/article/20261129500056",
   "https://view.asiae.co.kr/article/2026112908501403422",
   "https://www.ilyosisa.co.kr/news/article.html?no=259229",
   "https://www.mediapen.com/news/view/1140702",
@@ -2999,13 +2995,13 @@
   "https://www.aflnews.co.kr/news/articleView.html?idxno=331899",
   "https://www.sedaily.com/article/20108453",
   "http://www.newskr.kr/news/articleView.html?idxno=107591",
-  "https://www.newsis.com/view/NISX20261030_0003848018"
+  "https://www.newsis.com/view/NISX20261030_0003848018",
+  "https://www.jemin.com/news/articleView.html?idxno=851772",
+  "https://isplus.com/article/view/isp202612130069",
+  "https://www.segye.com/newsView/20261213508136?OutUrl=naver",
+  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065591080209017"
  ],
  "seen_titles": [
-  "SK그룹,반도체는안정·에너지는재편…전력·AI확장포석[종합]",
-  "SK사장단인사,이달말나오나…CEO세미나전조기단행관측",
-  "SK하이닉스,광주군공항방문…반도체클러스터심층논의",
-  "시어머니의손맛,며느리의언어로…벨기에집밥에담긴가족의시간",
   "SK사장단인사…반도체·통신'유임'정유·화학'쇄신'",
   "최태원SK회장,하이닉스승부수…AI풀스택전략실행력높인다",
   "안정택한SK,에너지해결사로정승일전차관투입…하이닉스는美...",
@@ -6001,10 +5997,23 @@
   "부경원협·부산과학기술대,화훼산업발전·전문인력양성협력",
   "SK‘안정속쇄신’…곽노정유임·정승일발탁",
   "SK하이닉스사장단인사,곽노정단독대표유지하고미주총괄신설",
-  "'역대급실적'SK하이닉스,곽노정단독대표사장단체제지속…'新사업..."
+  "'역대급실적'SK하이닉스,곽노정단독대표사장단체제지속…'新사업...",
+  "월드푸드테크서밋16~17일서울개최…모든토론에AI동시통역",
+  "[송년인터뷰②]“돈내고시간쓰는데…”이상현단장이진단한기업...",
+  "해외파병가고AI중책맡고…존재감드러내는재벌가MZ",
+  "최태원\"AI시대명함10장갖는직장인나올것\"…신현송\"반도체영업..."
  ],
- "recent_sigs": [],
- "last_run": "2026-12-14T06:00:45.687718+09:00",
+ "recent_sigs": [
+  [
+   "2026-12-14T06:10:20.339378+09:00",
+   "갖는 영업 시대 10장 명함 AI 신현송 나올 반도체 직장인"
+  ],
+  [
+   "2026-12-14T06:10:20.339378+09:00",
+   "가고 드러내는 AI 해외파병 존재감 맡고 재벌가 중책 MZ"
+  ]
+ ],
+ "last_run": "2026-12-14T06:10:35.157353+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
