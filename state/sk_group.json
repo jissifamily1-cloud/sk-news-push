@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513007",
-  "https://biz.sbs.co.kr/article_hub/20000351962?division=NAVER",
-  "https://www.sisajournal-e.com/news/articleView.html?idxno=425703",
-  "https://www.chosun.com/economy/industry-company/2026/12/09/SSPN5U4WTJD2BPAECBKSVYGVBY/",
-  "http://www.inews24.com/view/2036097",
-  "https://www.fnnews.com/news/202612101544321273",
-  "https://biz.chosun.com/it-science/ict/2026/12/10/BMTIXMAEMND4TEQMWZSYG2R5EA/",
-  "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004314",
   "https://www.ddaily.co.kr/page/view/2026121015434663653",
   "http://www.smedaily.co.kr/news/articleView.html?idxno=367362",
   "http://www.4th.kr/news/articleView.html?idxno=2123907",
@@ -2999,17 +2991,17 @@
   "https://www.newspim.com/news/view/20261213000053",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722261",
   "https://www.techm.kr/news/articleView.html?idxno=158299",
-  "https://www.asiatime.co.kr/article/20261213500044"
+  "https://www.asiatime.co.kr/article/20261213500044",
+  "https://biz.heraldcorp.com/article/10967832",
+  "https://www.ebn.co.kr/news/articleView.html?idxno=1734470",
+  "https://www.ebn.co.kr/news/articleView.html?idxno=1734471",
+  "https://www.fnnews.com/news/202612131331487893",
+  "https://www.koreaittimes.com/news/articleView.html?idxno=160078",
+  "https://www.koreatimes.co.kr/path/A2026121310150005648",
+  "https://www.segye.com/newsView/20261213505788?OutUrl=naver",
+  "https://www.g-enews.com/view.php?ud=202612111423286827fa31d75c_1"
  ],
  "seen_titles": [
-  "오픈AI,정기현신임한국대표선임...소비자사업및오피스운영총괄",
-  "LG유플러스,데이터센터운영용량국내1위…네이버앞질렀다",
-  "필라델피아반도체지수급등효과…LG이노텍·SK하이닉스매입봇물터...",
-  "[오후장체크포인트]반도체보다소보로?\"내년CES분수령될수도\"",
-  "스팩시장에등장한슈퍼개미들···금리상승과절세효과가배경?",
-  "80년대생오너뜨자,‘또래참모’도덩달아약진",
-  "안성종교계·농민들\"반도체오·폐수5년선방류안돼\"…시국미사개...",
-  "코스피,반도체주강세에도장중5400선반납[fn마감시황]",
   "브로드컴AI칩매출3배넘게급증…삼성전자,메모리·파운드리‘패...",
   "상장경쟁막겠다며지분제한…금융위해명에빠진인과관계",
   "'유럽산'문턱높이는EU…K-배터리소재공급망긴장[배터리레이다]",
@@ -6001,13 +5993,17 @@
   "[르포]반도체인재자라는환경은…폴리텍피지컬AI센터가보니",
   "[단독]메타'뮤즈'KTX예매성공…코레일대응주목",
   "통신사,ESG강화...KT·LG유플러스·SKB,고객접점확대",
-  "美반도체3법표류…K반도체득실엇갈려"
+  "美반도체3법표류…K반도체득실엇갈려",
+  "삼전HBM,SK하닉점유율격차1년새24%포인트줄였다…시장판도변화",
+  "SKT,AI추천기술국제학회잇단채택…구매전환율향상",
+  "SK하이닉스·삼성전자HBM점유율격차33%p→9%p",
+  "SKT'초개인화'AI추천기술,국제학회잇딴인정",
+  "SKT,글로벌AI학회서추천기술잇단성과…초개인화경쟁력강화",
+  "Chaebolheirstakeunconventionalcareerpaths",
+  "석유최고가격60원인하이틀째휘발유4.66원↓…1700원대진입전망",
+  "힘겨웠던K배터리1년…보조금끊기고중국에밀려도ESS로반등"
  ],
  "recent_sigs": [
-  [
-   "2026-12-13T07:31:16.066621+09:00",
-   "반도체 신중론 SK하이닉스 20조 IB도 글로벌 매수 끝난다"
-  ],
   [
    "2026-12-13T07:51:16.882871+09:00",
    "때리나 기업만 해커는 만능주의 IT 김현아의 과징금 잡고 함정"
@@ -6407,9 +6403,21 @@
   [
    "2026-12-13T13:31:13.630853+09:00",
    "3법 표류 반도체 득실 엇갈려 K반도체"
+  ],
+  [
+   "2026-12-13T13:41:03.048813+09:00",
+   "이틀째 1700원대 진입 66원 휘발유 전망 인하 60원 최고가격 석유"
+  ],
+  [
+   "2026-12-13T13:41:03.048813+09:00",
+   "heirs career Chaebol take paths unconventional"
+  ],
+  [
+   "2026-12-13T13:41:03.048813+09:00",
+   "K배터리 보조금 1년 힘겨웠던 ESS로 반등 끊기고 중국에 밀려도"
   ]
  ],
- "last_run": "2026-12-13T13:31:24.292108+09:00",
+ "last_run": "2026-12-13T13:41:14.214996+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
