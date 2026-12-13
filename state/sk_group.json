@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ajunews.com/view/20261210152218564",
-  "https://www.ajunews.com/view/20261210150609485",
-  "https://www.etoday.co.kr/news/view/2659466",
-  "https://www.ajunews.com/view/20261210142348243",
-  "https://www.sedaily.com/article/20125358",
   "https://www.hellot.net/news/article.html?no=117093",
   "https://www.busan.com/view/busan/view.php?code=2026121018142618009",
   "https://www.edaily.co.kr/News/Read?newsId=04260726645677208&mediaCodeNo=257",
@@ -2999,14 +2994,14 @@
   "https://www.ajunews.com/view/20261213142937240",
   "https://www.hani.co.kr/arti/economy/marketing/1291815.html",
   "https://www.autodaily.co.kr/news/articleView.html?idxno=602985",
-  "https://www.ajunews.com/view/20261213153803289"
+  "https://www.ajunews.com/view/20261213153803289",
+  "https://www.gnnews.co.kr/news/articleView.html?idxno=651446",
+  "http://www.worktoday.co.kr/news/articleView.html?idxno=93711",
+  "https://www.getnews.co.kr/news/articleView.html?idxno=890548",
+  "https://www.koreajoongangdaily.com/business/sk-hynix-taps-political-veterans-to-bolster-lobbying-clout/13020465",
+  "https://www.kpinews.kr/newsView/1065607879027270"
  ],
  "seen_titles": [
-  "SK하이닉스,말레이에후공정거점구축…글로벌생산망다변화",
-  "빚투14조감소에…삼전닉스투자빗장푸는증권사들",
-  "최태원\"반도체빼면韓성장률2%\"…이익94%쏠린SK자화상",
-  "5면톱/美금리인상에반도체'촉각'·車'긴장'…배터리·석화·항공...",
-  "[기술보안망지키기총력][단독]中반도체추격에…정부'폐웨이퍼'까...",
   "코스피200정기변경D-1…장막판거래량최대70배폭증",
   "[기술보안망지키기총력]공격받는韓산업…5년간해외기술유출107...",
   "앤트로픽합류하는‘나스닥100’,보호예수해제잇따라투자주의",
@@ -6001,7 +5996,12 @@
   "삼성'16단적층'vsSK하닉'구조전환'...차세대D램주도권격돌",
   "재벌집자녀들잇단‘신사업임원승진’…경영책임은?",
   "EU'메이드인유럽'규제,K배터리엔기회…현지생산기반이경쟁력",
-  "미세화한계넘을'입체D램'시대…삼성·SK,'세우고쌓는'메모리새..."
+  "미세화한계넘을'입체D램'시대…삼성·SK,'세우고쌓는'메모리새...",
+  "[경일칼럼]AI시대,전력이산업경쟁력을좌우한다(전정환경상국립대...",
+  "SK하이닉스,글로벌HBM점유율44%로1위…삼성전자와격차9%p로축소",
+  "전남광주,반도체생산부터데이터센터냉각까지…AI산업지형바뀐다",
+  "SKhynixtapspoliticalveteranstobolsterlobbyingclout",
+  "SK하이닉스겨냥했던美특허기업,샌디스크·구글까지제소"
  ],
  "recent_sigs": [
   [
@@ -6583,9 +6583,17 @@
   [
    "2026-12-13T19:11:10.903381+09:00",
    "한계 시대 쌓는 메모리 삼성 D램 넘을 입체 세우고 미세화"
+  ],
+  [
+   "2026-12-13T19:21:05.519282+09:00",
+   "bolster taps veterans hynix to political clout lobbying"
+  ],
+  [
+   "2026-12-13T19:21:05.519282+09:00",
+   "겨냥했던 구글까지 특허기업 샌디스크 제소 SK하이닉스"
   ]
  ],
- "last_run": "2026-12-13T19:11:22.293646+09:00",
+ "last_run": "2026-12-13T19:21:15.424054+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
