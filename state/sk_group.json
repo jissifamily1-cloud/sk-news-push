@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.mediapen.com/news/view/1143876",
-  "https://www.joongangenews.com/news/articleView.html?idxno=570288",
-  "https://www.mk.co.kr/article/12230963",
-  "https://www.epnc.co.kr/news/articleView.html?idxno=411038",
-  "https://www.aitimes.com/news/articleView.html?idxno=218306",
-  "https://www.businessplus.kr/news/articleView.html?idxno=121272",
-  "https://www.bloter.net/news/articleView.html?idxno=680950",
-  "https://www.womentimes.co.kr/news/articleView.html?idxno=108714",
-  "https://www.wsobi.com/news/articleView.html?idxno=400368",
-  "https://www.viva100.com/article/20261210500685",
-  "https://www.newsis.com/view/NISX20261210_0003903868",
   "http://www.srtimes.kr/news/articleView.html?idxno=219992",
   "https://www.metroseoul.co.kr/article/20261210500746",
   "http://www.biztribune.co.kr/news/articleView.html?idxno=364113",
@@ -2999,20 +2988,20 @@
   "https://view.asiae.co.kr/article/2026121311033015185",
   "http://www.joseilbo.com/news/news_read.php?uid=581686&class=78",
   "https://www.joongang.co.kr/article/25487030",
-  "https://zdnet.co.kr/view/?no=20261209230920"
+  "https://zdnet.co.kr/view/?no=20261209230920",
+  "https://www.hani.co.kr/arti/sports/baseball/1291397.html",
+  "https://www.edaily.co.kr/News/Read?newsId=01407126645678192&mediaCodeNo=257",
+  "https://www.sentv.co.kr/article/view/sentv202612130020",
+  "https://www.viva100.com/article/20261212500223",
+  "https://www.bigtanews.co.kr/article/view/big202612130005",
+  "https://www.news1.kr/it-science/internet-platform/6385002",
+  "https://www.news1.kr/it-science/general-science/6384998",
+  "https://www.news1.kr/industry/general-industry/6385000",
+  "https://kidd.co.kr/news/248467",
+  "https://www.mt.co.kr/policy/2026/12/13/2026121310455137450",
+  "https://news.tf.co.kr/read/national/2400358.htm"
  ],
  "seen_titles": [
-  "슈나이더일렉트릭“AI인프라가국가경쟁력좌우…한국잠재력충분...",
-  "반도체주문3배폭증한트럼프…\"합성다이아몬드·광패키징으로AI칩...",
-  "SKT,노타와독자AI모델경량화…응답속도·처리효율높여",
-  "SK하이닉스,일본서첫반도체기술세미나…글로벌AI인재네트워크...",
-  "현대모비스협력사에3000억우대보증...무역보험공사지원",
-  "'AI비서'가대신건전화…이용자편의뒤에놓인수신자피해",
-  "AI활용과학문제해결겨루는'ASK2027'참가팀모집",
-  "[금융권이모저모]미래에셋증권,금융AI국제학술대회논문7편채택外",
-  "\"美만믿었는데\"…포스코퓨처엠,中저가공세에원가절감'절실'",
-  "총16조4000억원대규모현장대기프로젝트조기추진에기대높아",
-  "건설업계'2026THESTAGEOFWINTER'음악회개최...'대광로제비앙'단지...",
   "국내증설•美추가투자압박⋯삼성전자•SK하이닉스,국내외투자딜...",
   "SK이노\"SK인천석화지분일부매각등검토…확정된건아냐\"",
   "NH투자증권,육상풍력개발기업에운전자금대출…전환금융확대",
@@ -6001,7 +5990,18 @@
   "UNIST,부울경조선·전력반도체·항공미래기술공동개발…국비131억원...",
   "HBM왕좌흔드는삼성전자…두분기만에SK하닉과격차28%p축소",
   "[팩플]에릭슨CTO“AI투자다음물결은통신망…18개월새AI트래픽...",
-  "'정보화앞서가자'의결기,AI시대에도필요하다"
+  "'정보화앞서가자'의결기,AI시대에도필요하다",
+  "SSG구자욱“유니폼이바뀌었을뿐…꾸준히열심히할것”",
+  "관중36만명줄어든K리그1…슈퍼매치·벤투가팬들불러올까",
+  "15일'모두의AI'출시…李대통령\"많이쓸수록똑똑해진다\"",
+  "[주간증시전망]5000선초반까지밀린코스피…미중정상회담·마이크론...",
+  "[쇼츠뉴스]검은금요일맞은코스피,5000선지킬까?",
+  "\"조금더편리한일상\"…정부,'모두의AI'홍보나서",
+  "李대통령응원당부한'모두의AI'…전국민무료AI에이전트나온다",
+  "SK하이닉스HBM점유율44%…삼성전자35%로추격가속",
+  "AI탑재·확산·산업화넘어‘경제화’로…CES2027이제시할미래는",
+  "서울시캐릭터'해치'넷플릭스진출…15일부터전세계공개",
+  "전남광주시반도체·AI데이터센터·첨단냉각장비제조…'대한민국AI산업..."
  ],
  "recent_sigs": [
   [
@@ -6407,9 +6407,21 @@
   [
    "2026-12-13T11:11:15.913587+09:00",
    "AI 결기 정보화 시대에도 앞서가자 필요하다"
+  ],
+  [
+   "2026-12-13T11:21:04.499680+09:00",
+   "탑재 AI 확산 넘어 CES 미래는 산업화 2027이 경제화 제시할"
+  ],
+  [
+   "2026-12-13T11:21:04.499680+09:00",
+   "넷플릭스 캐릭터 진출 해치 공개 15일부터 서울시 세계"
+  ],
+  [
+   "2026-12-13T11:21:04.499680+09:00",
+   "전남광주시 첨단냉각장비 AI산업 AI데이터센터 대한민국 반도체 제조"
   ]
  ],
- "last_run": "2026-12-13T11:11:38.668697+09:00",
+ "last_run": "2026-12-13T11:21:16.066280+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
