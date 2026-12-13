@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.sedaily.com/article/20125157",
-  "https://www.newsis.com/view/NISX20261210_0003903521",
-  "https://www.news1.kr/it-science/security-hacking/6382485",
-  "https://news.bizwatch.co.kr/article/mobile/2026/12/10/0014",
-  "https://www.job-post.co.kr/news/articleView.html?idxno=244449",
-  "https://www.kyeongin.com/article/1776404",
   "https://www.hankyung.com/article/202612101831i",
   "https://www.greened.kr/news/articleView.html?idxno=357081",
   "http://www.stoo.com/article.php?aid=110313815985",
@@ -2999,15 +2993,15 @@
   "https://www.mediapen.com/news/view/1144186",
   "https://www.edaily.co.kr/News/Read?newsId=01262806645678192&mediaCodeNo=257",
   "https://www.etnews.com/20261213000010",
-  "https://www.autodaily.co.kr/news/articleView.html?idxno=602982"
+  "https://www.autodaily.co.kr/news/articleView.html?idxno=602982",
+  "https://www.ytn.co.kr/_ln/0102_202612130936244559",
+  "https://magazine.hankyung.com/business/article/202612136244b",
+  "https://www.newsis.com/view/NISX20261213_0003906620",
+  "https://www.chosun.com/economy/money/2026/12/13/T7JLDQMOXBB6FDTEIZ2RVBDA3E/",
+  "https://view.asiae.co.kr/article/2026121309353719914",
+  "https://www.mediapen.com/news/view/1144275"
  ],
  "seen_titles": [
-  "[잇속]SKT·LGU+·네이버외",
-  "SK어스온,독거노인2만7300여명돌봄지원…복지부장관표창",
-  "AI해킹확산에민관공조…개인정보위,긴급기술지원가동",
-  "\"긴급점검어렵다면기술지원받자\"…개보위,정보유출현장전문가...",
-  "개인정보위,보안취약기업에긴급기술지원…보안전문가연결해준다",
-  "개인정보위,중소기업·공공기관정보보호기술지원나선다",
   "포스코퓨처엠,2.55%오른18만8,900원…장중19만원돌파",
   "‘SK하이닉스오·폐수방류반대’안성서시국미사",
   "삼성·SK따라잡기힘드네…中HBM대량공급빨라야2028년이후[차이...",
@@ -6001,7 +5995,13 @@
   "신시장선점하려면…'초정밀'시공역량키우는건설사들",
   "부울경이직접정한R&D에131억투입…UNIST주도",
   "SKT,세계3대AI학회서'초개인화'기술경쟁력입증",
-  "잘나가는SK하이닉스에난데없는'1만5천명감원설'⋯회사측\"사실무근..."
+  "잘나가는SK하이닉스에난데없는'1만5천명감원설'⋯회사측\"사실무근...",
+  "삼전·닉스시총비중,7개월만에최저",
+  "\"성과급으로인생역전꿈꾼다\"...삼전닉스인기'폭발'",
+  "\"부울경이연구과제직접선택\"…UNIST,지역자율R&D본격화",
+  "AI수익성논란에삼성전자·SK하이닉스시가총액비중7개월만에최저",
+  "상장사자사주매입·소각역대최대…배경은[주末머니]",
+  "연말배당주투자공식달라졌다…배당기준일확인필수"
  ],
  "recent_sigs": [
   [
@@ -6311,9 +6311,17 @@
   [
    "2026-12-13T09:31:14.133977+09:00",
    "감원설 SK하이닉스에 난데없는 회사측 1만5천명 잘나가는 사실무근"
+  ],
+  [
+   "2026-12-13T09:41:23.605088+09:00",
+   "자사주 역대 상장사 소각 배경은 매입"
+  ],
+  [
+   "2026-12-13T09:41:23.605088+09:00",
+   "투자 배당기준일 배당주 연말 필수 달라졌다 확인"
   ]
  ],
- "last_run": "2026-12-13T09:31:27.491764+09:00",
+ "last_run": "2026-12-13T09:41:32.029802+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
