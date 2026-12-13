@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.mk.co.kr/article/12231024",
-  "https://www.mk.co.kr/article/12231021",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=306136",
-  "https://www.greened.kr/news/articleView.html?idxno=357106",
-  "https://www.energy-news.co.kr/news/articleView.html?idxno=230512",
-  "https://dealsite.co.kr/articles/174439",
   "https://www.sedaily.com/article/20125228",
   "https://www.yna.co.kr/view/AKR20261210137600017?input=1195m",
   "https://www.ajunews.com/view/20261210133933990",
@@ -2999,15 +2993,15 @@
   "https://mhnse.com/news/articleView.html?idxno=1729383",
   "https://www.chosun.com/economy/tech_it/2026/12/13/V3YC6VRPGJF4VH6AERWV2LBADI/",
   "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63445",
-  "https://www.metroseoul.co.kr/article/20261213500250"
+  "https://www.metroseoul.co.kr/article/20261213500250",
+  "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025013",
+  "https://www.newsinside.kr/news/articleView.html?idxno=5070444",
+  "https://www.goodkyung.com/news/articleView.html?idxno=294429",
+  "https://www.newsian.co.kr/news/articleView.html?idxno=103121",
+  "https://www.sidae.com/article/2026121114590319811",
+  "https://www.tokenpost.kr/news/blockchain/454169"
  ],
  "seen_titles": [
-  "SKT와손잡은슈나이더일렉트릭…폴타이어부사장\"한국,AI생태계잠...",
-  "'모두의AI'출시앞두고메타·오픈AI·구글,AI에이전트공세",
-  "KCCIchiefurgesoverhaulofsize-basedcorporateregulations",
-  "SKhynixexpandsAItransformationtosuppliers",
-  "[분석]삼전·하닉올해순대출363兆…곳간에갇힌'반도체흑자'",
-  "SKT,노타와초거대AI'군살빼기'…에이닷올대중화채비",
   "서울LPG판매조합,가스시설개선예산증액…사업확대",
   "[중화학ON]한화에어로,노르웨이에‘K9포탑시뮬레이터’공급外",
   "슈나이더일렉트릭부사장“AI인프라가국력의핵심…韓잠재력커”",
@@ -6001,13 +5995,15 @@
   "연예계도'예외'는없다…양세찬→서동주,증시한파에'마이너스손실...",
   "SK하이닉스·삼성전자HBM점유율격차한자릿수로…HBM4에시장판도변...",
   "SK하이닉스,‘GSA어워즈’아·태최우수기업선정..그의미는?",
-  "SK바이오사이언스,‘온기나눔’…“한파녹이는상생”"
+  "SK바이오사이언스,‘온기나눔’…“한파녹이는상생”",
+  "'예비FA'된10년원클럽맨,벌써몸값오른다?…박성한\"동기부여돼,...",
+  "SKT,세계적AI학회서추천기술인정…구매전환율50%이상향상",
+  "데이터없어도,넘쳐도맞춘다…SKT추천AI구매전환50%높였다",
+  "국내14종평균80%폭락…美서도'올해최악'꼽힌단일레버리지",
+  "돈부터낸다는빅테크…삼성·SK협상력커진다",
+  "[로빈후드온체인]클로드보유지갑이하루새527개늘어...나노뉴클..."
  ],
  "recent_sigs": [
-  [
-   "2026-12-13T06:41:08.708145+09:00",
-   "전세 끊겨 91주만에 하락 상승 문의도 변수 반도체 머니 분당"
-  ],
   [
    "2026-12-13T07:01:24.300313+09:00",
    "커진 메모리 변동성 글로벌 극과 투자기관 시계제로 전망 시장"
@@ -6415,9 +6411,21 @@
   [
    "2026-12-13T12:41:03.499414+09:00",
    "온기 상생 SK바이오사이언스 한파 나눔 녹이는"
+  ],
+  [
+   "2026-12-13T12:51:10.788446+09:00",
+   "평균 서도 올해 최악 단일 레버리지 국내 꼽힌 14종 폭락"
+  ],
+  [
+   "2026-12-13T12:51:10.788446+09:00",
+   "삼성 협상력 낸다는 빅테크 돈부터 커진다"
+  ],
+  [
+   "2026-12-13T12:51:10.788446+09:00",
+   "뉴클 늘어 하루 보유 클로드 나노 527개 지갑이"
   ]
  ],
- "last_run": "2026-12-13T12:41:09.693399+09:00",
+ "last_run": "2026-12-13T12:51:21.865889+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
