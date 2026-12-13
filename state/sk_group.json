@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.m-economynews.com/news/article.html?no=74261",
-  "https://biz.sbs.co.kr/article_hub/20000352024?division=NAVER",
-  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612101614379330854",
-  "https://www.huffingtonpost.kr/article/262819",
-  "https://www.sedaily.com/article/20125274",
-  "http://www.nongaek.com/news/articleView.html?idxno=97804",
-  "https://www.insightkorea.co.kr/news/articleView.html?idxno=261078",
-  "http://www.newsdream.kr/news/articleView.html?idxno=124161",
   "https://kormedi.com/?p=2922727",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513069",
   "https://www.edaily.co.kr/News/Read?newsId=03844166645677208&mediaCodeNo=257",
@@ -2999,17 +2991,17 @@
   "https://www.etnews.com/20261211000146",
   "https://www.hankyung.com/article/2026121151936",
   "https://www.news1.kr/photos/8261179",
-  "https://www.news1.kr/photos/8261178"
+  "https://www.news1.kr/photos/8261178",
+  "https://m.sports.naver.com/basketball/article/065/0000306113",
+  "https://www.newstnt.com/news/articleView.html?idxno=733796",
+  "https://www.dailian.co.kr/news/view/1726738/?sc=Naver",
+  "https://www.kukinews.com/article/view/kuk202612130032?mtm_campaign=naver",
+  "http://www.breaknews.com/1259487",
+  "https://www.kado.net/news/articleView.html?idxno=2091015",
+  "https://biz.newdaily.co.kr/site/data/html/2026/12/13/2026121350077.html",
+  "https://www.news1.kr/photos/8261187"
  ],
  "seen_titles": [
-  "‘3개월내8천피’전망노무라,한달만에‘내년상반기’로늦춰",
-  "[이브닝컷]美금리인상에도웃은삼전·닉스···코스피5351",
-  "美반도체훈풍에코스피5,350선회복…외국인은5일째매도",
-  "[증시인사이트]연준금리인상에도코스피상승…시선은미CPI로?",
-  "“아파트앱,이젠빌려쓴다”…삼성물산홈닉,2년만에25개건설사...",
-  "삼성전자SK하이닉스메모리'감산카드'약해지나:중국발메모리공...",
-  "삼전·닉스강세에5400선넘었던코스피…외국인‘팔자’에5351마감[...",
-  "엔컴,법정관리행'일파만파'…소액주주들투자금날릴위기에패닉",
   "나태준현대엔지니어링대표,'국내최대충전사업자'자리노린다",
   "[기자수첩]빨간버튼을선택한'합리적인'당신에게",
   "“어르신들은아이와같아요”⋯‘뽀로로’공동제작자가경로당에서...",
@@ -6001,7 +5993,15 @@
   "[이내찬교수의광고로보는통신역사]〈72〉초고속인터넷생존광고로",
   "'1만피'외치던증권가의변심…내년코스피눈높이'줄하향'[투자톡]",
   "문유현,'회심의일격'",
-  "문유현,'역전을향해'"
+  "문유현,'역전을향해'",
+  "1Q출발강조했던KT,한번더17점차뒤집기는불가능했다",
+  "[공시]12월13일,코스피상장사53개종목자사주매수신청",
+  "삼성전자,SK하이닉스턱밑까지추격…HBM점유율격차33%p→9%p",
+  "치열한HBM왕좌쟁탈전…삼성전자,1위SK하이닉스격차1년새33→9%p",
+  "SKT,'AI추천기술'연구성과..클릭률·구매전환율50%↑",
+  "'K팝ETF'석달새최대14.1%상승…코스피는5000선턱걸이",
+  "HBM독주흔들리나…삼성35%vsSK44%,내년HBM4가승부처",
+  "추격하는문유현"
  ],
  "recent_sigs": [
   [
@@ -6527,9 +6527,21 @@
   [
    "2026-12-13T16:11:19.524426+09:00",
    "문유현 향해 역전을"
+  ],
+  [
+   "2026-12-13T16:21:03.018767+09:00",
+   "상승 K팝 턱걸이 5000선 코스피는 ETF"
+  ],
+  [
+   "2026-12-13T16:21:03.018767+09:00",
+   "HBM 독주 삼성 승부처 흔들리나 HBM4가 vs 내년"
+  ],
+  [
+   "2026-12-13T16:21:03.018767+09:00",
+   "문유현 추격하는"
   ]
  ],
- "last_run": "2026-12-13T16:12:03.156998+09:00",
+ "last_run": "2026-12-13T16:21:13.780073+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
