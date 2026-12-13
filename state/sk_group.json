@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ddaily.co.kr/page/view/2026121015434663653",
-  "http://www.smedaily.co.kr/news/articleView.html?idxno=367362",
-  "http://www.4th.kr/news/articleView.html?idxno=2123907",
-  "https://www.the-today.com/news/articleView.html?idxno=94895",
-  "http://www.beyondpost.co.kr/view.php?ud=2026121015405292632aaae0046f_30",
-  "https://www.newspim.com/news/view/20261210001022",
-  "http://www.newskr.kr/news/articleView.html?idxno=108756",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735364",
   "https://www.m-i.kr/news/articleView.html?idxno=2029641",
   "https://www.etoday.co.kr/news/view/2659478",
   "https://www.hankyung.com/article/2026121022666",
@@ -2999,17 +2991,17 @@
   "https://www.koreaittimes.com/news/articleView.html?idxno=160078",
   "https://www.koreatimes.co.kr/path/A2026121310150005648",
   "https://www.segye.com/newsView/20261213505788?OutUrl=naver",
-  "https://www.g-enews.com/view.php?ud=202612111423286827fa31d75c_1"
+  "https://www.g-enews.com/view.php?ud=202612111423286827fa31d75c_1",
+  "http://www.breaknews.com/1259435",
+  "https://www.asiatime.co.kr/article/20261213500053",
+  "https://www.sedaily.com/article/20125999",
+  "https://www.etnews.com/20261213000094",
+  "https://thetracker.co.kr/View.aspx?No=4355879",
+  "https://www.asiatime.co.kr/article/20261213500049",
+  "https://www.news1.kr/industry/general-industry/6385070",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=306529"
  ],
  "seen_titles": [
-  "브로드컴AI칩매출3배넘게급증…삼성전자,메모리·파운드리‘패...",
-  "상장경쟁막겠다며지분제한…금융위해명에빠진인과관계",
-  "'유럽산'문턱높이는EU…K-배터리소재공급망긴장[배터리레이다]",
-  "美반도체주훈풍에코스피5350대로브로드컴호실적…SK하이닉스3%↑",
-  "미중배터리공급망분리가속…K-배터리기회이자위기",
-  "[NZSIINDEX]2026년12월8일…코스피5,328선회복,한국자본시장시가...",
-  "삼전닉스,'배당효과'보네!...SK하이닉스,기타법인서무려5500억원폭...",
-  "[마감시황]3%급등했던코스피…외국인'팔자'에5351.09마감",
   "코스피5350선회복…반도체·로봇주강세",
   "코스피1.7%올라5,350선회복…미국긴축에도반도체주강세",
   "반도체훈풍에도외국인은팔았다...코스피,3%급등출발뒤상승폭축...",
@@ -6001,7 +5993,15 @@
   "SKT,글로벌AI학회서추천기술잇단성과…초개인화경쟁력강화",
   "Chaebolheirstakeunconventionalcareerpaths",
   "석유최고가격60원인하이틀째휘발유4.66원↓…1700원대진입전망",
-  "힘겨웠던K배터리1년…보조금끊기고중국에밀려도ESS로반등"
+  "힘겨웠던K배터리1년…보조금끊기고중국에밀려도ESS로반등",
+  "전남광주,반도체·데이터센터·냉각설비집적…‘AI풀패키지’핵심...",
+  "[산업뉴스브리핑]SK하이닉스,'GSA어워즈'아태부문2년연속수상",
+  "SK하이닉스,‘반도체업계오스카’GSA어워즈2년연속수상",
+  "SK하이닉스·삼성전자HBM점유율격차대폭줄었다",
+  "SK하이닉스,‘GSA어워즈’2년연속수상...AI메모리경쟁력인정",
+  "챗봇넘어행동하는AI로…차세대플랫폼패권경쟁",
+  "제조업덮친랜섬웨어…세계산업계해킹10건중7건집중",
+  "[분석]갤럭시16년독주속100대브랜드지각변동…증권·아파트·편의..."
  ],
  "recent_sigs": [
   [
@@ -6415,9 +6415,21 @@
   [
    "2026-12-13T13:41:03.048813+09:00",
    "K배터리 보조금 1년 힘겨웠던 ESS로 반등 끊기고 중국에 밀려도"
+  ],
+  [
+   "2026-12-13T13:51:04.754136+09:00",
+   "차세대 패권 넘어 AI로 경쟁 챗봇 행동하는 플랫폼"
+  ],
+  [
+   "2026-12-13T13:51:04.754136+09:00",
+   "해킹 10건 집중 7건 덮친 랜섬웨어 제조업 세계 산업계"
+  ],
+  [
+   "2026-12-13T13:51:04.754136+09:00",
+   "100대 증권 아파트 지각변동 16년 독주 갤럭시 브랜드 편의"
   ]
  ],
- "last_run": "2026-12-13T13:41:14.214996+09:00",
+ "last_run": "2026-12-13T13:51:16.314938+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
