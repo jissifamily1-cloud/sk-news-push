@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.m-i.kr/news/articleView.html?idxno=2029593",
-  "https://www.kyosu.net/news/articleView.html?idxno=213631",
-  "https://www.kyosu.net/news/articleView.html?idxno=213628",
-  "https://www.kyosu.net/news/articleView.html?idxno=213589",
-  "https://www.newspim.com/news/view/20261210000961",
   "https://www.viva100.com/article/20261210500947",
   "https://kidd.co.kr/news/248440",
   "https://www.cstimes.com/news/articleView.html?idxno=731486",
@@ -2999,14 +2994,14 @@
   "https://www.hankookilbo.com/news/article/A2026121116560000685?did=NA",
   "https://www.newsis.com/view/NISX20261213_0003906734",
   "https://www.webeconomy.co.kr/news/articleView.html?idxno=2413822",
-  "http://www.newstomato.com/ReadNews.aspx?no=1323940&inflow=N"
+  "http://www.newstomato.com/ReadNews.aspx?no=1323940&inflow=N",
+  "https://www.ekn.kr/web/view.php?key=20261213028572458",
+  "https://www.mhns.co.kr/news/articleView.html?idxno=772538",
+  "https://www.pennmike.com/news/articleView.html?idxno=134232",
+  "https://www.tenasia.co.kr/article/2026121364094",
+  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612111224522480945"
  ],
  "seen_titles": [
-  "[세종대]'DigiLogAI+'전략으로대학전반AI전환가속",
-  "'중국독무대'LFP양극재…K소재3사반격",
-  "[기획]금리인상,건설사부담도증가…주택공급발목잡나",
-  "[한양대]첨단학과증원·나군최초합격전원장학금…정시1,467명선발",
-  "[한양대]국내첫'졸업전공선택제'도입…마이크로전공52개로진로넓...",
   "[한국공학대]삼성·SK·글로벌기업으로이어지는실전형공학교육,AI...",
   "中AI칩발목잡은건'제조'…\"엔비디아와격차2~3년못좁혀\"",
   "현대모비스·하나은행·무보,3000억규모수출공급망보증‘맞손’",
@@ -6001,13 +5996,14 @@
   "4년제졸업하고도다시입학…반도체호황에2400명몰린폴리텍대",
   "페이코·기아샵부터日게임·야구단까지…NHN클라우드해킹후폭풍확...",
   "SK하이닉스,세계반도체연맹'우수아시아태평양반도체기업상'2년연...",
-  "SK하이닉스,AI메모리경쟁력인정…GSA2년연속수상"
+  "SK하이닉스,AI메모리경쟁력인정…GSA2년연속수상",
+  "“코리아디스카운트해소하면뭐하나”…AI에발목잡힌코스피[머니...",
+  "전남광주특별시,반도체·데이터센터·냉각장비연계육성",
+  "[재계핫이슈]위기의이재명정권,기댈곳은이재용,최태원?",
+  "식당서일하던톱모델,다시백수된근황밝혔다…이기용\"나자신잃어...",
+  "776명뽑는데2390명몰렸다…첨단산업인재요람된폴리텍"
  ],
  "recent_sigs": [
-  [
-   "2026-12-13T06:31:16.657289+09:00",
-   "목표주가 집중 MU 발표 실적 마이크론 씨티그룹 증권가 앞두고 시선"
-  ],
   [
    "2026-12-13T06:41:08.708145+09:00",
    "전세 끊겨 91주만에 하락 상승 문의도 변수 반도체 머니 분당"
@@ -6395,9 +6391,29 @@
   [
    "2026-12-13T12:11:08.887792+09:00",
    "2400명 입학 다시 4년제 반도체 졸업하고도 몰린 폴리텍대 호황에"
+  ],
+  [
+   "2026-12-13T12:31:19.561951+09:00",
+   "코스피 코리아 머니 발목 AI에 해소하면 잡힌 디스카운트 뭐하나"
+  ],
+  [
+   "2026-12-13T12:31:19.561951+09:00",
+   "냉각장비 반도체 데이터센터 육성 전남광주특별시 연계"
+  ],
+  [
+   "2026-12-13T12:31:19.561951+09:00",
+   "정권 이재명 이재용 기댈 곳은 위기의 최태원"
+  ],
+  [
+   "2026-12-13T12:31:19.561951+09:00",
+   "자신 근황 다시 일하던 백수 식당서 밝혔다 잃어 이기용 톱모델"
+  ],
+  [
+   "2026-12-13T12:31:19.561951+09:00",
+   "몰렸다 요람 첨단산업 뽑는데 776명 인재 2390명 폴리텍"
   ]
  ],
- "last_run": "2026-12-13T12:21:15.917999+09:00",
+ "last_run": "2026-12-13T12:31:35.719047+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
