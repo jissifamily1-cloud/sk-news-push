@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.hankyung.com/article/202612101831i",
-  "https://www.greened.kr/news/articleView.html?idxno=357081",
-  "http://www.stoo.com/article.php?aid=110313815985",
-  "https://www.viva100.com/article/20261210500713",
-  "http://www.osen.co.kr/article/G1112921747",
-  "https://www.greened.kr/news/articleView.html?idxno=357015",
-  "https://www.thebigdata.co.kr/view.php?ud=20261210125904939d0a8833aad_23",
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=906247",
   "https://www.nocutnews.co.kr/news/6620011",
   "https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050231.html",
   "https://www.ajunews.com/view/20261210141146214",
@@ -2999,17 +2991,17 @@
   "https://www.newsis.com/view/NISX20261213_0003906620",
   "https://www.chosun.com/economy/money/2026/12/13/T7JLDQMOXBB6FDTEIZ2RVBDA3E/",
   "https://view.asiae.co.kr/article/2026121309353719914",
-  "https://www.mediapen.com/news/view/1144275"
+  "https://www.mediapen.com/news/view/1144275",
+  "https://www.dailian.co.kr/news/view/1726647/?sc=Naver",
+  "https://www.socialvalue.kr/news/view/1065573894060762",
+  "https://www.ziksir.com/news/articleView.html?idxno=156766",
+  "https://www.mt.co.kr/tech/2026/12/13/2026121309193020856",
+  "https://www.straightnews.co.kr/news/articleView.html?idxno=317587",
+  "https://www.asiatime.co.kr/article/20261213500015",
+  "https://www.etoday.co.kr/news/view/2660114",
+  "https://www.dailian.co.kr/news/view/1726646/?sc=Naver"
  ],
  "seen_titles": [
-  "포스코퓨처엠,2.55%오른18만8,900원…장중19만원돌파",
-  "‘SK하이닉스오·폐수방류반대’안성서시국미사",
-  "삼성·SK따라잡기힘드네…中HBM대량공급빨라야2028년이후[차이...",
-  "[데이터뉴스룸]정보통신業50곳매출외형3조넘게불어…나이스정보...",
-  "삼성떠나랜더스맨된구자욱\"붉은유니폼은초등학교이후처음…목...",
-  "1∼10월배터리분리막적재량27%↑…中업체강세지속",
-  "“8년동안2번만우승하자”최정덕담에구자욱이화답했다“8년동...",
-  "코스피,美금리인상에도반등…삼전4%·닉스5%대상승",
   "[BDNMZ지수]KT,통신3사중11월'MZ지수'1위...20·30대\"멤버십혜택...",
   "[부동산나들이]삼성물산'홈닉25개사도입'·DL이앤씨'CDP기후변화...",
   "개인정보유출예방'긴급기술지원'가동…중소기업·공공기관대상",
@@ -6001,7 +5993,15 @@
   "\"부울경이연구과제직접선택\"…UNIST,지역자율R&D본격화",
   "AI수익성논란에삼성전자·SK하이닉스시가총액비중7개월만에최저",
   "상장사자사주매입·소각역대최대…배경은[주末머니]",
-  "연말배당주투자공식달라졌다…배당기준일확인필수"
+  "연말배당주투자공식달라졌다…배당기준일확인필수",
+  "SK하이닉스,GSA어워즈아태부문2년연속수상…“AI메모리경쟁력...",
+  "SK하이닉스,GSA아태우수반도체기업상2년연속수상…HBM4공급확대",
+  "브랜드평가서16년째1위지킨삼성갤럭시…증권·아파트브랜드도약...",
+  "머스크\"AI에이전트,2~3년내인간보다토큰1000배쓸것\"[IT썰]",
+  "SK하이닉스,GSA아태반도체기업상2년연속수상…AI메모리경쟁력...",
+  "롯데·한화·DL손잡았다…석화구조조정가속페달",
+  "미국,수입배터리대상안보조사착수⋯관세ㆍ수량제한검토",
+  "308억구자욱대신박시후…삼성도반전의역사쓸까"
  ],
  "recent_sigs": [
   [
@@ -6319,9 +6319,21 @@
   [
    "2026-12-13T09:41:23.605088+09:00",
    "투자 배당기준일 배당주 연말 필수 달라졌다 확인"
+  ],
+  [
+   "2026-12-13T09:51:07.838781+09:00",
+   "손잡았다 석화 가속페달 한화 롯데 구조조정 DL"
+  ],
+  [
+   "2026-12-13T09:51:07.838781+09:00",
+   "배터리 수입 수량 미국 제한 관세 착수 대상 검토 안보조사"
+  ],
+  [
+   "2026-12-13T09:51:07.838781+09:00",
+   "308억 구자욱 역사 박시후 반전의 쓸까 삼성도 대신"
   ]
  ],
- "last_run": "2026-12-13T09:41:32.029802+09:00",
+ "last_run": "2026-12-13T09:51:18.976476+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
