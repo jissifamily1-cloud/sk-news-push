@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "http://www.kjdaily.com/article.php?aid=1797002492695181276",
-  "http://www.kjdaily.com/article.php?aid=1797002492695184276",
-  "http://www.kjdaily.com/article.php?aid=1797002008695185276",
-  "https://www.hankyung.com/article/2026121151861",
-  "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024855",
   "https://www.newsian.co.kr/news/articleView.html?idxno=103089",
   "http://www.kjdaily.com/article.php?aid=1797001527695188276",
   "https://www.newsverse.kr/news/articleView.html?idxno=12222",
@@ -2999,14 +2994,14 @@
   "https://www.newsis.com/view/NISX20261214_0003907924",
   "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436697",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892599&plink=ORI&cooper=NAVER",
-  "https://www.tokenpost.kr/news/economy/454776"
+  "https://www.tokenpost.kr/news/economy/454776",
+  "https://www.nocutnews.co.kr/news/6621613",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16300816",
+  "https://imnews.imbc.com/replay/2026/nwdesk/article/10000505_37004.html",
+  "http://www.cctimes.kr/news/articleView.html?idxno=942287",
+  "https://www.kyeongin.com/article/1776716"
  ],
  "seen_titles": [
-  "[美증시특징주]반도체,엔스케일쇼크딛고반등…브로드컴·마이크론...",
-  "\"무서워요,잘쳐요\"180승리빙레전드도'덜덜'→이제같은팀이다!…...",
-  "[단독]유럽의회잠정안,배터리부품은'역내산'만인정…한국양극재...",
-  "[피플H]②\"내년상반기증시복원…하반기엔AI수익화가관건\"",
-  "[증시UP&DOWN]'오천피'위태코스피…'실적·로봇'담고'밸류부담·약...",
   "FA최대어구자욱보상선수는SSG좌완박시후,보상금은10.4억원",
   "정시합격선5~10점하락예상…“서울대의대413~414점”",
   "AI데이터센터자금난우려…코스피5%대하락",
@@ -6001,37 +5996,14 @@
   "한말이천무명의병희생과연대정신고찰…경기학회학술대회",
   "전화한통·카톡한번으로KTX예매까지…'모두의AI'내일개막",
   "\"예약해줘\"한마디면'뚝딱'…'모두의AI'판도바꿀까",
-  "외국인닷새동안SK하이닉스2조5천억원어치팔아…대신담은건삼..."
+  "외국인닷새동안SK하이닉스2조5천억원어치팔아…대신담은건삼...",
+  "[르포]'나만의비서'라던모두의AI,뜯어보니\"준비중\"",
+  "전자여행허가1만2000명정보유출…법무부는어떻게배상할까",
+  "말하는AI서일하는AI로‥'모두의AI'첫공개",
+  "청주·음성·괴산반도체클러스터도전",
+  "돌아온‘슈퍼매치’…경기도구단,K리그흥행이끈다"
  ],
  "recent_sigs": [
-  [
-   "2026-12-14T14:51:03.180410+09:00",
-   "에이닷올 시연 SK텔레콤"
-  ],
-  [
-   "2026-12-14T14:51:03.180410+09:00",
-   "투자 중단 차질 민주당 정쟁 지역위 강릉 우려 기소로 도지사"
-  ],
-  [
-   "2026-12-14T14:51:03.180410+09:00",
-   "톡톡박사 카카오 시연"
-  ],
-  [
-   "2026-12-14T14:51:03.180410+09:00",
-   "석화는 대산 내는데 여수 울산 속도 제자리"
-  ],
-  [
-   "2026-12-14T14:51:03.180410+09:00",
-   "반도체 겨냥 자동차 갈등 한국 미중 이어 불똥"
-  ],
-  [
-   "2026-12-14T14:51:03.180410+09:00",
-   "SK하이닉스 노종원 투자 사장 영입 사업화 세미에이아이 유치"
-  ],
-  [
-   "2026-12-14T14:51:03.180410+09:00",
-   "H리그 은퇴 핸드볼 통합 우승으로 30년 인천도시공사 수호신 심재복"
-  ],
   [
    "2026-12-14T15:01:29.822396+09:00",
    "수상 2년 HBM 아태 반도체 기업상 어워즈 GSA SK하이닉스 우수 연속"
@@ -6819,9 +6791,17 @@
   [
    "2026-12-14T20:41:21.018810+09:00",
    "2조 대신 팔아 담은 원어치 5천억 SK하이닉스 외국인 닷새 동안"
+  ],
+  [
+   "2026-12-14T20:51:10.390298+09:00",
+   "청주 괴산 음성 도전 반도체클러스터"
+  ],
+  [
+   "2026-12-14T20:51:10.390298+09:00",
+   "돌아온 구단 경기도 슈퍼매치 이끈다 K리그 흥행"
   ]
  ],
- "last_run": "2026-12-14T20:41:26.485612+09:00",
+ "last_run": "2026-12-14T20:51:18.735719+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
