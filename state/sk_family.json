@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.nocutnews.co.kr/news/6614097",
-  "http://www.inews24.com/view/2031560",
   "https://www.cfnews.kr/news/article.html?no=113803",
   "https://sports.donga.com/sports/article/all/20261129/135108570/1",
   "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088926",
@@ -2999,11 +2997,11 @@
   "https://www.seoulfn.com/news/articleView.html?idxno=645688",
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=893540",
   "https://www.dailian.co.kr/news/view/1727015/?sc=Naver",
-  "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005983462"
+  "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005983462",
+  "https://www.koreatimes.com/article/11635202",
+  "https://www.kbmaeil.com/article/20261214500289"
  ],
  "seen_titles": [
-  "SK주도‘K-AI얼라이언스’,54개기업결집⋯AI수익생태계구축나...",
-  "K-AI얼라이언스,기업간협력확대…'AI플라이휠'구축추진",
   "SK“AI플라이휠로K-AI연합키운다”…얼라이언스회원사100곳목표",
   "속초시,'보육교직원의밤'행사…유공자21명표창",
   "SKAI위원회,K-AI얼라이언스서울밋업개최",
@@ -6001,7 +5999,9 @@
   "IWPG글로벌3국,'제8회평화사랑그림그리기국제대회'수상작부산전...",
   "'피클·뮤즈'AI비서열풍의그늘…개인정보통제권'실종'",
   "수산자원공단,잠수작업비상대응훈련·동해현장점검실습",
-  "[CEO인사이트]재계오너가세대교체…차세대경영인'전진배치'"
+  "[CEO인사이트]재계오너가세대교체…차세대경영인'전진배치'",
+  "샌프란시스코CBMC,영화‘ZEROA.D.’단체관람및연말모임",
+  "최창원의장과SK내부거래…SK디앤디에쏠렸던일감,SK가스는1조원돌..."
  ],
  "recent_sigs": [
   [
@@ -6027,9 +6027,13 @@
   [
    "2026-12-14T13:10:20.465787+09:00",
    "차세대 배치 전진 재계 경영인 오너가 세대교체"
+  ],
+  [
+   "2026-12-14T13:20:20.231007+09:00",
+   "쏠렸던 내부거래 SK가스는 SK디앤디에 일감 1조원 의장과"
   ]
  ],
- "last_run": "2026-12-14T13:10:38.678294+09:00",
+ "last_run": "2026-12-14T13:20:31.151671+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
