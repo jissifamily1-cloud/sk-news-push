@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.sportsworldi.com/newsView/20261212502482",
-  "https://www.etoday.co.kr/news/view/2660015",
-  "https://www.tokenpost.kr/news/insights/453639",
-  "https://www.moneystorm.kr/news/articleView.html?idxno=9499",
-  "https://www.pointe.co.kr/news/articleView.html?idxno=89233",
-  "http://coinreaders.com/278142",
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4449290",
-  "https://www.ddaily.co.kr/page/view/2026121118293171169",
   "http://www.press9.kr/news/articleView.html?idxno=88199",
   "https://magazine.hankyung.com/business/article/202612037900b",
   "https://m.sports.naver.com/basketball/article/065/0000306014",
@@ -2999,17 +2991,17 @@
   "https://www.fnnews.com/news/202612141413525654",
   "https://www.sedaily.com/article/20126598",
   "https://biz.chosun.com/it-science/ict/2026/12/15/X7EOJFFT6ZFOBMGMFOHFGBFUKU/",
-  "https://www.ddaily.co.kr/page/view/2026121412113942811"
+  "https://www.ddaily.co.kr/page/view/2026121412113942811",
+  "https://www.edaily.co.kr/News/Read?newsId=01387446645678848&mediaCodeNo=257",
+  "https://www.seoul.co.kr/news/economy/2026/12/15/20261215500005?wlog_tag3=naver",
+  "https://www.consumernews.co.kr/news/articleView.html?idxno=770224",
+  "https://www.newstopkorea.com/ko-kr/articles/49715",
+  "https://www.yna.co.kr/view/AKR20261214171700007?input=1195m",
+  "https://www.hitnews.co.kr/news/articleView.html?idxno=81664",
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612150003&t=NN",
+  "https://www.hankyung.com/article/2026121493631"
  ],
  "seen_titles": [
-  "\"KBO리그에서영구결번은몇명이나있어요?\"[아빠,이건왜파울이야?]",
-  "마이크론,차량용저전력AI용D램샘플출하…주가6.6%급등",
-  "워니'더블더블'SK,KCC잡고'단독3위'",
-  "SK하이닉스,자사주15일‘마침표’…삼성전자는1월‘75조승부수’",
-  "[글로컬]'노태우비자금300억'워런버핏처럼굴렸다면",
-  "[코트위힙합]‘WelcometoMyHOME’마지막잠실에서더강해지는SK",
-  "[SK하이닉스뉴욕투자철회]무색해진美협상카드…다롄공장경쟁...",
-  "[다음주재정경제부등경제부처일정]",
   "中밖으로눈돌리는반도체기업들…인텔·SK하닉이주목한이곳?",
   "\"지역취약층에온기를\"…SK바사,방한용품전달",
   "LG엔솔멈춘해킹…반도체·車도셧다운공포",
@@ -6001,7 +5993,15 @@
   "빅테크ASIC1300만개시대..삼전닉스,HBM고객넓어진다",
   "업비트글로벌점유율21%→4%…규제에갇힌韓코인산업",
   "앤트로픽,삼성SDS·LGCNS·SKAX손잡고韓기업용AI시장공략",
-  "[IT클로즈업]NHN클라우드고객사피해잇따라…GPU서버침해확산막으..."
+  "[IT클로즈업]NHN클라우드고객사피해잇따라…GPU서버침해확산막으...",
+  "앤스로픽,한·일서‘클로드’판매망확대…삼성SDS·SKAX등국내4사...",
+  "[서울데이터랩]미증시일제히하락마감…반도체급락에나스닥1%대...",
+  "정수기터져거실물바다됐는데전액배상'별따기'...배상책임보험...",
+  "[기자수첩]코스피절반쥔삼성·하이닉스,40년전日닮아가나",
+  "◇오늘의경기(15일)",
+  "SK바이오팜'엑스코프리'출시첫달처방액3억",
+  "\"하루8000억매수세사라진다\"…폭락버틴개미들긴장감높아지는까...",
+  "\"공짜로쓰는데이것도해줘?\"…전국민'개인비서'생긴다"
  ],
  "recent_sigs": [
   [
@@ -6107,9 +6107,33 @@
   [
    "2026-12-15T06:11:11.933609+09:00",
    "확산 NHN클라우드 서버 침해 피해 GPU 고객사 막으 잇따라"
+  ],
+  [
+   "2026-12-15T06:21:17.852853+09:00",
+   "터져 배상 거실 따기 정수기 물바다 됐는데 전액 배상책임보험"
+  ],
+  [
+   "2026-12-15T06:21:17.852853+09:00",
+   "40년 닮아가나 하이닉스 절반 삼성 코스피"
+  ],
+  [
+   "2026-12-15T06:21:17.852853+09:00",
+   "15일 경기 오늘의"
+  ],
+  [
+   "2026-12-15T06:21:17.852853+09:00",
+   "3억 엑스코프리 SK바이오팜 출시 처방액"
+  ],
+  [
+   "2026-12-15T06:21:17.852853+09:00",
+   "하루 사라진다 매수세 8000억 긴장감 높아지는 폭락 개미들 버틴"
+  ],
+  [
+   "2026-12-15T06:21:17.852853+09:00",
+   "해줘 국민 개인 공짜로 생긴다 이것도 쓰는데 비서"
   ]
  ],
- "last_run": "2026-12-15T06:12:09.792381+09:00",
+ "last_run": "2026-12-15T06:21:36.625952+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
