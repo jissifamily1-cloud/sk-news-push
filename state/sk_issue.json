@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ytn.co.kr/_ln/0115_202612031252371812",
-  "https://www.yna.co.kr/view/AKR20261203103700004?input=1195m",
-  "https://www.naeil.com/news/read/611049",
-  "https://h21.hani.co.kr/arti/society/society_general/60236.html",
-  "https://www.naeil.com/news/read/611070",
-  "https://www.naeil.com/news/read/611081",
-  "http://www.segyebiz.com/newsView/20261203510181?OutUrl=naver",
-  "https://www.lawtimes.co.kr/news/articleView.html?idxno=230509",
-  "https://www.news1.kr/local/daejeon-chungnam/6374877",
-  "http://www.metroseoul.co.kr/article/20261203500277",
-  "https://biz.heraldcorp.com/article/10958126",
   "https://www.newsis.com/view/NISX20261203_0003894216",
   "https://biz.chosun.com/topics/topics_social/2026/12/03/U43MY2VTVRAKLHMIGNHBRUMHAA/",
   "https://www.newsis.com/view/NISX20261203_0003894235",
@@ -2999,20 +2988,20 @@
   "https://www.edaily.co.kr/News/Read?newsId=02722406645678520&mediaCodeNo=257",
   "https://www.ytn.co.kr/_ln/0103_202612141441164002",
   "https://www.news1.kr/society/court-prosecution/6386087",
-  "https://www.fnnews.com/news/202612141432017588"
+  "https://www.fnnews.com/news/202612141432017588",
+  "https://news.hidoc.co.kr/news/articleView.html?idxno=71301",
+  "https://www.thepublic.kr/news/articleView.html?idxno=331375",
+  "https://www.ppss.kr/news/articleView.html?idxno=326490",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16300581",
+  "https://www.kukinews.com/article/view/kuk202612140144?mtm_campaign=naver",
+  "https://monthly.chosun.com/news/articleView.html?idxno=72270",
+  "https://www.yna.co.kr/view/AKR20261214114600004?input=1195m",
+  "https://view.asiae.co.kr/article/2026121414573404536",
+  "https://www.hani.co.kr/arti/society/society_general/1291908.html",
+  "https://www.dailian.co.kr/news/view/1727077/?sc=Naver",
+  "https://www.newsis.com/view/NISX20261214_0003908062"
  ],
  "seen_titles": [
-  "집나설때부터택배기사로위장...흉기미리검색",
-  "법원\"종합특검,공소유지어떡하려고…자료덜컥내면증거오염\"",
-  "전력망·재생에너지에힘싣는다",
-  "바가지도모자라돈들고튀기까지…결혼시장에서무슨일이",
-  "“온라인화장품,정가높여할인율과장”",
-  "‘레미콘담합’소송…‘대항적카르텔’공방",
-  "세종흉기난동범,택배기사로위장해중학교침입",
-  "대법,'매관매직'김건희징역5년확정",
-  "이장우전대전시장,스카이박스티켓기부행위의혹불기소",
-  "플랫폼수천억대과징금논란…적절한처벌·피해구제수위는?",
-  "세종중학교흉기난동범“인생정말부질없다”SNS서한탄…진술은거...",
   "세종흉기범,택배기사복장대전시청역전동차탑승→학교침입",
   "‘세종중학교흉기난동’피의자,택배기사복장으로학교들어갔다",
   "'채상병수사정보누설'이시원·임기훈,첫공판서모든혐의부인",
@@ -6001,7 +5990,18 @@
   "[속보]선관위특검,前중앙선관위사무총장자택압수수색…금품수수정...",
   "[속보]특검,'금품수수의혹'전중앙선관위사무총장압수수색",
   "특검,'특혜제공·금품수수'前중앙선관위사무총장자택압수수색",
-  "[속보]특검,'선거장비수주특혜'전중앙선관위사무총장자택압색"
+  "[속보]특검,'선거장비수주특혜'전중앙선관위사무총장자택압색",
+  "\"왼쪽뚫리니오른쪽이꽉\"…번갈아오는코막힘,'이것'때문",
+  "마이스터건설,도장공사잔여대금2년넘게미지급…공정위,대금지...",
+  "공정위판단과달라진아이스크림시장…1위빙그레,영업익50%늘리고...",
+  "이진우,수능지확보",
+  "폐기된줄알았던‘리트만점자’수능시험지…경찰,압수수색해확보",
+  "경찰,'리트만점자'이진우의3년전수능시험지확보",
+  "특검,'금품수수의혹'중앙선관위前사무총장압수수색",
+  "선관위특검,'금품수수의혹'중앙선관위前사무총장압수수색",
+  "전직선관위사무총장,용지발급기업체금품수수정황…특검강제수사",
+  "선관위특검,'선거장비수주특혜의혹'前중앙선관위사무총장자택...",
+  "특검,선관위前사무총장자택압수수색…'업체특혜·금품수수'의혹"
  ],
  "recent_sigs": [
   [
@@ -6013,7 +6013,7 @@
    "6000명 인정 가습기살균제 무죄 피해자 정부 넘는데"
   ]
  ],
- "last_run": "2026-12-14T14:50:54.781499+09:00",
+ "last_run": "2026-12-14T15:01:20.739520+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
