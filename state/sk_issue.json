@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.hankookilbo.com/news/article/A2026120210360005161?did=NA",
-  "https://www.hankookilbo.com/news/article/A2026120214280004331?did=NA",
-  "https://www.hankookilbo.com/news/article/A2026120214340001108?did=NA",
-  "https://www.wikitree.co.kr/articles/1179889",
-  "https://www.vegannews.co.kr/news/article.html?no=415396",
-  "https://www.chosun.com/economy/stock-finance/2026/12/03/PKCSQER4BNGQJCR22O6YM7UOPA/",
   "https://www.kmib.co.kr/article/20261202502458",
   "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074234",
   "https://www.joongang.co.kr/article/25484104",
@@ -2999,15 +2993,15 @@
   "https://www.newsis.com/view/NISX20261214_0003907484",
   "https://www.lawtv.kr/news/articleView.html?idxno=61701",
   "https://www.fnnews.com/news/202612141011323236",
-  "https://www.ytn.co.kr/_ln/0101_202612140753262997"
+  "https://www.ytn.co.kr/_ln/0101_202612140753262997",
+  "https://www.etnews.com/20261214000170",
+  "https://view.asiae.co.kr/article/2026121410463457399",
+  "https://www.fnnews.com/news/202612140938390930",
+  "https://view.asiae.co.kr/article/2026121410402426678",
+  "https://www.eroun.net/news/articleView.html?idxno=98834",
+  "https://www.eroun.net/news/articleView.html?idxno=98840"
  ],
  "seen_titles": [
-  "[단독]국보법압색들어가자문닫은여행사...피해액40억인데피의자...",
-  "[단독]중앙선관위원단톡방에'특검수사동향'보고…'특검보-기자개...",
-  "[단독]카카오김범수의시세조종행위입증못하고'리니언시'에만기...",
-  "RCMP,B.C.북한노트북농장의심주택급습…12명투입했지만기소는...",
-  "성호전자,시가2만7450원에서2만1850원으로하락마감",
-  "지인에M&A정보알려줘200억대부당이득",
   "인수정보흘리고200억대차익…또드러난‘정보카르텔’",
   "\"'1호기소단체장'김영길중구청장사죄를\"",
   "명문대동아리이어또‘작전카르텔’…M&A한건에200억부당이득",
@@ -6001,10 +5995,25 @@
   "주병기,OECD경쟁위부의장연임…AI·피해구제논의참여",
   "'통합대한항공'17일출범...아시아나편명은'KE'로·마일리지10년별...",
   "바른,경찰수사전문인력지속보강…수사·기소분리에기업대응강화",
-  "신인규\"조희대탄핵인용쉽지않아...대선직후였으면달랐을것\""
+  "신인규\"조희대탄핵인용쉽지않아...대선직후였으면달랐을것\"",
+  "전기료대폭감소…프롬비,물전체를끓이지않는부분가열식가습기...",
+  "흥국생명,공정위'소비자중심경영'사업자3회연속지정",
+  "흥국생명,소비자보호경영결실···CCM3회연속인증",
+  "미래에셋생명,공정위'소비자중심경영'4회연속인증",
+  "법의잣대가시민의호흡보다차가울때",
+  "정부인정피해자6000명넘는데...가습기살균제'무죄'"
  ],
- "recent_sigs": [],
- "last_run": "2026-12-14T10:40:55.141206+09:00",
+ "recent_sigs": [
+  [
+   "2026-12-14T10:50:52.217514+09:00",
+   "시민의 잣대가 호흡보다 차가울 법의"
+  ],
+  [
+   "2026-12-14T10:50:52.217514+09:00",
+   "6000명 인정 가습기살균제 무죄 피해자 정부 넘는데"
+  ]
+ ],
+ "last_run": "2026-12-14T10:51:03.335571+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
@@ -6130,6 +6139,7 @@
   "hinews.co.kr": "하이뉴스",
   "inthenews.co.kr": "인더뉴스 인터넷신문",
   "newstopkorea.com": "뉴스톱",
-  "asiaa.co.kr": "아시아에이"
+  "asiaa.co.kr": "아시아에이",
+  "eroun.net": "이로운넷"
  }
 }
