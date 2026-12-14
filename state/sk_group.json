@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.nocutnews.co.kr/news/6620745",
-  "https://www.donga.com/news/Society/article/all/20261211/135187283/2",
-  "https://www.donga.com/news/Economy/article/all/20261211/135187452/2",
-  "https://www.donga.com/news/Sports/article/all/20261212/135187311/2",
-  "https://www.joongang.co.kr/article/25486905",
   "http://www.issuenbiz.com/news/articleView.html?idxno=82577",
   "https://www.ddaily.co.kr/page/view/2026121123120466350",
   "https://www.sportschosun.com/baseball/2026-12-11/202612110100071650005526",
@@ -2999,14 +2994,14 @@
   "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5236329",
   "https://www.kfenews.co.kr/news/articleView.html?idxno=669964",
   "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612140164&t=NN",
-  "https://www.kfenews.co.kr/news/articleView.html?idxno=669946"
+  "https://www.kfenews.co.kr/news/articleView.html?idxno=669946",
+  "https://www.obsnews.co.kr/news/articleView.html?idxno=1547071",
+  "https://news.jtbc.co.kr/article/NB12332953?influxDiv=NAVER",
+  "https://www.segye.com/newsView/20261214515077?OutUrl=naver",
+  "https://www.khan.co.kr/article/202612142007025",
+  "https://www.edaily.co.kr/News/Read?newsId=03978646645678520&mediaCodeNo=257"
  ],
  "seen_titles": [
-  "프로농구SK,KCC에87-81신승…단독3위도약",
-  "[AI그래픽]11일KBLSK-KCC전기록,SK3점슛성공률42.9%",
-  "“오늘이터닝포인트같다”톨렌티노의귀환과고찬유의등장에웃은...",
-  "“초반시야좁아졌지만…”SK루키고찬유‘듀얼가드’가능성선보...",
-  "‘아쉬움가득’KCC이상민감독“선수들초반에몸이무거워…”",
   "[B하인드★]허웅3쿼터역전3점슛,허훈4쿼터동점3점슛!그러나SK...",
   "[BK플레이어]‘4쿼터3P세방+11점’부상복귀자축한톨렌티노,“...",
   "\"터닝포인트였다\"부상선수복귀+고찬유데뷔전에서미소지은SK전희...",
@@ -6001,29 +5996,14 @@
   "한국판AI비서'모두의AI'공개…AI에이전트서비스각축전본격화",
   "황희의원,리츠시장감독강화촉구",
   "\"지금이바닥\"…월가가내년20%상승을외치는이유[주식R]",
-  "[기자수첩]기업의돈은어디로가야하나"
+  "[기자수첩]기업의돈은어디로가야하나",
+  "[비즈투데이]SK하이닉스,GSA어워즈2년연속수상성과",
+  "\"전국민무료\"일상속쉽게…'모두의AI'최초공개",
+  "코스피연말수급‘불안’에산타랠리도‘가물’",
+  "[기자칼럼]바뀐건‘이사회’이름뿐?",
+  "반도체머니로버틴단기채시장...'차환대란'먹구름"
  ],
  "recent_sigs": [
-  [
-   "2026-12-14T14:11:03.326502+09:00",
-   "임원 두산 상무 장남 10명 박정원 박지원"
-  ],
-  [
-   "2026-12-14T14:11:03.326502+09:00",
-   "SK하이닉스와 3분기 기록 글로벌 삼성전자 점유율 HBM 격차"
-  ],
-  [
-   "2026-12-14T14:11:03.326502+09:00",
-   "SKT"
-  ],
-  [
-   "2026-12-14T14:11:03.326502+09:00",
-   "삼성SDI 2차전지주 증권가 장중 진단은 급등"
-  ],
-  [
-   "2026-12-14T14:11:03.326502+09:00",
-   "주민참여 과제 10km 3단지 금융 협약 해상풍력 반경 기준은 신안"
-  ],
   [
    "2026-12-14T14:15:09.581333+09:00",
    "퍼즐은 멀어지는 마지막 산타랠리 월가 반등의"
@@ -6967,9 +6947,17 @@
   [
    "2026-12-14T20:01:31.577606+09:00",
    "가야 하나 돈은 기업의 어디로"
+  ],
+  [
+   "2026-12-14T20:11:07.140164+09:00",
+   "이름뿐 이사회 바뀐"
+  ],
+  [
+   "2026-12-14T20:11:07.140164+09:00",
+   "버틴 단기채 시장 반도체머니로 먹구름 차환대란"
   ]
  ],
- "last_run": "2026-12-14T20:01:40.043518+09:00",
+ "last_run": "2026-12-14T20:11:15.629774+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
