@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.kyeonggi.com/article/20261214580462",
-  "https://www.mk.co.kr/article/12233871",
-  "https://www.mk.co.kr/article/12233866",
-  "https://www.ddaily.co.kr/page/view/2026121417281588711",
-  "https://www.mk.co.kr/article/12233853",
   "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005983816",
   "https://www.ddaily.co.kr/page/view/2026121417204021848",
   "https://biz.chosun.com/it-science/ict/2026/12/14/ZNSJNFCTUVBPRHVSOU34CUSHEU/",
@@ -2999,14 +2994,14 @@
   "https://biz.heraldcorp.com/article/10970646",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514555",
   "https://view.asiae.co.kr/article/2026121515084023055",
-  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095544"
+  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095544",
+  "http://www.newsroad.co.kr/news/articleView.html?idxno=69617",
+  "https://www.gokorea.kr/news/articleView.html?idxno=889381",
+  "https://www.fntimes.com/html/view.php?ud=202612160706019093141825007d_18",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=307026",
+  "https://www.cbci.co.kr/news/articleView.html?idxno=636567"
  ],
  "seen_titles": [
-  "경북도,국립경국대의대축으로'보스턴형바이오의료벨트'구상",
-  "‘모두의AI’카카오·SKT·KT⋯“외산AI성능90%이상\"",
-  "코스피,중동긴장완화에1.32%반등…5100선회복",
-  "지배구조개선외치던MBK,정작내부통제는…계열사직원미공개정보...",
-  "앱안깔아도OK…전화·카톡·TV로AI에일시킨다",
   "\"韓반도체中생산바이든이방치\"",
   "“홈플러스·롯데카드이어미공개정보유출까지”…MBK내부통제도마...",
   "'차량용D램'갑자기치고나간美마이크론",
@@ -6001,7 +5996,12 @@
   "“반도체성과급효과이정도?”동탄유일백화점,명품매출뛰고삼...",
   "아이파크브랜드평판95.77%급등…힐스테이트·래미안추격",
   "[Why&Next]G마켓은손잡고,쿠팡·네이버는'차단'…AI에이전트커머스...",
-  "정재헌'에이닷올'vs박윤영'이음큐브'vs정신아'톡톡박사'…국민AI승부"
+  "정재헌'에이닷올'vs박윤영'이음큐브'vs정신아'톡톡박사'…국민AI승부",
+  "반도체특수에법인세71조…삼성·SK하이닉스가절반넘게냈다",
+  "500대기업올해3분기까지법인세71조…삼성·SK하이닉스가41조",
+  "[KFT모닝브리프]2026.12.16—오늘꼭알아야할국내외경제뉴스",
+  "[분석]SK㈜,8.9조자사주일괄소각…임직원보상포함'기업가치제고...",
+  "뉴욕증시동반하락,근원생산자물가예상치2배…2027년금리와국내..."
  ],
  "recent_sigs": [
   [
@@ -6343,9 +6343,21 @@
   [
    "2026-12-16T07:21:03.674918+09:00",
    "이음큐브 승부 국민AI 에이닷올 vs박윤영 vs정신아 정재헌 톡톡박사"
+  ],
+  [
+   "2026-12-16T07:31:18.736416+09:00",
+   "알아야 국내외 경제뉴스"
+  ],
+  [
+   "2026-12-16T07:31:18.736416+09:00",
+   "제고 임직원 자사주 보상 포함 9조 기업가치 일괄소각"
+  ],
+  [
+   "2026-12-16T07:31:18.736416+09:00",
+   "2027년 예상치 근원 뉴욕증시 동반 금리와 생산자물가 하락 2배 국내"
   ]
  ],
- "last_run": "2026-12-16T07:21:22.270100+09:00",
+ "last_run": "2026-12-16T07:31:30.191224+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
