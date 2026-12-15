@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newspim.com/news/view/20261214001205",
-  "https://www.newspim.com/news/view/20261214001207",
-  "https://www.news1.kr/photos/8262987",
-  "https://www.news1.kr/photos/8262984",
-  "https://www.yna.co.kr/view/AKR20261214086051017?input=1195m",
-  "https://www.hani.co.kr/arti/economy/finance/1291934.html",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513965",
   "https://www.newspim.com/news/view/20261214001199",
   "https://www.nocutnews.co.kr/news/6621484",
   "https://www.busan.com/view/busan/view.php?code=2026121416415696918",
@@ -2999,16 +2992,16 @@
   "https://www.sedaily.com/article/20126992",
   "https://www.edaily.co.kr/News/Read?newsId=01400566645679176&mediaCodeNo=257",
   "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612150940243020303",
-  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612150945313950307"
+  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612150945313950307",
+  "https://www.fnnews.com/news/202612160555493890",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514538",
+  "https://www.yna.co.kr/view/AKR20261215160800017?input=1195m",
+  "https://magazine.hankyung.com/business/article/202612101199b",
+  "https://www.moneystorm.kr/news/articleView.html?idxno=9627",
+  "https://www.news1.kr/world/international-economy/6388124",
+  "https://www.labortoday.co.kr/news/articleView.html?idxno=238274"
  ],
  "seen_titles": [
-  "모두를함께키우고세상을이롭게하는'모두의AI'",
-  "시총1조달러무너진비트코인·삼성전자·SK하이닉스…세계15위권밖...",
-  "선물같은'모두의AI'체험해보세요",
-  "모두의AI파이팅!",
-  "모두의AI출시기념세리머니하는내빈들",
-  "정재헌SK텔레콤대표,'에이닷올'소개",
-  "SKT'에이닷올'소개하는정재헌대표",
   "국민일상선점하라…SKT·KT·카카오,'모두의AI'3색대결(종합)",
   "[단독]가계부채비율80%이하‘착시효과’지적에…정부,관리지표1...",
   "미국증시반등기대커졌다…한미반도체·이수페타시스수혜주목",
@@ -6001,7 +5994,14 @@
   "SK하이닉스,‘커스텀메모리’플랫폼구축한다[biz-플러스]",
   "유가내려도고물가오래간다…신현송\"내년수요압력더커질것\"",
   "[2026년을빛낸건축사사무소]정림건축종합건축사사무소",
-  "중앙대건설대학원,‘글로벌건설CEO차세대최고경영자양성’과정모..."
+  "중앙대건설대학원,‘글로벌건설CEO차세대최고경영자양성’과정모...",
+  "1만피꿈꾸던개미들어쩌나…내년코스피4000선전망까지",
+  "뉴욕증시엔비디아마저연중최저가…AI투자냉각에한미반도체·대덕...",
+  "'모두의AI'에맡긴내정보·예약…권리와책임은어디까지?",
+  "계열사넘어그룹사령탑으로…80·90년대생오너전면에[스페셜리포트...",
+  "[뉴욕증시마감시황]'엔비디아반토막'쇼크에다우·나스닥올해상승...",
+  "필라델피아반도체지수0.52%하락…엔비디아19개월만에최저",
+  "AI데이터센터증설속도전,환경관리대책은뒷전"
  ],
  "recent_sigs": [
   [
@@ -6151,9 +6151,25 @@
   [
    "2026-12-16T06:31:06.311628+09:00",
    "글로벌건설CEO 양성 차세대 중앙대 최고경영자 건설대학원 과정"
+  ],
+  [
+   "2026-12-16T06:41:13.191164+09:00",
+   "엔비디아 상승 쇼크에 나스닥 올해 다우 반토막"
+  ],
+  [
+   "2026-12-16T06:41:13.191164+09:00",
+   "엔비디아 하락 19개월 반도체지수 최저 만에 필라델피아"
+  ],
+  [
+   "2026-12-16T06:41:13.191164+09:00",
+   "환경관리 대책은 속도전 뒷전 증설 AI 데이터센터"
+  ],
+  [
+   "2026-12-16T06:41:13.191164+09:00",
+   "리포트 사령탑으로 전면에 넘어 오너 스페셜 90년대생 계열사"
   ]
  ],
- "last_run": "2026-12-16T06:31:22.436505+09:00",
+ "last_run": "2026-12-16T06:41:27.024942+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
