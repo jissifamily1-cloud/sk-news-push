@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newsis.com/view/NISX20261204_0003895808",
-  "https://news.ifm.kr/news/articleView.html?idxno=486397",
-  "https://news.tvchosun.com/site/data/html_dir/2026/12/04/2026120490129.html",
-  "https://www.ebn.co.kr/news/articleView.html?idxno=1733932",
   "https://www.newdaily.co.kr/site/data/html/2026/12/04/2026120450124.html",
   "https://www.bloter.net/news/articleView.html?idxno=680460",
   "https://www.khan.co.kr/article/202612041102011",
@@ -2999,13 +2995,13 @@
   "https://www.newsis.com/view/NISX20261215_0003909561",
   "https://www.daejonilbo.com/news/articleView.html?idxno=2320905",
   "https://www.chosun.com/national/regional/2026/12/15/MVAPCNPCTZBAPHOJVI5SXPLS4E/",
-  "https://www.yna.co.kr/view/AKR20261215101300052?input=1195m"
+  "https://www.yna.co.kr/view/AKR20261215101300052?input=1195m",
+  "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261215.99099004854",
+  "https://www.slist.kr/news/articleView.html?idxno=789963",
+  "https://www.news1.kr/local/daejeon-chungnam/6387361",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16301307"
  ],
  "seen_titles": [
-  "'스토킹혐의'남경필장남,오늘구속송치",
-  "전연인폭행·스토킹혐의…전직유력정치인아들구속송치",
-  "[티조챗]도망가는영부인에검은두건씌우고수갑까지…시민들성난...",
-  "쿠쿠,가습기·온열매트로겨울철생활가전수요잡는다",
   "김형년의사직서,정부가빼앗은혁신의시간[취재수첩]",
   "[우버韓재공략]①DH공개매수마감…모빌리티에배달얹는다",
   "운동화‘시즌끝물재고’떠넘기‘No’···공정위,스포츠용품대...",
@@ -6001,7 +5997,11 @@
   "대전중수청,조달청서탄산리튬빌리고바꿔치기한업체등압수수색",
   "대전중수청,조달청탄산리튬바꿔치기혐의업체압수수색",
   "고품질상환약속과저품질섞어치기…조달청대여·상환제도서57억이...",
-  "양산서스마트안경으로시험지촬영해부정행위한30대구속"
+  "양산서스마트안경으로시험지촬영해부정행위한30대구속",
+  "스마트안경으로소방설비기술사시험서부정행위한30대구속",
+  "'여고생살해'장윤기항소심시작…케이블타이범행연관성놓고공방",
+  "중수청,조달청서빌린탄산리튬바꿔치기한코스닥상장사압수수색",
+  "장윤기항소심첫공판…사형요구,무기징역가석방가능할까"
  ],
  "recent_sigs": [
   [
@@ -6009,7 +6009,7 @@
    "메모 30억 332억 인물은 2억 최태원 조사했는데"
   ]
  ],
- "last_run": "2026-12-15T13:31:13.300714+09:00",
+ "last_run": "2026-12-15T13:41:01.273903+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
