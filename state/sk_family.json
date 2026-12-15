@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "http://www.newsdream.kr/news/articleView.html?idxno=123273",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3767099",
-  "https://www.munhwa.com/article/11635075",
   "https://www.newsis.com/view/NISX20261130_0003888346",
   "https://www.venturesquare.net/1132418/",
   "https://www.globalepic.co.kr/view.php?ud=20261130121724598948439a4874_29",
@@ -2999,12 +2996,12 @@
   "https://www.imaeil.com/page/view/2026121513295136065",
   "https://www.news1.kr/local/gwangju-jeonnam/6387354",
   "https://www.mdtoday.co.kr/news/articleView.html?idxno=631649",
-  "http://www.issuenbiz.com/news/articleView.html?idxno=82665"
+  "http://www.issuenbiz.com/news/articleView.html?idxno=82665",
+  "https://www.kukinews.com/article/view/kuk202612150107?mtm_campaign=naver",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=306923",
+  "https://www.dailian.co.kr/news/view/1727499/?sc=Naver"
  ],
  "seen_titles": [
-  "韓日경제계,양국국회에출입국간소화·디지털결제확대제안",
-  "한일경제계\"양국출입국간소화해야\"…한일국회에제언문전달",
-  "한일상의,양국의회에첫공동건의…\"입국간소화·디지털결제\"",
   "한일경제계,양국의회에'사전입국심사'등4대과제첫공동건의",
   "한일상의,양국국회에'경제협력과제'첫공동건의",
   "“취업·사업기회늘려달라”…한일상의,양국국회에공동제언문전달",
@@ -6001,7 +5998,10 @@
   "세명종합병원,'2026년응급의료기관평가'A등급획득",
   "호남반도체부지75%늘려'438만평'…팹확장가능성열었다",
   "SK하이닉스,日미야기현후공정투자설에'부인'",
-  "SK하이닉스,일본에수조원대반도체공장추진설…글로벌생산망속도..."
+  "SK하이닉스,일본에수조원대반도체공장추진설…글로벌생산망속도...",
+  "[충남도의회브리핑]인구감소지역이주자취득세감면확대촉구",
+  "대웅제약'씽크',경산첫AI스마트병동구축…환자안전망강화",
+  "[체험기]KTX예매,엄마한테전화까지…SKT·KT·카카오'모두의AI'에..."
  ],
  "recent_sigs": [
   [
@@ -6071,9 +6071,13 @@
   [
    "2026-12-15T13:40:21.019486+09:00",
    "미야기현 후공정 투자설에 부인 SK하이닉스"
+  ],
+  [
+   "2026-12-15T14:00:39.212766+09:00",
+   "SKT KT 모두의 예매 엄마한테 카카오 AI KTX 전화까지"
   ]
  ],
- "last_run": "2026-12-15T13:50:29.198759+09:00",
+ "last_run": "2026-12-15T14:00:51.586683+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
