@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.seoul.co.kr/news/economy/2026/12/01/20261201008007?wlog_tag3=naver",
-  "https://www.woodkorea.co.kr/news/articleView.html?idxno=92925",
-  "https://www.kmib.co.kr/article/20261130501865",
-  "https://www.cbci.co.kr/news/articleView.html?idxno=632010",
-  "http://www.inews24.com/view/2032151",
-  "https://www.edaily.co.kr/News/Read?newsId=04106566645650968&mediaCodeNo=257",
-  "http://kor.theasian.asia/archives/423635",
   "https://www.news2day.co.kr/article/20260929500015",
   "https://www.khan.co.kr/article/202609140600071",
   "https://www.khan.co.kr/article/202609132034005",
@@ -2999,16 +2992,16 @@
   "https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550297.html",
   "https://www.kgnews.co.kr/news/article.html?no=923928",
   "https://www.m-i.kr/news/articleView.html?idxno=2031372",
-  "https://news.bbsi.co.kr/news/articleView.html?idxno=4124976"
+  "https://news.bbsi.co.kr/news/articleView.html?idxno=4124976",
+  "http://www.newsprime.co.kr/news/article.html?no=759343",
+  "https://www.edupress.kr/news/articleView.html?idxno=30746",
+  "https://bizhankook.com/articles/easy-to-use-ai-review.html",
+  "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5236494",
+  "http://www.opinionnews.co.kr/news/articleView.html?idxno=148396",
+  "https://www.ngonews.kr/news/articleView.html?idxno=246116",
+  "https://www.fntimes.com/html/view.php?ud=202612151603293287de3572ddd_18"
  ],
  "seen_titles": [
-  "한일경제계,사상첫공동제언…\"경협빗장풀어달라\"",
-  "최태원發한일경제연대속도낸다…양국의회,특별결의문첫채택",
-  "[속보]최태원'한일경제연대론'첫결실",
-  "[fn광장]韓日서로의빈틈",
-  "최태원‘한일경제연대’첫발뗐다…경협강화특별결의문채택",
-  "이대통령“정치운명걸고호남팹추진”···지역민들‘뭉클’",
-  "1972년출범후첫의회·재계공조…최태원표한일경제연대,선언넘어...",
   "[연속기획①]1천300만명온다는데‥주차·숙박은?",
   "자회사주주달래기지켜만보는SK이노주주[재계톡톡]",
   "최태원제안에한일의원연맹화답…경제협력특별결의문첫채택",
@@ -6001,13 +5994,16 @@
   "'세기의재산분할'최태원-노소영24일대법선고…9년소송종지부찍...",
   "최태원·노소영재산분할소송재상고심24일선고...파기환송5개월만",
   "최태원·노소영재산분할소송24일결론…9년법정공방매듭짓나",
-  "최태원·노소영재산분할소송24일대법원선고"
+  "최태원·노소영재산분할소송24일대법원선고",
+  "'모두의AI'첫날부터혼선…접속·검색오류발생",
+  "[인사]서울시교육청일반직4급·5급승진",
+  "\"문턱은낮췄는데속도는답답\"모두의AI첫날체험기",
+  "최태원·노소영'9,440억원'재산분할재상고심24일선고",
+  "최태원·노소영재산분할소송재상고심,24일대법원최종선고",
+  "최태원SK그룹회장-노소영아트센터나비관장재산분할소송재상고심...",
+  "SK하이닉스,일본에반도체공장짓나"
  ],
  "recent_sigs": [
-  [
-   "2026-12-15T10:20:27.354571+09:00",
-   "이코노미스트 한일 구상 상호방위조약까지 당국자들 고위"
-  ],
   [
    "2026-12-15T11:00:40.381761+09:00",
    "아니다 짓는 빅픽처 하이닉스의 공장만 일본"
@@ -6089,7 +6085,7 @@
    "수사는 9년 비자금 여전 보인다 소송"
   ]
  ],
- "last_run": "2026-12-15T16:10:30.290061+09:00",
+ "last_run": "2026-12-15T16:20:40.362280+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
