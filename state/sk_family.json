@@ -1,6 +1,5 @@
 {
  "seen_urls": [
-  "https://www.sedaily.com/article/20120551",
   "https://www.fnnews.com/news/202611301015278116",
   "https://www.fnnews.com/news/202611301048247230",
   "https://view.asiae.co.kr/article/2026113007440888274",
@@ -2999,10 +2998,10 @@
   "http://www.newskr.kr/news/articleView.html?idxno=108887",
   "https://www.globalepic.co.kr/view.php?ud=20261215120806565548439a4874_29",
   "https://www.news1.kr/it-science/internet-platform/6387292",
-  "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89731"
+  "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89731",
+  "http://www.kwangju.co.kr/article.php?aid=1797305820806346004"
  ],
  "seen_titles": [
-  "SK의숨은실세최재원,최태원회장동생넘어경영권승계1순위로",
   "[손기호의일본탐방]서점엔AI책열풍…공장선챗GPT로분석",
   "노소영이최태원화해권고거부한이유…37년혼인·추가재산권쟁점",
   "SK,AI회원사100개모아'100조원생태계'구축",
@@ -6001,7 +6000,8 @@
   "'모두의AI'출시첫날검열논란…\"최태원질문회피?\"무분별찌라시...",
   "[EpicWhy]SK하이닉스,일본후공정공장검토…소부장생태계에밀착...",
   "전화·카톡으로AI쓰고KTX예약까지…'모두의AI'첫날",
-  "'모두의AI'3사에불편한질문던졌더니돌아온답변은?"
+  "'모두의AI'3사에불편한질문던졌더니돌아온답변은?",
+  "[속보]호남권반도체국가산단438만평확정…예타면제추진"
  ],
  "recent_sigs": [
   [
@@ -6059,9 +6059,13 @@
   [
    "2026-12-15T12:20:19.575089+09:00",
    "전화 카톡으로 모두의AI AI쓰고 KTX 첫날 예약까지"
+  ],
+  [
+   "2026-12-15T12:50:23.864071+09:00",
+   "호남권 국가산단 반도체 438만평 예타 면제 확정"
   ]
  ],
- "last_run": "2026-12-15T12:40:29.468001+09:00",
+ "last_run": "2026-12-15T12:50:36.130954+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
