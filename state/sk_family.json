@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ajunews.com/view/20261202142003362",
-  "https://www.pointdaily.co.kr/news/articleView.html?idxno=328402",
   "https://www.yonhapmidas.com/news/articleView.html?idxno=10780",
   "http://www.econonews.co.kr/news/articleView.html?idxno=448027",
   "https://www.etoday.co.kr/news/view/2655892",
@@ -2999,11 +2997,11 @@
   "https://it.chosun.com/news/articleView.html?idxno=3000000003257",
   "https://www.kmib.co.kr/article/20261215501469",
   "https://magazine.hankyung.com/business/article/202612101104b",
-  "https://www.ziksir.com/news/articleView.html?idxno=157042"
+  "https://www.ziksir.com/news/articleView.html?idxno=157042",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003432",
+  "https://magazine.hankyung.com/business/article/202612101199b"
  ],
  "seen_titles": [
-  "수사불응에증인신문노쇼·과태료항고까지…노소영,책임회피논란",
-  "[충남도의회브리핑]강종국의원,치유농업프로그램육성·지원기반...",
   "9440억원엔'법원판단'찾더니,100만원엔'불복'…노소영의두법정",
   "노소영,불출석과태료100만원에즉시항고",
   "'스피드퀸'김아랑,박세우감독도발에\"이번에보여드리겠다\"",
@@ -6001,7 +5999,9 @@
   "[아듀2026]상속·소송·상법개정…재계지배구조격변",
   "[재계뒷담]탈모약챙기고마운자로맞고…대기업임원들의‘생존회...",
   "젊어진재계,기술통에지휘봉…2027인사키워드5[스페셜리포트]",
-  "[직썰2026결산]AI열풍·통상격랑…4대그룹총수,기술패권승부수"
+  "[직썰2026결산]AI열풍·통상격랑…4대그룹총수,기술패권승부수",
+  "[아듀2026]AI동맹·사업재편…생존전략다시짠재계",
+  "계열사넘어그룹사령탑으로…80·90년대생오너전면에[스페셜리포트..."
  ],
  "recent_sigs": [
   [
@@ -6019,9 +6019,17 @@
   [
    "2026-12-16T06:10:20.011290+09:00",
    "상법 상속 지배구조 개정 재계 격변 소송"
+  ],
+  [
+   "2026-12-16T06:40:16.315580+09:00",
+   "동맹 전략 생존 재계 사업재편 AI 다시"
+  ],
+  [
+   "2026-12-16T06:40:16.315580+09:00",
+   "리포트 계열사 스페셜 오너 전면에 사령탑으로 90년대생 넘어"
   ]
  ],
- "last_run": "2026-12-16T06:30:33.270603+09:00",
+ "last_run": "2026-12-16T06:40:31.870569+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
