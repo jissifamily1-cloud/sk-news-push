@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "http://enews.imbc.com/News/RetrieveNewsInfo/526616",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509968",
-  "http://enews.imbc.com/News/RetrieveNewsInfo/526635",
-  "https://www.m-i.kr/news/articleView.html?idxno=2025651",
-  "https://www.news2day.co.kr/article/20261201500124",
-  "http://www.biztribune.co.kr/news/articleView.html?idxno=363543",
   "https://www.ilyosisa.co.kr/news/article.html?no=259307",
   "https://biz.chosun.com/policy/policy_sub/2026/12/01/6P24H7JXMZHPNE7EPDJX7LSQZE/",
   "https://biz.chosun.com/policy/policy_sub/2026/12/01/YVKM3I36MNDC3PSHL7Q3CHAGOU/",
@@ -2999,15 +2993,15 @@
   "https://www.newspim.com/news/view/20261215001163",
   "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094430",
   "https://www.hani.co.kr/arti/economy/marketing/1292123.html",
-  "https://www.hankookilbo.com/news/article/A2026121516360003711?did=NA"
+  "https://www.hankookilbo.com/news/article/A2026121516360003711?did=NA",
+  "https://www.veritas-a.com/news/articleView.html?idxno=643340",
+  "https://www.ngetnews.com/news/articleView.html?idxno=557088",
+  "https://www.yna.co.kr/view/AKR20261215132551054?input=1195m",
+  "https://www.hankyung.com/article/2026121519411",
+  "https://www.hankyung.com/article/2026121519671",
+  "https://www.hankyung.com/article/2026121519421"
  ],
  "seen_titles": [
-  "SK그룹11월온라인관심도상승…AI투자구상·행복경영에집중조명",
-  "최태원표한일경제연대론通했다",
-  "[인터뷰]최성환리서치알음대표\"투명한리서치가코스닥IR해법\"",
-  "팔아도끝이아니다…SK㈜5조원매각에담긴'언아웃'",
-  "영화의전당밤과낮을적실'아리랑의숨결',디토오케스트라'아리랑...",
-  "[AI는지금]오픈AI\"인간통제벗어나는초지능만들지않겠다\"",
   "국내외콘텐츠플랫폼부담격차수치화…음원분야선유튜브뮤직과격...",
   "[쉽다오너]SK최태원,9년걸친이혼소송마침표못찍다",
   "1000억들인천안추모공원…30억으로'공동이용'가능할까",
@@ -6001,13 +5995,15 @@
   "[써보니]공공서비스내세운'모두의AI'…예매부터증명서발급까지제...",
   "경산세명종합병원,복지부응급의료기관평가서최고A등급",
   "하이닉스,일본에반도체후공정공장건설추진…정부승인이관건",
-  "모두의AI\"KTX찾아줘\"…예매까지척척vs\"답하기어렵습니다\""
+  "모두의AI\"KTX찾아줘\"…예매까지척척vs\"답하기어렵습니다\"",
+  "이화여대최명성동창이화웨스트캠퍼스건립기금1억4000만원기부..'누...",
+  "최태원·노소영재산분할소송24일선고…9440억원확정되나",
+  "늘어난호남반도체산단188만평…전남광주시\"환영\"(종합)",
+  "최태원SK그룹회장,모두가말릴때하이닉스인수…\"회사아닌미래를...",
+  "[단독]보조금에도로·용수까지…SK'TSMC급혜택'받을까",
+  "사업보국의길걸으며,韓미래먹거리찾아"
  ],
  "recent_sigs": [
-  [
-   "2026-12-15T11:40:19.820469+09:00",
-   "후공정 부인했던 만에 합작공장설 공장설"
-  ],
   [
    "2026-12-15T12:00:42.806359+09:00",
    "인물은 30억 조사했는데 332억 메모 2억"
@@ -6075,9 +6071,21 @@
   [
    "2026-12-15T17:30:29.216353+09:00",
    "젠슨 이재용 거부 이혼 답변"
+  ],
+  [
+   "2026-12-15T17:50:22.107118+09:00",
+   "혜택 보조금에 도로 TSMC급 용수까지 받을까"
+  ],
+  [
+   "2026-12-15T17:50:22.107118+09:00",
+   "아닌 미래를 회장 인수 회사 하이닉스 모두가 말릴"
+  ],
+  [
+   "2026-12-15T17:50:22.107118+09:00",
+   "미래 사업보국의 찾아 먹거리 걸으며"
   ]
  ],
- "last_run": "2026-12-15T17:40:28.869997+09:00",
+ "last_run": "2026-12-15T17:50:40.407137+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
