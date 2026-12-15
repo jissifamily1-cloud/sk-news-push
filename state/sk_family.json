@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.gukjenews.com/news/articleView.html?idxno=3766652",
-  "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562174",
-  "http://www.mygoyang.com/news/articleView.html?idxno=91456",
-  "https://www.newspim.com/news/view/20261129000154",
   "https://www.edaily.co.kr/News/Read?newsId=02063126645650640&mediaCodeNo=257",
   "https://www.donga.com/news/Society/article/all/20261129/135109528/1",
   "https://www.mediapen.com/news/view/1140930",
@@ -2999,13 +2995,13 @@
   "https://magazine.hankyung.com/business/article/202612150057b",
   "https://www.newsis.com/view/NISX20261215_0003908962",
   "https://www.fnnews.com/news/202612150857323879",
-  "https://www.fnnews.com/news/202612150848017246"
+  "https://www.fnnews.com/news/202612150848017246",
+  "https://www.mydaily.co.kr/page/view/2026121509163016090",
+  "https://www.pharmnews.com/news/articleView.html?idxno=308940",
+  "https://www.ytn.co.kr/_ln/0104_202612150917355644",
+  "https://www.nocutnews.co.kr/news/6621673"
  ],
  "seen_titles": [
-  "최민정,쇼트트랙월드투어500ｍ동메달…한국대표팀첫500ｍ메달",
-  "예산안D-3,호남반도체1.5조'시계제로'…실수요빠진편성에삼성·...",
-  "\"韓·日전용입국심사대상설화하자\"",
-  "한일경제계,양국의회에경제협력제도화건의…출입국·결제간소화...",
   "[박정일칼럼]반도체로먹고사는나라,10년뒤에도그럴까",
   "최민정에게한계란없다…한국대표팀시즌첫500m메달입상",
   "‘최태원제안’거절한노소영“세자녀와오래견뎠다”",
@@ -6001,7 +5997,11 @@
   "“일본땅밟나”최태원1325조승부수",
   "세명종합병원전병동에'씽크'공급…\"역량강화\"",
   "닛케이\"SK하이닉스,日미야기현에수조원대반도체공장추진\"",
-  "SK하이닉스,日미야기현후공정팹건설설에\"확정된바없다\""
+  "SK하이닉스,日미야기현후공정팹건설설에\"확정된바없다\"",
+  "대웅제약,경산세명종합병원90병상에AI모니터링시스템공급",
+  "대웅제약,경산세명종합병원전병동에AI병상모니터링시스템'씽크...",
+  "닛케이\"SK하이닉스,미야기현에반도체후공정공장신설계획\"",
+  "SK하이닉스,일본미야기에반도체공장추진…수천억엔투자"
  ],
  "recent_sigs": [
   [
@@ -6025,7 +6025,7 @@
    "1325조 승부수 일본 밟나"
   ]
  ],
- "last_run": "2026-12-15T09:10:28.898834+09:00",
+ "last_run": "2026-12-15T09:20:27.272961+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
