@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://it.chosun.com/news/articleView.html?idxno=3000000002106",
-  "https://www.ekn.kr/web/view.php?key=20261130026036459",
   "http://www.econonews.co.kr/news/articleView.html?idxno=447903",
   "https://www.hankyung.com/article/202611273875r",
   "https://www.cbci.co.kr/news/articleView.html?idxno=631838",
@@ -2999,11 +2997,11 @@
   "http://www.seouleconews.com/news/articleView.html?idxno=95664",
   "https://biz.sbs.co.kr/article_hub/20000352833?division=NAVER",
   "https://www.donga.com/news/Economy/article/all/20261215/135202411/1",
-  "https://www.livesnews.com/news/article.html?no=67084"
+  "https://www.livesnews.com/news/article.html?no=67084",
+  "http://www.knpnews.com/news/articleView.html?idxno=35018",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=306863"
  ],
  "seen_titles": [
-  "\"나만힘든것이아니구나\"…발달장애자녀돌보는어머니들모였다",
-  "경남포교사들한자리에…수행·전법원력다져",
   "7곳과시작해이제54곳으로...SK와함께커가는'K-AI얼라이언스'",
   "소풍커넥트·플러그앤플레이,대구서‘모두의창업’워크숍개최",
   "사회적가치연구원,사회연대경제활성화공로로대통령표창",
@@ -6001,7 +5999,9 @@
   "SK하이닉스,日생산거점구축설재부상…전공정대신후공정검토",
   "SK하이닉스,일본에첫반도체공장짓나…수조원투자거론",
   "“SK하이닉스,日미야기현에반도체후공정공장신설계획”",
-  "[기자수첩]2억·30억메모속인물은조사했는데…SK최태원'332억메모..."
+  "[기자수첩]2억·30억메모속인물은조사했는데…SK최태원'332억메모...",
+  "노태우비자금수사D-15…전직靑인사줄소환,최태원은?",
+  "SK하닉,日미야기현에반도체후공정공장검토…\"내년계획발표목표..."
  ],
  "recent_sigs": [
   [
@@ -6051,9 +6051,13 @@
   [
    "2026-12-15T12:00:42.806359+09:00",
    "인물은 30억 조사했는데 332억 메모 2억"
+  ],
+  [
+   "2026-12-15T12:10:25.042053+09:00",
+   "수사 최태원은 노태우 인사 줄소환 비자금 전직"
   ]
  ],
- "last_run": "2026-12-15T12:00:53.597878+09:00",
+ "last_run": "2026-12-15T12:10:38.082359+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
