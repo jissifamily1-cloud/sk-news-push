@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "http://www.econonews.co.kr/news/articleView.html?idxno=447903",
-  "https://www.hankyung.com/article/202611273875r",
-  "https://www.cbci.co.kr/news/articleView.html?idxno=631838",
-  "https://www.edaily.co.kr/News/Read?newsId=02079526645650968&mediaCodeNo=257",
   "https://www.viva100.com/article/20261130500308",
   "https://www.sedaily.com/article/20120551",
   "https://www.fnnews.com/news/202611301015278116",
@@ -2999,13 +2995,13 @@
   "https://www.donga.com/news/Economy/article/all/20261215/135202411/1",
   "https://www.livesnews.com/news/article.html?no=67084",
   "http://www.knpnews.com/news/articleView.html?idxno=35018",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=306863"
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=306863",
+  "http://www.worktoday.co.kr/news/articleView.html?idxno=93824",
+  "http://www.newskr.kr/news/articleView.html?idxno=108887",
+  "https://www.globalepic.co.kr/view.php?ud=20261215120806565548439a4874_29",
+  "https://www.news1.kr/it-science/internet-platform/6387292"
  ],
  "seen_titles": [
-  "7곳과시작해이제54곳으로...SK와함께커가는'K-AI얼라이언스'",
-  "소풍커넥트·플러그앤플레이,대구서‘모두의창업’워크숍개최",
-  "사회적가치연구원,사회연대경제활성화공로로대통령표창",
-  "SK,AI동맹100곳으로늘린다…'100조생태계'구축",
   "한국경영사학회,창립40주년기념학술대회개최…차기회장에전성민...",
   "SK의숨은실세최재원,최태원회장동생넘어경영권승계1순위로",
   "[손기호의일본탐방]서점엔AI책열풍…공장선챗GPT로분석",
@@ -6001,7 +5997,11 @@
   "“SK하이닉스,日미야기현에반도체후공정공장신설계획”",
   "[기자수첩]2억·30억메모속인물은조사했는데…SK최태원'332억메모...",
   "노태우비자금수사D-15…전직靑인사줄소환,최태원은?",
-  "SK하닉,日미야기현에반도체후공정공장검토…\"내년계획발표목표..."
+  "SK하닉,日미야기현에반도체후공정공장검토…\"내년계획발표목표...",
+  "대웅제약,경산세명종합병원에AI병상모니터링'씽크'공급",
+  "'모두의AI'출시첫날검열논란…\"최태원질문회피?\"무분별찌라시...",
+  "[EpicWhy]SK하이닉스,일본후공정공장검토…소부장생태계에밀착...",
+  "전화·카톡으로AI쓰고KTX예약까지…'모두의AI'첫날"
  ],
  "recent_sigs": [
   [
@@ -6055,9 +6055,13 @@
   [
    "2026-12-15T12:10:25.042053+09:00",
    "수사 최태원은 노태우 인사 줄소환 비자금 전직"
+  ],
+  [
+   "2026-12-15T12:20:19.575089+09:00",
+   "전화 카톡으로 모두의AI AI쓰고 KTX 첫날 예약까지"
   ]
  ],
- "last_run": "2026-12-15T12:10:38.082359+09:00",
+ "last_run": "2026-12-15T12:20:30.276722+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
