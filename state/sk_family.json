@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://biz.heraldcorp.com/article/10955829",
-  "https://www.ajunews.com/view/20261201191753248",
-  "https://www.newsworker.co.kr/news/articleView.html?idxno=517322",
   "https://www.delighti.co.kr/news/articleView.html?idxno=126021",
   "https://www.usmbc.co.kr/NewsArticle/876446",
   "https://www.edaily.co.kr/News/Read?newsId=04752726645674256&mediaCodeNo=257",
@@ -2999,12 +2996,12 @@
   "https://www.gokorea.kr/news/articleView.html?idxno=889372",
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=894569",
   "https://www.edaily.co.kr/News/Read?newsId=04611686645678848&mediaCodeNo=257",
-  "https://www.newsian.co.kr/news/articleView.html?idxno=103277"
+  "https://www.newsian.co.kr/news/articleView.html?idxno=103277",
+  "https://imnews.imbc.com/replay/2026/nwdesk/article/10000813_37004.html",
+  "https://www.businesspost.co.kr/BP?command=article_view&num=454555",
+  "https://www.khan.co.kr/article/202612152028005"
  ],
  "seen_titles": [
-  "'노태우비자금'증인불출석한노소영,과태료100만원불복",
-  "이병철회장,불멸의총수10개월연속정상…정주영회장27.7%추격[하...",
-  "노소영관장,'노태우비자금의혹'증인불출석과태료에즉시항고",
   "노소영,'노태우비자금'증인불출석과태료불복",
   "노소영,‘노태우비자금’증인불출석과태료에즉시항고",
   "'노태우비자금의혹'증인신문불출석한노소영,과태료100만원불복",
@@ -6001,13 +5998,12 @@
   "'세기의재산분할'최태원·노소영,24일대법원결론…9년5개월만",
   "이재명·최태원'검열'논란…1조원투입'모두의AI'도마위",
   "이재명·최태원묻자“답변어렵다”?…‘모두의AI’첫날후기보니",
-  "최태원·노소영재산분할재상고심24일선고…9년이혼분쟁종착점될..."
+  "최태원·노소영재산분할재상고심24일선고…9년이혼분쟁종착점될...",
+  "AI편향성엔'합격점'인데‥'최태원이혼'은답변어려워?",
+  "[12월16일자]비즈니스포스트아침의주요기사",
+  "SK하이닉스일본에반도체공장짓나…“확정된사항없어”"
  ],
  "recent_sigs": [
-  [
-   "2026-12-15T14:30:34.151522+09:00",
-   "1위 조원태 둘째 관심도 정기 12월 이재용"
-  ],
   [
    "2026-12-15T15:00:34.691385+09:00",
    "지정 재상고심 24일 재산분할 선고기일 대법"
@@ -6091,9 +6087,17 @@
   [
    "2026-12-15T20:10:19.018046+09:00",
    "후기 모두의 어렵다 보니 이재명 첫날 AI 답변 묻자"
+  ],
+  [
+   "2026-12-15T20:50:15.390559+09:00",
+   "아침의 비즈니스포스트 주요기사"
+  ],
+  [
+   "2026-12-15T20:50:15.390559+09:00",
+   "SK하이닉스 일본에 확정된 반도체 공장 짓나 사항 없어"
   ]
  ],
- "last_run": "2026-12-15T20:30:34.521323+09:00",
+ "last_run": "2026-12-15T20:50:31.939358+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
