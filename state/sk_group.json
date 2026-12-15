@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.news1.kr/industry/general-industry/6386123",
-  "https://www.bloter.net/news/articleView.html?idxno=681287",
-  "https://www.dynews.co.kr/news/articleView.html?idxno=878304",
-  "https://www.joongangenews.com/news/articleView.html?idxno=570989",
-  "http://coinreaders.com/278516",
-  "https://www.hankookilbo.com/news/article/A2026121412520002975?did=NA",
-  "https://www.betanews.net/article/view/beta202612140004",
   "https://www.hani.co.kr/arti/economy/economy_general/1291912.html",
   "https://www.ppss.kr/news/articleView.html?idxno=326492",
   "https://www.mediapen.com/news/view/1144632",
@@ -2999,16 +2992,16 @@
   "https://www.yna.co.kr/view/AKR20261215155000007?input=1195m",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894496&plink=ORI&cooper=NAVER",
   "https://www.newspim.com/news/view/20261215001237",
-  "https://www.newspim.com/news/view/20261215001239"
+  "https://www.newspim.com/news/view/20261215001239",
+  "https://sports.khan.co.kr/article/202612152117003?pt=nv",
+  "https://www.hankookilbo.com/news/article/A2026120714510000885?did=NA",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16301618",
+  "https://econotimes.com/Hyperliquid-s-EWY-Contract-Trades-14-2-Below-Cash-Market-Close-1786796",
+  "https://www.ikbc.co.kr/article/view/kbc202612150075",
+  "https://www.newstnt.com/news/articleView.html?idxno=734278",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16301610"
  ],
  "seen_titles": [
-  "[모두의AI]배경훈부총리\"국민선택에따라기업별지원규모달라질...",
-  "정재헌\"소버린AI혜택모두에\"…SKT,전화한통으로AI승부수(종합)",
-  "모두의AI첫공개…\"전국민넘어세계인쓰는플랫폼으로\"(종합)",
-  "“예약해줘”말하면AI가전화까지…SKT·카카오·KT‘모두의AI’출...",
-  "휘발유·경유리터당'60원'인하…산업부,정유·주유소연쇄점검",
-  "곡성군,'햇빛소득마을역량강화교육'...이장·주민40여명실무습득",
-  "[격변의한투IPO]씨뿌린방한철,거두는김해광",
   "美배터리·ESS도232조조사…中견제에K배터리'기대반우려반'",
   "\"LG엔솔사태재발막자\"…재계'화이트해커·보안'인재영입총력",
   "[SK석화리밸런싱]③인천석화13년…변화한투자핵심은'SI'",
@@ -6001,25 +5994,16 @@
   "배스,시즌최다46점…프로농구kt,SK꺾고원정4연패탈출",
   "곧잘답하다\"맥락이해못해\"…'모두의AI'첫날어땠나",
   "[AI상보]'배스46점'KT,SK꺾고2연패탈출…995일만에잠실원정승...",
-  "[AI그래픽]15일KBLSK-KT전기록,KT리바운드14개압도적우위"
+  "[AI그래픽]15일KBLSK-KT전기록,KT리바운드14개압도적우위",
+  "‘배스46득점’KT,744일만의잠실SK전승리[스경X현장]",
+  "제6회영리더스포럼제주성료…AI시대청년의역할과과제논의",
+  "패리스배스46점폭발…수원kt,SK7연패끊고잠실원정완승",
+  "Hyperliquid’sEWYContractTrades14.2%BelowCash-MarketClose",
+  "삼성·SK요청에'호남반도체산단75%확대'",
+  "[공시]썸에이지·대성하이텍·에이엘로봇·애니메디솔루션'거래정지...",
+  "미국증시전망,선물동반상승…마이크론반등·엔비디아보합"
  ],
  "recent_sigs": [
-  [
-   "2026-12-15T15:11:13.300656+09:00",
-   "첨단바이오산업 안동시 넓힌다 계기로 의대 외연 신설 국립경국대"
-  ],
-  [
-   "2026-12-15T15:11:13.300656+09:00",
-   "사장 세미에이아이 사외이사에 노종원 SK하이닉스"
-  ],
-  [
-   "2026-12-15T15:11:13.300656+09:00",
-   "식당 예약은 모두의AI 성공 실패 병원 써보니"
-  ],
-  [
-   "2026-12-15T15:11:13.300656+09:00",
-   "국내 증시 급락 오라클 호실적에도"
-  ],
   [
    "2026-12-15T15:21:18.085163+09:00",
    "빈손 탄소배출 데이터센터 정부 대책은 늘었는데"
@@ -6803,9 +6787,25 @@
   [
    "2026-12-15T21:11:11.206756+09:00",
    "14개 리바운드 KT전 KBL KT 기록 15일 우위 압도적"
+  ],
+  [
+   "2026-12-15T21:21:07.024443+09:00",
+   "Contract Trades EWY Below Hyperliquid Cash Market Close"
+  ],
+  [
+   "2026-12-15T21:21:07.024443+09:00",
+   "삼성 확대 요청에 반도체산단 호남"
+  ],
+  [
+   "2026-12-15T21:21:07.024443+09:00",
+   "썸에이지 에이엘로봇 대성하이텍 거래정지 애니메디솔루션"
+  ],
+  [
+   "2026-12-15T21:21:07.024443+09:00",
+   "선물 동반 상승 반등 전망 엔비디아 마이크론 보합 미국증시"
   ]
  ],
- "last_run": "2026-12-15T21:11:18.032576+09:00",
+ "last_run": "2026-12-15T21:21:20.887700+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
