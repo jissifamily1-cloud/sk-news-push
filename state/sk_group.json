@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738108",
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=906682",
-  "https://www.mt.co.kr/tech/2026/12/14/2026121416550618523",
-  "http://www.newsprime.co.kr/news/article.html?no=759161",
-  "https://news.mtn.co.kr/article/2026121416054541482",
-  "https://www.dailybrief.co.kr/news/articleView.html?idxno=7588",
-  "https://www.newsis.com/view/NISX20261214_0003908430",
   "https://platum.kr/archives/301058",
   "https://www.newswhoplus.com/news/articleView.html?idxno=77023",
   "https://www.ceoscoredaily.com/page/view/2026121416573460805",
@@ -2999,16 +2992,16 @@
   "https://dealsite.co.kr/articles/174650",
   "https://www.epnc.co.kr/news/articleView.html?idxno=411270",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722721",
-  "https://www.greened.kr/news/articleView.html?idxno=357601"
+  "https://www.greened.kr/news/articleView.html?idxno=357601",
+  "https://www.globale.co.kr/news/articleView.html?idxno=42276",
+  "https://biz.sbs.co.kr/article_hub/20000353034?division=NAVER",
+  "https://www.edaily.co.kr/News/Read?newsId=01744966645679176&mediaCodeNo=257",
+  "https://www.edaily.co.kr/News/Read?newsId=01722006645679176&mediaCodeNo=257",
+  "https://www.hankyung.com/article/202612151336g",
+  "https://thetracker.co.kr/View.aspx?No=4360249",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514564"
  ],
  "seen_titles": [
-  "[현장]워킹맘부터노년층까지소외되지않는'모두의AI'온다,SKT·카카...",
-  "메모리넘어AI데이터센터로…삼성,밸류체인선점승부수",
-  "검은금요일'충격딛고코스피5,130선회복…코스닥3.71%급등",
-  "코스피,1.3%반등5,100선회복…코스닥은3.7%올라",
-  "정부'모두의AI',내년2500억원투입…성과따라지원금차등",
-  "\"모두의AI,챗GPT무료버전90%성능…컨소시엄별차등지원방식논의...",
-  "[카드]SK이노E&S,전남해상풍력사업확대기반마련",
   "코스피,외인매도에도1.3%상승…코스닥은3.71%올라",
   "'미공개정보전달'부인해온MBK계열사직원,대법원유죄확정",
   "정부,'모두의AI'내년에1700억차등배분…이용자선택못받으면GPU...",
@@ -6001,7 +5994,14 @@
   "신재욱의역점신성장산업…SK-포스코맡던이상환전담",
   "개인정보전문가협회,'2026개인정보전문가대상시상식'개최",
   "서버업계메모리물량선점에...세트사'출하감소·사양압박'이중고",
-  "'세기의이혼'크리스마스이브에종지부찍나…최태원·노소영재상고..."
+  "'세기의이혼'크리스마스이브에종지부찍나…최태원·노소영재상고...",
+  "AI투자·연말소비둔화우려에뉴욕증시3대지수동반하락",
+  "불꺼진AI?…엔비디아'외상'까지[비즈나우]",
+  "“외국인순매도강도약해졌다…주가복원력호전기대”",
+  "SK케미칼,본업실적반등에주주환원확대기대-DB",
+  "\"수출절반이반도체인데\"…美데이터센터사업중단에'긴장'[테크로그...",
+  "'삼성·SK투자'아모지,싱가포르서'암모니아발전'실증...2028년가동...",
+  "엔비디아가로봇시대연다…레인보우로보틱스·두산로보틱스주목을"
  ],
  "recent_sigs": [
   [
@@ -6383,9 +6383,33 @@
   [
    "2026-12-16T07:41:12.141024+09:00",
    "이혼 재상고 노소영 최태원 종지부 이브에 세기의 찍나 크리스마스"
+  ],
+  [
+   "2026-12-16T07:51:03.222032+09:00",
+   "불꺼진 AI 엔비디아 외상 까지"
+  ],
+  [
+   "2026-12-16T07:51:03.222032+09:00",
+   "약해졌다 순매도 강도 복원력 외국인 기대 호전 주가"
+  ],
+  [
+   "2026-12-16T07:51:03.222032+09:00",
+   "SK케미칼 반등에 DB 주주환원 확대 기대 실적 본업"
+  ],
+  [
+   "2026-12-16T07:51:03.222032+09:00",
+   "사업 절반이 반도체인데 중단에 수출 긴장 테크로그 데이터센터"
+  ],
+  [
+   "2026-12-16T07:51:03.222032+09:00",
+   "발전 암모니아 가동 싱가포르서 실증 2028년 아모지 투자 삼성"
+  ],
+  [
+   "2026-12-16T07:51:03.222032+09:00",
+   "엔비디아가 연다 주목을 두산로보틱스 로봇 레인보우로보틱스 시대"
   ]
  ],
- "last_run": "2026-12-16T07:41:33.508588+09:00",
+ "last_run": "2026-12-16T07:51:22.200337+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
