@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.news2day.co.kr/article/20260929500015",
-  "https://www.khan.co.kr/article/202609140600071",
-  "https://www.khan.co.kr/article/202609132034005",
-  "https://www.khan.co.kr/article/202609131447001",
-  "https://www.dongponews.net/news/articleView.html?idxno=61998",
-  "https://news.tf.co.kr/read/economy/2370698.htm",
-  "https://www.chosun.com/economy/industry-company/2026/07/30/7QA2TFETZVDXVBHSTS76TYNQZY/",
-  "https://www.kwnews.co.kr/article/20261130501118",
-  "https://www.kado.net/news/articleView.html?idxno=2088311",
-  "https://www.newsworker.co.kr/news/articleView.html?idxno=511624",
-  "https://news.unn.net/news/articleView.html?idxno=599700",
   "https://www.betanews.net/article/view/beta202610310009",
   "https://magazine.hankyung.com/business/article/202611185782b",
   "https://www.pressian.com/pages/articles/2026120106543717588",
@@ -2999,20 +2988,20 @@
   "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5236494",
   "http://www.opinionnews.co.kr/news/articleView.html?idxno=148396",
   "https://www.ngonews.kr/news/articleView.html?idxno=246116",
-  "https://www.fntimes.com/html/view.php?ud=202612151603293287de3572ddd_18"
+  "https://www.fntimes.com/html/view.php?ud=202612151603293287de3572ddd_18",
+  "http://www.doctorstimes.com/news/articleView.html?idxno=241579",
+  "http://www.iminju.net/news/articleView.html?idxno=174143",
+  "http://www.newslock.co.kr/news/articleView.html?idxno=142635",
+  "http://www.srtimes.kr/news/articleView.html?idxno=220426",
+  "https://www.obsnews.co.kr/news/articleView.html?idxno=1547179",
+  "https://www.redian.org/news/articleView.html?idxno=257839",
+  "http://www.sisunnews.co.kr/news/articleView.html?idxno=251716",
+  "https://www.newscj.com/news/articleView.html?idxno=3457741",
+  "https://www.joongang.co.kr/article/25487738",
+  "https://www.news1.kr/local/gwangju-jeonnam/6387735",
+  "http://www.smedaily.co.kr/news/articleView.html?idxno=367567"
  ],
  "seen_titles": [
-  "[연속기획①]1천300만명온다는데‥주차·숙박은?",
-  "자회사주주달래기지켜만보는SK이노주주[재계톡톡]",
-  "최태원제안에한일의원연맹화답…경제협력특별결의문첫채택",
-  "\"군생활추억을관광으로\"횡성군,지역복무장병명예홍보대사위촉",
-  "한일상의“출입국간소화·청년채용확대”…양국의원연맹,특별결...",
-  "SK,K-AI얼라이언스회원사100개·기업가치100조원목표제시",
-  "최태원제안‘한·일경제연대’…양국의원들,특별결의문화답",
-  "12월네티즌어워즈개막…황영웅·정서주·장한별등강자들과뉴페이...",
-  "최태원'한일경제연대'제안에양국의회화답…54년만에첫특별결의...",
-  "[미리보는이데일리신문]님아,그별을믿지마오",
-  "[이상기칼럼]노소영소송과65년의삶",
   "[재계인사이드]SK바이오팜을통해엿보는SK그룹의미래",
   "이대통령,이번주중대국민소통···①인사②파병③공소취소‘삼...",
   "유리거미줄·식빵끈이불·비닐발자국…한옥에시간을꿰다",
@@ -6001,7 +5990,18 @@
   "최태원·노소영'9,440억원'재산분할재상고심24일선고",
   "최태원·노소영재산분할소송재상고심,24일대법원최종선고",
   "최태원SK그룹회장-노소영아트센터나비관장재산분할소송재상고심...",
-  "SK하이닉스,일본에반도체공장짓나"
+  "SK하이닉스,일본에반도체공장짓나",
+  "[제약업계소식]12월15일",
+  "최태원·노소영재산분할재상고심24일선고…분할비율최대쟁점",
+  "최태원-노소영재산분할소송재상고심24일판결",
+  "최태원·노소영재산분할사건재상고심24일선고",
+  "'세기의재산분할'최태원·노소영재상고심24일선고",
+  "최태원·노소영9440억원재상고심...대법원24일선고",
+  "[이슈체크]전국민무료AI비서'모두의AI'공식출범...전화·카톡·...",
+  "최태원·노소영재산분할재상고심,24일대법원선고",
+  "AI비서가사람인척‘010’전화걸어도되나?…모두의AI첫날부터논...",
+  "전력·용수이어부지도예타면제추진…'호남반도체국가산단'순항",
+  "호남반도체산단75%더늘어난다전체면적438만평예타면제추진"
  ],
  "recent_sigs": [
   [
@@ -6085,7 +6085,7 @@
    "수사는 9년 비자금 여전 보인다 소송"
   ]
  ],
- "last_run": "2026-12-15T16:20:40.362280+09:00",
+ "last_run": "2026-12-15T16:30:37.218522+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
