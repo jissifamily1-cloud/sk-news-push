@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "http://www.newstomato.com/ReadNews.aspx?no=1322550&inflow=N",
-  "https://biz.chosun.com/policy/policy_sub/2026/12/01/ZCWSW4KYC5GZPLVMA6JDQ25SVM/",
-  "https://www.newsis.com/view/NISX20261201_0003891227",
-  "https://www.kwnews.co.kr/article/20261201501553",
-  "https://www.cbci.co.kr/news/articleView.html?idxno=632268",
-  "https://www.news1.kr/society/court-prosecution/6372433",
   "https://www.insight.co.kr/news/584292",
   "https://www.bloter.net/news/articleView.html?idxno=680159",
   "https://www.newsworks.co.kr/news/articleView.html?idxno=905046",
@@ -2999,15 +2993,15 @@
   "https://www.ajunews.com/view/20261215140901104",
   "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294619&CMPT_CD=P0010",
   "https://www.yna.co.kr/view/AKR20261215166000011?input=1195m",
-  "https://www.kfenews.co.kr/news/articleView.html?idxno=670079"
+  "https://www.kfenews.co.kr/news/articleView.html?idxno=670079",
+  "https://biz.chosun.com/science-chosun/science/2026/12/15/MWR64NVPDRH5LC2KTQIPCI77QQ/",
+  "https://www.getnews.co.kr/news/articleView.html?idxno=890833",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509968",
+  "https://www.news1.kr/it-science/internet-platform/6387906",
+  "https://www.fnnews.com/news/202612151749164692",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003422"
  ],
  "seen_titles": [
-  "[첨단산업표준리더십포럼]임채민의장“AI와어떻게조화·발전할지...",
-  "노태우일가비자금수사난항…노재헌귀국불발·노소영증인신문불...",
-  "’K-콘텐츠플랫폼생태계의구조적불평등지수개발및실증분석세미...",
-  "[단독]'노태우비자금'증인불출석노소영,과태료100만원에즉시항...",
-  "[첨단산업표준리더십포럼]한국지멘스디지털부문대표“AI신뢰있...",
-  "최태원의SK하이닉스,'넥스트엔비디아'급부상…추론시대패권쥔다",
   "전통의맛,지역경제의힘으로…경기도식품명인산업화시험대",
   "[첨단산업표준리더십포럼]LGAI연구원데이터랩장“개발한AI모델...",
   "'300억메모'수사시한임박…노소영·노재헌'침묵'에미궁빠지나",
@@ -6001,13 +5995,15 @@
   "일본향하는SK그룹,더긴밀해지는밀월관계",
   "'12.3은내란인가'답변거부한에이닷올,1시간뒤엔달랐다",
   "[연합뉴스이시각헤드라인]-18:00",
-  "[2027재계권력지도]③빨라진인사시계…실행력·수익성방점"
+  "[2027재계권력지도]③빨라진인사시계…실행력·수익성방점",
+  "국가우주위원회격상2년반…“부처간갈등조율기능뿌리못내려...",
+  "﻿[AI의료]대웅제약,세명종합병원전병동에'씽크'공급外마티카바...",
+  "한국벤처창업학회,콘텐츠플랫폼구조적불평등지수첫공개",
+  "전화·KTX예매는척척,검색·답변은삐걱…'모두의AI'첫날(종합)",
+  "'세기의재산분할'최태원·노소영재상고심24일선고...9년여소송전...",
+  "기업자율에맡긴'모두의AI'답변제한…정보통제논란"
  ],
  "recent_sigs": [
-  [
-   "2026-12-15T12:10:25.042053+09:00",
-   "수사 최태원은 노태우 인사 줄소환 비자금 전직"
-  ],
   [
    "2026-12-15T12:20:19.575089+09:00",
    "전화 카톡으로 모두의AI AI쓰고 KTX 첫날 예약까지"
@@ -6117,7 +6113,7 @@
    "빨라진 수익성 방점 실행력 시계 인사"
   ]
  ],
- "last_run": "2026-12-15T18:10:44.085922+09:00",
+ "last_run": "2026-12-15T18:20:25.265479+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
