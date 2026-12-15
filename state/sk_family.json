@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://mhnse.com/news/articleView.html?idxno=1717716",
-  "https://www.topstarnews.net/news/articleView.html?idxno=16290115",
-  "https://www.thebigdata.co.kr/view.php?ud=202612010833169289d0a8833aad_23",
-  "https://www.redaily.co.kr/news/articleView.html?idxno=18343",
   "http://enews.imbc.com/News/RetrieveNewsInfo/526575",
   "http://www.weeklytoday.com/news/articleView.html?idxno=804063",
   "http://www.mdilbo.com/detail/0kIA7d/761000",
@@ -2999,13 +2995,13 @@
   "https://www.dongponews.net/news/articleView.html?idxno=61998",
   "http://www.thefirstmedia.net/news/articleView.html?idxno=216504",
   "https://www.insight.co.kr/news/586297",
-  "https://www.segye.com/newsView/20261215512324?OutUrl=naver"
+  "https://www.segye.com/newsView/20261215512324?OutUrl=naver",
+  "https://www.smartbizn.com/news/articleView.html?idxno=162568",
+  "http://www.finomy.com/news/articleView.html?idxno=270029",
+  "https://www.mdtoday.co.kr/news/articleView.html?idxno=631709",
+  "https://www.etoday.co.kr/news/view/2661025"
  ],
  "seen_titles": [
-  "민사·송무베스트로이어는율촌이재근·세종이숙미·김앤장하상혁...",
-  "한국산업단지공단,‘글로벌탄소규제및지속가능성공시대응컨퍼런...",
-  "최태원의승부수통했다…한일경제연대첫결실,양국의원연맹54년만...",
-  "한일·일한의원연맹,경제협력특별결의문채택…양국경제연대강화(종...",
   "2026년을빛낸여성들④",
   "[핀포인트][SK하이닉스]가동률100%에도점유율하락…생산전략비상",
   "라디오스타,문희경반전근황",
@@ -6001,7 +5997,11 @@
   "시드니NSW한인회,제2회청년포럼서취업·AI·정착해법모색",
   "대웅제약,세명종합병원90병상에AI모니터링'씽크'공급",
   "최태원·노소영재산분할재상고심24일선고...9년법정공방마무리될...",
-  "최태원·노소영9년분쟁마침표찍나…‘9440억재산분할’재상고심..."
+  "최태원·노소영9년분쟁마침표찍나…‘9440억재산분할’재상고심...",
+  "대웅제약,경산세명종합병원90병상에'씽크'공급",
+  "대웅제약,경산세명종합병원전병동에AI병상모니터링'씽크'공급",
+  "최태원·노소영재산분할9440억유지되나…대법24일선고",
+  "韓·美이어日까지…SK하이닉스,반도체후공정영토넓히나"
  ],
  "recent_sigs": [
   [
@@ -6089,7 +6089,7 @@
    "추가 호남반도체 삼전닉스 부지 들어간 요청한 실행단계에"
   ]
  ],
- "last_run": "2026-12-15T16:50:28.589961+09:00",
+ "last_run": "2026-12-15T17:00:43.806474+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
