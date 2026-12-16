@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.news1.kr/industry/general-industry/6374918",
-  "https://news.mtn.co.kr/article/2026120313303024293",
-  "https://www.businesspost.co.kr/BP?command=article_view&num=453609",
-  "https://biz.heraldcorp.com/article/10958143",
   "http://www.yonhapnewstv.co.kr/news/AKR20261203133054aOD",
   "https://biz.newdaily.co.kr/site/data/html/2026/12/03/2026120350207.html",
   "https://www.seoulfn.com/news/articleView.html?idxno=644786",
@@ -2999,13 +2995,13 @@
   "https://www.hankyung.com/article/2026121646861",
   "https://www.newsis.com/view/NISX20261216_0003912106",
   "https://www.dt.co.kr/article/12101039",
-  "https://www.hankyung.com/article/2026121646831"
+  "https://www.hankyung.com/article/2026121646831",
+  "http://www.jndn.com/article.php?aid=1797412989445127115",
+  "https://www.seoul.co.kr/news/economy/industry/2026/12/16/20261216500332?wlog_tag3=naver",
+  "https://www.fnnews.com/news/202612161824302219",
+  "https://www.hankyung.com/article/2026121646821"
  ],
  "seen_titles": [
-  "[인사]SK그룹",
-  "[특별기획]'SK70년'최종건ㆍ최종현語錄유산(88)SK의'수출사업보...",
-  "여주시,4-H경진대회3관왕",
-  "최태원장녀최윤정,수펙스합류..SK그룹,세대교체가속",
   "SK그룹,신규임원112명선임…최윤정수펙스합류",
   "최태원SK그룹회장,미래성장중심조직재편···장녀최윤정수펙스...",
   "최윤정수펙스합류•임원30%‘80년대생’⋯SK,‘미래성장•세대교체...",
@@ -6001,7 +5997,11 @@
   "강의부터술친구까지…주제·격식안가리는'소통왕'",
   "전남광주시의원14명,대한민국우수의정대상수상했다",
   "[오늘의DT인]“한국성장남은시간5년…AX는생사문제”",
-  "\"기업가의시간은다르게흘러…10~20년뒤보며밀고나가야\""
+  "\"기업가의시간은다르게흘러…10~20년뒤보며밀고나가야\"",
+  "어둠속기억·낯선오브제…세상의이면을비추다",
+  "최태원“한국에남은시간5년”…‘지능수출하는나라’로바꿔야",
+  "최태원\"韓에남은시간5년\"…제조AI등성장해법제시",
+  "최태원\"한·일경제공동체는미래의보험…의료·전력망연결부터협력..."
  ],
  "recent_sigs": [
   [
@@ -6115,9 +6115,13 @@
   [
    "2026-12-16T18:20:16.105426+09:00",
    "밀고 20년 시간은 흘러 기업가의 다르게 보며 나가야"
+  ],
+  [
+   "2026-12-16T18:30:19.498904+09:00",
+   "전력망 연결부터 의료 미래의 협력 보험 경제공동체는"
   ]
  ],
- "last_run": "2026-12-16T18:20:27.736084+09:00",
+ "last_run": "2026-12-16T18:30:31.764243+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
