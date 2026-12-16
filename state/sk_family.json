@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.nocutnews.co.kr/news/6616055",
-  "https://www.newspim.com/news/view/20261202001102",
-  "https://www.ngetnews.com/news/articleView.html?idxno=556507",
-  "https://www.newsis.com/view/NISX20261202_0003892860",
   "https://www.kpanews.co.kr/news/articleView.html?idxno=550533",
   "https://www.financialpost.co.kr/news/articleView.html?idxno=304603",
   "https://www.tenasia.co.kr/article/2026120245924",
@@ -2999,13 +2995,13 @@
   "https://www.ytn.co.kr/_ln/0134_202612160830294736",
   "https://it.chosun.com/news/articleView.html?idxno=3000000003468",
   "https://www.ekn.kr/web/view.php?key=20261216025083948",
-  "http://www.newsbrite.net/news/articleView.html?idxno=202168"
+  "http://www.newsbrite.net/news/articleView.html?idxno=202168",
+  "https://www.asiatime.co.kr/article/20261216500067",
+  "https://www.segye.com/newsView/20261215517254?OutUrl=naver",
+  "https://www.ppss.kr/news/articleView.html?idxno=326878",
+  "https://www.g-enews.com/view.php?ud=20261216100057308fbbec65dfb_1"
  ],
  "seen_titles": [
-  "과태료마저불복한노소영…수사시한임박한공소청,비자금실체규...",
-  "반복적'노쇼'하는노소영,수사시한은코앞...\"공소청,비자금실체규...",
-  "꿈을키워가는위기의청소년에게4년간2,000만원지원",
-  "천안시마약퇴치운동협회,'마약없는천안'한뜻",
   "지방의회독립성강화첫관문넘어…35년숙원입법가시화",
   "국회상임위문턱넘은지방의회법,날개달았다…남종섭경기도의회의장...",
   "지방의회법행안위통과,남종섭\"오랜염원현실로\"",
@@ -6001,7 +5997,11 @@
   "\"회장님이혼얘기는곤란\"...최태원질문에입닫은AI[자막뉴스]",
   "최태원·노소영재산분할,24일대법원서최종결론",
   "이나인페이공모가고평가논란…“적정기업가치보다87.5%높아”[리서...",
-  "'재산분할'정면돌파하는최태원...'AI리더십'으로위기극복할까"
+  "'재산분할'정면돌파하는최태원...'AI리더십'으로위기극복할까",
+  "\"혼자쓰지않겠다\"던노소영,대법선고앞두고'사회환원'약속지킬...",
+  "재산분할재상고심앞둔노소영,SNS서‘1조3800억원’기부설확산…...",
+  "[경제진단]SK㈜8조9308억원자사주소각…주주환원확대와달라지는지...",
+  "SK하이닉스,일본후공정검토설…2027년발표앞두고‘정부협의’관..."
  ],
  "recent_sigs": [
   [
@@ -6075,9 +6075,21 @@
   [
    "2026-12-16T09:50:16.506056+09:00",
    "리더십 돌파하는 위기 정면 극복할까 으로 AI 재산분할"
+  ],
+  [
+   "2026-12-16T10:10:16.125085+09:00",
+   "확대와 달라지는 8조9308억원 주주환원 소각 자사주"
+  ],
+  [
+   "2026-12-16T10:10:16.125085+09:00",
+   "정부 2027년 발표 일본 협의 SK하이닉스 앞두고 후공정 검토설"
+  ],
+  [
+   "2026-12-16T10:10:16.125085+09:00",
+   "SNS서 확산 기부설 재상고심 앞둔 재산분할 1조3800억원"
   ]
  ],
- "last_run": "2026-12-16T10:00:32.474049+09:00",
+ "last_run": "2026-12-16T10:10:36.299931+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
