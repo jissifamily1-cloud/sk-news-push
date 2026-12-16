@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.lcnews.co.kr/news/articleView.html?idxno=213122",
-  "https://www.businesspost.co.kr/BP?command=article_view&num=454516",
-  "https://www.ziksir.com/news/articleView.html?idxno=157083",
-  "https://www.huffingtonpost.kr/article/262939",
-  "https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550287.html",
-  "https://www.ytn.co.kr/_ln/0102_202612151557449488",
-  "https://www.segye.com/newsView/20261215514035?OutUrl=naver",
-  "https://www.ebn.co.kr/news/articleView.html?idxno=1734600",
-  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087036",
-  "https://www.newsis.com/view/NISX20261215_0003909983",
   "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065595796497521",
   "https://econotimes.com/South-Korea-s-KOSPI-Closes-at-5-008-98-After-2-38-Drop-1786653",
   "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086993",
@@ -2999,19 +2989,19 @@
   "https://www.yna.co.kr/view/AKR20261216095400005?input=1195m",
   "https://www.yna.co.kr/view/AKR20261215066800008?input=1195m",
   "https://www.yna.co.kr/view/AKR20261213052900005?input=1195m",
-  "https://www.yna.co.kr/view/AKR20261214125500054?input=1195m"
+  "https://www.yna.co.kr/view/AKR20261214125500054?input=1195m",
+  "https://www.banronbodo.com/news/articleView.html?idxno=33523",
+  "https://www.mediapen.com/news/view/1145287",
+  "https://www.getnews.co.kr/news/articleView.html?idxno=891010",
+  "https://www.koreareport.co.kr/news/articleView.html?idxno=56072",
+  "https://biz.sbs.co.kr/article_hub/20000353333?division=NAVER",
+  "https://www.wikitree.co.kr/articles/1183917",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723130",
+  "https://www.ziksir.com/news/articleView.html?idxno=157301",
+  "http://www.newskr.kr/news/articleView.html?idxno=108943",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722602"
  ],
  "seen_titles": [
-  "2500억투입‘모두의AI’출격…토종AI,빅테크대항마될까",
-  "[증시-마감]코스피2.36%하락…막판뒷심에5,000선은지켰다",
-  "[마감시황]코스피,121.20포인트(-2.36%)내린5010.04마감",
-  "SKT정재헌KT박윤영'AI사업화'격돌,각각가입자·접근성무기로'A...",
-  "코스피,외인'팔자'에하락마감…장중4900선붕괴",
-  "두산두산에너빌리티주식담보로1조원차입한다:SK실트론인수자금...",
-  "'외인2.8조팔자'코스피,5000선붕괴후회복…삼전닉스2~3%↓",
-  "'모두의AI'출시첫날부터일부기능차질속출",
-  "외국인3조가까이팔자…코스피장중5000선붕괴",
-  "코스피,외인매도폭탄에2%대급락…5000선턱걸이",
   "[LG그룹역할추적]②구광모AI사업…송시용로봇·은석현전장",
   "코스피,外人2.8조투매에2.36%하락…장막판5000선회복",
   "한화자산운용,PLUS200커버드콜액티브6개월연속분배금비과세",
@@ -6001,7 +5991,17 @@
   "[2026결산]연합뉴스선정10대국내뉴스",
   "[2026결산]천장뚫은증시,롤러코스터장세…환호와공포의한해",
   "[2026결산]말말말:국내",
-  "[2026결산]메가프로젝트,대한민국산업지도를바꾼다"
+  "[2026결산]메가프로젝트,대한민국산업지도를바꾼다",
+  "[주간기업동향]최태원SK그룹회장,대구와AX인재양성협력外",
+  "[美증시특징주]샌디스크,마이크론훈풍에12%급등…메모리공급부...",
+  "뉴욕증시,AI반도체주등기술주반등에상승마감…나스닥1.5%↑",
+  "마이크론-애플계약에반도체주날아뉴욕증시상승",
+  "마이크론앞세워美반도체주일제히상승",
+  "정부지원'모두의AI'에정치적질문던졌더니…이런답변내놨다",
+  "세금깎아줘도소용없었다…RIA,실효성논란속연말종료",
+  "[산업직썰]\"美텍사스에130조더붓는다\"···삼성전자,TSMC독주정...",
+  "[오늘의이슈]반도체지수6%↑뉴욕반등,환율은1350원",
+  "가격경쟁에보안까지…알뜰폰업계이중고"
  ],
  "recent_sigs": [
   [
@@ -6283,9 +6283,25 @@
   [
    "2026-12-17T07:21:15.933813+09:00",
    "프로젝트 대한민국 바꾼다 산업지도를 메가"
+  ],
+  [
+   "2026-12-17T07:31:14.780718+09:00",
+   "깎아줘도 실효성 소용 RIA 세금 논란 종료 없었다 연말"
+  ],
+  [
+   "2026-12-17T07:31:14.780718+09:00",
+   "130조 TSMC 독주 텍사스에 삼성전자 붓는다"
+  ],
+  [
+   "2026-12-17T07:31:14.780718+09:00",
+   "반도체지수 뉴욕 1350원 반등 환율은"
+  ],
+  [
+   "2026-12-17T07:31:14.780718+09:00",
+   "알뜰폰 업계 경쟁에 이중고 가격 보안까지"
   ]
  ],
- "last_run": "2026-12-17T07:21:42.775148+09:00",
+ "last_run": "2026-12-17T07:31:27.902300+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
