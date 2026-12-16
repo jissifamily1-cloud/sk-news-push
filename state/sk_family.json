@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ajunews.com/view/20261203132038405",
-  "https://www.businesskorea.co.kr/news/articleView.html?idxno=282819",
-  "http://www.4th.kr/news/articleView.html?idxno=2123321",
-  "http://www.econotelling.com/news/articleView.html?idxno=21571",
-  "https://www.farmnmarket.com/news/article.html?no=28495",
   "http://www.4th.kr/news/articleView.html?idxno=2123323",
   "https://biz.sbs.co.kr/article_hub/20000350591?division=NAVER",
   "https://www.smartbizn.com/news/articleView.html?idxno=161414",
@@ -2999,14 +2994,14 @@
   "http://www.srtimes.kr/news/articleView.html?idxno=220537",
   "https://www.m-i.kr/news/articleView.html?idxno=2031955",
   "https://www.bloter.net/news/articleView.html?idxno=681571",
-  "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308379"
+  "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308379",
+  "http://www.yonhapnewstv.co.kr/news/AKR20261216175415UyV",
+  "https://idsn.co.kr/news/view/1065603012958467",
+  "https://www.jnilbo.com/news/articleView.html?idxno=90000094344",
+  "https://www.businesspost.co.kr/BP?command=article_view&num=454661",
+  "https://www.hankyung.com/article/2026121646471"
  ],
  "seen_titles": [
-  "SK그룹미래성장조직강화·차세대리더발탁…신규임원112명",
-  "SK그룹,신규임원112명발탁정기인사…30%가'1980년대생'",
-  "SK그룹,112명신규임원선임…'최태원장녀'최윤정,수펙스합류",
-  "[속보]최태원SK회장장녀최윤정,수펙스추구협의회합류",
-  "SK그룹,조직개편·임원인사단행…신규임원112명·80년대생30%전진...",
   "SK그룹,2027년조직개편·임원인사단행…SK하닉AIR&D센터·SK이노솔...",
   "SK,반도체·AIDC·에너지솔루션조직확대…신규임원112명발탁",
   "SK,반도체·AI·에너지에역량집중…신규임원112명선임",
@@ -6001,7 +5996,12 @@
   "2,500억원들인'모두의AI'검열에기능장애까지...무료버전보다못해",
   "SNS서노소영아트센터나비관장'1.3조사회기부설'확산",
   "류진한경협회장3연임굳히나…재계'간판'회복할퍼즐보니",
-  "개발속도·수율동시에잡는다…'삼전·닉스'소부장강국일본에서'승..."
+  "개발속도·수율동시에잡는다…'삼전·닉스'소부장강국일본에서'승...",
+  "'AI검열논란'그후…'최태원이혼'물었더니술술",
+  "장애인재활부터재난피해복구까지…법조계사회공헌유공자선정",
+  "최태원\"한국경제에남은시간5년\"경고…AI중심성장모델전환제안",
+  "최태원\"대한민국경제에남은시간은5년,AI생산하는나라로바뀌어...",
+  "최태원\"이젠AI네이티브…기업존재방식싹바뀔것\""
  ],
  "recent_sigs": [
   [
@@ -6099,9 +6099,17 @@
   [
    "2026-12-16T17:40:16.648815+09:00",
    "사회 관장 나비 SNS서 아트센터 3조 기부설 확산"
+  ],
+  [
+   "2026-12-16T18:00:25.612816+09:00",
+   "논란 술술 AI 이혼 물었더니 검열"
+  ],
+  [
+   "2026-12-16T18:00:25.612816+09:00",
+   "AI 기업 이젠 네이티브 존재방식 바뀔"
   ]
  ],
- "last_run": "2026-12-16T17:50:28.714096+09:00",
+ "last_run": "2026-12-16T18:00:41.299109+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
