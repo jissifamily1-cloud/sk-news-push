@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.fnnews.com/news/202612031317143209",
-  "http://www.srtimes.kr/news/articleView.html?idxno=219375",
-  "https://www.kukinews.com/article/view/kuk202612030125",
-  "https://www.cstimes.com/news/articleView.html?idxno=730530",
-  "https://daily.hankooki.com/news/articleView.html?idxno=1431843",
-  "https://www.ebn.co.kr/news/articleView.html?idxno=1733836",
-  "http://www.inews24.com/view/2033446",
   "https://www.ajunews.com/view/20261203132038405",
   "https://www.businesskorea.co.kr/news/articleView.html?idxno=282819",
   "http://www.4th.kr/news/articleView.html?idxno=2123321",
@@ -2999,16 +2992,16 @@
   "https://www.mk.co.kr/article/12235786",
   "https://www.sedaily.com/article/20127526",
   "https://www.nocutnews.co.kr/news/6622936",
-  "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505234"
+  "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505234",
+  "https://www.kwnews.co.kr/article/20261216501564",
+  "https://www.kmib.co.kr/article/20261216501843",
+  "https://www.mk.co.kr/article/12235874",
+  "http://www.srtimes.kr/news/articleView.html?idxno=220537",
+  "https://www.m-i.kr/news/articleView.html?idxno=2031955",
+  "https://www.bloter.net/news/articleView.html?idxno=681571",
+  "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308379"
  ],
  "seen_titles": [
-  "\"현직자·동문·채용기업한자리에\"…한경국립대취업박람회",
-  "최태원장녀최윤정,SK컨트롤타워'수펙스'입성…경영보폭확대",
-  "SK,AI·반도체에역량결집…최태원장녀최윤정수펙스합류",
-  "SK그룹,반도체·AI데이터센터·에너지솔루션에역량집중…2027년조직...",
-  "SK그룹,차세대리더전진배치…신규임원30%80년대생",
-  "SK,신규임원30%80년대생으로채워…젊은피대거수혈",
-  "최태원장녀최윤정,SK수펙스추구협의회합류…SK그룹미래성장조직...",
   "SK그룹미래성장조직강화·차세대리더발탁…신규임원112명",
   "SK그룹,신규임원112명발탁정기인사…30%가'1980년대생'",
   "SK그룹,112명신규임원선임…'최태원장녀'최윤정,수펙스합류",
@@ -6001,13 +5994,16 @@
   "\"금메달따고나니쇼트트랙이더재밌어요\"",
   "최태원“韓남은시간5년…AI기반넥스트성장모델필요”",
   "전남광주통합특별시의회,김미연정희선문갑태의원등14명'제18회우...",
-  "장정순의장\"봉사는너무나감사하고귀한마음\""
+  "장정순의장\"봉사는너무나감사하고귀한마음\"",
+  "[포토뉴스]‘존경을담아,사랑을나눔’김장김치전달식개최",
+  "최태원“AX에도통역필요,AI파트너경영자로두고권한줘야”",
+  "\"한국에남은시간5년뿐…새성장모델설계해야\"",
+  "2,500억원들인'모두의AI'검열에기능장애까지...무료버전보다못해",
+  "SNS서노소영아트센터나비관장'1.3조사회기부설'확산",
+  "류진한경협회장3연임굳히나…재계'간판'회복할퍼즐보니",
+  "개발속도·수율동시에잡는다…'삼전·닉스'소부장강국일본에서'승..."
  ],
  "recent_sigs": [
-  [
-   "2026-12-16T11:40:14.903874+09:00",
-   "활동 6년 반도체 책으로 대한상의 찾아야 넘어 성장모델"
-  ],
   [
    "2026-12-16T11:50:17.578435+09:00",
    "3대 300억부터 재산분할 주가 비자금 실트론 쟁점"
@@ -6095,9 +6091,21 @@
   [
    "2026-12-16T17:20:21.185046+09:00",
    "남은 필요 성장모델 기반 시간 넥스트 AI 5년"
+  ],
+  [
+   "2026-12-16T17:40:16.648815+09:00",
+   "재계 보니 3연임 굳히나 한경협 회복할 퍼즐 회장 간판 류진"
+  ],
+  [
+   "2026-12-16T17:40:16.648815+09:00",
+   "수율 삼전 강국 동시에 개발 속도 잡는다 닉스 소부장 일본에서"
+  ],
+  [
+   "2026-12-16T17:40:16.648815+09:00",
+   "사회 관장 나비 SNS서 아트센터 3조 기부설 확산"
   ]
  ],
- "last_run": "2026-12-16T17:30:30.153597+09:00",
+ "last_run": "2026-12-16T17:40:35.131949+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
