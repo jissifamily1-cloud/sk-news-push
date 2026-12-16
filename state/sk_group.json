@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ekn.kr/web/view.php?key=20261215025563603",
-  "https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550297.html",
-  "https://www.smartbizn.com/news/articleView.html?idxno=162557",
-  "https://www.straightnews.co.kr/news/articleView.html?idxno=317722",
-  "https://www.kfenews.co.kr/news/articleView.html?idxno=670065",
-  "https://www.newsis.com/view/NISX20261215_0003910000",
-  "https://www.yna.co.kr/view/AKR20261215140351008?input=1195m",
-  "http://www.the-biz.co.kr/news/articleView.html?idxno=733496",
-  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095506",
   "https://www.kado.net/news/articleView.html?idxno=2091556",
   "https://www.donga.com/news/Economy/article/all/20261215/135204689/1",
   "https://www.newspim.com/news/view/20261215001017",
@@ -2999,18 +2990,18 @@
   "https://www.etoday.co.kr/news/view/2661928",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515011",
   "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612170015&t=NN",
-  "https://www.autodaily.co.kr/news/articleView.html?idxno=603088"
+  "https://www.autodaily.co.kr/news/articleView.html?idxno=603088",
+  "https://www.mk.co.kr/article/12236286",
+  "https://www.newsis.com/view/NISX20261217_0003912356",
+  "https://www.the-today.com/news/articleView.html?idxno=95255",
+  "https://imnews.imbc.com/replay/2026/nwtoday/article/10001208_37012.html",
+  "https://www.globale.co.kr/news/articleView.html?idxno=42306",
+  "https://www.m-economynews.com/news/article.html?no=74501",
+  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612131250256400105344",
+  "https://www.mediatoday.co.kr/news/articleView.html?idxno=339176",
+  "https://www.edaily.co.kr/News/Read?newsId=01715446645679504&mediaCodeNo=257"
  ],
  "seen_titles": [
-  "금리인상멈춰도차주부담커진다…변동형주담대1년상승1%p육박",
-  "30대그룹CEO,재무출신최다…경영성적은R&D출신1위",
-  "외국인2조원넘게팔아치우며코스피급락…5000선턱걸이[마감시황]",
-  "'세기의재산분할'최태원-노소영24일대법선고…9년소송종지부찍...",
-  "코스피,외국인2.8조매도에2.36%급락···5000선턱걸이",
-  "코스피,AI불안에경기둔화우려까지…5000선턱걸이마감",
-  "코스피,외인2.8조매도에5010선후퇴",
-  "피클,57일만에100만명돌파…박채근대표\"내년상반기유료구독내...",
-  "코스피,2.4%내린5,010마감…간신히'5천피'사수(종합)",
   "코스피,외인2.8조'매도폭탄'에휘청…5000선턱걸이",
   "외인대규모매도에코스피5000선'턱걸이'",
   "코스피2.4%내린5010…막판반등에5000선턱걸이",
@@ -6001,7 +5992,16 @@
   "[오늘의증시일정]비츠로시스·KD·한화엔진등",
   "미국소비자가PC·가전다시사면…삼성전기·LG디스플레이도활짝웃...",
   "SK하이닉스가깔아준'돈방석'…'황제주'재탈환노린다",
-  "EU,전기차우대대상서韓.日부품제외추진⋯완성차·부품업계비상"
+  "EU,전기차우대대상서韓.日부품제외추진⋯완성차·부품업계비상",
+  "“AI비서‘버드’가반등열쇠”…하나증권,네이버목표가34만→26만...",
+  "[오늘의증시]AI투자우려덜어낸美증시…코스피도상승출발할듯",
+  "美반도체지수6%급등…코스피추가반등기대",
+  "뉴욕증시,AI반도체주강세에일제히상승",
+  "뉴욕증시,AI실수요·규제안도감에반도체5.99%급등",
+  "뉴욕증시,AI반도체주반등에일제히상승...필라델피아반도체지수6%...",
+  "[더벨][thebellnote]SK의하라하치부(腹八分)",
+  "경향신문\"레임덕문턱\"…법원장사의,신문들1면에",
+  "中최대D램업체창신,ZTE지분3%확보…AI인프라사업확대"
  ],
  "recent_sigs": [
   [
@@ -6323,9 +6323,21 @@
   [
    "2026-12-17T07:41:11.730054+09:00",
    "부품 EU 부품업계 제외 완성차 대상서 비상 우대 전기차"
+  ],
+  [
+   "2026-12-17T07:51:03.510961+09:00",
+   "경향신문 사의 레임덕 문턱 신문들 법원장 1면에"
+  ],
+  [
+   "2026-12-17T07:51:03.510961+09:00",
+   "D램업체 ZTE지분 확보 창신 AI인프라 확대 사업"
+  ],
+  [
+   "2026-12-17T07:51:03.510961+09:00",
+   "SK의 하라하치부"
   ]
  ],
- "last_run": "2026-12-17T07:41:30.600981+09:00",
+ "last_run": "2026-12-17T07:51:15.361532+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
