@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.insight.co.kr/news/584654",
-  "https://www.yna.co.kr/view/AKR20261203099300003?input=1195m",
-  "http://www.ddanzi.com/898234856",
-  "https://www.yna.co.kr/view/AKR20261104130100504?input=1195m",
-  "https://www.kgnews.co.kr/news/article.html?no=918214",
-  "https://www.newsis.com/view/NISX20261104_0003855017",
   "https://magazine.hankyung.com/business/article/202612037172b",
   "https://www.newspim.com/news/view/20261203000859",
   "https://www.aitimes.kr/news/articleView.html?idxno=43020",
@@ -2999,15 +2993,15 @@
   "https://www.nocutnews.co.kr/news/6622898",
   "https://www.hankyung.com/article/202612164233i",
   "https://www.newsgn.com/news/articleView.html?idxno=589739",
-  "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262421"
+  "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262421",
+  "https://www.mk.co.kr/article/12235722",
+  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065599711355961",
+  "http://www.newsprime.co.kr/news/article.html?no=759562",
+  "https://www.ceoscoredaily.com/page/view/2026121616330454340",
+  "https://biz.heraldcorp.com/article/10971683",
+  "https://news.dealsitetv.com/articles/180115"
  ],
  "seen_titles": [
-  "'스피드퀸'한체대꺾고첫승…김효진합류+신새봄부상투혼빛났다",
-  "SK그룹,2027년조직개편·임원인사단행…차세대리더전진배치",
-  "[속보]최태원SK회장장녀최윤정,SK수펙스글로벌R&D지원팀합류",
-  "SK그룹,AI·반도체중심조직재편…신규임원112명선임",
-  "[속보]최태원SK회장장녀최윤정,수펙스추구협의회글로벌R&D지원...",
-  "반도체·AI·에너지에힘싣는SK…신규임원112명중32명이80년대생",
   "[속보]최태원SK회장장녀최윤정,수펙스글로벌R&D지원팀합류",
   "[속보]SK그룹임원인사단행…최윤정,수펙스추구협의회합류",
   "SK,반도체·AI·에너지중심조직개편…신규임원30%80년대생,최윤정...",
@@ -6001,7 +5995,13 @@
   "최태원이꼽은韓경제과제와해법…\"지능생산국으로전환해야\"",
   "'피지컬AI'승부수띄운서울대…휴머노이드연구거점구축",
   "의령예술촌,제28회아름다운의령전개최",
-  "월가패싱,토큰주도권,GPU장악···얻어맞으며할일다하는실리콘..."
+  "월가패싱,토큰주도권,GPU장악···얻어맞으며할일다하는실리콘...",
+  "김길리“금메달따고나니쇼트트랙이더재밌어요”",
+  "최태원동거인김희영측,'SK하이닉스반도체중국중개의혹'보도매...",
+  "호남반도체,부지·용수·전력확보…투자·착공속도내야",
+  "“호남반도체,75%더커졌다”…삼성·SK,반도체팹추가증설하나",
+  "“평생다못쓰는돈”…노소영‘1조3800억기부설’일파만파",
+  "[재계투데이]삼성전자,美메리티지홈즈에가전독점공급外"
  ],
  "recent_sigs": [
   [
@@ -6103,9 +6103,13 @@
   [
    "2026-12-16T16:50:18.060185+09:00",
    "월가 패싱 다하는 GPU 토큰 주도권 얻어맞으며 실리콘 장악"
+  ],
+  [
+   "2026-12-16T17:00:25.444879+09:00",
+   "가전 공급 삼성전자 메리티지 독점 홈즈에"
   ]
  ],
- "last_run": "2026-12-16T16:50:30.318119+09:00",
+ "last_run": "2026-12-16T17:00:38.644725+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
