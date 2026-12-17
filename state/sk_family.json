@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://news.tf.co.kr/read/economy/2396590.htm",
-  "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172316",
   "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005976197",
   "https://www.businesspost.co.kr/BP?command=article_view&num=453619",
   "https://www.news2day.co.kr/article/20261203500190",
@@ -2999,11 +2997,11 @@
   "https://www.viva100.com/article/20261217500193",
   "https://www.news1.kr/industry/general-industry/6389649",
   "https://www.handmk.com/news/articleView.html?idxno=46130",
-  "https://www.ekn.kr/web/view.php?key=20261217024564492"
+  "https://www.ekn.kr/web/view.php?key=20261217024564492",
+  "http://www.efnews.co.kr/news/articleView.html?idxno=134860",
+  "https://zdnet.co.kr/view/?no=20261217092030"
  ],
  "seen_titles": [
-  "SK바이오팜,성장전략·AI전환통합…최윤정전략/AX부문장승진",
-  "최태원AI승부수뒷받침할인재재편…SK그룹,미래사업실행력에방점",
   "'평균48.8세,최연소는84년생'…SK그룹112명신규임원세대교체면면...",
   "SK그룹,2027년임원112명신규선임…'80년대생30%'전진배치",
   "SK바이오팜,2027년조직개편·임원인사실시",
@@ -6001,7 +5999,9 @@
   "최종현학술원“우주개발,국가전략으로전환⋯정부는기획자에서구매...",
   "\"정부,우주산업첫고객돼야…민간투자·해외진출마중물역할\"",
   "최종현학술원,한국우주전략논의…\"국가우선순위설정·민간산업육...",
-  "최종현학술원“한국우주개발,기술확보넘어국가전략으로전환해야"
+  "최종현학술원“한국우주개발,기술확보넘어국가전략으로전환해야",
+  "\"한국우주개발,기술확보넘어국가전략으로\"최종현학술원,미래우...",
+  "한화에어로\"스페이스X키운건NASA…정부가고객돼줘야\""
  ],
  "recent_sigs": [
   [
@@ -6063,9 +6063,13 @@
   [
    "2026-12-17T09:20:14.987742+09:00",
    "투자 정부 해외 진출 고객 돼야 마중물 역할 민간 우주산업"
+  ],
+  [
+   "2026-12-17T09:30:23.021152+09:00",
+   "스페이스X 한화에어로 고객 돼줘야 정부가 NASA 키운"
   ]
  ],
- "last_run": "2026-12-17T09:20:26.387526+09:00",
+ "last_run": "2026-12-17T09:30:37.189638+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
