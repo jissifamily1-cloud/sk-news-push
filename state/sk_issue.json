@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.donga.com/news/Economy/article/all/20261208/135162278/1",
-  "https://www.lawleader.co.kr/news/articleView.html?idxno=20585",
-  "https://www.gokorea.kr/news/articleView.html?idxno=888617",
-  "https://www.lawtv.kr/news/articleView.html?idxno=61655",
-  "https://biz.heraldcorp.com/article/10962803",
-  "https://www.fnnews.com/news/202612081533217430",
   "http://www.newstomato.com/ReadNews.aspx?no=1323422&inflow=N",
   "https://www.dt.co.kr/article/12099548",
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733098",
@@ -2999,15 +2993,15 @@
   "https://www.pointdaily.co.kr/news/articleView.html?idxno=330328",
   "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160293392869602",
   "https://www.kmib.co.kr/article/20261217501519",
-  "http://www.yonhapnewstv.co.kr/news/MYH20261217170324zOA"
+  "http://www.yonhapnewstv.co.kr/news/MYH20261217170324zOA",
+  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612171401433290805",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=307484",
+  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065600855608147",
+  "https://www.edaily.co.kr/News/Read?newsId=04109846645679504&mediaCodeNo=257",
+  "https://www.mdtoday.co.kr/news/articleView.html?idxno=632360",
+  "https://www.m-i.kr/news/articleView.html?idxno=2032546"
  ],
  "seen_titles": [
-  "총수일가미등기임원재직기업첫30%넘어…경영책임사각지대",
-  "김형연\"한미통상협상으로온플법논의미룬지1년…더는시간없어...",
-  "선관위특검,중앙선관위압수수색…'보안보고서허위작성'정황",
-  "자리에나오지않은피고인...대법\"진술없이판결가능\"",
-  "‘노태우비자금의혹’공소청수사빈손우려…노소영,공판전증인...",
-  "기업수사시동건중수청,연내존재감드러낼까...'기관고발'충실처리...",
   "(단독)\"택시호출료배분불공정\"…카카오모빌리티공정위제소",
   "“K-콘텐츠·AI키우려면국내플랫폼역차별풀어야”…국회서규제전...",
   "선관위특검,‘보안보고서허위작성의혹’중앙선관위압수수색",
@@ -6001,7 +5995,13 @@
   "실종아동법있는데실종성인법왜없나…'신속발견공백'자초",
   "중부해경청,구명조끼무승인납품·위조부품유통혐의2명송치",
   "임원방서몰래빼낸자료보고투자…삼전前직원등기소",
-  "특검,허철훈전선관위사무총장피의자조사…고위직첫소환"
+  "특검,허철훈전선관위사무총장피의자조사…고위직첫소환",
+  "공정위,설앞두고'하도급대금해결센터'50일가동",
+  "한국투자증권,퇴직연금ELB발행일시중단",
+  "한화에어로스페이스,공정거래자율준수평가2회연속'AA'",
+  "한투證,퇴직연금ELB12월물발행중단…\"공정위조사고려\"",
+  "﻿삼성전자·레인보우인수정보유출…전비서등12명무더기기소",
+  "삼성로봇인수정보,임원실에서가족까지…12명기소"
  ],
  "recent_sigs": [
   [
@@ -6013,7 +6013,7 @@
    "25개사 자사주 총수 빼면 지분 LS DB 일가 8개 사익편 돌파"
   ]
  ],
- "last_run": "2026-12-17T17:10:57.490879+09:00",
+ "last_run": "2026-12-17T17:21:03.700139+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
