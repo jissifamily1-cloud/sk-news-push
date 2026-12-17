@@ -1,18 +1,5 @@
 {
  "seen_urls": [
-  "https://www.sportsseoul.com/news/read/1656832",
-  "https://www.sportsseoul.com/news/read/1656831",
-  "http://www.osen.co.kr/article/G1112923776",
-  "https://www.xportsnews.com/article/2229329",
-  "https://www.sportschosun.com/basketball/2026-12-15/202612150100091560007101",
-  "http://www.osen.co.kr/article/G1112923775",
-  "http://www.osen.co.kr/article/G1112923777",
-  "https://www.sportschosun.com/basketball/2026-12-15/202612150100091550007100",
-  "https://www.sportschosun.com/basketball/2026-12-15/202612150100091510007096",
-  "https://www.sportschosun.com/basketball/2026-12-15/202612150100091540007099",
-  "https://www.sportschosun.com/basketball/2026-12-15/202612150100091530007098",
-  "http://www.stoo.com/article.php?aid=110386554350",
-  "https://www.sportsseoul.com/news/read/1656827",
   "https://www.sportschosun.com/basketball/2026-12-15/202612150100091500007095",
   "https://www.sportschosun.com/basketball/2026-12-15/202612150100091490007094",
   "https://www.jemin.com/news/articleView.html?idxno=852126",
@@ -2999,22 +2986,22 @@
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=895411",
   "https://sateconomy.co.kr/news/view/1065587883212072",
   "https://www.joongangenews.com/news/articleView.html?idxno=571777",
-  "https://www.job-post.co.kr/news/articleView.html?idxno=246021"
+  "https://www.job-post.co.kr/news/articleView.html?idxno=246021",
+  "https://www.mdtoday.co.kr/news/articleView.html?idxno=632310",
+  "https://www.newsis.com/view/NISX20261217_0003913259",
+  "https://www.yna.co.kr/view/AKR20261217100400017?input=1195m",
+  "http://www.inews24.com/view/2038418",
+  "https://www.epnc.co.kr/news/articleView.html?idxno=411362",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723409",
+  "https://www.etnews.com/20261217000296",
+  "https://www.businesskorea.co.kr/news/articleView.html?idxno=284015",
+  "http://www.iminju.net/news/articleView.html?idxno=174263",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515245",
+  "https://www.hankyung.com/article/202612174979g",
+  "https://www.newsway.co.kr/news/view?ud=2026121710584985674",
+  "https://www.irobotnews.com/news/articleView.html?idxno=50159"
  ],
  "seen_titles": [
-  "누구팔이더긴가?",
-  "KT용병들의잔칫날",
-  "[포토]김낙현‘날렵하게돌파’",
-  "[포토]SK오재현‘슛?패스?’",
-  "[사진]포터,3점에세리머니폭발",
-  "김선형‘승기잡았다’[포토]",
-  "[포토]SK치어리더서현숙,해맑은미소",
-  "[사진]포터,3점세리머니",
-  "[사진]포터,3점봤지?",
-  "[포토]문경은감독-김선형-문정현,이대로끝낸다",
-  "[포토]SK치어리더박기량-서현숙,농구를더즐겁게",
-  "[포토]배스,영리하게돌파",
-  "[포토]SK치어리더박기량-서현숙,싱그러운미모",
   "[ST포토]한희원,너무아프다",
   "[포토]톨렌티노‘이리와’",
   "[포토]SK치어리더박기량-서현숙,겨울은농구의계절",
@@ -6001,7 +5988,20 @@
   "[물류판도라⑧]바다부터육지까지…현대글로비스의'탈탄소진격'",
   "\"AI다음먹거리는양자컴\"…정부“29년K양자컴독자개발\"선언",
   "김동명號LG에너지솔루션3년...ESS로찾은돌파구,전기차경쟁력회복...",
-  "SK스퀘어71만9000원…거래대금2000억원에근접"
+  "SK스퀘어71만9000원…거래대금2000억원에근접",
+  "중국법원,한국인반도체엔지니어에징역8년…정보전달혐의",
+  "한투증권,코스피200·삼성전자등ELW236종목신규상장",
+  "\"1GWAI데이터센터건설하면35조원이상생산유발효과\"",
+  "SK임직원5%재능기부참여…사회적기업성장지원",
+  "SK쉴더스,AI시대기업보안대응방향제언…\"기본보안관리부터재점...",
+  "방미통위,단말기'유통환경개선협의체'출범…이용자권익보호강화",
+  "SK텔링크,사업본부묶은'운영총괄'신설…SKT자회사경영효율화속도",
+  "[Focus]Japan-TaiwanChipAllianceChallengesKorea'sTechEdge",
+  "[금융계동향]한국투자증권·토스뱅크·현대카드",
+  "소캠부각에후공정기판·검사장비도반응…SK하이닉스·펨트론'기지...",
+  "네이버·쿠팡도'화들짝'…28세의대중퇴생이만든앱'대박'[손안의...",
+  "삼성전자美반도체대공세…TSMC추격본격화",
+  "\"에이전트를넘어피지컬로\"…CES2027'6대핵심관전포인트'"
  ],
  "recent_sigs": [
   [
@@ -6923,9 +6923,37 @@
   [
    "2026-12-17T13:51:13.570765+09:00",
    "근접 SK스퀘어 거래대금 71만9000원 2000억원에"
+  ],
+  [
+   "2026-12-17T14:01:17.288549+09:00",
+   "경영 묶은 자회사 사업본부 운영총괄 SKT SK텔링크 신설 속도 효율화"
+  ],
+  [
+   "2026-12-17T14:01:17.288549+09:00",
+   "Tech Chip Challenges Edge Alliance Taiwan Japan Korea"
+  ],
+  [
+   "2026-12-17T14:01:17.288549+09:00",
+   "토스뱅크 현대카드 한국투자증권"
+  ],
+  [
+   "2026-12-17T14:01:17.288549+09:00",
+   "검사장비도 소캠 후공정 펨트론 SK하이닉스 기지 반응 부각에 기판"
+  ],
+  [
+   "2026-12-17T14:01:17.288549+09:00",
+   "만든 화들짝 중퇴생이 28세 손안의 의대 대박 네이버 쿠팡도"
+  ],
+  [
+   "2026-12-17T14:01:17.288549+09:00",
+   "TSMC 대공세 본격화 반도체 추격 삼성전자"
+  ],
+  [
+   "2026-12-17T14:01:17.288549+09:00",
+   "포인트 에이전트를 피지컬로 넘어 관전 핵심 CES 6대"
   ]
  ],
- "last_run": "2026-12-17T13:51:29.241623+09:00",
+ "last_run": "2026-12-17T14:01:39.149460+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
