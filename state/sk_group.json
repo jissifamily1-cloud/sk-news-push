@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://biz.sbs.co.kr/article_hub/20000353119?division=NAVER",
-  "https://www.sidae.com/article/2026121514583668975",
-  "https://www.fnnews.com/news/202612161129136328",
-  "https://www.mk.co.kr/article/12235464",
-  "https://biz.heraldcorp.com/article/10971197",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=307082",
   "https://www.sedaily.com/article/20127320",
   "https://www.hankookilbo.com/news/article/A2026121610550002389?did=NA",
   "https://en.yna.co.kr/view/AEN20261216005300320?input=2106m",
@@ -2999,15 +2993,15 @@
   "https://biz.chosun.com/real_estate/real_estate_general/2026/12/18/QBPHBJSTBVHRFBKIE2HND2NBHE/",
   "https://www.newsis.com/view/NISX20261217_0003913438",
   "https://www.newspim.com/news/view/20261217001258",
-  "https://www.newsis.com/view/NISX20261217_0003913148"
+  "https://www.newsis.com/view/NISX20261217_0003913148",
+  "https://www.mk.co.kr/article/12237349",
+  "https://www.consumernews.co.kr/news/articleView.html?idxno=770753",
+  "https://www.yna.co.kr/view/AKR20261217073700007?input=1195m",
+  "https://imnews.imbc.com/replay/2026/nwtoday/article/10001456_37012.html",
+  "https://www.news1.kr/industry/sb-founded/6390567",
+  "https://www.mhns.co.kr/news/articleView.html?idxno=773079"
  ],
  "seen_titles": [
-  "BooktocarryKCCIchairman’squestionsonKoreaneconomybeyondhiste",
-  "최태원장녀‘1인3역’…SK그룹경영전면에",
-  "SK,자사주4천억더없앤다…주주환원확대",
-  "코스피,장중1%이내로낙폭축소‥4,900대등락",
-  "네이버,정부향해칼갈았나…독자AI에이전트'버드'로맞대응",
-  "코스피4900선하락…불안·우려지속에뉴욕증시이틀째약세",
   "삼성·SKHBM격차한자릿수로…승부처는기술·양산력",
   "'모두의AI'첫날부터오류…배경훈\"불편죄송,성능높일것\"",
   "건설사안전관리‘미흡’비중절반이하로…호반산업시공사유일최...",
@@ -6001,7 +5995,13 @@
   "물새고테라스떨어지고…10대건설사하자소송1조원넘었다",
   "금융권해킹發블랙옥토버는시작일뿐…\"AI해킹시대기본보안부터...",
   "렌털업계까지번진부가세반환소송…청구액규모최대60배'폭증'",
-  "[오늘의주요일정]경제(12월18일금요일)"
+  "[오늘의주요일정]경제(12월18일금요일)",
+  "수억원‘예금’신고한공직자…뜯어보니삼전·닉스담은ETF",
+  "[2026산업10대뉴스]반도체·K소비재슈퍼사이클·AI대전환…성과급...",
+  "◇내일의경기(19·20일)",
+  "마이크론실적앞두고'반도체랠리'‥뉴욕증시급등",
+  "마케팅부담덜었더니매출108%↑…中企판로넓히는한유원",
+  "[박근종칼럼]6년래최저인청년고용한파,'고장난보일러'고칠'구..."
  ],
  "recent_sigs": [
   [
@@ -6087,9 +6087,33 @@
   [
    "2026-12-18T06:11:05.326635+09:00",
    "12월18일금요일 경제"
+  ],
+  [
+   "2026-12-18T06:21:07.842422+09:00",
+   "예금 담은 수억원 닉스 공직자 뜯어보니 ETF 신고한 삼전"
+  ],
+  [
+   "2026-12-18T06:21:07.842422+09:00",
+   "AI대전환 반도체 K소비재 성과급 슈퍼사이클"
+  ],
+  [
+   "2026-12-18T06:21:07.842422+09:00",
+   "20일 내일의 경기"
+  ],
+  [
+   "2026-12-18T06:21:07.842422+09:00",
+   "뉴욕증시 마이크론 랠리 반도체 급등 앞두고 실적"
+  ],
+  [
+   "2026-12-18T06:21:07.842422+09:00",
+   "덜었더니 넓히는 판로 부담 마케팅 한유원 매출"
+  ],
+  [
+   "2026-12-18T06:21:07.842422+09:00",
+   "고용 보일러 6년래 고칠 한파 최저인 청년 고장"
   ]
  ],
- "last_run": "2026-12-18T06:11:39.758501+09:00",
+ "last_run": "2026-12-18T06:21:26.903885+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
