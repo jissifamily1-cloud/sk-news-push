@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ikbc.co.kr/article/view/kbc202612080051",
-  "https://www.cnbnews.com/news/articleView.html?idxno=1027170",
-  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081558107010488",
-  "https://news.skbroadband.com/news/articleView.html?idxno=245382",
-  "https://www.insightkorea.co.kr/news/articleView.html?idxno=260804",
-  "https://www.mt.co.kr/living/2026/12/08/2026120815294054824",
   "https://www.news1.kr/society/court-prosecution/6380038",
   "https://www.newsway.co.kr/news/view?ud=2026120815465397845",
   "http://www.inews24.com/view/2035197",
@@ -2999,15 +2993,15 @@
   "https://dgmbc.com/NewsArticle/879436",
   "https://www.sedaily.com/article/20128100",
   "https://www.newsgn.com/news/articleView.html?idxno=592874",
-  "https://www.topstarnews.net/news/articleView.html?idxno=16303220"
+  "https://www.topstarnews.net/news/articleView.html?idxno=16303220",
+  "https://www.hankyung.com/article/2026121772091",
+  "https://gg.newdaily.co.kr/site/data/html/2026/12/17/2026121750343.html",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4450161",
+  "https://www.mk.co.kr/article/12236977",
+  "https://www.etoday.co.kr/news/view/2662402",
+  "https://www.mk.co.kr/article/12236937"
  ],
  "seen_titles": [
-  "경찰,손훈모순천시장소환조사…불법정치자금수수의혹",
-  "추미애경기도지사,지방노동감독관9명임명",
-  "김용하넥슨게임즈본부장“블아보다이익우선”…디나미스원“여...",
-  "선관위특검,보안보고서허위작성의혹수사",
-  "'스타벅스신화'이석구대표,면세점파고넘고'신세계百'새판짠다",
-  "\"AI시대에공정거래과잉규제움직임...기업혁신위축우려\"",
   "중수청,'1.6조과징금'국고채입찰담합사건고발인조사",
   "치킨외길한계넘을까…교촌,막걸리·찜닭승부수던졌다",
   "[거버넌스모니터]김승연·이재현·정유경·이해욱…이사회엔없고보...",
@@ -6001,7 +5995,13 @@
   "설명절앞두고'미지급하도급대금해결센터'50일간운영",
   "[단독]기능성신발과장광고의혹…부산업체들은‘유탄’우려",
   "'조작기소특검법'위헌소송줄이어…검사장·박상용헌법소원",
-  "레인보우로보틱스주가23배상승…삼성전자인수정보로24억부당이득..."
+  "레인보우로보틱스주가23배상승…삼성전자인수정보로24억부당이득...",
+  "공정위독과점규제강화에美재계반발",
+  "경기신보·경기문화재단,지방공공기관최초공정거래평가'A등급'",
+  "한투증권,12월물ELB발행일시중단…\"공정위조사불확실성방지\"",
+  "정상회담앞두고…美상의\"독과점규제철회하라\"",
+  "한화에어로스페이스,준법경영역량입증…공정위CP평가연속AA등급",
+  "수사속도내는선관위특검…허철훈前사무총장첫소환"
  ],
  "recent_sigs": [
   [
@@ -6013,7 +6013,7 @@
    "25개사 자사주 총수 빼면 지분 LS DB 일가 8개 사익편 돌파"
   ]
  ],
- "last_run": "2026-12-17T17:31:22.789332+09:00",
+ "last_run": "2026-12-17T17:41:06.186168+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
