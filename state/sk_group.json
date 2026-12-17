@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=906826",
-  "https://www.wsobi.com/news/articleView.html?idxno=400536",
-  "https://www.wikileaks-kr.org/news/articleView.html?idxno=196366",
-  "https://www.topstarnews.net/news/articleView.html?idxno=16301480",
-  "http://www.paxetv.com/news/articleView.html?idxno=289509",
-  "https://www.delighti.co.kr/news/articleView.html?idxno=126843",
-  "https://www.incheonilbo.com/news/articleView.html?idxno=1339454",
-  "https://www.insightkorea.co.kr/news/articleView.html?idxno=261435",
-  "https://www.yna.co.kr/view/AKR20261215161700017?input=1195m",
-  "http://www.queen.co.kr/news/articleView.html?idxno=468021",
-  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612151645164700435",
   "https://www.joongangenews.com/news/articleView.html?idxno=571303",
   "https://www.etnews.com/20261215000423",
   "https://www.dt.co.kr/article/12100786",
@@ -2999,20 +2988,20 @@
   "https://www.ekn.kr/web/view.php?key=20261217024194499",
   "https://www.cbci.co.kr/news/articleView.html?idxno=636989",
   "https://www.hankyung.com/article/2026121754366",
-  "http://www.yonhapnewstv.co.kr/news/MYH20261217092155Gov"
+  "http://www.yonhapnewstv.co.kr/news/MYH20261217092155Gov",
+  "https://www.hani.co.kr/arti/economy/economy_general/1292113.html",
+  "https://bizhankook.com/articles/choi-tae-won-roh-so-young-divorce.html",
+  "https://www.m-i.kr/news/articleView.html?idxno=2028902",
+  "https://www.dailian.co.kr/news/view/1728416/?sc=Naver",
+  "http://www.beyondpost.co.kr/view.php?ud=202612170924344421be44c0aacd_30",
+  "https://www.newsverse.kr/news/articleView.html?idxno=12282",
+  "https://www.news1.kr/finance/general-stock/6389750",
+  "https://www.seoulfn.com/news/articleView.html?idxno=646045",
+  "https://www.pressman.kr/news/articleView.html?idxno=105008",
+  "https://www.hankyung.com/article/2026121754466",
+  "https://en.yna.co.kr/view/AEN20261217001751320?input=2106m"
  ],
  "seen_titles": [
-  "코스피2.36%하락해5,010…외국인8거래일연속순매도",
-  "최태원·노소영‘9440억원재산분할’재상고심24일선고…9년여분쟁...",
-  "SK하이닉스\"메모리성능이곧AI성능\"···맞춤형AI전략공개",
-  "'9440억재산분할'최태원·노소영재상고심…대법24일최종판결",
-  "SK하이닉스,협력사인재확보지원·IEDM2026서'통합AI메모리플랫...",
-  "코스피장중4900선붕괴후5010마감...美긴축우려에외국인2조8000억...",
-  "엔비디아,아마존·메타에AI칩외상공급…매출채권109조원급증",
-  "AI투자불확실성에외국인이탈…코스피,5000선턱걸이마감",
-  "코스피,외국인2.8조매도에2.36%하락...장중4900선붕괴",
-  "용인SK하이닉스건설현장서정전…인명피해없어",
-  "삼성전자,리벨리온3000억투자검토...'한국판TSMC-미디어텍'시동",
   "'AI비서'경쟁가열…빅테크상륙속네이버'버드'내일출시",
   "[오늘증시]코스피,장중5000선붕괴후막판낙폭축소…외국인2.8조...",
   "AI학습·추론에맞춰회로설계…SK하이닉스,‘통합AI메모리플랫폼...",
@@ -6001,7 +5990,18 @@
   "[특징주]삼전·닉스장초반강세…美AI주급등마감",
   "CXL관련주장초반일제히강세…오픈엣지테크놀로지·엑시콘두자릿수...",
   "삼전닉스주가동시에뛰었다…미국서터진'뜻밖의호재'",
-  "[속보]코스피,3.03%오른5,192.30개장"
+  "[속보]코스피,3.03%오른5,192.30개장",
+  "‘자사주매입’글로벌트렌드됐다…“주가부양”해증시버팀목역...",
+  "'그룹후계구도에도영향'최태원-노소영이혼소송어떻게되나",
+  "최태원·정기선,취약계층주거환경개선에힘모은다",
+  "\"美반도체훈풍에삼전·닉스도활짝\"…코스피5100선회복[시황]",
+  "코스피,美반도체주강세에장초반1%대상승…5100선회복",
+  "삼성전자,180조원美투자발표…'반도체관세'돌파구될까",
+  "美반도체주급등에삼전2%SK하닉4%상승[핫종목]",
+  "코스피,미국발반도체주훈풍에장초반5100선회복···삼전·닉스2...",
+  "건설현장부터음식주문까지…기업들,AI활용영역넓힌다",
+  "안랩,장중또폭등…안철수1년새재산4200억늘었다[종목+]",
+  "(LEAD)SeoulstocksopensharplyhigheronrevivedhopesforAItrade"
  ],
  "recent_sigs": [
   [
@@ -6671,9 +6671,21 @@
   [
    "2026-12-17T09:31:21.030626+09:00",
    "개장 코스피 오른"
+  ],
+  [
+   "2026-12-17T09:32:50.165191+09:00",
+   "넓힌다 AI 음식 기업들 영역 활용 주문까지 건설현장부터"
+  ],
+  [
+   "2026-12-17T09:32:50.165191+09:00",
+   "1년 폭등 안랩 재산 늘었다 안철수 장중 4200억"
+  ],
+  [
+   "2026-12-17T09:32:50.165191+09:00",
+   "stocks Seoul revived AI sharply higher for trade hopes on open LEAD"
   ]
  ],
- "last_run": "2026-12-17T09:31:42.837729+09:00",
+ "last_run": "2026-12-17T09:33:01.393333+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
