@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.businesspost.co.kr/BP?command=article_view&num=453619",
-  "https://www.news2day.co.kr/article/20261203500190",
-  "http://www.smarttimes.co.kr/news/articleView.html?idxno=51155",
-  "https://www.asiatime.co.kr/article/20261203500318",
-  "https://biz.chosun.com/industry/company/2026/12/03/EC3OHQ6VDNBLZI53KBM4PCLWX4/",
   "https://www.etnews.com/20261203000304",
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4447903",
   "https://www.viva100.com/article/20261203500877",
@@ -2999,14 +2994,14 @@
   "https://www.ekn.kr/web/view.php?key=20261217024564492",
   "http://www.efnews.co.kr/news/articleView.html?idxno=134860",
   "https://zdnet.co.kr/view/?no=20261217092030",
-  "https://www.dailian.co.kr/news/view/1728418/?sc=Naver"
+  "https://www.dailian.co.kr/news/view/1728418/?sc=Naver",
+  "https://www.econovill.com/news/articleView.html?idxno=761198",
+  "https://www.sidae.com/article/2026121709371346421",
+  "https://www.ekn.kr/web/view.php?key=20261217024284481",
+  "https://www.seoultimes.news/news/article.html?no=2000103632",
+  "https://view.asiae.co.kr/article/2026121709335360814"
  ],
  "seen_titles": [
-  "SK그룹,2027년임원112명신규선임…'80년대생30%'전진배치",
-  "SK바이오팜,2027년조직개편·임원인사실시",
-  "SK바이오팜,최윤정전략/AX부문장승진﻿·신용제RPT전임상담당신규...",
-  "SK바이오팜,최윤정전략·AX부문장승진…성장전략총괄",
-  "'최태원장녀'최윤정,SK바팜'AX추진'총괄한다",
   "SK,반도체·AI인프라·에너지조직확대…미래성장분야역량집중,...",
   "한경국립대,‘2026HK취업박람회’개최...진로·채용정보제공",
   "최태원장녀최윤정SK바이오팜AX부문장승진",
@@ -6001,7 +5996,12 @@
   "최종현학술원“한국우주개발,기술확보넘어국가전략으로전환해야",
   "\"한국우주개발,기술확보넘어국가전략으로\"최종현학술원,미래우...",
   "한화에어로\"스페이스X키운건NASA…정부가고객돼줘야\"",
-  "최종현학술원\"우주개발,기술확보넘어국가전략으로접근해야\""
+  "최종현학술원\"우주개발,기술확보넘어국가전략으로접근해야\"",
+  "전남광주통합특별시의회,우수의정대상14명수상",
+  "최종현학술원\"한국우주개발,기술확보넘어국가전략으로\"",
+  "‘호남속도전’외치면서‘반도체탈피·한일연대’꺼낸최태원…‘...",
+  "한국우주산업,독자기술개발넘어국제협력·민간시장키워야",
+  "아직받을돈도확정안됐는데…노소영'1조3800억기부설'살펴보니"
  ],
  "recent_sigs": [
   [
@@ -6067,9 +6067,17 @@
   [
    "2026-12-17T09:30:23.021152+09:00",
    "스페이스X 한화에어로 고객 돼줘야 정부가 NASA 키운"
+  ],
+  [
+   "2026-12-17T09:50:16.374701+09:00",
+   "받을 살펴보니 아직 확정 기부설 됐는데 1조3800억 돈도"
+  ],
+  [
+   "2026-12-17T09:50:16.374701+09:00",
+   "호남 외치면서 꺼낸 반도체 연대 속도전 탈피 한일"
   ]
  ],
- "last_run": "2026-12-17T09:40:31.352459+09:00",
+ "last_run": "2026-12-17T09:50:31.514413+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
