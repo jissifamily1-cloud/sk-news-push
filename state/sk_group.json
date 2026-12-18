@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "http://www.incheonin.com/news/articleView.html?idxno=123082",
-  "https://www.junggi.co.kr/news/articleView.html?idxno=38930",
-  "https://www.handmk.com/news/articleView.html?idxno=46133",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3784727",
-  "https://www.hankyung.com/article/2026121753236",
-  "https://www.newspim.com/news/view/20261216000495",
-  "https://www.newspim.com/news/view/20261216000608",
-  "https://www.news1.kr/industry/sb-founded/6376755",
-  "https://www.etoday.co.kr/news/view/2662017",
-  "http://www.newskr.kr/news/articleView.html?idxno=108947",
   "https://biz.sbs.co.kr/article_hub/20000353357?division=NAVER",
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4450027",
   "https://www.newsworks.co.kr/news/articleView.html?idxno=907061",
@@ -2999,19 +2989,19 @@
   "https://www.polinews.co.kr/news/articleView.html?idxno=751148",
   "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612180142&t=NN",
   "https://biz.sbs.co.kr/article_hub/20000353818?division=NAVER",
-  "http://www.4th.kr/news/articleView.html?idxno=2124511"
+  "http://www.4th.kr/news/articleView.html?idxno=2124511",
+  "https://m.sports.naver.com/basketball/article/065/0000306396",
+  "https://www.newstnt.com/news/articleView.html?idxno=734957",
+  "https://www.newsworks.co.kr/news/articleView.html?idxno=907385",
+  "https://biz.chosun.com/industry/company/2026/12/18/AXVN7LDJWFHV5KWVQMLSTQLLTA/",
+  "https://news.dealsitetv.com/articles/180286",
+  "https://www.mk.co.kr/article/12238061",
+  "https://www.consumernews.co.kr/news/articleView.html?idxno=770923",
+  "https://futurechosun.com/?p=170245",
+  "https://www.safetynews.co.kr/news/articleView.html?idxno=252224",
+  "https://www.hankookilbo.com/news/article/A2026121814160003356?did=NA"
  ],
  "seen_titles": [
-  "SK쉴더스\"AI시대기본보안관리중요\"…5대보안인사이트발표",
-  "[특징주]삼성전자·SK하이닉스동반강세…美반도체주급등영향",
-  "[초점]제조업이익률성장의'허수'…삼전·닉스'반도체착시'걷히니...",
-  "코스피5192.30출발…반도체강세에지수급등",
-  "뉴욕증시,마이크론·AMD급등…나스닥1.48%↑",
-  "정부,국산양자컴제조에990억…배경훈\"내년산업화원년\"",
-  "\"9일째짐싼外人…코스피반등열쇠는美반도체주안정\"<메리츠證>",
-  "SK인텔릭스,'나무엑스'자율주행·건강상담기능확대…맞춤형웰니스...",
-  "하나증권\"마이크론실적발표기대감,관련주삼성전자SK하이닉스\"",
-  "국산양자컴퓨터개발본격화…2029년완제품목표",
   "SK프로보노,'2026성과공유회'개최",
   "[재계뒷담]‘띠동갑’젊은오너보폭넓히자대기업임원들‘회춘’...",
   "SK프로보노,기업전문역량으로사회적기업성장지원",
@@ -6001,7 +5991,17 @@
   "SK에코플랜트,CP평가첫4년연속AAA···내부통제체계유지",
   "외국인연일'팔자'…되돌아간美반도체훈풍[마켓인사이트]",
   "이달에도13조떠났다…돌아오지않는외인,왜?",
-  "SK케미칼·애경산업경영진'가습기살균제'다시대법원으로"
+  "SK케미칼·애경산업경영진'가습기살균제'다시대법원으로",
+  "'본선상위리그행'더모스트U11,결승진출위해서는김주언의활약...",
+  "추미애,반도체산업육성6개월…방류수갈등조정끝에상생협약",
+  "'배터리탈중국'수요움켜쥔포스코퓨처엠…4200억규모음극재수주",
+  "SK네트웍스,1280억원에FSKL&S지분100%인수…“AI연계물류사업...",
+  "[재계투데이]삼성갤럭시워치'수면무호흡'유효성입증外",
+  "삼성전자,2026년D램시장1위..1년만에탈환",
+  "추미애지사,용인반도체방류수갈등타결…삼성전자·SK하이닉스세...",
+  "[더나은미래경제브리핑]마이크론분기매출636억달러,‘역대최대’...",
+  "[기획]세차례행정지도와끈질긴소통…추미애,반도체방류수갈등...",
+  "中메모리장기계약물량축소?…삼전하닉미국의존도높아질라"
  ],
  "recent_sigs": [
   [
@@ -6791,9 +6791,13 @@
   [
    "2026-12-18T18:11:55.657739+09:00",
    "가습기 SK케미칼 다시 애경산업 대법원으로 살균제 경영진"
+  ],
+  [
+   "2026-12-18T18:21:17.377086+09:00",
+   "삼전하닉 물량 의존도 미국 높아질라 장기계약 메모리 축소"
   ]
  ],
- "last_run": "2026-12-18T18:12:06.280703+09:00",
+ "last_run": "2026-12-18T18:21:23.237390+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
