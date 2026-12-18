@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.kgnews.co.kr/news/article.html?no=923107",
-  "https://www.news1.kr/society/incident-accident/6381228",
-  "http://www.newstomato.com/ReadNews.aspx?no=1323583&inflow=N",
-  "https://biz.chosun.com/policy/policy_sub/2026/12/09/5ZHOHMUYWJEM5I45VYE3PG5A5Y/",
-  "https://imnews.imbc.com/news/2026/econo/article/6872088_36932.html",
-  "https://www.delighti.co.kr/news/articleView.html?idxno=126503",
-  "https://www.mediapen.com/news/view/1143568",
-  "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262121",
-  "http://www.press9.kr/news/articleView.html?idxno=88023",
   "https://www.yna.co.kr/view/AKR20261209114000002?input=1195m",
   "https://www.smartbizn.com/news/articleView.html?idxno=161973",
   "https://biz.heraldcorp.com/article/10963983",
@@ -2999,18 +2990,18 @@
   "https://www.hankyung.com/article/202612188135i",
   "https://www.koreareport.co.kr/news/articleView.html?idxno=56157",
   "https://www.energy-news.co.kr/news/articleView.html?idxno=230744",
-  "https://www.topdaily.kr/articles/113535"
+  "https://www.topdaily.kr/articles/113535",
+  "https://www.kyeonggi.com/article/20261218580087",
+  "https://www.intn.co.kr/news/articleView.html?idxno=3001082",
+  "https://www.koreaittimes.com/news/articleView.html?idxno=160289",
+  "https://www.cnbnews.com/news/articleView.html?idxno=1029096",
+  "https://www.news1.kr/economy/trend/6391412",
+  "https://www.smarttoday.co.kr/ko-kr/articles/114743",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515676",
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612180051&t=NN",
+  "https://www.youthdaily.co.kr/news/article.html?no=231354"
  ],
  "seen_titles": [
-  "동남아거점옮겨가며7천억원대도박사이트운영…범죄조직일망타진",
-  "선관위특검,'활동비부당지급의혹'위철환·김창보내일소환(종합...",
-  "공정위,'온라인과자값강제'크라운제과에과징금9800만원",
-  "[단독]공정위,‘퇴직연금수익률담합혐의’6개증권사현장조사",
-  "공정위,온라인'최저가'강제한크라운제과제재‥과징금9천8백만원",
-  "크라운제과,온라인서과자싸게못팔게해…공정위과징금9800만원부...",
-  "크라운제과,온라인과자값통제하다공정위제재…과징금9800만원",
-  "올리브영,무신사입점방해의혹···K뷰티키운'1위의그늘'",
-  "국고채담합1.6조과징금,딜러자격은?",
   "예보사장\"목표기금55조∼60조원…금융사해킹감점검토\"",
   "과자100여종최저판매가강제···크라운제과,과징금9800만원",
   "내란특수본김성제의왕시장불렀다…‘건진법사무민공원청탁’의혹...",
@@ -6001,7 +5992,16 @@
   "“대만잠수함인도,웃음거리됐다”…한경보도인용한中관영매체",
   "SK에코플랜트,공정거래자율준수4년연속AAA…업계최초",
   "SK에코플랜트,준법경영새기록…4년연속'AAA'",
-  "[TOP'sPick][건설]현대건설,도시정비수주연간첫15조돌파外"
+  "[TOP'sPick][건설]현대건설,도시정비수주연간첫15조돌파外",
+  "의왕희망나래장애인복지관,어려운이웃에따뜻한겨울나기물품지원",
+  "공정위-주한미국상공회의소(AMCHAM)특별간담회개최",
+  "종근당,공정거래자율준수평가서7회연속'AA등급'달성",
+  "IPARK현대산업개발,공정위CP평가4년연속'우수'",
+  "주병기,美기업과간담회…\"국적관계없이동일기준법집행\"",
+  "[재계브리핑]DL이앤씨,중동역서측도심복합7595억수주外",
+  "동반성장위,한화시스템방산상생평가최우수등급선정",
+  "삼립,공정거래자율준수평가A등급획득",
+  "DL건설,국토부안전평가'우수'…사고난해사망만인율은미공개"
  ],
  "recent_sigs": [
   [
@@ -6017,7 +6017,7 @@
    "수주 돌파 도시정비 현대건설 15조 연간"
   ]
  ],
- "last_run": "2026-12-18T11:21:00.690188+09:00",
+ "last_run": "2026-12-18T11:30:58.191400+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
