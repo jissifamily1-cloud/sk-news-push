@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.joongang.co.kr/article/25484415",
-  "https://www.joongboo.com/news/articleView.html?idxno=363744437",
-  "https://www.tenasia.co.kr/article/2026120377984",
-  "https://www.hankyung.com/article/2026120382291",
-  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065603896821180",
-  "https://www.fntimes.com/html/view.php?ud=2026120317494035907fd637f543_18",
   "http://www.gndomin.com/news/articleView.html?idxno=499541",
   "https://www.fnnews.com/news/202612031816448263",
   "https://www.hankyung.com/article/2026120383691",
@@ -2999,15 +2993,15 @@
   "http://www.smedaily.co.kr/news/articleView.html?idxno=367739",
   "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612180084&t=NN",
   "https://www.fnnews.com/news/202612181359361904",
-  "http://www.newstomato.com/ReadNews.aspx?no=1324740&inflow=N"
+  "http://www.newstomato.com/ReadNews.aspx?no=1324740&inflow=N",
+  "https://zdnet.co.kr/view/?no=20261203171103",
+  "https://www.moneystorm.kr/news/articleView.html?idxno=9758",
+  "http://www.opinionnews.co.kr/news/articleView.html?idxno=148575",
+  "https://www.fetv.co.kr/news/articleView.html?idxno=315633",
+  "https://www.it-b.co.kr/news/articleView.html?idxno=91197",
+  "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5237082"
  ],
  "seen_titles": [
-  "SK그룹인사키워드는'KYE'…최윤정수펙스行에'3세경영'해석도",
-  "SK그룹홍보김희섭퇴임...권로미부사장선임",
-  "SK하이닉스,조직대수술…빅테크'맨투맨'전략으로AI메모리주도권...",
-  "80년대생신규임원32명…SK,더젊어졌다",
-  "'최태원장녀'최윤정,그룹경영전면나선다…SK수펙스합류",
-  "‘SK재벌3세’최윤정의중책겸임…이례적인기회확대",
   "다산경영상최고의CEO,'변화의설계자'최태원",
   "[제약업계소식]12월3일",
   "최태원장녀최윤정SK수펙스합류…하이닉스엔빅테크전담조직",
@@ -6001,7 +5995,13 @@
   "최태원의'EPC구상'2년만에첫결실",
   "SK하이닉스-기획처,'탄소제거산업육성'업무협약체결",
   "SK하이닉스,기획예산처와탄소제거산업육성...'환경성과크레딧'확대",
-  "SK·스퀘어·하이닉스주가동조화…최태원PRS·직접매수로‘주주이..."
+  "SK·스퀘어·하이닉스주가동조화…최태원PRS·직접매수로‘주주이...",
+  "SKT,따로돌던'성장기어'하나로…통신-AI묶어성장가속",
+  "SK최태원회장이제안한'EPC'민관협력시동…SK하이닉스·기획예산처...",
+  "SK하이닉스,정부와'탄소제거생태계'마중물놓는다…기후테크초기...",
+  "SK하이닉스-기획예산처MOU,기후테크기업공동지원",
+  "SK하이닉스,기획예산처와'기후테크'기업키운다…초기시장확보지...",
+  "'존경하는리더'1위에이재용…'깜짝반등'한회장님은누구?"
  ],
  "recent_sigs": [
   [
@@ -6063,9 +6063,13 @@
   [
    "2026-12-18T14:20:40.371179+09:00",
    "PRS 하이닉스 스퀘어 주주 직접 주가 매수로 동조화"
+  ],
+  [
+   "2026-12-18T14:30:18.920812+09:00",
+   "리더 누구 반등 존경하는 1위에 회장님은 깜짝 이재용"
   ]
  ],
- "last_run": "2026-12-18T14:20:51.039218+09:00",
+ "last_run": "2026-12-18T14:30:31.333040+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
