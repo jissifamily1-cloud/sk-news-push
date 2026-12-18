@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.slist.kr/news/articleView.html?idxno=790515",
-  "https://www.pennmike.com/news/articleView.html?idxno=134603",
-  "https://www.sentv.co.kr/article/view/sentv202612170065",
-  "https://news.mtn.co.kr/article/2026121710090957129",
   "http://www.biztribune.co.kr/news/articleView.html?idxno=364567",
   "https://www.etnews.com/20261217000129",
   "https://www.segye.com/newsView/20261217505568?OutUrl=naver",
@@ -2999,13 +2995,13 @@
   "https://it.chosun.com/news/articleView.html?idxno=3000000003739",
   "https://www.the-today.com/news/articleView.html?idxno=95396",
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4450418",
-  "https://www.yna.co.kr/view/AKR20261219010300009?input=1195m"
+  "https://www.yna.co.kr/view/AKR20261219010300009?input=1195m",
+  "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436880",
+  "https://www.womennews.co.kr/news/articleView.html?idxno=285897",
+  "https://www.globale.co.kr/news/articleView.html?idxno=42359",
+  "https://www.news2day.co.kr/article/20261218500165"
  ],
  "seen_titles": [
-  "신재생에너지관련주,그리드위즈·금양그린파워상승…한화솔루션·HD...",
-  "재계총수자녀들경영승계부터독자행보까지...'무조건경영참여'공...",
-  "삼성·SK·LG·한화등재벌그룹정기주총4월에도열수있도록해야",
-  "[뉴욕증시]美반도체주강세에3대지수상승마감…필리6%↑",
   "한국투자증권,코스피200·삼성전자등ELW236종목상장",
   "[특징주]프로텍,반도체장비테마매수세유입에급등...후공정패키지...",
   "[개장]코스피,미중반도체협력기대에1%대상승…5100선회복",
@@ -6001,7 +5997,11 @@
   "통신사가추천한요금제,무조건바꿔도될까",
   "\"美제재에도44.6%질주\"…CATL,지정취소소송으로정면돌파승부수",
   "[뉴욕증시]반도체주춤해도랠리는계속…3대지수사흘째동반↑",
-  "마이크론,사상최대실적에도장중11%↓…메모리주약세"
+  "마이크론,사상최대실적에도장중11%↓…메모리주약세",
+  "삼성전자,연간D램매출1위복귀유력…시장1조달러시대연다",
+  "뉴욕증시,기술주강세에사흘째상승…나스닥1.9%↑",
+  "SK하이닉스,용인클러스터방류수10%줄이고고삼저수지우회···상생...",
+  "'약가우대'갈림길...혁신형제약기업인증에제약업계촉각"
  ],
  "recent_sigs": [
   [
@@ -6059,9 +6059,25 @@
   [
    "2026-12-19T06:31:24.215359+09:00",
    "실적에도 사상 마이크론 장중 약세 메모리주"
+  ],
+  [
+   "2026-12-19T06:41:41.822185+09:00",
+   "연간 달러 시장 시대 유력 1조 삼성전자 1위 연다 D램 매출 복귀"
+  ],
+  [
+   "2026-12-19T06:41:41.822185+09:00",
+   "상승 강세에 뉴욕증시 나스닥 사흘째 기술주"
+  ],
+  [
+   "2026-12-19T06:41:41.822185+09:00",
+   "SK하이닉스 우회 용인 고삼저수지 상생 방류수 줄이고 클러스터"
+  ],
+  [
+   "2026-12-19T06:41:41.822185+09:00",
+   "제약기업 약가 제약업계 우대 혁신형 인증에 촉각 갈림길"
   ]
  ],
- "last_run": "2026-12-19T06:31:38.029389+09:00",
+ "last_run": "2026-12-19T06:41:55.145551+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
