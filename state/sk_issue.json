@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.gosiweek.com/article/1065599237512290",
-  "https://www.safetimes.co.kr/news/articleView.html?idxno=248409",
-  "https://www.newsian.co.kr/news/articleView.html?idxno=102904",
-  "https://www.hankookilbo.com/news/article/A2026120916320000726?did=NA",
-  "https://www.joongang.co.kr/article/25486070",
-  "http://www.newsroad.co.kr/news/articleView.html?idxno=69225",
-  "https://view.asiae.co.kr/article/2026120916435415927",
-  "https://www.mt.co.kr/society/2026/12/09/2026120916322183459",
-  "https://www.mk.co.kr/article/12230056",
   "https://www.edaily.co.kr/News/Read?newsId=04054086645676880&mediaCodeNo=257",
   "https://www.seoul.co.kr/news/society/law/2026/12/09/20261209500240?wlog_tag3=naver",
   "https://www.mk.co.kr/article/12230057",
@@ -2999,18 +2990,18 @@
   "http://www.iminju.net/news/articleView.html?idxno=174356",
   "http://www.dailypop.kr/news/articleView.html?idxno=106024",
   "https://www.hani.co.kr/arti/society/society_general/1292650.html",
-  "https://view.asiae.co.kr/article/2026121815255184575"
+  "https://view.asiae.co.kr/article/2026121815255184575",
+  "https://www.newsworks.co.kr/news/articleView.html?idxno=907342",
+  "http://www.techholic.co.kr/news/articleView.html?idxno=224134",
+  "https://www.newsway.co.kr/news/view?ud=2026121814060104391",
+  "https://www.fnnews.com/news/202612181030418809",
+  "https://www.chosun.com/economy/economy_general/2026/12/18/ZGG2FBTBBZDU5HKCFVFD3WXAS4/",
+  "http://www.seouleconews.com/news/articleView.html?idxno=95767",
+  "https://www.newsworker.co.kr/news/articleView.html?idxno=520583",
+  "https://www.asiaa.co.kr/news/articleView.html?idxno=276847",
+  "http://www.sisacast.kr/news/articleView.html?idxno=103385"
  ],
  "seen_titles": [
-  "대륜이고소·고발한조순열서울지방변호사회장사건3건모두불송치...",
-  "공정위,퇴직연금'수익률담합의혹'증권사6곳조사",
-  "무신사'입점방해의혹'…올리브영\"일방적주장\"",
-  "'퇴직연금수익률담합의혹'증권사6곳에공정위현장조사",
-  "퇴직연금수익률담합의혹…공정위,대형증권사6곳현장조사",
-  "공정위,미래·한투등증권사6곳현장조사...퇴직연금수익률담합의...",
-  "공정위,퇴직연금'수익률담합의혹'증권사6곳현장조사",
-  "공무원아닌데직권남용고발…대륜의서울변회장고소·고발모두불송...",
-  "경쟁사에100억대가압류건상조회사…법원\"공격수단악용땐배상해...",
   "퇴직연금수익률담합했나…공정위,대형증권사6곳현장조사",
   "10년복역하고도또산불낸‘봉대산불다람쥐’항소심도징역12년",
   "\"마약중독은뇌질환…치료·재활연계해재범고리끊어야\"",
@@ -6001,7 +5992,16 @@
   "주병기,美기업차별주장반박…\"기업국적은고려요소아니다\"",
   "상미당홀딩스계열,공정거래자율준수첫평가서섹타나인A·파리크라...",
   "이상민,‘집에30억현금’보도손배소일부승소…KBS·JTBC엔패소",
-  "'박정훈허위영장'군검사무죄확정…특검\"처벌공백우려\"(종합)"
+  "'박정훈허위영장'군검사무죄확정…특검\"처벌공백우려\"(종합)",
+  "삼립·SPCGFS,'2026공정거래자율준수등급평가'A등급",
+  "삼립,공정위'2026공정거래자율준수등급평가'A등급획득",
+  "프차점주단체20곳등록채비…협의첫화두는'납품가'",
+  "HMM,첫공정거래자율준수평가'AA'",
+  "공정위원장“국적무관동일원칙”美기업차별우려반박",
+  "공정위원장\"국적무관동일한원칙\"…미국기업차별우려반박",
+  "[뉴스워커_SK에코플랜트]공정거래자율준수평가4년연속'AAA'…제도...",
+  "SK에코플랜트,공정거래준법체계성과...CP평가4년연속AAA",
+  "SK에코플랜트,4년연속최고등급…공정거래자율준수평가4년연속'..."
  ],
  "recent_sigs": [
   [
@@ -6015,9 +6015,13 @@
   [
    "2026-12-18T14:21:28.338577+09:00",
    "수주 발전소 삼성물산 규모 싱가포르서 9조원"
+  ],
+  [
+   "2026-12-18T15:40:54.493857+09:00",
+   "SK에코플랜트 연속 최고 자율준수 공정거래 등급 4년 평가"
   ]
  ],
- "last_run": "2026-12-18T15:31:23.158195+09:00",
+ "last_run": "2026-12-18T15:41:02.769267+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
@@ -6149,6 +6153,7 @@
   "nongaek.com": "논객닷컴",
   "todayenergy.kr": "투데이에너지",
   "kdfnews.com": "한국면세뉴스",
-  "topdaily.kr": "톱데일리"
+  "topdaily.kr": "톱데일리",
+  "sisacast.kr": "시사캐스트"
  }
 }
