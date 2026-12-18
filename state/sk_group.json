@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.hankyung.com/article/2026121754366",
-  "http://www.yonhapnewstv.co.kr/news/MYH20261217092155Gov",
-  "https://www.hani.co.kr/arti/economy/economy_general/1292113.html",
-  "https://bizhankook.com/articles/choi-tae-won-roh-so-young-divorce.html",
-  "https://www.m-i.kr/news/articleView.html?idxno=2028902",
-  "https://www.dailian.co.kr/news/view/1728416/?sc=Naver",
-  "http://www.beyondpost.co.kr/view.php?ud=202612170924344421be44c0aacd_30",
   "https://www.newsverse.kr/news/articleView.html?idxno=12282",
   "https://www.news1.kr/finance/general-stock/6389750",
   "https://www.seoulfn.com/news/articleView.html?idxno=646045",
@@ -2999,16 +2992,16 @@
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4450385",
   "https://it.chosun.com/news/articleView.html?idxno=3000000003785",
   "http://www.breaknews.com/1261797",
-  "https://www.businesskorea.co.kr/news/articleView.html?idxno=284184"
+  "https://www.businesskorea.co.kr/news/articleView.html?idxno=284184",
+  "http://www.biztribune.co.kr/news/articleView.html?idxno=364721",
+  "https://www.dailian.co.kr/news/view/1729354/?sc=Naver",
+  "https://www.lawissue.co.kr/view.php?ud=202612182016205895204ead0791_12",
+  "http://www.breaknews.com/1261792",
+  "https://www.betanews.net/article/view/beta202612180154",
+  "https://www.viva100.com/article/20261218500834",
+  "https://view.asiae.co.kr/article/2026121820062563027"
  ],
  "seen_titles": [
-  "[마켓펄스]미·중반도체협력기대에삼성전자·SK하이닉스동반강세",
-  "데이터센터떼어낸SKB…8700억분할청구서에SKT배당도제동",
-  "코스피,3%오른5192개장...美반도체강세에'삼전닉스'↑",
-  "코스피,美반도체주급등에3%대상승출발…코스닥은740선복귀",
-  "한국투자증권,투자자들운용전략지원..ELW236종목신규상장",
-  "[개장시황]코스피,美반도체훈풍에3%급등…삼전닉스동반강세",
-  "[개장시황]美반도체훈풍에코스피3%대급등출발…삼전·닉스강세",
   "코스피,美반도체훈풍에3%대상승출발···5100선회복",
   "코스피3%급등출발…반도체株강세에5200선눈앞[마켓시그널]",
   "코스피5100선,삼전하닉도오름세로출발",
@@ -6001,7 +5994,14 @@
   "모두의AI,평균이용자203만명·앱다운로드120만건",
   "SK네트웍스,1280억원에FSKL&S인수…AI공급망물류사업확대",
   "충북대학부생팀,외부데이터융합으로정상...빅콘테스트AI·데이터...",
-  "[WeeklyITReport]Samsung,TSMCClashOver2-NanometerFabsinTexas"
+  "[WeeklyITReport]Samsung,TSMCClashOver2-NanometerFabsinTexas",
+  "SK네트웍스,1280억원에FSKL&S인수…AI산업물류로사업확장",
+  "'모두의AI'사흘간일평균203만명접속…63만명은프롬프트입력도",
+  "SK,취약계층에김장김치2만4920포기전달…31년간141만포기나눔",
+  "충북도·시군·반도체5개사와‘충북반도체클러스터지정’맞손",
+  "코스피,개인외인순매도세에약보합마감",
+  "9개월새109억번물류사⋯SK네트웍스1280억베팅",
+  "\"다시18만전자·120만닉스되려면30년?\"…반도체전문가섬뜩경고"
  ],
  "recent_sigs": [
   [
@@ -6679,9 +6679,17 @@
   [
    "2026-12-18T20:11:32.654503+09:00",
    "Texas Over Clash Nanometer in Fabs Samsung TSMC"
+  ],
+  [
+   "2026-12-18T20:21:26.200514+09:00",
+   "물류사 1280억 109억 9개월 베팅 SK네트웍스"
+  ],
+  [
+   "2026-12-18T20:21:26.200514+09:00",
+   "30년 전문가 다시 120만닉스 되려면 경고 반도체 18만전자 섬뜩"
   ]
  ],
- "last_run": "2026-12-18T20:11:38.362757+09:00",
+ "last_run": "2026-12-18T20:21:34.792935+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
