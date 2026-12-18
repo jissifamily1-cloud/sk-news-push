@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ppss.kr/news/articleView.html?idxno=325732",
-  "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005980337",
-  "https://www.ddaily.co.kr/page/view/2026120915521090894",
-  "https://www.kwnews.co.kr/article/20261209500954",
-  "https://www.donga.com/news/Society/article/all/20261209/135170027/2",
-  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292868&CMPT_CD=P0010",
   "https://www.ekn.kr/web/view.php?key=20261209021020954",
   "https://www.meconomynews.com/news/articleView.html?idxno=204698",
   "https://www.chosun.com/economy/economy_general/2026/12/09/6DY5UQA4TZDX7JT7XDVQEY3LLQ/",
@@ -2999,15 +2993,15 @@
   "https://daily.hankooki.com/news/articleView.html?idxno=1436862",
   "https://www.sisajournal.com/news/articleView.html?idxno=398076",
   "https://www.ddaily.co.kr/page/view/2026121813552276653",
-  "https://www.gokorea.kr/news/articleView.html?idxno=889713"
+  "https://www.gokorea.kr/news/articleView.html?idxno=889713",
+  "http://www.ktnews.com/news/articleView.html?idxno=151047",
+  "https://www.mediaus.co.kr/news/articleView.html?idxno=319675",
+  "https://www.ddaily.co.kr/page/view/2026121814011464615",
+  "https://news.tf.co.kr/read/economy/2402943.htm",
+  "https://www.yna.co.kr/view/AKR20261218046651003?input=1195m",
+  "https://www.sisaon.co.kr/news/articleView.html?idxno=207097"
  ],
  "seen_titles": [
-  "[현대엘리베이터지배구조점검①]현대엘리베이터,신규설치입찰담합...",
-  "과제싸게못팔게한크라운제과…과징금9,800만원",
-  "“국고채이어퇴직연금까지”…공정위,증권사6곳담합의혹조사",
-  "민주당당사폭파협박글올린20대체포…폭발물발견안돼",
-  "“사제폭탄으로카르텔무너뜨릴것”민주당당사폭파협박글20대검...",
-  "인권위에'특검조사'요청한선관위직원유족",
   "20조로는‘역부족’...김성식예보사장“예금보험기금60조는돼야”",
   "무신사·올리브영정면충돌...K뷰티유통주도권경쟁격화",
   "공정위,‘퇴직연금수익률담합의혹’대형증권사6곳현장조사",
@@ -6001,7 +5995,13 @@
   "[유통레이더]신세계몰,아성다이소,홈플러스익스프레스,아모레퍼시...",
   "[단독]곽상도,'50억클럽'수사검사4명공수처고소…\"증거조작·은...",
   "“기사띄우기전주식샀다”…7억원챙긴경제지기자징역2년",
-  "SK에코플랜트,공정거래자율준수평가4년연속'AAA'…공정위도입후..."
+  "SK에코플랜트,공정거래자율준수평가4년연속'AAA'…공정위도입후...",
+  "신도림테크노마트,개점19주년'신테5·5경품페스티벌'",
+  "현대건설,염리4구역공사비인상요구…입찰지침변경도요청",
+  "주병기공정위원장“국내외기업에동일한법집행”…규제투명성높...",
+  "비알코리아,공정위자율준수평가서A등급…준법경영강화",
+  "공정위원장\"국적무관동일한원칙\"…미국기업차별우려반박(종합)",
+  "삼성물산,싱가포르서1.9조원규모발전소수주[건설·분양오늘]"
  ],
  "recent_sigs": [
   [
@@ -6015,9 +6015,13 @@
   [
    "2026-12-18T11:20:53.630061+09:00",
    "수주 돌파 도시정비 현대건설 15조 연간"
+  ],
+  [
+   "2026-12-18T14:21:28.338577+09:00",
+   "수주 발전소 삼성물산 규모 싱가포르서 9조원"
   ]
  ],
- "last_run": "2026-12-18T14:11:10.602490+09:00",
+ "last_run": "2026-12-18T14:21:35.180948+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
