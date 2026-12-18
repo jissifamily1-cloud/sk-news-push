@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newspim.com/news/view/20261216001083",
-  "https://www.medicopharma.co.kr/news/articleView.html?idxno=70979",
-  "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044403",
-  "https://www.news1.kr/it-science/cc-newmedia/6389036",
-  "https://www.kmib.co.kr/article/20261216501687",
-  "https://www.insightkorea.co.kr/news/articleView.html?idxno=261548",
-  "http://www.00news.co.kr/news/articleView.html?idxno=108905",
   "https://www.vegannews.co.kr/news/article.html?no=423491",
   "http://www.smarttimes.co.kr/news/articleView.html?idxno=51521",
   "http://www.inews24.com/view/2038161",
@@ -2999,16 +2992,16 @@
   "https://www.wsobi.com/news/articleView.html?idxno=400641",
   "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850150.html",
   "https://www.mt.co.kr/economy/2026/12/18/2026121810584387944",
-  "https://www.koreatimes.co.kr/path/A2026121717060001822"
+  "https://www.koreatimes.co.kr/path/A2026121717060001822",
+  "https://www.edaily.co.kr/News/Read?newsId=02879846645679832&mediaCodeNo=257",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723730",
+  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087613",
+  "https://news.tf.co.kr/read/economy/2402840.htm",
+  "https://www.sedaily.com/article/20128408",
+  "https://www.ytn.co.kr/_ln/0115_202612181222324454",
+  "https://www.ppss.kr/news/articleView.html?idxno=327397"
  ],
  "seen_titles": [
-  "AI데이터센터늘리면뭐하나…해저케이블용량,예상수요의12%뿐",
-  "[마감시황]코스피0.59%반등해5,039.69마감…코스닥은1.08%하락",
-  "코스피5,039로반등마감…장중4,800대까지밀려",
-  "韓경제에'질문'던진최태원\"반도체안주말고'넥스트성장모델'만...",
-  "“해외AI성능의90%”라더니…‘모두의AI’성능논란확산",
-  "클리앙·모두앙등서“모두의짭AI”“톡톡고졸”조롱…혹평받는‘...",
-  "성수한복판에뜬챗GPT‘닷츠’…오픈AI,일상속AI경험확대",
   "코스피,4,862선추락딛고5,039.69마감…삼성전자·SK하이닉스반등주...",
   "李대통령\"민간AI언제까지무료겠나\"…'모두의AI'예산낭비론정면...",
   "[바이오마감브리핑]신약개발주약세…리가켐바이오·펩트론8%안팎...",
@@ -6001,7 +5994,14 @@
   "건설업계,공정거래자율준수프로그램등급평가서4년연속'우수'등급...",
   "기획처·SK하이닉스,탄소빨아들이는기업키운다…'크레딧선구매...",
   "기획처·SK하이닉스,국내탄소제거산업육성…MOU체결",
-  "AIagentsposestructuralthreattoplatformgiants"
+  "AIagentsposestructuralthreattoplatformgiants",
+  "에임드바이오‘삼성·SK협업’ADC항암제美임상1상승인",
+  "SK하이닉스-기획예산처,탄소제거선구매업무협약체결",
+  "[기자수첩]'모두의AI'2500억들여ARS만들었나",
+  "네이버·카카오도AI에이전트참전…플랫폼경쟁력시험대",
+  "삼성전자우로몰린주식초고수…하이닉스는이틀째매도[주식초고수는...",
+  "[경기]\"생존권보장·피해보상하라\"...여주시민총궐기대회",
+  "AI로사주서비스만드는시대…유메타랩\"계산체계·해석기준·운영..."
  ],
  "recent_sigs": [
   [
@@ -7003,9 +7003,21 @@
   [
    "2026-12-18T12:21:19.304284+09:00",
    "agents platform pose AI giants structural to threat"
+  ],
+  [
+   "2026-12-18T12:31:09.748339+09:00",
+   "이틀째 초고수 몰린 삼성전자우로 초고수는 매도 하이닉스는 주식"
+  ],
+  [
+   "2026-12-18T12:31:09.748339+09:00",
+   "보장 피해 여주시민 생존권 보상하라 총궐기대회"
+  ],
+  [
+   "2026-12-18T12:31:09.748339+09:00",
+   "체계 운영 유메타랩 만드는 AI로 사주 기준 서비스 해석 계산 시대"
   ]
  ],
- "last_run": "2026-12-18T12:21:25.805256+09:00",
+ "last_run": "2026-12-18T12:31:20.588964+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
