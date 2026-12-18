@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.sedaily.com/article/20127821",
-  "https://www.newscj.com/news/articleView.html?idxno=3458284",
-  "https://www.sedaily.com/article/20127819",
-  "https://www.ddaily.co.kr/page/view/2026121710314802803",
-  "https://www.yna.co.kr/view/AKR20261217073900007?input=1195m",
-  "https://www.sedaily.com/article/20127813",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=307335",
-  "https://www.smartbizn.com/news/articleView.html?idxno=162714",
   "https://www.yna.co.kr/view/AKR20261217069600051?input=1195m",
   "https://sports.donga.com/society/article/all/20261217/135216906/1",
   "https://www.mydaily.co.kr/page/view/2026121710340054243",
@@ -2999,17 +2991,17 @@
   "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096733",
   "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612180136&t=NN",
   "https://www.news1.kr/finance/general-finance/6391841",
-  "http://www.the-biz.co.kr/news/articleView.html?idxno=733750"
+  "http://www.the-biz.co.kr/news/articleView.html?idxno=733750",
+  "https://www.etoday.co.kr/news/view/2662934",
+  "https://www.segye.com/newsView/20261218507479?OutUrl=naver",
+  "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506322",
+  "https://www.sentv.co.kr/article/view/sentv202612180119",
+  "https://www.theguru.co.kr/news/article.html?no=111148",
+  "https://theviewers.co.kr/View.aspx?No=4355169",
+  "https://www.sentv.co.kr/article/view/sentv202612180179",
+  "https://www.joongang.co.kr/article/25489018"
  ],
  "seen_titles": [
-  "내부자도물렸다…자사주산코스피임원들10명중7명손실",
-  "[기업X-ray]두산,실트론인수‘실탄’확보…반도체삼각편대띄운...",
-  "SK인텔릭스,웰니스로봇'나무엑스'자율주행·AI대폭업그레이드…...",
-  "트럼프“中에반도체수출의향”…무역휴전연장은불발",
-  "SK인텔릭스,'나무엑스'업데이트…자율주행개선·PHR연동적용",
-  "하나證“네이버,‘버드’흥행이관건”…목표가26만원↓[줍줍리포...",
-  "美메모리투자압박속…삼성전자,‘HBM베이스다이·패키징’현지화...",
-  "한투증권,코스피200·삼성전자워런트236개일괄상장",
   "네카오의'AI에이전트'딜레마",
   "[특징주]실적개선·주주환원기대감에지주사장초반강세",
   "최태원\"한국경제성장동력확보할시간5년…AI중심전환해야\"",
@@ -6001,7 +5993,15 @@
   "[와이파이]12월4주,연말여행객로밍혜택…SKT외2가지통신혜택",
   "통크게6억달러쐈다...마이크론속내는[B급기자의B급리포트]",
   "반도체만웃는'K자경제'…이자도못버는기업이절반[고금리경고등...",
-  "추미애지사'깨끗한물'소신5개월…반도체방류수갈등물산업으로..."
+  "추미애지사'깨끗한물'소신5개월…반도체방류수갈등물산업으로...",
+  "평균기름값31주째내리막…서울휘발유도5주째1800원대",
+  "충북·SK하이닉스등9개민관‘원팀’…“반도체클러스터지정총력...",
+  "충북도,지자체·기업과'반도체클러스터지정'업무협약체결",
+  "공연할인에포인트까지…이통3사,연말행사‘풍성’",
+  "[글로벌4대테크패권논쟁,팩트체크]전고체,2027년상용화시간표...",
+  "삼성·SK·LG에쏠린보안예산…기업별격차뚜렷",
+  "‘2조격차’에도이의신청없다…정유사,2차정산앞눈치",
+  "기술팔았더니파트너가팔렸다…290조‘신약쇼핑’에울고웃는K바이..."
  ],
  "recent_sigs": [
   [
@@ -6199,9 +6199,33 @@
   [
    "2026-12-19T08:01:23.664272+09:00",
    "깨끗한 5개월 지사 반도체 소신 갈등 물산업으로 추미애 방류수"
+  ],
+  [
+   "2026-12-19T08:11:56.510127+09:00",
+   "충북도 반도체 체결 지정 업무협약 지자체 기업과 클러스터"
+  ],
+  [
+   "2026-12-19T08:11:56.510127+09:00",
+   "이통 3사 할인에 풍성 행사 포인트까지 공연 연말"
+  ],
+  [
+   "2026-12-19T08:11:56.510127+09:00",
+   "시간표 전고체 상용화 2027년"
+  ],
+  [
+   "2026-12-19T08:11:56.510127+09:00",
+   "보안 예산 쏠린 LG에 격차 삼성 뚜렷 기업별"
+  ],
+  [
+   "2026-12-19T08:11:56.510127+09:00",
+   "없다 2조 2차 정산 에도 격차 이의신청 눈치 정유사"
+  ],
+  [
+   "2026-12-19T08:11:56.510127+09:00",
+   "K바이 울고 파트너가 290조 팔았더니 웃는 쇼핑 기술 신약 팔렸다"
   ]
  ],
- "last_run": "2026-12-19T08:01:37.254657+09:00",
+ "last_run": "2026-12-19T08:12:15.946814+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
