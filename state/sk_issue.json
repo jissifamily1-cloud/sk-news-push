@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.edaily.co.kr/News/Read?newsId=04132806645676880&mediaCodeNo=257",
-  "https://www.mk.co.kr/article/12230078",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885371&plink=ORI&cooper=NAVER",
-  "https://www.m-i.kr/news/articleView.html?idxno=2029148",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=305946",
   "https://www.etoday.co.kr/news/view/2658972",
   "https://www.cstimes.com/news/articleView.html?idxno=731309",
   "https://www.wolyo.co.kr/news/articleView.html?idxno=321860",
@@ -2999,14 +2994,14 @@
   "https://www.joongangenews.com/news/articleView.html?idxno=572157",
   "https://www.hankookilbo.com/news/article/A2026121814400002629?did=NA",
   "https://www.edaily.co.kr/News/Read?newsId=03394806645679832&mediaCodeNo=257",
-  "https://www.smartbizn.com/news/articleView.html?idxno=162948"
+  "https://www.smartbizn.com/news/articleView.html?idxno=162948",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515814",
+  "https://www.wsobi.com/news/articleView.html?idxno=400658",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742739",
+  "http://www.thevaluenews.co.kr/news/view.php?idx=204570",
+  "https://www.thebigdata.co.kr/view.php?ud=202612181358363950d0a8833aad_23"
  ],
  "seen_titles": [
-  "선관위특검,위철환위원장대행·김창보전위원소환조사",
-  "성북구15세살해50대남성구속기소…전연인에가스라이팅당해",
-  "[단독]경찰,'수사했던피의자에게금품'공소청수사관압수수색",
-  "무신사,올리브영입장문에재반박…\"입점방해입증자료확보\"",
-  "무신사vsCJ올리브영,뷰티유통주도권놓고진실게임",
   "무신사“입점협의중단한브랜드증언확보”⋯올리브영에재반박",
   "공정위,퇴직연금수익률담합의혹증권사6곳조사",
   "이상웅의세방그룹,실적악화에승계부담까지…주주가치제고'시험대...",
@@ -6001,7 +5996,12 @@
   "국고채담합과징금에도…NH투자증권,실적·자본여력자신감",
   "주병기,美기업차별의혹에\"국적아닌법위반혐의로조사\"",
   "해병특검,'박정훈허위영장'군검사무죄에\"인권침해우려\"",
-  "SK에코플랜트,공정위CP평가4년연속AAA···제도도입후최초"
+  "SK에코플랜트,공정위CP평가4년연속AAA···제도도입후최초",
+  "GC녹십자웰빙,공정위CP평가서'AA등급'획득...준법경영체계운영성...",
+  "제약업계,공정위CP등급평가'AA등급'획득·세명종합병원병동에'씽...",
+  "이상민전장관,‘자택현금다발’보도기자상대손배소일부승소",
+  "[건설레이더]IPARK현대산업개발·SK에코플랜트·삼성물산,준법·수주...",
+  "SK에코플랜트,공정거래자율준수평가4년연속'AAA'...11월관심도30..."
  ],
  "recent_sigs": [
   [
@@ -6021,7 +6021,7 @@
    "SK에코플랜트 연속 최고 자율준수 공정거래 등급 4년 평가"
   ]
  ],
- "last_run": "2026-12-18T16:01:07.093532+09:00",
+ "last_run": "2026-12-18T16:11:14.178003+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
