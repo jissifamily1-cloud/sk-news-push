@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "http://www.popcornnews.net/news/articleView.html?idxno=143391",
-  "https://www.newsis.com/view/NISX20261209_0003901779",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734046",
-  "https://www.chosun.com/national/incident/2026/12/09/EDBVBPXTRZCQVGLJYTNBQSONFI/",
-  "https://www.bntnews.co.kr/article/view/bnt202612090050",
-  "https://www.newsis.com/view/NISX20261209_0003901785",
-  "https://www.busan.com/view/busan/view.php?code=2026120912074131234",
-  "https://www.yna.co.kr/view/AKR20261209060151002?input=1195m",
-  "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261209.99099002783",
-  "https://www.edaily.co.kr/News/Read?newsId=02955286645676880&mediaCodeNo=257",
-  "https://www.ajunews.com/view/20261209111805352",
   "https://www.nocutnews.co.kr/news/6619053",
   "https://www.hani.co.kr/arti/economy/economy_general/1291174.html",
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4448752",
@@ -2999,20 +2988,20 @@
   "https://www.rapportian.com/news/articleView.html?idxno=243825",
   "https://www.thefairnews.co.kr/news/articleView.html?idxno=98097",
   "https://www.pharmnews.com/news/articleView.html?idxno=309063",
-  "https://www.news1.kr/realestate/general/6391241"
+  "https://www.news1.kr/realestate/general/6391241",
+  "https://www.esgeconomy.com/news/articleView.html?idxno=17822",
+  "https://www.insight.co.kr/news/586644",
+  "https://www.thepowernews.co.kr/view.php?ud=20261218082307309961d72a7352_7",
+  "https://zdnet.co.kr/view/?no=20261218092607",
+  "https://www.fetv.co.kr/news/articleView.html?idxno=315612",
+  "http://www.newslock.co.kr/news/articleView.html?idxno=142900",
+  "http://www.foodnews.co.kr/news/articleView.html?idxno=121480",
+  "https://www.insight.co.kr/news/586492",
+  "https://www.thebigdata.co.kr/view.php?ud=202612180955338198570d99e4c8_23",
+  "https://www.yeongnam.com/web/view.php?key=20261218020427463",
+  "https://www.edaily.co.kr/News/Read?newsId=02427206645679832&mediaCodeNo=257"
  ],
  "seen_titles": [
-  "오세희의원·PC방업계,라이엇게임즈게임실행제한반발…공정위조...",
-  "\"400만원내면한국서장기체류\"…허위난민신청알선33명검거",
-  "거점옮겨다니며7천억원대도박사이트운영한일당검거",
-  "내란특수본,의왕시장피의자신분으로소환조사",
-  "[단독]캐시워크돈버는퀴즈정답12월9일",
-  "크라운제과,온라인최저가강제에공정위제재…\"시정조치·재발방지...",
-  "크라운제과'대리점에온라인판매가강제'과징금9800만원",
-  "온라인서과자싸게못팔게한크라운제과…과징금9천800만원(종합)",
-  "㈜크라운제과,온라인대리점에최저판매가유지요구했다가제재받아",
-  "“과자싸게팔지마”…크라운제과,온라인최저가강제하다적발",
-  "과자온라인할인판매막은크라운제과…과징금9800만원",
   "온라인과자최저판매가강제한크라운제과…과징금9800만원",
   "크라운제과,온라인과자값‘최저가통제’…과징금9800만원",
   "카톡으로최저가강요한크라운제과에과징금",
@@ -6001,7 +5990,18 @@
   "종근당,공정위'CP등급평가'AA등급…7회연속달성",
   "도입후첫평가만에'A등급'…셀트리온제약,준법·윤리경영역량입증",
   "동아에스티,공정위CP등급평가'AA등급'획득…2024년보다한단계상...",
-  "SK에코플랜트,공정거래자율준수평가4년연속'AAA'획득"
+  "SK에코플랜트,공정거래자율준수평가4년연속'AAA'획득",
+  "동아ST,공정거래자율준수프로그램(CP)등급평가'AA등급'획득",
+  "파리바게뜨,제과제빵업계최초로공정위CP등급평가서'AA등급'획득",
+  "HMM,공정위자율준수첫평가서‘AA’…과징금감경혜택",
+  "삼립,공정위공정거래자율준수등급평가‘A등급’획득",
+  "IPARK현대산업개발,공정거래자율준수평가4년연속AA등급",
+  "HMM,첫공정거래평가서AA등급획득",
+  "롯데칠성·파리크라상,공정거래자율준수프로그램평가서'AA'등급받...",
+  "협력사전대표도세라젬소유라는데...제조관행과하도급법사이'간...",
+  "HMM,공정거래CP등급평가‘AA’등급획득",
+  "국내선은한진,국제선은트리니티…대구하늘길경쟁구도재편",
+  "SK에코플랜트,공정거래자율준수평가4년연속최고등급"
  ],
  "recent_sigs": [
   [
@@ -6009,7 +6009,7 @@
    "SK에코플랜트 AAA 4년 공정거래 자율준수 연속 평가"
   ]
  ],
- "last_run": "2026-12-18T10:01:14.725376+09:00",
+ "last_run": "2026-12-18T10:11:29.624353+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
