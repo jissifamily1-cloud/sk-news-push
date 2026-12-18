@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.fntoday.co.kr/news/articleView.html?idxno=408060",
-  "https://www.mt.co.kr/industry/2026/12/16/2026121615493699828",
-  "https://www.chosun.com/economy/tech_it/2026/12/16/TZONFZ4KKBD3XA4DOGAF3KKL4Y/",
-  "https://www.chosun.com/economy/tech_it/2026/12/16/7EBDUWYFWNG5FCOP5X4NJXP4TA/",
-  "https://www.sedaily.com/article/20127514",
-  "https://www.jemin.com/news/articleView.html?idxno=852260",
   "https://www.newspim.com/news/view/20261216001083",
   "https://www.medicopharma.co.kr/news/articleView.html?idxno=70979",
   "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044403",
@@ -2999,15 +2993,15 @@
   "https://biz.sbs.co.kr/article_hub/20000353665?division=NAVER",
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4450324",
   "https://www.munhwa.com/article/11639791",
-  "https://biz.chosun.com/policy/policy_sub/2026/12/18/D42GTQUEFRBHFPWZXOSXYYHSHQ/"
+  "https://biz.chosun.com/policy/policy_sub/2026/12/18/D42GTQUEFRBHFPWZXOSXYYHSHQ/",
+  "http://www.00news.co.kr/news/articleView.html?idxno=108951",
+  "https://www.businessplus.kr/news/articleView.html?idxno=121705",
+  "https://www.wsobi.com/news/articleView.html?idxno=400641",
+  "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850150.html",
+  "https://www.mt.co.kr/economy/2026/12/18/2026121810584387944",
+  "https://www.koreatimes.co.kr/path/A2026121717060001822"
  ],
  "seen_titles": [
-  "코스피,장초반급락후반등…5000선은지켰다",
-  "이틀간‘삼전닉스’2.5조던진외국인,오히려반도체ETF는샀다…왜...",
-  "美'관세25%·현지증설'압박에삼성·SK반도체셈법'복잡'",
-  "최태원\"한국에남은시간5년\"..반도체의존벗어날해법제시",
-  "이재명대통령,'모두의AI'비판반박…독자AI필요성재강조",
-  "우려와기대사이…'모두의AI'가능성은",
   "AI데이터센터늘리면뭐하나…해저케이블용량,예상수요의12%뿐",
   "[마감시황]코스피0.59%반등해5,039.69마감…코스닥은1.08%하락",
   "코스피5,039로반등마감…장중4,800대까지밀려",
@@ -6001,33 +5995,15 @@
   "반도체판'미국을다시위대하게'…바빠진월가",
   "자사주소각이外人매도부를까…삼전닉스효과에채권시장도설왕설...",
   "주택경기한파에…건설사,AIDC수주로활로찾는다",
-  "기획예산처,탄소제거산업육성위해SK하이닉스와업무협약체결"
+  "기획예산처,탄소제거산업육성위해SK하이닉스와업무협약체결",
+  "마이크론역대급실적에도주가뒷걸음...삼전·닉스'눈치보기'",
+  "SK하이닉스,기획예산처와탄소제거산업육성맞손",
+  "건설업계,공정거래자율준수프로그램등급평가서4년연속'우수'등급...",
+  "기획처·SK하이닉스,탄소빨아들이는기업키운다…'크레딧선구매...",
+  "기획처·SK하이닉스,국내탄소제거산업육성…MOU체결",
+  "AIagentsposestructuralthreattoplatformgiants"
  ],
  "recent_sigs": [
-  [
-   "2026-12-18T06:21:07.842422+09:00",
-   "예금 담은 수억원 닉스 공직자 뜯어보니 ETF 신고한 삼전"
-  ],
-  [
-   "2026-12-18T06:21:07.842422+09:00",
-   "AI대전환 반도체 K소비재 성과급 슈퍼사이클"
-  ],
-  [
-   "2026-12-18T06:21:07.842422+09:00",
-   "20일 내일의 경기"
-  ],
-  [
-   "2026-12-18T06:21:07.842422+09:00",
-   "뉴욕증시 마이크론 랠리 반도체 급등 앞두고 실적"
-  ],
-  [
-   "2026-12-18T06:21:07.842422+09:00",
-   "덜었더니 넓히는 판로 부담 마케팅 한유원 매출"
-  ],
-  [
-   "2026-12-18T06:21:07.842422+09:00",
-   "고용 보일러 6년래 고칠 한파 최저인 청년 고장"
-  ],
   [
    "2026-12-18T06:31:25.909966+09:00",
    "파동까지 관세 젠슨 추격 반도체 흔든"
@@ -7023,9 +6999,13 @@
   [
    "2026-12-18T12:11:35.087678+09:00",
    "체결 산업 탄소 업무협약 SK하이닉스와 기획예산처 제거 육성"
+  ],
+  [
+   "2026-12-18T12:21:19.304284+09:00",
+   "agents platform pose AI giants structural to threat"
   ]
  ],
- "last_run": "2026-12-18T12:11:51.166447+09:00",
+ "last_run": "2026-12-18T12:21:25.805256+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
