@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.m-i.kr/news/articleView.html?idxno=2032141",
-  "http://www.popcornnews.net/news/articleView.html?idxno=144504",
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=895294",
-  "https://www.kukinews.com/article/view/kuk202612170043?mtm_campaign=naver",
-  "https://www.tokenpost.kr/news/blockchain/456845",
-  "http://www.ferrotimes.com/news/articleView.html?idxno=52138",
-  "https://www.cnbnews.com/news/articleView.html?idxno=1028743",
-  "https://www.mt.co.kr/future/2026/12/17/2026121709441470726",
   "https://dealsite.co.kr/articles/174846",
   "https://www.fnnews.com/news/202612170928147733",
   "https://m.sports.naver.com/basketball/article/065/0000306354",
@@ -2999,17 +2991,17 @@
   "https://www.news2day.co.kr/article/20261218500165",
   "https://www.newsian.co.kr/news/articleView.html?idxno=103509",
   "https://www.news2day.co.kr/article/20261219500005",
-  "https://www.kpinews.kr/newsView/1065563104276616"
+  "https://www.kpinews.kr/newsView/1065563104276616",
+  "https://www.moneystorm.kr/news/articleView.html?idxno=9804",
+  "https://economist.co.kr/article/view/ecn202612160036",
+  "https://www.dailian.co.kr/news/view/1729054/?sc=Naver",
+  "http://www.footballist.co.kr/news/articleView.html?idxno=218074",
+  "http://www.inews24.com/view/2039064",
+  "https://www.mediapen.com/news/view/1145920",
+  "http://www.newsroad.co.kr/news/articleView.html?idxno=69853",
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612190003&t=NN"
  ],
  "seen_titles": [
-  "[특징주]엑시콘,반도체테마매수세유입에후속상승지속...메모리...",
-  "[특징주]오픈엣지테크놀로지,美반도체급등속CXL관련주강세에11...",
-  "SK인텔릭스,'나무엑스'외출중에도집안실시간모니터링…자율주행...",
-  "HBM관련주32곳상승…트럼프·시진핑반도체협력논의,미국발훈풍...",
-  "코스피,반도체주강세에5100선회복…외국인은2025억매도",
-  "美반도체훈풍에코스피5100선회복…삼전2%·하이닉스4%↑[fn오전시...",
-  "GTX·플랫폼시티·반도체클러스터…'입주후가더기대되는'용인새...",
-  "전통자산무기한선물거래액,11월1조1000억달러",
   "삼전닉스·개인정보유출·호르무즈...'올해의소통키워드'톱10",
   "한국투자증권,ELW236종목신규상장…지수형76종목·종목형160종목",
   "코스피美반도체훈풍에3%급등출발…5100선회복",
@@ -6001,7 +5993,15 @@
   "'약가우대'갈림길...혁신형제약기업인증에제약업계촉각",
   "뉴욕증시,기술주강세에사흘째상승…나스닥1.92%급등",
   "뉴욕증시,마이크론급락에도사흘째랠리…나스닥1.92%↑",
-  "SK온,美ESS사업확대…네오볼타와9GWh배터리팩구매계약"
+  "SK온,美ESS사업확대…네오볼타와9GWh배터리팩구매계약",
+  "[글로벌마켓뷰]뉴욕증시,AI회의론딛고사흘째랠리…반도체주춤...",
+  "‘무료AI’넘어지속가능한생태계로…자생력확보부터수출까지[전...",
+  "美130조해법이재용·5년골든타임경고최태원·페루조선협력정기...",
+  "주민규\"부진했지만결국2위?내년엔슬럼프없이우승도전한다\"[2026...",
+  "역대급실적에앞다퉈공장짓는메모리3사…2028년에도웃을까",
+  "[美증시]3대지수급등,산타랠리기대고조…빅테크주도,메모리는급...",
+  "SK스퀘어,FSKL&S지분768억에SK네트웍스에넘긴다…AI·반도체'선택...",
+  "\"월요일이두렵다\"...'최대실적'마이크론11%폭락한이유"
  ],
  "recent_sigs": [
   [
@@ -6079,9 +6079,37 @@
   [
    "2026-12-19T06:51:16.461338+09:00",
    "네오볼타와 9GWh 배터리팩 사업 계약 SK온 확대 ESS 구매"
+  ],
+  [
+   "2026-12-19T07:01:41.738429+09:00",
+   "무료 자생력 지속 수출까지 넘어 생태계로 가능한 AI 확보부터"
+  ],
+  [
+   "2026-12-19T07:01:41.738429+09:00",
+   "이재용 경고 협력 골든타임 조선 페루 해법 정기 최태원 130조 5년"
+  ],
+  [
+   "2026-12-19T07:01:41.738429+09:00",
+   "부진했지만 주민규 없이 슬럼프 우승 내년엔 결국 도전한다 2위"
+  ],
+  [
+   "2026-12-19T07:01:41.738429+09:00",
+   "공장 웃을까 역대급 메모리 실적에 짓는 2028년에도 3사 앞다퉈"
+  ],
+  [
+   "2026-12-19T07:01:41.738429+09:00",
+   "3대지수 빅테크 기대 주도 산타랠리 고조 급등 메모리는"
+  ],
+  [
+   "2026-12-19T07:01:41.738429+09:00",
+   "768억에 FSK 넘긴다 SK스퀘어 반도체 AI SK네트웍스에 선택 지분"
+  ],
+  [
+   "2026-12-19T07:01:41.738429+09:00",
+   "실적 마이크론 이유 월요일이 두렵다 폭락한"
   ]
  ],
- "last_run": "2026-12-19T06:51:23.683206+09:00",
+ "last_run": "2026-12-19T07:02:03.324380+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
