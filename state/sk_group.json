@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.jemin.com/news/articleView.html?idxno=852504",
-  "https://www.m-i.kr/news/articleView.html?idxno=2032473",
-  "https://daily.hankooki.com/news/articleView.html?idxno=1436613",
   "https://www.slist.kr/news/articleView.html?idxno=790586",
   "https://www.banronbodo.com/news/articleView.html?idxno=33571",
   "https://www.ytn.co.kr/_ln/0102_202612171543128558",
@@ -2999,12 +2996,12 @@
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=896313",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516003",
   "https://www.newstnt.com/news/articleView.html?idxno=735037",
-  "https://www.mt.co.kr/stock/2026/12/20/2026121923021455271"
+  "https://www.mt.co.kr/stock/2026/12/20/2026121923021455271",
+  "https://www.edaily.co.kr/News/Read?newsId=01174246645680488&mediaCodeNo=257",
+  "https://www.edaily.co.kr/News/Read?newsId=01167686645680488&mediaCodeNo=257",
+  "https://www.thepublic.kr/news/articleView.html?idxno=332270"
  ],
  "seen_titles": [
-  "SK하이닉스,AI맞춤형HBM설계플랫폼공개…검증기간도단축",
-  "[송년특집]2026년방송계와한국방송기술인연합회②",
-  "코스피5153.66마감…삼성전자와SK하이닉스더많이오른종목은?",
   "용인반도체벨트도로축국가계획진입…원삼·남사교통망'다중연결...",
   "제8회서울관광인의날성료...\"외래객3천만시대,양적팽창넘어'...",
   "\"미국견제에무너진일본반도체산업…한국도예외아냐\"",
@@ -6001,7 +5998,10 @@
   "내년D램가격40.9%↑…매출첫1조달러돌파전망",
   "미국금리정점기대커진다…삼성전자·바이오주기회오나",
   "[공시]12월21일,코스피상장사47개종목자사주매수신청",
-  "한라공조팔았던美기업…행동주의펀드에피습에주가급등조짐"
+  "한라공조팔았던美기업…행동주의펀드에피습에주가급등조짐",
+  "PeptronJumps11%onIT-CHEMDeal…RznomicsWeighsCBIssue[K-BioPuls",
+  "펩트론,아이티켐수주에11%↑…알지노믹스,상장1년만에CB발행하나...",
+  "SK하이닉스,용인반도체클러스터방류수관리강화…안성주민공동점..."
  ],
  "recent_sigs": [
   [
@@ -6211,9 +6211,21 @@
   [
    "2026-12-20T08:21:25.981158+09:00",
    "기업 펀드에 행동주의 팔았던 주가급등 피습에 한라공조 조짐"
+  ],
+  [
+   "2026-12-20T08:31:35.238016+09:00",
+   "IT CHEM Weighs Rznomics CB Jumps Deal Peptron Issue on"
+  ],
+  [
+   "2026-12-20T08:31:35.238016+09:00",
+   "아이티켐 수주에 알지노믹스 1년 CB 발행하나 만에 상장 펩트론"
+  ],
+  [
+   "2026-12-20T08:31:35.238016+09:00",
+   "관리 용인 강화 방류수 공동점 SK하이닉스 반도체 주민 안성 클러스터"
   ]
  ],
- "last_run": "2026-12-20T08:21:31.296991+09:00",
+ "last_run": "2026-12-20T08:31:46.127419+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
