@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ajunews.com/view/20261216154441735",
-  "https://www.mediapen.com/news/view/1145427",
-  "https://ilyo.co.kr/?ac=article_view&entry_id=514121",
-  "https://www.etnews.com/20261217000403",
-  "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92378",
   "https://www.fnnews.com/news/202612171508520686",
   "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612170121&t=NN",
   "https://www.joongangenews.com/news/articleView.html?idxno=571850",
@@ -2999,14 +2994,14 @@
   "https://www.yna.co.kr/view/AKR20261218179400008?input=1195m",
   "https://www.yna.co.kr/view/AKR20261219049000008?input=1195m",
   "https://www.newsway.co.kr/news/view?ud=2026121817263778501",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901126&plink=ORI&cooper=NAVER"
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901126&plink=ORI&cooper=NAVER",
+  "https://m.sports.naver.com/basketball/article/065/0000306510",
+  "https://www.news1.kr/society/court-prosecution/6391320",
+  "https://www.fetv.co.kr/news/articleView.html?idxno=315665",
+  "https://www.lawtimes.co.kr/news/articleView.html?idxno=231409",
+  "https://www.ebn.co.kr/news/articleView.html?idxno=1734823"
  ],
  "seen_titles": [
-  "AI반도체드림버스,1년여만에1만4천여명체험",
-  "SK하이닉스,AI맞춤형차세대메모리설계속도높인다…검증기간수...",
-  "AI데이터센터1GW구축땐생산유발35조7000억원",
-  "[특징주]테스,국내고객사퀄완료·미국반도체훈풍에9만8000원선돌...",
-  "SK하이닉스,AI서비스별최적메모리찾는다…차세대HBM평가플랫폼...",
   "SK하이닉스,HBM용메모리구조3종비교…FeRAM처리량2.3배",
   "SK인텔릭스'나무엑스',피지컬AI·로보틱스융합으로여는'자율주행...",
   "AI반도체드림버스,1년여만에1만4000여명체험",
@@ -6001,7 +5996,12 @@
   "올해신규ETF키워드'국내·반도체'→'미국·채권혼합'",
   "AI투자붐지속이'돈줄죄기'근거…딜레마직면한증시",
   "반도체너머로향하는AI…'CES2027'증시새동력될까",
-  "다음주조희대탄핵심판답변서…최태원-노소영재산분할재상고심결..."
+  "다음주조희대탄핵심판답변서…최태원-노소영재산분할재상고심결...",
+  "‘3점슛성공률0%’막아낸톨렌티노의외곽포3방,SK외곽고민의해...",
+  "'9440억재산분할'최태원·노소영재상고심24일결론…갈등11년만",
+  "SK렌터카,세스코와제주단기렌터카2900대위생관리확대",
+  "(이번주법조일정)12월21일~12월25일",
+  "NHN클라우드發연쇄해킹…개인정보보호법위반소지'수두룩'"
  ],
  "recent_sigs": [
   [
@@ -6115,9 +6115,21 @@
   [
    "2026-12-20T06:51:35.998142+09:00",
    "조희대 재상고심 답변서 최태원 다음 재산분할 노소영 탄핵심판"
+  ],
+  [
+   "2026-12-20T07:01:22.275922+09:00",
+   "위생관리 2900대 제주 단기렌터카 세스코와 SK렌터카 확대"
+  ],
+  [
+   "2026-12-20T07:01:22.275922+09:00",
+   "일정 12월 21일 법조 25일 이번주"
+  ],
+  [
+   "2026-12-20T07:01:22.275922+09:00",
+   "소지 해킹 수두룩 NHN클라우드 연쇄 위반 개인정보보호법"
   ]
  ],
- "last_run": "2026-12-20T06:51:42.003922+09:00",
+ "last_run": "2026-12-20T07:01:33.300125+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
