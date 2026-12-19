@@ -1,6 +1,5 @@
 {
  "seen_urls": [
-  "https://www.yna.co.kr/view/AKR20261217089100008?input=1195m",
   "https://www.joongang.co.kr/article/25488422",
   "https://www.joongang.co.kr/article/25488421",
   "https://www.mdtoday.co.kr/news/articleView.html?idxno=632265",
@@ -2999,10 +2998,10 @@
   "https://www.g-enews.com/view.php?ud=2026121912265984632bd56fbc3c_1",
   "https://news.mtn.co.kr/article/2026121912340187537",
   "http://www.kjdaily.com/article.php?aid=1797651695695820276",
-  "https://www.tokenpost.kr/news/blockchain/457615"
+  "https://www.tokenpost.kr/news/blockchain/457615",
+  "http://www.kjdaily.com/article.php?aid=1797651824695821276"
  ],
  "seen_titles": [
-  "SamsungElectronics,SKhynixrallyasU.S.chipstocksrebound",
   "美반도체훈풍에코스피2%대강세…외인은오늘도'팔자'",
   "SeoulstocksuplateThurs.morningonAItradeoptimism",
   "한국투자증권,ELW236종목신규상장...투자선택지확대",
@@ -6001,7 +6000,8 @@
   "알루코·포스코퓨처엠계약액1.7조감소…K배터리장기수주리스크",
   "지분절반매각SK인천석유화학…주주변경에신용등급하향검토",
   "SK하이닉스거래대금53%↑…삼성전자와합산8조원",
-  "[로빈후드온체인]앤트로픽A주토큰43만달러어치가줄어...T.RowePrice..."
+  "[로빈후드온체인]앤트로픽A주토큰43만달러어치가줄어...T.RowePrice...",
+  "다비오상장첫날180%급등…양자보안·바이오주강세"
  ],
  "recent_sigs": [
   [
@@ -6379,9 +6379,13 @@
   [
    "2026-12-19T12:51:20.523259+09:00",
    "줄어 토큰 Rowe Price A주 앤트로픽 43만달러어치가"
+  ],
+  [
+   "2026-12-19T13:01:39.614405+09:00",
+   "첫날 다비오 양자보안 상장 강세 바이오주 급등"
   ]
  ],
- "last_run": "2026-12-19T12:51:28.893240+09:00",
+ "last_run": "2026-12-19T13:01:45.034388+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
