@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.jemin.com/news/articleView.html?idxno=852479",
-  "https://www.newspost.kr/news/articleView.html?idxno=228586",
-  "https://www.sedaily.com/article/20127878",
-  "http://www.dailypop.kr/news/articleView.html?idxno=105913",
   "https://biz.chosun.com/stock/stock_general/2026/12/17/7DOKJAPAOJDLVP7WOVKIA4OB4A/",
   "http://www.seouleconews.com/news/articleView.html?idxno=95724",
   "https://www.mk.co.kr/article/12236556",
@@ -2999,13 +2995,13 @@
   "https://www.fnnews.com/news/202612191045177122",
   "https://www.imaeil.com/page/view/2026121509573843461",
   "https://www.ytn.co.kr/_ln/0115_202612191117261228",
-  "https://www.etnews.com/20261219000006"
+  "https://www.etnews.com/20261219000006",
+  "https://www.cbci.co.kr/news/articleView.html?idxno=637666",
+  "https://www.segye.com/newsView/20261219504029?OutUrl=naver",
+  "https://www.g-enews.com/view.php?ud=202612191144567163fbbec65dfb_1",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515973"
  ],
  "seen_titles": [
-  "최종현학술원\"韓우주개발,기술확보넘어국가전략으로접근해야\"",
-  "삼성,한미정상회담앞두고미국반도체에130조추가투자",
-  "자존심보다실리택한네이버,AI비서에오픈AI·구글모델탑재한속사...",
-  "SK이노,1.5조안팎에인천석화지분50%비톨에넘긴다",
   "12월2주차국내ESG핫클립",
   "“2030년韓투자500억弗로확대”",
   "글로벌IB,내년韓증시‘7000선’으로하향",
@@ -6001,7 +5997,11 @@
   "\"존경하는리더\"1위이재용'굳건'...2위는정의선→최태원으로",
   "[독자위원회]매일신문제25기마지막회의…\"지역의파수꾼역할더욱...",
   "\"확넓어진호남권반도체산업단지\"...기존보다1.75배확장",
-  "“증시반등땐다시반도체?”…반토막난삼전닉스노리는개미들,이..."
+  "“증시반등땐다시반도체?”…반토막난삼전닉스노리는개미들,이...",
+  "전고체배터리주약세…삼성SDI1%가까이내림,SK이노베이션1%대상승",
+  "[속보]민주“‘모두의AI’,진보와보수가르는도구아냐…국민눈...",
+  "미국법원기각거부...SK하이닉스D램소송2건,아직‘사실확인’단...",
+  "미국은행권보안투자확대…사이버보안관련주날개달았다"
  ],
  "recent_sigs": [
   [
@@ -6415,9 +6415,17 @@
   [
    "2026-12-19T11:31:30.923316+09:00",
    "반도체 확장 75배 산업단지 넓어진 호남권 기존보다"
+  ],
+  [
+   "2026-12-19T11:51:45.060559+09:00",
+   "법원 D램 소송 아직 기각 SK하이닉스 2건 사실확인 거부 미국"
+  ],
+  [
+   "2026-12-19T11:51:45.060559+09:00",
+   "확대 날개 은행권 달았다 사이버보안 미국 관련주 보안 투자"
   ]
  ],
- "last_run": "2026-12-19T11:43:07.252298+09:00",
+ "last_run": "2026-12-19T11:51:53.617844+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
