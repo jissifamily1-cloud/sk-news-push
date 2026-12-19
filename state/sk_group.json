@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://sateconomy.co.kr/news/view/1065587883212072",
-  "https://www.joongangenews.com/news/articleView.html?idxno=571777",
-  "https://www.job-post.co.kr/news/articleView.html?idxno=246021",
-  "https://www.mdtoday.co.kr/news/articleView.html?idxno=632310",
-  "https://www.newsis.com/view/NISX20261217_0003913259",
-  "https://www.yna.co.kr/view/AKR20261217100400017?input=1195m",
-  "http://www.inews24.com/view/2038418",
-  "https://www.epnc.co.kr/news/articleView.html?idxno=411362",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723409",
   "https://www.etnews.com/20261217000296",
   "https://www.businesskorea.co.kr/news/articleView.html?idxno=284015",
   "http://www.iminju.net/news/articleView.html?idxno=174263",
@@ -2999,18 +2990,18 @@
   "https://www.mydaily.co.kr/page/view/2026121916043491897",
   "https://www.news1.kr/economy/idustry-trade/6392442",
   "https://www.kukinews.com/article/view/kuk202612190024?mtm_campaign=naver",
-  "https://www.yna.co.kr/view/AKR20261219051700007?input=1195m"
+  "https://www.yna.co.kr/view/AKR20261219051700007?input=1195m",
+  "https://sports.khan.co.kr/article/202612191646003?pt=nv",
+  "http://www.rookie.co.kr/news/articleView.html?idxno=132744",
+  "https://www.newspim.com/news/view/20261219000124",
+  "https://www.jibs.co.kr/news/articles/articlesDetail/68885?feed=na",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16304893",
+  "https://www.fnnews.com/news/202612191553298555",
+  "https://www.newsis.com/view/NISX20261219_0003915975",
+  "https://www.sisajournal-e.com/news/articleView.html?idxno=425900",
+  "https://www.nocutnews.co.kr/news/6624402"
  ],
  "seen_titles": [
-  "최태원\"기업이펀드운용해야…대기업도밖에선새끼붕어\"",
-  "英행동주의펀드팰리서,신셰계지분3%확보…주주환원요구",
-  "코스피변동성…연말랠리의꿈접어야할까?[직설]",
-  "테슬라자율주행유럽진출…수혜주는?[시장따라잡기]",
-  "피클,글로벌AI표준기반제휴시동…대한항공·CU·카카오유력",
-  "\"삼성지분요구는가짜뉴스\"…러트닉·김정관발끈",
-  "‘4연승질주’대구한국가스공사,선두정관장꺾고상위권도약할까",
-  "운세보는AI만든유메타랩\"상상대신계산\"",
-  "[영상]박종훈단독인터뷰“내꿈은SSG상대1승”",
   "코스피,2%대안팎상승흐름…삼전닉스'강세'",
   "애플·마이크론,'반도체동맹'구축···삼전·닉스,美시장'새로운...",
   "영진전문대,10년간대기업3788명·해외1043명취업'기염'",
@@ -6001,7 +5992,16 @@
   "\"어제(18일)가아쉬움피크였다…40분훈련하고다시갔다\"람보감독진...",
   "대미투자약속에도트럼프\"900억달러적자\"압박…한미통상협상지속",
   "자밀워니트리플더블…서울SK,원주DB와연장혈투끝진땀승",
-  "프로농구SK,마지막쿼터12점차뒤집고DB에짜릿한역전승"
+  "프로농구SK,마지막쿼터12점차뒤집고DB에짜릿한역전승",
+  "‘워니트리플더블’SK,12점차뒤집고연장혈투끝DB전6연승···엘...",
+  "아쉬운패배에도선수들칭찬한DB이규섭감독\"어려운상황에서도잘...",
+  "[AI상보]'워니트리플더블'SK,연장혈투끝DB잡고단독3위도약",
+  "한동훈“단합대회하려면조기축구를해야지”…국회서“합쳐서이겨...",
+  "'워니트리플더블'SK,12점열세딛고DB에연장역전승…현대모비스는...",
+  "전국휘발유값31주째하락…서울5주연속1800원대",
+  "프로농구SK,연장끝에DB제압…모비스는KCC꺾어",
+  "美통상압박속현지화속도내는韓기업들···수출넘어생산·수주...",
+  "현대모비스,3점슛16개폭발…SK워니는역대최다트리플더블타이"
  ],
  "recent_sigs": [
   [
@@ -6275,9 +6275,17 @@
   [
    "2026-12-19T16:41:32.065210+09:00",
    "프로농구 DB에 쿼터 12점 뒤집고 짜릿한 마지막 역전승"
+  ],
+  [
+   "2026-12-19T16:51:16.496605+09:00",
+   "속도 내는 기업들 수주 생산 넘어 현지화 수출 통상 압박"
+  ],
+  [
+   "2026-12-19T16:51:16.496605+09:00",
+   "역대 3점슛 워니는 트리플 타이 현대모비스 16개 더블 최다 폭발"
   ]
  ],
- "last_run": "2026-12-19T16:41:37.433695+09:00",
+ "last_run": "2026-12-19T16:51:24.571335+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
