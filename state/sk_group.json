@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newsis.com/view/NISX20261217_0003913486",
-  "https://www.econovill.com/news/articleView.html?idxno=761303",
   "https://daily.hankooki.com/news/articleView.html?idxno=1436588",
   "https://www.mk.co.kr/article/12236692",
   "https://it.chosun.com/news/articleView.html?idxno=3000000003638",
@@ -2999,11 +2997,11 @@
   "https://www.yna.co.kr/view/AKR20261218156800017?input=1195m",
   "https://www.yna.co.kr/view/AKR20261219000600008?input=1195m",
   "https://www.yna.co.kr/view/AKR20261219026300003?input=1195m",
-  "https://www.yna.co.kr/view/AKR20261219030200008?input=1195m"
+  "https://www.yna.co.kr/view/AKR20261219030200008?input=1195m",
+  "https://www.news1.kr/realestate/general/6391915",
+  "https://www.yna.co.kr/view/AKR20261218179400008?input=1195m"
  ],
  "seen_titles": [
-  "\"일본선276만원인데한국선200만원?\"…명품백가격'반전'[트렌드+]",
-  "역대급호황끝…증권,내년실적둔화·금리·규제‘삼중고’",
   "AI서비스마다최적메모리다르다…SK하이닉스,차세대HBM설계플랫...",
   "[호루라기]시험대오른'모두의AI','K행정'용도로특화하면어떨까",
   "이상일용인시장,국토부에경강선신규노선배제이유따져",
@@ -6001,7 +5999,9 @@
   "한국,글로벌모바일네트워크종합1위…일관품질은10위",
   "AI불확실성에지수·대형주는내렸는데…'순환매'에웃은중소형주",
   "마이크론,미국내첫HBM패키징공장…한국장비업계에새기회",
-  "외국인언제돌아올까…\"내년에도수급측면최대변수\""
+  "외국인언제돌아올까…\"내년에도수급측면최대변수\"",
+  "성과급에들썩인경기반도체벨트…매물쌓이고집값오름폭줄었다",
+  "올해신규ETF키워드'국내·반도체'→'미국·채권혼합'"
  ],
  "recent_sigs": [
   [
@@ -6099,9 +6099,17 @@
   [
    "2026-12-20T06:21:26.641482+09:00",
    "내년에도 언제 돌아올까 측면 외국인 변수 수급"
+  ],
+  [
+   "2026-12-20T06:32:09.270341+09:00",
+   "성과급에 벨트 들썩인 경기 매물 줄었다 쌓이고 집값 오름폭 반도체"
+  ],
+  [
+   "2026-12-20T06:32:09.270341+09:00",
+   "신규 키워드 올해 ETF 채권혼합 국내 미국 반도체"
   ]
  ],
- "last_run": "2026-12-20T06:21:45.687721+09:00",
+ "last_run": "2026-12-20T06:32:18.476876+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
