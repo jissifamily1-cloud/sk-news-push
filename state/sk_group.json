@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.kado.net/news/articleView.html?idxno=2092168",
-  "https://www.m-i.kr/news/articleView.html?idxno=2032397",
-  "https://www.e-science.co.kr/news/articleView.html?idxno=142538",
-  "https://www.s-journal.co.kr/news/articleView.html?idxno=46485",
   "https://www.newsis.com/view/NISX20261217_0003913437",
   "http://www.weeklytoday.com/news/articleView.html?idxno=805948",
   "https://www.news1.kr/society/court-prosecution/6390340",
@@ -2999,13 +2995,13 @@
   "https://www.pressian.com/pages/articles/2026121920425852120",
   "https://www.kbsm.net/news/view.php?idx=546627",
   "https://www.hankyung.com/article/2026121904797",
-  "https://www.newsis.com/view/NISX20261219_0003916068"
+  "https://www.newsis.com/view/NISX20261219_0003916068",
+  "https://www.mdtoday.co.kr/news/articleView.html?idxno=632751",
+  "http://www.stoo.com/article.php?aid=110450895282",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900997&plink=ORI&cooper=NAVER",
+  "https://www.goal.com/kr/뉴스/a/blt8b38dc1d0c7c87d0"
  ],
  "seen_titles": [
-  "[2027전망]\"K-바이오,연구개발및투자결실보는한해\"",
-  "반도체업체사고대부분은…설비신설·보수작업중발생",
-  "한국도로공사,소아암환아지원...기업들,생명나눔동참확산",
-  "프로농구오늘(17일)경기일정…중계→순위?",
   "[Invest]하이닉스덕에사상최대인데…SK㈜,간판값계약1년으로줄인...",
   "클로드,韓협력사확보전…삼성SDS,LGCNS,링크드등파트너로",
   "셀렉트스타,'대한민국AI·SW기업경쟁력대상'부총리상수상",
@@ -6001,17 +5997,13 @@
   "트럼프\"무역적자해소\"압박…李대통령\"핵잠협의가속\"당부",
   "영진전문대,대기업·해외취업성과로주문식교육경쟁력입증",
   "\"18만전자다시보려면30년걸려\"…삼전닉스에충격전망[종목+]",
-  "핸드볼하남시청,시즌첫승…SK호크스는선두탈환(종합)"
+  "핸드볼하남시청,시즌첫승…SK호크스는선두탈환(종합)",
+  "SSG정동윤·전치어리더강지은열애공개…SNS에커플사진",
+  "치어리더-야구선수커플또탄생했다…강지은,SSG투수정동윤과공개...",
+  "하남시청,인천도시공사꺾고핸드볼H리그'지각첫승'",
+  "[오피셜]‘연속결정적선방’김경민,11월K리그이달의세이브수상"
  ],
  "recent_sigs": [
-  [
-   "2026-12-19T15:31:17.922167+09:00",
-   "대통령 마러라고의 러트닉 앉힌 핵잠 트럼프 들고 동상이몽"
-  ],
-  [
-   "2026-12-19T15:31:17.922167+09:00",
-   "인수 물류사업 AI 산업 SK네트웍스 확대 특화 FSK 1280억원에"
-  ],
   [
    "2026-12-19T15:41:25.824595+09:00",
    "롤러코스터 증시 산타랠 코스피 반등하는데 연말"
@@ -6203,9 +6195,13 @@
   [
    "2026-12-19T21:31:17.160874+09:00",
    "SK호크스는 탈환 핸드볼 선두 하남시청 시즌"
+  ],
+  [
+   "2026-12-19T21:41:25.799747+09:00",
+   "K리그 김경민 세이브 결정적 선방 연속 이달의 11월 수상"
   ]
  ],
- "last_run": "2026-12-19T21:31:23.414969+09:00",
+ "last_run": "2026-12-19T21:41:31.767536+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
