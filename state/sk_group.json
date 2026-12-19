@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.busan.com/view/busan/view.php?code=2026121710555395832",
-  "https://mbcgn.kr/01_new/new01_view.asp?idx=412981",
   "https://monthly.chosun.com/news/articleView.html?idxno=72306",
   "https://www.thelec.kr/news/articleView.html?idxno=66971",
   "https://www.financialpost.co.kr/news/articleView.html?idxno=307337",
@@ -2999,11 +2997,11 @@
   "https://www.g-enews.com/view.php?ud=202612190912502813906806b77b_1",
   "https://www.munhwa.com/article/11639877",
   "https://www.segye.com/newsView/20261219503114?OutUrl=naver",
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=896263"
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=896263",
+  "https://www.cbci.co.kr/news/articleView.html?idxno=637698",
+  "https://www.newsworker.co.kr/news/articleView.html?idxno=520696"
  ],
  "seen_titles": [
-  "네오사피엔스,상장이후기술·사업책임경영체제로…김태수·이응곤...",
-  "SK인텔릭스,‘나무엑스’에개인건강기록연동…AI건강상담고도화",
   "[EZ진단]대통령도나선'모두의AI'…대중화앞서풀어야할과제'산...",
   "최태원회장\"한국에남은시간은5년,반도체의존너무커\"",
   "하루150만명쓰는AI비서…구글·메타도참전한인터넷株부상",
@@ -6001,7 +5999,9 @@
   "[김대호진단]낸드플래시빨간불...마이크론주가하락의비밀",
   "나경원“민주당선거운동대신해줄‘모두의AI’”",
   "주유소기름값31주째하락…국제유가도하락세",
-  "7개월넘게떨어진기름값…휘발유1700원대진입할까"
+  "7개월넘게떨어진기름값…휘발유1700원대진입할까",
+  "코미코5%대상승…신재생에너지주혼조,HD현대에너지솔루션3%대약세",
+  "[뉴스워커_SK에코플랜트]공정거래자율준수평가4년연속최고등급"
  ],
  "recent_sigs": [
   [
@@ -6319,9 +6319,17 @@
   [
    "2026-12-19T09:31:52.568634+09:00",
    "기름값 넘게 떨어진 진입할까 1700원대 휘발유 7개월"
+  ],
+  [
+   "2026-12-19T09:41:44.676992+09:00",
+   "혼조 코미코 상승 HD현대에너지솔루션 신재생에너지주 약세"
+  ],
+  [
+   "2026-12-19T09:41:44.676992+09:00",
+   "공정거래 자율준수 최고등급 4년 평가 연속"
   ]
  ],
- "last_run": "2026-12-19T09:31:58.465373+09:00",
+ "last_run": "2026-12-19T09:41:52.826376+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
