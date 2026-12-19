@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ytn.co.kr/_ln/0102_202612171543128558",
-  "http://www.fieldnews.kr/news/articleView.html?idxno=34011",
-  "https://www.peoplewatch.co.kr/article/view/ppw202612170020",
-  "https://www.viva100.com/article/20261217501135",
   "https://www.hankyung.com/article/2026121767316",
   "https://www.news1.kr/photos/8269190",
   "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075500",
@@ -2999,13 +2995,13 @@
   "https://www.tokenpost.kr/news/insights/457712",
   "https://www.edaily.co.kr/News/Read?newsId=01174246645680488&mediaCodeNo=257",
   "https://www.edaily.co.kr/News/Read?newsId=01167686645680488&mediaCodeNo=257",
-  "https://www.thepublic.kr/news/articleView.html?idxno=332270"
+  "https://www.thepublic.kr/news/articleView.html?idxno=332270",
+  "https://www.newstnt.com/news/articleView.html?idxno=735040",
+  "https://basketkorea.com/news/newsview.php?ncode=1065569583830518",
+  "https://www.mk.co.kr/article/12238482",
+  "https://zdnet.co.kr/view/?no=20261220034315"
  ],
  "seen_titles": [
-  "\"미국견제에무너진일본반도체산업…한국도예외아냐\"",
-  "코스피,2.3%오른5150선마감…기관매수세가상승견인",
-  "두산SK실트론인수에자회사지분걸고1조차입,담보부담안고출발...",
-  "코스피,美반도체훈풍에상승…5150선마감",
   "SK쉴더스,2026년주요보안사고190건분석…공급망·API취약점이핵심...",
   "[2027증권업대전환④]AI가바꾼고용지형…인력운용도'양극화'",
   "'모두의AI'3종에금융질문11개던져보니…접근성높였지만안전장치...",
@@ -6001,7 +5997,11 @@
   "[온체인주식선물]현대차,정규장종가보다1.88%웃돈",
   "PeptronJumps11%onIT-CHEMDeal…RznomicsWeighsCBIssue[K-BioPuls",
   "펩트론,아이티켐수주에11%↑…알지노믹스,상장1년만에CB발행하나...",
-  "SK하이닉스,용인반도체클러스터방류수관리강화…안성주민공동점..."
+  "SK하이닉스,용인반도체클러스터방류수관리강화…안성주민공동점...",
+  "[공시]에이엘로봇·머니무브'거래정지예고',웹스·래블업'투가경고...",
+  "[BK프리뷰]연패중인정관장,연승중인한국가스공사",
+  "“삼전·하이닉스싸긴한데”…맥쿼리가내년AI투자에던진경고",
+  "\"우리도한국처럼\"…해외서호평받는'모두의AI'"
  ],
  "recent_sigs": [
   [
@@ -6227,9 +6227,25 @@
   [
    "2026-12-20T08:33:09.311211+09:00",
    "강화 반도체 관리 클러스터 주민 공동점 안성 방류수 SK하이닉스 용인"
+  ],
+  [
+   "2026-12-20T08:41:27.635861+09:00",
+   "투가경고 예고 거래정지 웹스 래블업 에이엘로봇 머니무브"
+  ],
+  [
+   "2026-12-20T08:41:27.635861+09:00",
+   "연패 연승 정관장 한국가스공사 중인"
+  ],
+  [
+   "2026-12-20T08:41:27.635861+09:00",
+   "AI 하이닉스 한데 싸긴 삼전 투자에 경고 맥쿼리가 던진 내년"
+  ],
+  [
+   "2026-12-20T08:41:27.635861+09:00",
+   "우리도 AI 모두의 호평받는 한국처럼 해외서"
   ]
  ],
- "last_run": "2026-12-20T08:33:22.731702+09:00",
+ "last_run": "2026-12-20T08:41:42.386842+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
