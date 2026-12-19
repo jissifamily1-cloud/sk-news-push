@@ -50,7 +50,11 @@ jobs:
           fi
           cp "state/${{ matrix.config }}.json" /tmp/_ours_state.json
           for i in 1 2 3 4 5; do
-            git fetch -q origin "${GITHUB_REF_NAME}"
+            if ! timeout 60 git -c http.connectTimeout=15 fetch -q origin "${GITHUB_REF_NAME}"; then
+              echo "fetch failed (attempt $i/5), retrying..."
+              sleep $((i * 10))
+              continue
+            fi
             git checkout -qfB "${GITHUB_REF_NAME}" "origin/${GITHUB_REF_NAME}"
             cp -f /tmp/_ours_state.json "state/${{ matrix.config }}.json"
             git add "state/${{ matrix.config }}.json"
@@ -59,12 +63,12 @@ jobs:
               exit 0
             fi
             git commit -qm "update state (${{ matrix.config }}) [skip ci]"
-            if git push -q origin "${GITHUB_REF_NAME}"; then
-              echo "state pushed (try $i)"
+            if timeout 60 git -c http.connectTimeout=15 push -q origin "${GITHUB_REF_NAME}"; then
+              echo "pushed (attempt $i)"
               exit 0
             fi
-            echo "push race - retry $i"
-            sleep $((RANDOM % 4 + 2))
+            echo "push rejected (attempt $i), retrying..."
+            sleep $((RANDOM % 8 + 3))
           done
           echo "state push skipped after retries (next run recovers)"
           exit 0
