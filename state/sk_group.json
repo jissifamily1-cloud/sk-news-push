@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://weekly.hankooki.com/news/articleView.html?idxno=7199409",
-  "http://www.ttlnews.com/news/articleView.html?idxno=3173383",
-  "https://www.dailian.co.kr/news/view/1728601/?sc=Naver",
-  "https://www.g-enews.com/view.php?ud=202612171544218497923c501012_1",
-  "https://www.businesspost.co.kr/BP?command=article_view&num=454720",
   "https://view.asiae.co.kr/article/2026121715475530574",
   "https://www.e-science.co.kr/news/articleView.html?idxno=142563",
   "https://www.g-enews.com/view.php?ud=202612171540009743153ddfb15a_1",
@@ -2999,14 +2994,14 @@
   "https://www.hankyung.com/article/2026122006317",
   "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612200002&t=NN",
   "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612200003&t=NN",
-  "https://www.g-enews.com/view.php?ud=202612200658238114fbbec65dfb_1"
+  "https://www.g-enews.com/view.php?ud=202612200658238114fbbec65dfb_1",
+  "https://www.newsis.com/view/NISX20261218_0003914973",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003598",
+  "https://www.apnews.kr/news/articleView.html?idxno=3054395",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4450480",
+  "https://www.wolyo.co.kr/news/articleView.html?idxno=322408"
  ],
  "seen_titles": [
-  "AI반도체드림버스,1년여만에1만4천여명체험…2026년전국진로...",
-  "SK하이닉스,AI서비스별맞춤형HBM설계제시…시뮬레이션결과에너지...",
-  "SK온,글로벌공장AI하나로묶는다…제조특화모델개발",
-  "[현장]서울시관광협회,'제8회서울관광인의날'성황리마무리",
-  "SK하이닉스,AI서버맞춤HBM설계플랫폼공개",
   "성장엔진AIDC떼는SKB…'매출5조'청사진에도새먹거리물음표",
   "DB·LS,자사주빼면총수일가지분20%돌파…8개그룹25개사사익편...",
   "'190건실전포렌식'꺼낸SK쉴더스,연쇄해킹속기술1위'쐐기'",
@@ -6001,7 +5996,12 @@
   "\"개미들더이상물타기할돈도없다\"…외국인11일째'팔자'[분석+]",
   "11일간11조팔아치운외국인…내년코스피향방가른다",
   "\"반도체주싸다고덥석샀다간\"…글로벌투자은행의경고",
-  "코스피5000선위협,‘마이크론쇼크’보다먼저왔다…진짜방아쇠는..."
+  "코스피5000선위협,‘마이크론쇼크’보다먼저왔다…진짜방아쇠는...",
+  "이번주尹·명태균상고심-최태원·노소영재상고심선고…한학자2심도",
+  "이지호는UAE·최민정은아덴만…재벌가3·4세의군복무는",
+  "안주없는이선정…올영,내년성장분78%'온라인'서나온다",
+  "산업이외교가되고,수출이협상이됐다…'K산업'앞세운경제외교명...",
+  "[글로벌주간브리핑]중동은다시불안,미국은빗장…반도체호황에도..."
  ],
  "recent_sigs": [
   [
@@ -6183,9 +6183,25 @@
   [
    "2026-12-20T07:51:22.635779+09:00",
    "쇼크 5000선 코스피 진짜 방아쇠는 왔다 먼저 위협 마이크론 보다"
+  ],
+  [
+   "2026-12-20T08:01:23.105951+09:00",
+   "UAE 4세의 최민정은 아덴만 이지호는 재벌가 복무는"
+  ],
+  [
+   "2026-12-20T08:01:23.105951+09:00",
+   "온라인 올영 나온다 안주 내년 성장분 이선정 없는"
+  ],
+  [
+   "2026-12-20T08:01:23.105951+09:00",
+   "외교가 수출이 협상이 K산업 되고 앞세운 산업이 경제외교 됐다"
+  ],
+  [
+   "2026-12-20T08:01:23.105951+09:00",
+   "중동은 미국은 호황에도 불안 반도체 빗장 다시"
   ]
  ],
- "last_run": "2026-12-20T07:51:31.538588+09:00",
+ "last_run": "2026-12-20T08:01:37.028621+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
