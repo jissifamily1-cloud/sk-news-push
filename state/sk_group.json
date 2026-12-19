@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.samdailbo.com/news/articleView.html?idxno=300037",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515225",
-  "https://www.sidae.com/article/2026121708463550188",
-  "http://www.yonhapnewstv.co.kr/news/MYH20261217132926Nou",
   "https://www.etoday.co.kr/news/view/2662184",
   "https://www.job-post.co.kr/news/articleView.html?idxno=245999",
   "https://www.job-post.co.kr/news/articleView.html?idxno=245997",
@@ -2999,13 +2995,13 @@
   "https://www.polinews.co.kr/news/articleView.html?idxno=751219",
   "https://www.news1.kr/politics/president/6392422",
   "https://basketkorea.com/news/newsview.php?ncode=1065595896810647",
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=896266"
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=896266",
+  "https://www.joongang.co.kr/article/25489050",
+  "https://www.news1.kr/politics/president/6392432",
+  "https://www.sidae.com/article/2026121915405199981",
+  "https://sateconomy.co.kr/news/view/1065594365588677"
  ],
  "seen_titles": [
-  "부산대,160억원규모과기부사업선정…전력반도체핵심기술개발",
-  "경기신문유창현기자,SK하이닉스방류수연속보도로기자상",
-  "[Focus]일본·대만반도체협력강화…한국의초격차전략흔들리나",
-  "헤이필드,SK스토아서그릭요거트홈쇼핑방송성료",
   "황정아“AI데이터센터1GW건설하면생산유발35.7조원”",
   "한국수자원공사,내부통제공동선언…60주년앞둔물관리전략'눈길'",
   "[포커스]금통위매파내부서도'동결'쪽에무게실렸다",
@@ -6001,7 +5997,11 @@
   "[한미정상회담]靑\"美무역적자해소에반도체신규투자·에너지구매...",
   "'전작권·핵잠'공감속'美적자·방위비청구서'뇌관…숙제남긴정상...",
   "[경기후]양동근현대모비스감독,“선수들이너무잘해줬다”…이...",
-  "[단독]②삼성만싸우는게아니었다…중소·중견기업美특허제소3배"
+  "[단독]②삼성만싸우는게아니었다…중소·중견기업美특허제소3배",
+  "李,트럼프와2시간회담서안보협상복원…무역적자새이슈",
+  "트럼프'900억달러'무역적자압박에…韓,삼성·SK'1770억달러'투자...",
+  "골프대신'비즈니스'택한한미정상…1년여만에핵잠협상재개",
+  "[단독]美폐배터리해외반출원천봉쇄...K배터리소재공급망재편불..."
  ],
  "recent_sigs": [
   [
@@ -6283,9 +6283,13 @@
   [
    "2026-12-19T16:03:21.813729+09:00",
    "중소 삼성만 특허 중견기업 아니었다 3배 싸우는 제소"
+  ],
+  [
+   "2026-12-19T16:11:32.116233+09:00",
+   "해외 봉쇄 K배터리소재 재편 반출 폐배터리 공급망 원천"
   ]
  ],
- "last_run": "2026-12-19T16:03:27.056627+09:00",
+ "last_run": "2026-12-19T16:11:39.883173+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
