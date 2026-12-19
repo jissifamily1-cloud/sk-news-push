@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.kmib.co.kr/article/20261209502432",
-  "https://jejumbc.com/NewsArticle/877983",
   "https://www.mk.co.kr/article/12230332",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885589&plink=ORI&cooper=NAVER",
   "http://www.4th.kr/news/articleView.html?idxno=2123837",
@@ -2999,11 +2997,11 @@
   "https://www.gukjenews.com/news/articleView.html?idxno=3786965",
   "https://www.newsen.com/news_view.php?uid=202612191033252110",
   "https://www.econovill.com/news/articleView.html?idxno=761547",
-  "https://www.jemin.com/news/articleView.html?idxno=853175"
+  "https://www.jemin.com/news/articleView.html?idxno=853175",
+  "https://www.medigatenews.com/news/1106332797",
+  "http://www.tongilnews.com/news/articleView.html?idxno=218630"
  ],
  "seen_titles": [
-  "경찰,로펌제기한조순열서울변회장고소·고발3건불송치",
-  "'관권선거'오영훈직접개입정황",
   "“AI대화죽어도못깝니다”…범인속은몰라도GPT는다안다는데",
   "[단독]의약품몰아준대학병원들…공정위,칼빼들었다",
   "직장인노후자금담합했나…대형증권사6곳공정위조사",
@@ -6001,7 +5999,9 @@
   "섬산련,섬유패션순환경제모델제안…K-TexLoop논의",
   "바쁜조정석,육아도못하는데“그와중에♥거미는콘서트준비,미...",
   "삼립·SPCGFS,공정위'공정거래자율준수등급평가'A등급획득",
-  "유럽검찰청,스페인극우복스당본부전격압수수색…EU예산유용의혹"
+  "유럽검찰청,스페인극우복스당본부전격압수수색…EU예산유용의혹",
+  "동아ST·종근당등제약바이오9개사'2026년CP'A등급이상…5개사AA등...",
+  "신동훈,'국정원·경찰관계자'고소사건수사촉구…\"성역없이수사..."
  ],
  "recent_sigs": [
   [
@@ -6009,7 +6009,7 @@
    "4년 자율준수 최고등급 연속 평가 공정거래"
   ]
  ],
- "last_run": "2026-12-19T11:21:15.445153+09:00",
+ "last_run": "2026-12-19T11:31:17.889330+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
