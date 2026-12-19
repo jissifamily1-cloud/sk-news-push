@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.insight.co.kr/news/586507",
-  "https://www.businesskorea.co.kr/news/articleView.html?idxno=283994",
-  "https://www.techm.kr/news/articleView.html?idxno=158431",
-  "http://www.newsdream.kr/news/articleView.html?idxno=124627",
-  "https://www.thepowernews.co.kr/view.php?ud=202612171110133654de3f0aa1be_7",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515148",
-  "http://www.finomy.com/news/articleView.html?idxno=270258",
-  "https://www.moneystorm.kr/news/articleView.html?idxno=9702",
   "https://www.viva100.com/article/20261217500592",
   "http://www.financialreview.co.kr/news/articleView.html?idxno=47228",
   "https://biz.heraldcorp.com/article/10972484",
@@ -2999,17 +2991,17 @@
   "https://www.seoul.co.kr/news/plan/behind-story/2026/12/18/20261218500171?wlog_tag3=naver",
   "https://www.fnnews.com/news/202612190555551141",
   "https://www.newsis.com/view/NISX20261218_0003915326",
-  "https://www.newsis.com/view/NISX20261218_0003915154"
+  "https://www.newsis.com/view/NISX20261218_0003915154",
+  "https://www.busan.com/view/busan/view.php?code=2026121710555395832",
+  "https://www.thescoop.co.kr/news/articleView.html?idxno=312700",
+  "https://www.sedaily.com/article/20128722",
+  "https://www.sedaily.com/article/20128720",
+  "https://www.seoul.co.kr/news/economy/finance/2026/12/19/20261219500013?wlog_tag3=naver",
+  "https://www.sedaily.com/article/20128723",
+  "https://www.sedaily.com/article/20128721",
+  "https://www.sedaily.com/article/20128718"
  ],
  "seen_titles": [
-  "[곽노정號시험대②]범용D램'전방위압박'···'가격·기술·전략'...",
-  "[NewLotte③]Hands-OnLeaderShinYoo-yeolTakes1.5TrillionWonWar.",
-  "“물도땅도여주것인데열매는남의몫”여주시의회·시민,18일반도...",
-  "LNG선'잭팟'에美함정수주기대까지…조선株,증시역풍에도순항",
-  "‘킹원맨쇼’KCC,선두정관장에설욕⋯상대전적5연패탈출",
-  "뚝떨어진건설사육아휴직사용률…구조조정한파속엄마들도주저",
-  "9거래일연속순매도한외국인,'제약·보험·운송株'는집중순매수",
-  "현대차증권,ELS100억모집에35억모았다",
   "Koreansharebuybackstop100tnwon,ledbySamsung,SKhynix",
   "서귀포시,폐현수막재활용첫발...자원순환체계구축",
   "[단독]몰래상금삭감에체불까지…‘제2의LIV골프’전락우려커지...",
@@ -6001,7 +5993,15 @@
   "칼바람속9시간,고대생2166명“曺탄핵규탄”…격랑이는대학가[취...",
   "부품값은줄었는데회사지출은왜늘까…'결정의기준'[직장인의주말...",
   "2030은쇼핑몰,40대부턴병원…연령별올해가장많이찾은곳은",
-  "중국저가공세꺾일까…美'반도체3법'과韓기업의생존전략"
+  "중국저가공세꺾일까…美'반도체3법'과韓기업의생존전략",
+  "부산대,160억규모과기부‘4극3특과학기술혁신지원사업’선정",
+  "마이크론호재에도싸늘한'삼전닉스'…SK하닉자사주매입마저끝났다...",
+  "마이크론,내년HBM완판…美에올인원패키징팹짓는다",
+  "삼성전자,D램왕좌탈환…점유율38%로하이닉스제쳐",
+  "“지금이삼전닉스팔수있는비싼가격…회복까지30년”전문가경고...",
+  "고금리·보유세에서울아파트값주춤…양도세개편전매도주목",
+  "日금리1.5%에도엔캐리청산없었다…미일금리차여전",
+  "반도체에달린성장률3.7%…“내년금리최소1번더인상”"
  ],
  "recent_sigs": [
   [
@@ -6359,9 +6359,25 @@
   [
    "2026-12-19T10:11:41.868909+09:00",
    "중국 꺾일까 3법 전략 생존 공세 기업의 저가 반도체"
+  ],
+  [
+   "2026-12-19T10:21:33.402983+09:00",
+   "삼전닉스 비싼 가격 30년 회복까지 있는 지금이 전문가 경고"
+  ],
+  [
+   "2026-12-19T10:21:33.402983+09:00",
+   "주목 고금리 양도세 개편 아파트값 서울 주춤 보유세에 매도"
+  ],
+  [
+   "2026-12-19T10:21:33.402983+09:00",
+   "엔캐리 여전 청산 미일 금리 에도 금리차 없었다"
+  ],
+  [
+   "2026-12-19T10:21:33.402983+09:00",
+   "성장률 달린 반도체에 금리 내년 1번 인상 최소"
   ]
  ],
- "last_run": "2026-12-19T10:11:58.115840+09:00",
+ "last_run": "2026-12-19T10:21:46.946745+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
