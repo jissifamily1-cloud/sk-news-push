@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.cstimes.com/news/articleView.html?idxno=732382",
-  "https://www.thebigdata.co.kr/view.php?ud=202612171332343936d0a8833aad_23",
-  "https://www.widedaily.com/news/articleView.html?idxno=306571",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515229",
-  "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55156",
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4450122",
   "https://www.samdailbo.com/news/articleView.html?idxno=300037",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515225",
@@ -2999,14 +2994,14 @@
   "https://www.cnbnews.com/news/articleView.html?idxno=1028879",
   "https://economist.co.kr/article/view/ecn202612190007",
   "http://www.newstomato.com/ReadNews.aspx?no=1324800&inflow=N",
-  "https://www.newsis.com/view/NISX20261219_0003915990"
+  "https://www.newsis.com/view/NISX20261219_0003915990",
+  "https://www.sportsseoul.com/news/read/1657631",
+  "https://www.webeconomy.co.kr/news/articleView.html?idxno=2422181",
+  "https://www.polinews.co.kr/news/articleView.html?idxno=751219",
+  "https://www.news1.kr/politics/president/6392422",
+  "https://basketkorea.com/news/newsview.php?ncode=1065595896810647"
  ],
  "seen_titles": [
-  "[기로에선낸드]③쌓을수록늘어나는공급…中공세까지",
-  "[LIG아큐버리스크]허순재·곽영수,자회사정상화·계약이행·내부통...",
-  "휴림로봇뛰고LG씨엔에스가세…제조업AI전환주에무슨바람이?",
-  "잠실농구장에광어어묵이뜬다...서울SK,DB전'제주광어데이'",
-  "방미통위,휴대전화판매시장개선나선다…이용자보호협의체출범",
   "서귀포시,야외폐현수막대량재활용'첫실증'",
   "부산대,160억원규모과기부사업선정…전력반도체핵심기술개발",
   "경기신문유창현기자,SK하이닉스방류수연속보도로기자상",
@@ -6001,21 +5996,14 @@
   "부산대,160억규모과기부'4극3특과학기술혁신지원사업'선정",
   "마이크론대만노사합의또무산,중장기전략차질과'삼전닉스'전망...",
   "트럼프,900억달러적자정조준…한국,'LNG·반도체'카드정면돌파(종...",
-  "靑\"핵잠등한미안보후속협의내년초재개…주한미군철수발언과..."
+  "靑\"핵잠등한미안보후속협의내년초재개…주한미군철수발언과...",
+  "SK,31년째이어온김장나눔…누적141만포기이웃에전달",
+  "SK하이닉스,기후테크산업육성·용인반도체클러스터환경관리강화",
+  "[한미정상회담]靑\"美무역적자해소에반도체신규투자·에너지구매...",
+  "'전작권·핵잠'공감속'美적자·방위비청구서'뇌관…숙제남긴정상...",
+  "[경기후]양동근현대모비스감독,“선수들이너무잘해줬다”…이..."
  ],
  "recent_sigs": [
-  [
-   "2026-12-19T09:51:29.359767+09:00",
-   "복귀 완파 선발 브레멘 탈출 연패 김민재 뮌헨"
-  ],
-  [
-   "2026-12-19T09:51:29.359767+09:00",
-   "관세 대미투자에 트럼프가 영향 미치나 무역흑자 콕집은 대미"
-  ],
-  [
-   "2026-12-19T10:01:30.215842+09:00",
-   "KCC 상대 팀은 균형을 1패 전적 1승 현대모비스"
-  ],
   [
    "2026-12-19T10:11:41.868909+09:00",
    "전기 우리은행 발전사업 금융 SK하이닉스 공급 태양광 해남 5819억원"
@@ -6283,9 +6271,17 @@
   [
    "2026-12-19T15:51:22.847236+09:00",
    "주한미군 안보 발언 내년 핵잠 재개 후속협의 철수 한미"
+  ],
+  [
+   "2026-12-19T16:01:42.616248+09:00",
+   "뇌관 숙제 전작권 남긴 적자 핵잠 청구서 정상 방위비 공감"
+  ],
+  [
+   "2026-12-19T16:01:42.616248+09:00",
+   "선수들이 너무 잘해줬다 양동근 감독 현대모비스"
   ]
  ],
- "last_run": "2026-12-19T15:51:28.650655+09:00",
+ "last_run": "2026-12-19T16:01:52.140790+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
