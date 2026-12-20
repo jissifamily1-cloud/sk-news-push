@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.segye.com/newsView/20261218500147?OutUrl=naver",
-  "https://www.etoday.co.kr/news/view/2659523",
-  "http://www.fieldnews.kr/news/articleView.html?idxno=34025",
-  "https://www.etoday.co.kr/news/view/2662141",
   "https://www.joongang.co.kr/article/25488707",
   "https://www.joongang.co.kr/article/25488705",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515469",
@@ -2999,13 +2995,13 @@
   "https://www.seoul.co.kr/news/international/2026/12/20/20261220500106?wlog_tag3=naver",
   "https://www.khan.co.kr/article/202612202106055",
   "https://imnews.imbc.com/replay/straight/10001929_28993.html",
-  "https://www.jnilbo.com/news/articleView.html?idxno=90000095479"
+  "https://www.jnilbo.com/news/articleView.html?idxno=90000095479",
+  "https://www.thelec.kr/news/articleView.html?idxno=67100",
+  "https://www.koreareport.co.kr/news/articleView.html?idxno=56212",
+  "https://www.greened.kr/news/articleView.html?idxno=358028",
+  "https://www.idaegu.co.kr/news/articleView.html?idxno=568915"
  ],
  "seen_titles": [
-  "새해첫무대K제약·바이오…JP모건서기술수출정조준",
-  "이상일용인시장,경제성높인경강선연장국가철도망신규사업반영...",
-  "[패트롤]이천시-용인시-여주시-성남시-경기광주시",
-  "AI서버만뜨는게아니다…미국전자부품주달군'광통신'의힘",
   "HBM투자확대기대…한미반도체·리노공업·테크윙에도시선",
   "영진전문대,장학혜택다양…해외취업1043명성과",
   "SK하이닉스‘해외후공정벨트’판키운다…美이어日·말레이거점...",
@@ -6001,13 +5997,13 @@
   "트럼프“공짜로한국지켜줬더니적자안겨,주한미군철수”으름장…...",
   "‘미국산AI칩’압박에…업계,현지증설경쟁",
   "[스트레이트]반도체'기흥3라인'의아픈아이들",
-  "같은전남광주인데…최고7억8500vs최저5100만원,15배차이났다"
+  "같은전남광주인데…최고7억8500vs최저5100만원,15배차이났다",
+  "SK넥실리스-솔루스첨단소재,유럽동박특허전장기화",
+  "SK넥실리스,유럽특허법원서동박특허침해인정받아...솔루스첨단소재...",
+  "[데이터뉴스룸]에너지업체50곳영업익50%넘게줄어…한전영업이익...",
+  "[AI야!나랑놀자!]AI비서는일을대신할뿐,책임을대신하진않는다"
  ],
  "recent_sigs": [
-  [
-   "2026-12-20T15:21:30.798165+09:00",
-   "패키징 HBM 장비업계 수혜 기대 마이크론 공장 국내 건설"
-  ],
   [
    "2026-12-20T15:31:35.666618+09:00",
    "치솟고 기록적인 롤러코스피 무너진 격동의"
@@ -6459,9 +6455,17 @@
   [
    "2026-12-20T21:21:26.703116+09:00",
    "15배 5100만원 같은 났다 최고 전남광주인데 최저 vs 7억 차이"
+  ],
+  [
+   "2026-12-20T21:31:34.326437+09:00",
+   "영업이익 넘게 영업익 줄어 한전 에너지업체 50곳"
+  ],
+  [
+   "2026-12-20T21:31:34.326437+09:00",
+   "않는다 AI 비서는 대신할 일을 대신하진 책임을"
   ]
  ],
- "last_run": "2026-12-20T21:21:46.197330+09:00",
+ "last_run": "2026-12-20T21:31:42.542752+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
