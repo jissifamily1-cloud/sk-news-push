@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735098",
-  "http://www.lec.co.kr/news/articleView.html?idxno=753173",
-  "https://www.taxtimes.co.kr/news/article.html?no=278183",
-  "https://news.koreanbar.or.kr/news/articleView.html?idxno=36400",
   "https://www.newdaily.co.kr/site/data/html/2026/12/10/2026121050073.html",
   "https://www.newdaily.co.kr/site/data/html/2026/12/10/2026121050076.html",
   "https://www.raonnews.com/news/article.html?no=63520",
@@ -2999,13 +2995,13 @@
   "https://www.gokorea.kr/news/articleView.html?idxno=889884",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901549&plink=ORI&cooper=NAVER",
   "http://www.yonhapnewstv.co.kr/news/AKR202612201429167fw",
-  "https://www.kgnews.co.kr/news/article.html?no=924494"
+  "https://www.kgnews.co.kr/news/article.html?no=924494",
+  "https://www.nocutnews.co.kr/news/6624497",
+  "https://www.fnnews.com/news/202612201345086981",
+  "https://www.newsis.com/view/NISX20261220_0003916426",
+  "https://www.the-today.com/news/articleView.html?idxno=95447"
  ],
  "seen_titles": [
-  "“회사잘못도고객책임”…공정위,카드·캐피탈불공정약관시정요...",
-  "'네트워크로펌제재'서울변호사회장에대한고소·고발모두무혐의",
-  "20억대불법'울쎄라'리프팅의료기기밀수업자세관에적발돼",
-  "변호사비밀유지권가이드라인안공개…\"압수자료,열람전보호대상...",
   "옛檢수사관은수사못하고특검보엔與접점인사들…朴탄핵소추...",
   "\"과징금1.6조에매출3%내놔라\"…도넘은官의금융길들이기[취재...",
   "카드사,해지고객에불이익전가…공정위,30개조항시정요청",
@@ -6001,10 +5997,19 @@
   "배달오토바이출입제한5년…인권위·개보위·공정위모두팔짱",
   "특검,허철훈전중앙선관위사무총장내일2차피의자조사",
   "일룸,사다리차비용대리점에떠넘겨…공정위시정명령",
-  "서울자치구금고‘단독입찰’반복…KB국민·신한·우리은행‘구역..."
+  "서울자치구금고‘단독입찰’반복…KB국민·신한·우리은행‘구역...",
+  "일룸,고객이거부한사다리차배송비대리점에부당전가…공정위제재",
+  "롯데하이마트,공정위공정거래자율준수평가서A등급획득",
+  "선관위특검,내일허철훈前사무총장'공추비의혹'2차조사",
+  "SK노태우비자금의혹…노소영증인신문내년1월로"
  ],
- "recent_sigs": [],
- "last_run": "2026-12-20T14:31:09.188407+09:00",
+ "recent_sigs": [
+  [
+   "2026-12-20T14:40:59.439915+09:00",
+   "내년 1월로 비자금 의혹 노소영 증인신문 노태우"
+  ]
+ ],
+ "last_run": "2026-12-20T14:41:06.832702+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
