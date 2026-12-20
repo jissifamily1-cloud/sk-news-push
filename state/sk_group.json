@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.hankookilbo.com/news/article/A2026121713530002092?did=NA",
-  "https://www.businesspost.co.kr/BP?command=article_view&num=454786",
-  "https://biz.chosun.com/it-science/ict/2026/12/17/JYB44EKU7ZH27FO2FKLQ5TZMIM/",
-  "https://www.hani.co.kr/arti/economy/marketing/1292508.html",
-  "https://www.sedaily.com/article/20128177",
   "https://futurechosun.com/?p=170040",
   "https://www.koreareport.co.kr/news/articleView.html?idxno=56098",
   "https://www.aitimes.kr/news/articleView.html?idxno=43287",
@@ -2999,14 +2994,14 @@
   "https://www.koreajoongangdaily.com/korea/trump-presses-trade-defense-demands-at-summit-talks-with-lee/13032008",
   "https://www.donga.com/news/Economy/article/all/20261220/135231895/1",
   "https://www.mk.co.kr/article/12238717",
-  "https://www.slist.kr/news/articleView.html?idxno=791163"
+  "https://www.slist.kr/news/articleView.html?idxno=791163",
+  "https://www.mk.co.kr/article/12238739",
+  "https://www.news1.kr/politics/president/6392900",
+  "https://www.mk.co.kr/article/12238742",
+  "https://www.asiatoday.co.kr/kn/view.php?key=20261221010008362",
+  "https://www.mk.co.kr/article/12238750"
  ],
  "seen_titles": [
-  "곽노정SK하이닉스사장\"AI투자불확실성커져…안주해선안돼\"",
-  "SK이노,글로벌기업비톨서1조투자유치…SK인천석유화학공동경영",
-  "곽노정SK하이닉스사장\"올해성과에자부심갖되겸손한자세유지하...",
-  "SK이노,글로벌비톨의1조원투자유치…인천석화50대50공동경영",
-  "코스피,2.26%오른5,153.66마감…3거래일만에5,100선회복",
   "SK이노베이션,비톨에SK인천석유화학지분50%매각···글로벌공동경...",
   "\"중동리스크줄이고수출길넓힌다\"…SK이노,비톨과손잡고SK인천석유...",
   "[외환-마감]코스피회복에네고까지…1,340원대로하락",
@@ -6001,13 +5996,14 @@
   "Trumppressestrade,defensedemandsatsummittalkswithLee",
   "AI우려에반도체등대형주‘주춤’…금융-전력등중소형주약진",
   "\"8천억투자해한국에전고체거점만들것\"",
-  "샤넬지갑,日보다면세점이싸…환율하락에내국인수요회복"
+  "샤넬지갑,日보다면세점이싸…환율하락에내국인수요회복",
+  "재기노리는잠수함,호주에뜬다!박종훈멜버른합류[공식발표]",
+  "지방이전발표·조희대탄핵심판본격화…이번주(21~25일)주요일정",
+  "장기렌터카규제풀리자…금융지주캐피털사가세",
+  "'파죽지세'삼성반도체…1년만에'D램왕좌'되찾는다",
+  "대미흑자,반도체반짝효과…삼전닉스238조내놔도美추가요구"
  ],
  "recent_sigs": [
-  [
-   "2026-12-20T11:31:30.745535+09:00",
-   "사업 반영 82호선 확장 최종 개량 57호선 신설 용인시 국지도"
-  ],
   [
    "2026-12-20T11:41:14.704941+09:00",
    "사령탑 바람 한국 벤투 축구에 부는 모레노까지 외국인"
@@ -6559,9 +6555,17 @@
   [
    "2026-12-20T17:31:19.187181+09:00",
    "샤넬지갑 보다 회복 환율하락에 내국인 면세점이 수요"
+  ],
+  [
+   "2026-12-20T17:38:32.958615+09:00",
+   "왕좌 삼성 파죽지세 반도체 D램 1년 만에 되찾는다"
+  ],
+  [
+   "2026-12-20T17:38:32.958615+09:00",
+   "238조 반짝효과 내놔도 반도체 삼전닉스 추가요구 대미흑자"
   ]
  ],
- "last_run": "2026-12-20T17:31:27.959061+09:00",
+ "last_run": "2026-12-20T17:38:41.435785+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
