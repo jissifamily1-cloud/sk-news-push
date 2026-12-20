@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://biz.heraldcorp.com/article/10973139",
-  "https://www.smarttoday.co.kr/ko-kr/articles/114728",
-  "https://www.yna.co.kr/view/AKR20261217167900089?input=1195m",
-  "http://www.weeklytoday.com/news/articleView.html?idxno=805995",
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=907195",
-  "https://www.ajunews.com/view/20261217172355303",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000003656",
-  "https://www.cnbnews.com/news/articleView.html?idxno=1029008",
-  "https://www.edaily.co.kr/News/Read?newsId=04159046645679504&mediaCodeNo=257",
-  "https://biz.sbs.co.kr/article_hub/20000353529?division=NAVER",
   "http://www.whitepaper.co.kr/news/articleView.html?idxno=269851",
   "https://www.eroun.net/news/articleView.html?idxno=99502",
   "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750344.html",
@@ -2999,19 +2989,19 @@
   "https://www.g-enews.com/view.php?ud=20261218150107207027fa31d75c_1",
   "http://www.newsprime.co.kr/news/article.html?no=759959",
   "https://www.news1.kr/entertain/celebrity-topic/6392757",
-  "http://www.ttlnews.com/news/articleView.html?idxno=3173963"
+  "http://www.ttlnews.com/news/articleView.html?idxno=3173963",
+  "https://www.dailian.co.kr/news/view/1729411/?sc=Naver",
+  "https://www.sportschosun.com/baseball/2026-12-20/202612200100115480008891",
+  "https://www.mt.co.kr/stock/2026/12/20/2026122014143354555",
+  "http://www.bizwnews.com/news/articleView.html?idxno=155855",
+  "https://www.edaily.co.kr/News/Read?newsId=01653126645680488&mediaCodeNo=257",
+  "https://www.g-enews.com/view.php?ud=202612201354327424112616b072_1",
+  "http://www.ttlnews.com/news/articleView.html?idxno=3173959",
+  "https://www.sedaily.com/article/20128851",
+  "https://www.news2day.co.kr/article/20261220500034",
+  "https://www.sedaily.com/article/20128846"
  ],
  "seen_titles": [
-  "[증권투데이]메리츠증권,MOUM에트레이딩뷰차트탑재外",
-  "SK이노,SK인천석유화학지분50%비톨에매각…공동경영나선다",
-  "SK이노베이션,SK인천석유화학지분50%비톨에매각…9,185억원확보",
-  "KB운용수장에'미래에셋25년원클럽맨'…내부발탁기조깨고외부수...",
-  "5000피에서1만피까지…지수따라널뛴증권사전망치[2026증시결산]",
-  "청주서부소방서,SK하이닉스지하구화재안전현장확인행정실시",
-  "[속보]\"절반'10조원'임직원보상에쏜다\"…SK하닉,20조원규모2차자...",
-  "AI발메모리가격급등세꺾이나…서버용DDR5현물가격최고점대비4...",
-  "[THEFINANCE]갈피못잡는증시…‘바벨전략’꺼내볼까",
-  "[생생경제]해킹과징금상한50억원→'매출3%'추진…그래도내피해...",
   "제너셈,매출14.05%규모반도체후공정장비공급계약",
   "SK하이닉스,20조원규모2차자사주매입완료…연간목표치까지10조원...",
   "SK이노베이션SK인천석유화학지분50%비톨에매각:9185억확보해재...",
@@ -6001,7 +5991,17 @@
   "마이크론호실적·미중협력에'반도체고점론'한풀꺾이나",
   "\"이익70%감소까지주가선반영\"…삼성전자·하이닉스,과도한공포진...",
   "SSG정동윤,치어리더강지은과열애…같은스킨십사진올렸다",
-  "SK하이닉스,고삼저수지우회방류관로설치…방류량10%줄이고수생태..."
+  "SK하이닉스,고삼저수지우회방류관로설치…방류량10%줄이고수생태...",
+  "‘구자욱떠났고정수빈남았다’우리팀최장수원클럽맨은?",
+  "[공식발표]KS우승이끈'28㎝잠수함'전격호주行…\"한국떠나첫해...",
+  "연말반등모색하는코스피…한국수출·미국물가촉각",
+  "SK네트웍스,글로벌통합물류전문기업'FSKL&S'인수로사업확대박차",
+  "외국인매도에자사주매입으로버틴코스피…새해업종별순환매전망",
+  "SK넥실리스,유럽동박특허침해소송승소…글로벌기술경쟁력입증",
+  "우리은행,국민성장펀드첫참여'해남태양광발전사업'5819억원금융주...",
+  "러트닉까지막판투입한美…무역적자압박에李‘1770억弗투자’강...",
+  "[이태희의JOB채(113)]젠슨황스캔들이던진난제를풀어라…‘불신시...",
+  "LNG부터조선까지투자받을준비도안된美…“원전은부지도못정해”"
  ],
  "recent_sigs": [
   [
@@ -6487,9 +6487,21 @@
   [
    "2026-12-20T14:21:28.252428+09:00",
    "방류량 줄이고 설치 우회 방류관로 SK하이닉스 수생태 고삼저수지"
+  ],
+  [
+   "2026-12-20T14:31:20.387216+09:00",
+   "러트닉까지 막판 압박에 투자 투입한 무역적자 1770억"
+  ],
+  [
+   "2026-12-20T14:31:20.387216+09:00",
+   "스캔들이 난제를 불신 젠슨 풀어라 던진"
+  ],
+  [
+   "2026-12-20T14:31:20.387216+09:00",
+   "정해 부지도 안된 LNG부터 준비도 투자받을 원전은 조선까지"
   ]
  ],
- "last_run": "2026-12-20T14:21:43.383005+09:00",
+ "last_run": "2026-12-20T14:31:31.355720+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
