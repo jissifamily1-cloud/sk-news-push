@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.goodkyung.com/news/articleView.html?idxno=294605",
-  "https://www.thebigdata.co.kr/view.php?ud=2026121717054140130a47484cf8_23",
-  "http://www.joseilbo.com/news/news_read.php?uid=582084&class=10",
-  "https://view.asiae.co.kr/article/2026121717213908031",
-  "http://www.joseilbo.com/news/news_read.php?uid=582085&class=17",
-  "http://www.thevaluenews.co.kr/news/view.php?idx=204527",
-  "https://www.mk.co.kr/article/12236923",
-  "http://www.lak.co.kr/news/boardview.php?id=24576",
-  "https://www.news1.kr/finance/general-stock/6390634",
-  "https://www.bloter.net/news/articleView.html?idxno=681649",
-  "https://www.metroseoul.co.kr/article/20261217500013",
   "http://www.newslock.co.kr/news/articleView.html?idxno=142883",
   "https://www.ziksir.com/news/articleView.html?idxno=157472",
   "https://www.joongang.co.kr/article/25488560",
@@ -2999,20 +2988,20 @@
   "https://www.etnews.com/20261218000333",
   "http://coinreaders.com/280072",
   "https://news.tf.co.kr/read/economy/2403303.htm",
-  "https://www.m-i.kr/news/articleView.html?idxno=2033159"
+  "https://www.m-i.kr/news/articleView.html?idxno=2033159",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16303214",
+  "https://www.edaily.co.kr/News/Read?newsId=01669526645680488&mediaCodeNo=257",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003811",
+  "http://www.segyebiz.com/newsView/20261220506729?OutUrl=naver",
+  "https://www.news1.kr/industry/general-industry/6392784",
+  "https://www.mt.co.kr/world/2026/12/20/2026122013552585565",
+  "https://www.donga.com/news/Economy/article/all/20261220/135231889/1",
+  "https://www.koreaherald.com/article/10975108",
+  "https://www.kgnews.co.kr/news/article.html?no=924488",
+  "https://www.dailian.co.kr/news/view/1729526/?sc=Naver",
+  "https://www.mk.co.kr/article/12238571"
  ],
  "seen_titles": [
-  "[위클리오늘]코스피5153.66마감···美반도체급반등에2.26%상승",
-  "SK이노,비톨에지분절반넘겨…유동성·원유조달'두마리토끼'포석",
-  "SK하이닉스,20조원규모2차자사주매입완료…올해만60조",
-  "AI비서6종써보니…'모두의AI'제휴밖에선챗봇",
-  "SK이노베이션,인천석유화학지분절반매각",
-  "제너셈,SK하이닉스와80억원규모공급계약",
-  "SK이노,인천석화지분50%비톨매각…9185억확보",
-  "SK하이닉스,AI서비스특성별HBM설계플랫폼공개",
-  "SK이노베이션,글로벌에너지공룡비톨과손잡는다…SK인천석유화학공...",
-  "SK이노,SK인천석유화학지분50%비톨에매각…공동경영",
-  "AI토큰값71%떨어졌더니GPU임대료는2배상승…추론이바꾼반도체...",
   "SK이노베이션,인천석유화학지분절반매각…1조원실탄확보",
   "SK이노,비톨과SK인천석유화학공동경영통해글로벌경쟁력↑",
   "코스피,기관9640억순매수에5153.66마감…이틀째상승",
@@ -6001,7 +5990,18 @@
   "[지역데이터센터집적단지활성화지원사업]데이터센터산업지역신성...",
   "[서학개미레이더]삼성·SK하이닉스메모리단가깎자는중국…트럼프...",
   "97주만에꺾인서울아파트값…강남권넘어외곽도'흔들'",
-  "[기자수첩]진짜해양수도되려면"
+  "[기자수첩]진짜해양수도되려면",
+  "제너셈,매출14.05%규모반도체후공정장비공급계약",
+  "尹'무상여론조사'24일대법결론…최태원·노소영재상고심선고",
+  "내년D램가격40%이상오른다…매출첫1조달러돌파예상",
+  "[주간증시전망]숨고른국내증시,이번주연말‘산타랠리’시험대",
+  "SK넥실리스,유럽동박특허소송1심'승소'…솔루스첨단소재'항소'",
+  "\"삼성투자입장료냈더니무역적자청구서받아\"…韓·美향후과제는",
+  "[단독]AI비서빅뱅에…한컴‘AI직원’플랫폼노마디안,1월국내조...",
+  "Lee-Trumpsummit:Renewedmomentum,competingpriorities",
+  "(종합)반도체속도전내건추미애…5개월간방류수갈등조율끝에상...",
+  "\"11거래일간12조매도\"…외국인,내년코스피향방가른다",
+  "장기렌터카규제완화…금융사,시장판흔든다"
  ],
  "recent_sigs": [
   [
@@ -6487,9 +6487,29 @@
   [
    "2026-12-20T14:41:28.495135+09:00",
    "되려면 진짜 해양수도"
+  ],
+  [
+   "2026-12-20T14:51:17.086098+09:00",
+   "국내 노마디안 1월 빅뱅에 플랫폼 비서 직원 AI 한컴"
+  ],
+  [
+   "2026-12-20T14:51:17.086098+09:00",
+   "priorities Renewed Trump momentum summit competing Lee"
+  ],
+  [
+   "2026-12-20T14:51:17.086098+09:00",
+   "끝에 방류수 추미애 내건 반도체 속도전 조율 5개월간 갈등"
+  ],
+  [
+   "2026-12-20T14:51:17.086098+09:00",
+   "가른다 외국인 코스피 향방 12조 11거래일간 매도 내년"
+  ],
+  [
+   "2026-12-20T14:51:17.086098+09:00",
+   "규제 완화 장기렌터카 흔든다 시장 금융사"
   ]
  ],
- "last_run": "2026-12-20T14:41:44.665362+09:00",
+ "last_run": "2026-12-20T14:51:33.591096+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
