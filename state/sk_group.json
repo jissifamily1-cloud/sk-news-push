@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "http://www.finomy.com/news/articleView.html?idxno=270323",
-  "https://www.econovill.com/news/articleView.html?idxno=761331",
   "https://www.etoday.co.kr/news/view/2662385",
   "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612170150&t=NN",
   "http://www.finomy.com/news/articleView.html?idxno=270321",
@@ -2999,11 +2997,11 @@
   "https://www.m-i.kr/news/articleView.html?idxno=2032893",
   "https://biz.sbs.co.kr/article_hub/20000353917?division=NAVER",
   "https://www.edaily.co.kr/News/Read?newsId=01564566645680488&mediaCodeNo=257",
-  "https://www.cbci.co.kr/news/articleView.html?idxno=637891"
+  "https://www.cbci.co.kr/news/articleView.html?idxno=637891",
+  "https://www.pennmike.com/news/articleView.html?idxno=134811",
+  "https://www.hankyung.com/article/2026121893056"
  ],
  "seen_titles": [
-  "자사주에가려진대기업일감몰아주기…박홍배,사익편취규제강화추...",
-  "T-파울선수1위는패리스배스,감독중최다는유도훈감독",
   "SK하이닉스,미국학회에서'AI서비스특성마다맞는메모리기술달라...",
   "코스피,2.26%오른5153.66마감…외국인은10거래일째순매도",
   "SK하이닉스,고객맞춤형HBM개발역량강화",
@@ -6001,7 +5999,9 @@
   "[기획]기업들,대학·협력사연계'기술인력'직접키운다",
   "한국통신속도,일본4배·미국2배…품질안정성은10위",
   "챗GPT·제미나이나란히…삼성원UI등장한'피클'",
-  "원익IPS,급등다음날2.33%하락…증권가수익성개선·투자지속성주..."
+  "원익IPS,급등다음날2.33%하락…증권가수익성개선·투자지속성주...",
+  "[재계핫이슈]마이크론주가급락의3가지비밀…삼전닉스와코스피도...",
+  "외인석달간20조팔았다…연말산타랠리의조건[노정동의어쩌다투..."
  ],
  "recent_sigs": [
   [
@@ -6463,9 +6463,17 @@
   [
    "2026-12-20T13:01:31.662850+09:00",
    "증권가 수익성 지속성 급등 투자 다음 개선 원익IPS 하락"
+  ],
+  [
+   "2026-12-20T13:11:22.413583+09:00",
+   "주가 마이크론 삼전닉스와 비밀 코스피도 3가지 급락의"
+  ],
+  [
+   "2026-12-20T13:11:22.413583+09:00",
+   "팔았다 산타랠리의 외인 어쩌다 20조 조건 연말 노정동의 달간"
   ]
  ],
- "last_run": "2026-12-20T13:01:55.335701+09:00",
+ "last_run": "2026-12-20T13:11:30.647601+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
