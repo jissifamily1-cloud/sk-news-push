@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741611",
-  "https://www.sentv.co.kr/article/view/sentv202612170196",
-  "https://biz.heraldcorp.com/article/10973003",
-  "https://www.thepowernews.co.kr/view.php?ud=202612171627169733de3f0aa1be_7",
-  "https://www.news1.kr/finance/market-exr/6390543",
-  "https://www.busan.com/view/busan/view.php?code=2026121713091080582",
-  "https://www.thelec.kr/news/articleView.html?idxno=66999",
-  "https://www.kmib.co.kr/article/20261215501469",
-  "https://magazine.hankyung.com/business/article/202612101104b",
   "https://www.hankyung.com/article/202612074285O",
   "https://www.joongang.co.kr/article/25485540",
   "https://www.mk.co.kr/article/12226927",
@@ -2999,18 +2990,18 @@
   "https://www.ggilbo.com/news/articleView.html?idxno=1200562",
   "https://www.ggilbo.com/news/articleView.html?idxno=1200523",
   "https://www.joongang.co.kr/article/25489106",
-  "https://www.segye.com/newsView/20261220503615?OutUrl=naver"
+  "https://www.segye.com/newsView/20261220503615?OutUrl=naver",
+  "http://www.ftoday.co.kr/news/articleView.html?idxno=372453",
+  "https://www.edaily.co.kr/News/Read?newsId=01394006645680488&mediaCodeNo=257",
+  "https://www.m-i.kr/news/articleView.html?idxno=2033151",
+  "https://www.news1.kr/finance/bank/6392676",
+  "http://www.smedaily.co.kr/news/articleView.html?idxno=367759",
+  "https://www.startuptoday.co.kr/news/articleView.html?idxno=822435",
+  "https://news.bizwatch.co.kr/article/mobile/2026/12/18/0017",
+  "http://www.4th.kr/news/articleView.html?idxno=2124534",
+  "https://www.ajunews.com/view/20261220103809735"
  ],
  "seen_titles": [
-  "코스피,美반도체주급등에2.26%상승…5100선회복",
-  "SK하이닉스,AI서비스마다다른메모리수요…‘맞춤형HBM’설계나선...",
-  "[단독]삼성전자,3년간멈춘'낸드검사장비'대규모투자재개",
-  "코스피,美기술주반등에2.26%↑…5,150선'회복'",
-  "AI반도체드림버스,'2026년전국진로교육성과공유회'참가",
-  "[2026반도체결산]AI열풍에반도체초호황…HBM4세대교체본격화",
-  "[뉴스워커_한국투자증권]삼성전자·SK하이닉스등ELW236종목신규상...",
-  "오세훈“권력에굴종하는AI는용납할수없다”…‘모두의AI’편향성...",
-  "삼전·닉스가끌고기관이밀었다…코스피5100선회복(종합)",
   "[마감시황]코스피,기관매수에2.26%상승...5100선회복",
   "기관'사자'반도체株'훈풍'⋯코스피'5150선'탈환",
   "[이슈플러스]법인세71조중58%가'삼전닉스'…세수쏠림심화",
@@ -6001,7 +5992,16 @@
   "'감곡을전력반도체특화단지로'···음성군,충북반도체클러스터...",
   "충북지자체-반도체선도기업,'충북반도체클러스터지정'본격시동",
   "내린다던D램가격,내년41%뛴다…“매출첫1조달러돌파”",
-  "영진전문대‘주문식교육’통했다…10년간대기업3788명·해외1043명..."
+  "영진전문대‘주문식교육’통했다…10년간대기업3788명·해외1043명...",
+  "D램가격전망다시높였다…다음해평균판매가41%상승전망",
+  "“무조건적AI투자시대끝…韓,종목선별적접근필요”",
+  "내년D램값41%'껑충'…시장규모첫1조달러돌파전망",
+  "우리은행,국내최대해남태양광'5819억'금융주선…하이닉스전력공...",
+  "D램시장1조달러시대열린다",
+  "[오경이뽑은증권10대이슈]9000피축포,1.6조과징금찬물…'천당과...",
+  "[챗ICT]5G상용화7년인데…'순수5G'뭐길래",
+  "AI가대신쇼핑·결제…카드업계시장선점경쟁",
+  "AI우려에대형주'주춤'…중소형주로옮겨가는투심"
  ],
  "recent_sigs": [
   [
@@ -6383,9 +6383,25 @@
   [
    "2026-12-20T10:51:18.536316+09:00",
    "영진전문대 대기업 10년간 1043명 3788명 해외 주문식교육 통했다"
+  ],
+  [
+   "2026-12-20T11:01:34.449945+09:00",
+   "찬물 천당과 9000피 6조 축포 과징금"
+  ],
+  [
+   "2026-12-20T11:01:34.449945+09:00",
+   "7년인데 5G 순수 뭐길래 상용화"
+  ],
+  [
+   "2026-12-20T11:01:34.449945+09:00",
+   "경쟁 시장 대신 카드업계 선점 AI가 결제 쇼핑"
+  ],
+  [
+   "2026-12-20T11:01:34.449945+09:00",
+   "AI 옮겨가는 대형주 주춤 우려에 중소형주로 투심"
   ]
  ],
- "last_run": "2026-12-20T10:51:24.234019+09:00",
+ "last_run": "2026-12-20T11:01:48.095271+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
