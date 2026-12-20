@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.press9.kr/news/articleView.html?idxno=90428",
-  "https://www.wikileaks-kr.org/news/articleView.html?idxno=196503",
-  "http://www.yonhapnewstv.co.kr/news/MYH20261217165627EXE",
-  "https://www.khan.co.kr/article/202612171656001",
-  "https://www.joongangenews.com/news/articleView.html?idxno=571932",
-  "https://biz.heraldcorp.com/article/10973087",
-  "https://www.edaily.co.kr/News/Read?newsId=04004886645679504&mediaCodeNo=257",
-  "https://www.news1.kr/local/daegu-gyeongbuk/6390659",
   "https://www.ddaily.co.kr/page/view/2026121716390548838",
   "https://www.mediawatch.kr/news/article.html?no=262173",
   "https://news.dealsitetv.com/articles/180195",
@@ -2999,17 +2991,17 @@
   "https://www.etnews.com/20261220000035",
   "https://www.viva100.com/article/20261219500267",
   "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005987834",
-  "https://www.viva100.com/article/20261220500283"
+  "https://www.viva100.com/article/20261220500283",
+  "https://www.newsen.com/news_view.php?uid=202612201222366710",
+  "https://view.asiae.co.kr/article/2026122012261681232",
+  "https://www.thepublic.kr/news/articleView.html?idxno=332343",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=896325",
+  "https://www.wikitree.co.kr/articles/1184781",
+  "https://www.edaily.co.kr/News/Read?newsId=01548166645680488&mediaCodeNo=257",
+  "https://www.edaily.co.kr/News/Read?newsId=01544886645680488&mediaCodeNo=257",
+  "https://www.jemin.com/news/articleView.html?idxno=853523"
  ],
  "seen_titles": [
-  "한미글로벌,美오택지분510억원에매각…SMR·에너지신사업실탄확...",
-  "SK텔레콤,해킹사태이후'해킹·유심'관심도70%↓...부정비율24.6%→...",
-  "'몸값5조'리벨리온…SKT·KT'꿩먹고알먹고'",
-  "해외로갈AI수요잡는다···SKT,15GW데이터센터의경제학",
-  "삼전·닉스강세에코스피반등…외국인은계속팔자?[증시인사이트]",
-  "아시아바이오헬스패권경쟁…한국기업어디에서있나",
-  "삼성전자만달리보는'2028년범용D램가격',황상준'예측오류'땐수...",
-  "황상준삼성전자사장,메모리개발전면에…첫시험대는HBM4E",
   "[바이오마감브리핑]신약개발주중심선별반등…큐리언트13.7%↑·퓨쳐...",
   "“먼저힘든게낫단다”KT김선형이전체1순위이동근에게전한특별...",
   "코스피12조던진외국인,삼성화재는9일내리담았다…삼전ㆍSK하닉은...",
@@ -6001,7 +5993,15 @@
   "[에이전틱AI커넥트]미소정보기술·오브젠·신한카드·티냅스,에이전...",
   "[주간증시전망]성탄절앞둔코스피…美물가·외국인반도체주매매주...",
   "맥쿼리\"삼전닉스주가는싸졌지만…무조건적인AI투자는경계해야\"",
-  "우리은행,국민성장펀드첫태양광사업금융주선…5819억규모"
+  "우리은행,국민성장펀드첫태양광사업금융주선…5819억규모",
+  "“야구선수♥치어리더커플탄생”정동윤강지은,동시에‘럽스타’...",
+  "SK넥실리스,유럽동박특허침해소송승소…솔루스첨단소재\"항소추진...",
+  "[울산규탄대회]이진숙\"162조중50~60조가대통령호주머니속으로\"...",
+  "'KBL역대최다트리플더블'...여전히진화하는자밀워니",
+  "진중권이이대통령에게날린독설...이보다수위가높을순없다",
+  "솔루스첨단소재,SK넥실리스와유럽특허소송서일부패소…\"항소추진...",
+  "KLPGA챔피언이모였다...선수들의‘제2의전성기’만드는'엘스피릿'...",
+  "주유소기름값31주연속하락…전국휘발유평균1,833.5원"
  ],
  "recent_sigs": [
   [
@@ -6399,9 +6399,33 @@
   [
    "2026-12-20T12:11:15.322558+09:00",
    "미소정보기술 에이전 오브젠 신한카드 티냅스"
+  ],
+  [
+   "2026-12-20T12:31:16.910635+09:00",
+   "이진숙 호주머니 60조가 속으로 162조 대통령"
+  ],
+  [
+   "2026-12-20T12:31:16.910635+09:00",
+   "여전히 진화하는 트리플더블 역대 자밀 KBL 워니 최다"
+  ],
+  [
+   "2026-12-20T12:31:16.910635+09:00",
+   "수위가 이보다 독설 없다 높을 날린 진중권이 대통령에게"
+  ],
+  [
+   "2026-12-20T12:31:16.910635+09:00",
+   "일부 솔루스첨단소재 특허소송서 항소 패소 SK넥실리스와 유럽"
+  ],
+  [
+   "2026-12-20T12:31:16.910635+09:00",
+   "만드는 KLPGA 선수들의 챔피언이 전성기 엘스피릿 모였다 제2의"
+  ],
+  [
+   "2026-12-20T12:31:16.910635+09:00",
+   "기름값 5원 휘발유 31주 하락 연속 주유소 평균 전국"
   ]
  ],
- "last_run": "2026-12-20T12:21:30.716063+09:00",
+ "last_run": "2026-12-20T12:31:35.723844+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
