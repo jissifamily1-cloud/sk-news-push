@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.edaily.co.kr/News/Read?newsId=01669526645676880&mediaCodeNo=257",
-  "https://www.sidae.com/article/2026120813231354958",
-  "http://www.inews24.com/view/2034495",
-  "https://www.chosun.com/economy/industry-company/2026/12/09/SSPN5U4WTJD2BPAECBKSVYGVBY/",
-  "https://www.idaegu.co.kr/news/articleView.html?idxno=567781",
-  "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093553",
   "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723518",
   "https://news.skbroadband.com/news/articleView.html?idxno=245429",
   "https://www.sidae.com/article/2026120711490770895",
@@ -2999,15 +2993,15 @@
   "https://www.sidae.com/article/2026122011174878960",
   "https://www.apsk.co.kr/news/articleView.html?idxno=541381",
   "http://www.4th.kr/news/articleView.html?idxno=2124541",
-  "https://www.newsis.com/view/NISX20261218_0003915160"
+  "https://www.newsis.com/view/NISX20261218_0003915160",
+  "https://biz.chosun.com/international/international_general/2026/12/21/OEZYCI6SERC7DDGMAUI6VDRMC4/",
+  "https://biz.sbs.co.kr/article_hub/20000353961?division=NAVER",
+  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612181739522210008",
+  "https://www.consumernews.co.kr/news/articleView.html?idxno=770908",
+  "https://www.news1.kr/finance/market-exr/6392881",
+  "http://www.inews24.com/view/9990126"
  ],
  "seen_titles": [
-  "12월9일주식시장주요공시",
-  "충북수출400억달러시대이끈주역들한자리에",
-  "63회무역의날,충북수출기업과무역인'화합의장'",
-  "미국방수권법안에한미전작권전환‘의회감독강화’담겼다",
-  "‘중국반도체규제’3법담은미국방수권법…삼성·SK중국공장은예...",
-  "국내30대그룹기술·연구임원10년간50%증가…영업·마케팅은감소",
   "삼성전자,공장순찰·선박용접현장에로봇실증…5G네트워크활용",
   "[SK역할추적]②최윤정그룹R&D지원·황용민AI사업…조동연독자...",
   "[SK역할추적]①최태원글로벌AI협력·추형욱동남아사업…장용호...",
@@ -6001,7 +5995,13 @@
   "연말에더커지는코스닥기대감",
   "내년의약품특허84개만료…놀텍·듀비에·입랜스후발약시장열린다",
   "[4th리포트]AI가스스로AI를개발하는시대…인간의통제권은어디까...",
-  "가벼워진AI로봇,비결은기지국…\"K-피지컬AI패키지로승부걸어야\""
+  "가벼워진AI로봇,비결은기지국…\"K-피지컬AI패키지로승부걸어야\"",
+  "美상원,‘中첨단AI칩수출통제법’만장일치통과",
+  "HBM보다효자된범용D램…삼성전자영업익70%차지전망",
+  "[2026년을빛낸건축사사무소]AA아키그룹건축사사무소",
+  "[2026결산-유통]\"개인정보털리고짝퉁에당했는데상담은먹통\"…유...",
+  "'삼전닉스'와울고웃은ETF…반년만에132조줄어400조턱걸이",
+  "삼성·SK가반도체찍어낼때…일본소재공장도증설러시"
  ],
  "recent_sigs": [
   [
@@ -6107,9 +6107,25 @@
   [
    "2026-12-21T06:21:17.271414+09:00",
    "피지컬 AI 로봇 걸어야 가벼워진 비결은 패키지로 기지국 승부"
+  ],
+  [
+   "2026-12-21T06:31:19.604160+09:00",
+   "AA아키그룹건축사사무소"
+  ],
+  [
+   "2026-12-21T06:31:19.604160+09:00",
+   "상담은 개인 당했는데 정보 먹통 털리고 짝퉁에"
+  ],
+  [
+   "2026-12-21T06:31:19.604160+09:00",
+   "웃은 만에 줄어 삼전닉스 턱걸이 400조 반년 울고 132조 ETF"
+  ],
+  [
+   "2026-12-21T06:31:19.604160+09:00",
+   "찍어낼 삼성 반도체 소재공장도 증설러시 일본 SK가"
   ]
  ],
- "last_run": "2026-12-21T06:21:38.535199+09:00",
+ "last_run": "2026-12-21T06:31:33.949857+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
