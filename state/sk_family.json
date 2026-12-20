@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://kpenews.com/View.aspx?No=4344316",
-  "https://www.newsis.com/view/NISX20261204_0003896752",
-  "https://hbnpress.com/news/view/1065588092134293",
   "https://www.yna.co.kr/view/AKR20261204171200007?input=1195m",
   "https://www.ebn.co.kr/news/articleView.html?idxno=1734007",
   "https://www.topstarnews.net/news/articleView.html?idxno=16293602",
@@ -2999,12 +2996,12 @@
   "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612171352392760107141",
   "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612171507027680108164",
   "https://www.greened.kr/news/articleView.html?idxno=358037",
-  "https://www.ngonews.kr/news/articleView.html?idxno=246595"
+  "https://www.ngonews.kr/news/articleView.html?idxno=246595",
+  "https://monthly.chosun.com/news/articleView.html?idxno=72375",
+  "https://www.bloter.net/news/articleView.html?idxno=681796",
+  "https://www.seoulfn.com/news/articleView.html?idxno=645986"
  ],
  "seen_titles": [
-  "경남대영문학술지'AsianPerspective',창간50주년···글로벌지역...",
-  "롯데신유열·SK최윤정,바이오사업성과업고그룹내위상'쑥쑥'",
-  "日언론\"韓은한일경제공동체주창하는데…뒤쳐진日,각오시험대\"",
   "노소영전남광주시의원\"효천지구매립장·SRF지원금배분불평등심각...",
   "노소영의원\"효천지구매립장공정하게운영해야\"",
   "용주골'해체'내세운파주시…폐쇄지연에커지는시민불안",
@@ -6001,7 +5998,10 @@
   "[더벨][2027SK프리뷰]최태원SK회장의'AI플라이휠'…반도체서서비...",
   "[더벨][SKAI플라이휠전략]반도체부터전력까지,최태원의'데이터센...",
   "'G90시대'저물고'GV90'뜬다…이재용'1호계약'으로본재계'회장님...",
-  "'교실밖교육자원활용길열린다'…학교·청소년시설협력'제도화'"
+  "'교실밖교육자원활용길열린다'…학교·청소년시설협력'제도화'",
+  "[뉴스의인물]신현송한국은행총재,\"집무실에호미한자루…2027년에...",
+  "[디깅노트]최태원의철학과최창원의약속",
+  "[202610대뉴스]수출1조달러시대···반도체호황에가려진양극화"
  ],
  "recent_sigs": [
   [
@@ -6031,9 +6031,17 @@
   [
    "2026-12-21T08:00:42.287343+09:00",
    "뜬다 저물고 1호 계약 재계 G90 회장님 시대 으로 GV90 이재용"
+  ],
+  [
+   "2026-12-21T08:20:22.088515+09:00",
+   "최창원의 최태원의 철학과 약속"
+  ],
+  [
+   "2026-12-21T08:20:22.088515+09:00",
+   "양극화 가려진 1조달러 반도체 호황에 시대 수출"
   ]
  ],
- "last_run": "2026-12-21T08:10:29.950559+09:00",
+ "last_run": "2026-12-21T08:20:37.385704+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
