@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "http://www.newstomato.com/ReadNews.aspx?no=1324645&inflow=N",
-  "https://www.polinews.co.kr/news/articleView.html?idxno=751033",
-  "https://www.kbmaeil.com/article/20261217500728",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515361",
-  "https://www.bigtanews.co.kr/article/view/big202612170008",
-  "https://www.insightkorea.co.kr/news/articleView.html?idxno=261632",
-  "https://www.socialvalue.kr/news/view/1065598558140558",
-  "https://www.yna.co.kr/view/AKR20261217158400003?input=1195m",
-  "https://www.seoulfn.com/news/articleView.html?idxno=646122",
-  "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505700",
-  "https://www.pointdaily.co.kr/news/articleView.html?idxno=330431",
   "https://www.hankookilbo.com/news/article/A2026121713190000071?did=NA",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515362",
   "https://www.news1.kr/industry/sb-founded/6390633",
@@ -2999,20 +2988,20 @@
   "https://view.asiae.co.kr/article/2026122010413653713",
   "https://www.mt.co.kr/stock/2026/12/20/2026122011381416603",
   "http://www.jndn.com/article.php?aid=1797734548445245093",
-  "https://www.koreaherald.com/article/10975030"
+  "https://www.koreaherald.com/article/10975030",
+  "https://www.sentv.co.kr/article/view/sentv202612200022",
+  "https://www.hankookilbo.com/news/article/A2026122010260002147?did=NA",
+  "https://www.g-enews.com/view.php?ud=20261218154500321923c501012_1",
+  "https://www.thebigdata.co.kr/view.php?ud=202612200942077849d0a8833aad_23",
+  "https://www.koreaittimes.com/news/articleView.html?idxno=160345",
+  "https://www.joongangenews.com/news/articleView.html?idxno=571846",
+  "https://www.news2day.co.kr/article/20261220500032",
+  "https://www.m-i.kr/news/articleView.html?idxno=2032656",
+  "https://www.fnnews.com/news/202612200859370477",
+  "https://www.bigtanews.co.kr/article/view/big202612200006",
+  "https://www.kukinews.com/article/view/kuk202612200013?mtm_campaign=naver"
  ],
  "seen_titles": [
-  "[공시Pick]SK,8.9조원자사주소각기대에애프터마켓서도강세",
-  "K바이오,JP모건헬스케어총출동…수주·기술이전넘어사업화승부",
-  "﻿AI데이터센터는전력·냉각·기계설비복합인프라···건설·IT업계...",
-  "[포커스]최태원회장의헤어질결심",
-  "기업이꼭알아야할2027UX·UI트렌드3선",
-  "전남광주통합특별시의회더불어민주당,송영길국회의원초청특강개최",
-  "“복수는이렇게”노소영에쏟아진찬사…‘1조3800억사회기부설’...",
-  "똑같이벌어도영업익달라지는IFRS18에바빠진재계…대기업성과급...",
-  "계열사넘어그룹사령탑으로…80·90년대생오너전면에[스페셜리포트...",
-  "SK쉴더스,올해주요보안사고190건분석···공급망침해최다",
-  "SK하이닉스·SK인텔릭스,차세대HBM'STCO'플랫폼IEDM2026서공개·'나...",
   "제약·바이오업계,AI전환속도···조직개편·경영체계재정비",
   "SK온,ESS공급물량823MW로확대···화재안전성앞세워사업다각화",
   "코스피,미국기술주훈풍에2%대상승…5100선회복",
@@ -6001,7 +5990,18 @@
   "정진욱,민주당국감우수의원3년연속선정",
   "늘어난실적에배당도커진다...연말배당투자기대감'솔솔'",
   "정진욱,3년연속더불어민주당국정감사우수의원선정",
-  "SKchiefwantsthestatetosharetheriskofa$1trillionAIbet"
+  "SKchiefwantsthestatetosharetheriskofa$1trillionAIbet",
+  "D램현물가하락에도…내년가격상승률전망32%→41%",
+  "조희대측답변서제출…최태원·노소영재산분할결론[금주재판]",
+  "[주간증시전망]'산타랠리'시험대오른코스피…한국수출·美PCE주목",
+  "삼성전자,11월'D램'관심도SK하이닉스에앞서...상승률은SK하이닉스...",
+  "우리은행,5819억원해남태양광사업금융주선…국민성장펀드첫태양...",
+  "[주간재계나침반]삼성전자,美반도체181조승부수…현대차정의선...",
+  "5,150선되찾은코스피...美물가지표·AI규제변수주목",
+  "[기획]수출절반이반도체…'한쪽엔진'에의존하는한국경제",
+  "[부고]정성두씨(검사,금융위원회자본시장조사단파견)부친상",
+  "[쇼츠뉴스]뉴욕은달렸는데코스피는왜덜올랐나",
+  "‘박광순9골’SK호크스,충남도청꺾고3승…선두탈환[핸드볼H리그..."
  ],
  "recent_sigs": [
   [
@@ -6443,9 +6443,33 @@
   [
    "2026-12-20T11:51:15.281916+09:00",
    "of risk the AI chief bet wants share state trillion to"
+  ],
+  [
+   "2026-12-20T12:01:22.324032+09:00",
+   "정의선 현대차 반도체 승부수 181조 삼성전자"
+  ],
+  [
+   "2026-12-20T12:01:22.324032+09:00",
+   "규제 물가지표 변수 150선 주목 되찾은 AI 코스피"
+  ],
+  [
+   "2026-12-20T12:01:22.324032+09:00",
+   "한국경제 엔진 의존하는 반도체 수출 절반이 한쪽"
+  ],
+  [
+   "2026-12-20T12:01:22.324032+09:00",
+   "부친상 검사 자본시장조사단 정성두씨 파견 금융위원회"
+  ],
+  [
+   "2026-12-20T12:01:22.324032+09:00",
+   "뉴욕은 올랐나 코스피는 달렸는데"
+  ],
+  [
+   "2026-12-20T12:01:22.324032+09:00",
+   "탈환 핸드볼 9골 SK호크스 충남도청 꺾고 선두 3승 박광순 H리그"
   ]
  ],
- "last_run": "2026-12-20T11:51:26.378954+09:00",
+ "last_run": "2026-12-20T12:01:41.789480+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
