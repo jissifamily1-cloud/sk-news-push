@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.thepublic.kr/news/articleView.html?idxno=329882",
-  "https://www.the-pr.co.kr/news/articleView.html?idxno=63625",
-  "https://biz.heraldcorp.com/article/10959034",
   "https://www.webeconomy.co.kr/news/articleView.html?idxno=2402338",
   "https://www.smarttoday.co.kr/ko-kr/articles/114327",
   "http://www.newsbrite.net/news/articleView.html?idxno=201927",
@@ -2999,12 +2996,12 @@
   "https://www.sedaily.com/article/20128817",
   "https://www.yeongnam.com/web/view.php?key=20261220029487631",
   "https://view.asiae.co.kr/article/2026122010413653713",
-  "http://www.jndn.com/article.php?aid=1797734548445245093"
+  "http://www.jndn.com/article.php?aid=1797734548445245093",
+  "http://www.kjdaily.com/article.php?aid=1797735568695846054",
+  "https://www.hankookilbo.com/news/article/A2026122010260002147?did=NA",
+  "https://www.inthenews.co.kr/news/article.html?no=96119"
  ],
  "seen_titles": [
-  "SK그룹-SK하이닉스,2027년조직개편및임원인사시행",
-  "[의정부소식]의정부시,'크리스마스마켓'·문화공연개최외",
-  "최태원장녀,SK컨트롤타워합류…오너3세경영보폭확대",
   "SK최윤정부터롯데신유열까지…연말인사서경영전면에나선오너3·...",
   "[메가C레벨분석]SK최윤정·롯데신유열닮은꼴경영행보…오너3세,...",
   "‘위헌·이해충돌’논란이임성…‘직원심야소집’물의이해욱[금주...",
@@ -6001,7 +5998,10 @@
   "최태원·노소영11년분쟁…24일재산분할대법판단나온다",
   "[주말풍경]아이들은웃고선생님은눈물을훔쳤다…52년역사울릉도...",
   "정진욱,민주당국감우수의원3년연속선정",
-  "정진욱,3년연속더불어민주당국정감사우수의원선정"
+  "정진욱,3년연속더불어민주당국정감사우수의원선정",
+  "정진욱,“3년연속민주당국정감사우수의원선정”",
+  "조희대측답변서제출…최태원·노소영재산분할결론[금주재판]",
+  "[주간AI노트]첫발뗀‘모두의AI’의성장통…AI주권확보의첫걸음..."
  ],
  "recent_sigs": [
   [
@@ -6043,9 +6043,13 @@
   [
    "2026-12-20T11:50:18.684735+09:00",
    "정진욱 연속 더불어민주당 우수의원 3년 국정감사 선정"
+  ],
+  [
+   "2026-12-20T12:10:16.659246+09:00",
+   "첫걸음 성장통 주권 AI 확보의 모두의 첫발"
   ]
  ],
- "last_run": "2026-12-20T12:00:34.202807+09:00",
+ "last_run": "2026-12-20T12:10:30.515104+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
