@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.kwnews.co.kr/article/20261217501978",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000003678",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=307519",
-  "https://www.businesskorea.co.kr/news/articleView.html?idxno=284075",
-  "http://www.econonews.co.kr/news/articleView.html?idxno=448828",
-  "https://www.cnbnews.com/news/articleView.html?idxno=1029022",
-  "https://www.edaily.co.kr/News/Read?newsId=04729766645679504&mediaCodeNo=257",
   "https://news.tvchosun.com/site/data/html_dir/2026/12/17/2026121790271.html",
   "https://zdnet.co.kr/view/?no=20261217213508",
   "http://coinreaders.com/279491",
@@ -2999,16 +2992,16 @@
   "http://www.rookie.co.kr/news/articleView.html?idxno=132850",
   "https://www.kukinews.com/article/view/kuk202612200042?mtm_campaign=naver",
   "https://www.newspim.com/news/view/20261220000185",
-  "https://www.lcnews.co.kr/news/articleView.html?idxno=213386"
+  "https://www.lcnews.co.kr/news/articleView.html?idxno=213386",
+  "https://m.sports.naver.com/basketball/article/065/0000306564",
+  "https://www.starnewskorea.com/sports/2026/12/20/2026122018024685072",
+  "https://m.sports.naver.com/general/article/065/0000306562",
+  "https://www.chosun.com/sports/basketball/2026/12/20/XK6OAHBGQFGLHBHINPD5CT6RMA/",
+  "https://basketkorea.com/news/newsview.php?ncode=1065608605257420",
+  "http://www.rookie.co.kr/news/articleView.html?idxno=132852",
+  "https://www.pennmike.com/news/articleView.html?idxno=134833"
  ],
  "seen_titles": [
-  "U.S.,EURaiseAutoTradeBarriers",
-  "SK이노베이션,비톨에SK인천석유화학지분50%매각…\"공동경영추진\"",
-  "삼성전자두고엇갈린외인·기관…기관은7,725억원샀다",
-  "SKHynixCEODefiesMemoryPeakFears:FixedPricesHoldFirm",
-  "SKInnovationdraws$680mil.investmentfromVitol,sellsstakeinpet",
-  "[12월18일자]비즈니스포스트아침의주요기사",
-  "[BK리뷰]‘엘런슨결승점퍼’DB,현대모비스에역전승…LG와공동...",
   "35조원흑자가적자로…SK스퀘어·LG·GS영업이익93%증발",
   "[증권픽]한국투자증권,ELW236종목신규상장외",
   "유메타랩,운세산업에AI기술접목…‘호리AI’출시10개월만에매출...",
@@ -6001,29 +5994,16 @@
   "17점차뒤집었지만결국패배,소노손창환감독\"뒷심이부족했다\"",
   "과열된경기양상에쓴소리…SK안영준“판정제대로나오면선수들도...",
   "[AI그래픽]20일KBL소노-SK전기록,SK리바운드11개우위",
-  "신한카드,AI에이전트결제생태계조성공로로과기부총리표창"
+  "신한카드,AI에이전트결제생태계조성공로로과기부총리표창",
+  "17점차뒤집힐뻔한SK,전희철감독\"아쉽지만리드되찾아온선수들...",
+  "삼성드디어5연패탈출,공교롭게도선두정관장은3연패...다시0.5G차...",
+  "[JB화보]서울SK접전승,고양소노에72-69로승리",
+  "삼성,KT잡고5연패사슬끊었다",
+  "[BK플레이어]‘라이벌전앞두고의지활활’안영준,“삼성에꼭이...",
+  "\"(고)찬유가좋은모습을보여줬다\"승부처에서적극적으로나선신인을...",
+  "\"국정농단사건에허위계약서제출\"변희재SKT명예훼손사건선고,내..."
  ],
  "recent_sigs": [
-  [
-   "2026-12-20T13:21:32.025888+09:00",
-   "전력반도체 음성군 특화단지 육성 시동 감곡"
-  ],
-  [
-   "2026-12-20T13:21:32.025888+09:00",
-   "신한카드 우리은행"
-  ],
-  [
-   "2026-12-20T13:31:15.690602+09:00",
-   "삼성 텍사스서 TSMC 예고 2나노 대전"
-  ],
-  [
-   "2026-12-20T13:31:15.690602+09:00",
-   "이웃사랑 가득 곳곳 온기 충주"
-  ],
-  [
-   "2026-12-20T13:31:15.690602+09:00",
-   "존재감 해외비중 하락장에 ETF서도 반도체"
-  ],
   [
    "2026-12-20T13:41:18.319306+09:00",
    "제안 정책 반영 대통령상 시민 활성화 아이디어 평가"
@@ -6543,9 +6523,21 @@
   [
    "2026-12-20T19:21:14.024846+09:00",
    "신한카드 과기부총리 조성 에이전트 AI 결제 공로로 표창 생태계"
+  ],
+  [
+   "2026-12-20T19:31:59.679682+09:00",
+   "안영준 삼성에 앞두고 라이벌전 의지 활활"
+  ],
+  [
+   "2026-12-20T19:31:59.679682+09:00",
+   "보여줬다 찬유가 신인을 승부처에서 나선 모습을 적극적으로 좋은"
+  ],
+  [
+   "2026-12-20T19:31:59.679682+09:00",
+   "선고 SKT 변희재 허위 국정농단 계약서 사건 사건에 명예훼손 제출"
   ]
  ],
- "last_run": "2026-12-20T19:21:25.650832+09:00",
+ "last_run": "2026-12-20T19:32:11.847959+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
