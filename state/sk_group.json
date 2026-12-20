@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://en.yna.co.kr/view/AEN20261217008200320?input=2106m",
-  "https://www.topstarnews.net/news/articleView.html?idxno=16303149",
-  "https://www.edaily.co.kr/News/Read?newsId=03772006645679504&mediaCodeNo=257",
-  "https://www.sportsseoul.com/news/read/1657322",
-  "http://www.osen.co.kr/article/G1112924600",
   "https://sports.khan.co.kr/article/202612171621003?pt=nv",
   "https://www.goodkyung.com/news/articleView.html?idxno=294597",
   "http://www.newsprime.co.kr/news/article.html?no=759709",
@@ -2999,14 +2994,14 @@
   "https://weekly.hankooki.com/news/articleView.html?idxno=7199481",
   "https://news.bbsi.co.kr/news/articleView.html?idxno=4125977",
   "https://www.chosun.com/economy/stock-finance/2026/12/20/XEWIXLNXURA2TMAUMFWUZCSSNE/",
-  "https://www.fnnews.com/news/202612180852588183"
+  "https://www.fnnews.com/news/202612180852588183",
+  "https://www.straightnews.co.kr/news/articleView.html?idxno=318124",
+  "https://www.hankyung.com/article/2026122008027",
+  "https://www.ekn.kr/web/view.php?key=20261220023155679",
+  "https://www.fnnews.com/news/202612201013398269",
+  "https://www.mk.co.kr/article/12238502"
  ],
  "seen_titles": [
-  "SK하이닉스,차세대HBM메모리구조연구공개",
-  "코스피,3거래일만에5100선회복…코스닥은740선복귀",
-  "[마감]美반도체훈풍에코스피2%상승…경계감여전",
-  "이상일용인시장,처인구도로망확충속도…국도·국지도4개사업계획...",
-  "코스피,美반도체강세에상승…5150선마감",
   "코스피,2%대올라5,100대회복...삼전·닉스2∼4%대상승",
   "삼성전자,美반도체에130조더쏟는다…D램은지키고AI반도체승부수",
   "코스피,2%대올라5150선회복…기관매수에반도체강세",
@@ -6001,7 +5996,12 @@
   "신현송의물가전쟁…韓·美'금리'더오르나",
   "대법원장탄핵심판다음주본격화",
   "美펀드환전에원화만유독약세...상반기반도체차익이연말청구서...",
-  "개교50주년영진전문대,교육경쟁력지속강화"
+  "개교50주년영진전문대,교육경쟁력지속강화",
+  "AI투자살아나도금리부담…연말증시'성장과긴축'사이",
+  "D램시장첫1조달러시대열린다…\"삼전닉스돈쓸어담을것\"[분석+]",
+  "“삼전닉스떨어질때샀는데”…AI株폭락에속수무책[머니+]",
+  "삼성·SK가쏟아부은'자사주89조'...그래서코스피언제오르나",
+  "코스피죽쑤는데금융·전력·조선내달리는이유"
  ],
  "recent_sigs": [
   [
@@ -6351,9 +6351,21 @@
   [
    "2026-12-20T10:11:40.640210+09:00",
    "50주년 개교 강화 영진전문대 지속 교육 경쟁력"
+  ],
+  [
+   "2026-12-20T10:21:20.289089+09:00",
+   "샀는데 AI 폭락에 속수무책 떨어질 삼전닉스"
+  ],
+  [
+   "2026-12-20T10:21:20.289089+09:00",
+   "자사주 오르나 SK가 언제 코스피 89조 그래서 삼성 쏟아부은"
+  ],
+  [
+   "2026-12-20T10:21:20.289089+09:00",
+   "전력 이유 내달리는 코스피 조선 금융 죽쑤는데"
   ]
  ],
- "last_run": "2026-12-20T10:11:54.017628+09:00",
+ "last_run": "2026-12-20T10:21:32.054112+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
