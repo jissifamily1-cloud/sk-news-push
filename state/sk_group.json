@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://view.asiae.co.kr/article/2026121719053755058",
-  "https://www.lawissue.co.kr/view.php?ud=202612171901083294204ead0791_12",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515447",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515450",
-  "https://econotimes.com/SK-Hynix-Contract-Prices-Did-Not-Fall-as-DRAM-NAND-Spot-Prices-Declined-1787626",
-  "https://www.etnews.com/20261216000065",
-  "https://www.mt.co.kr/industry/2026/12/17/2026121718174524478",
   "https://www.gukjenews.com/news/articleView.html?idxno=3785591",
   "https://ent.sbs.co.kr/news/article.do?article_id=E10010326085&plink=ORI&cooper=NAVER",
   "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261218.22015005789",
@@ -2999,16 +2992,16 @@
   "https://www.ajunews.com/view/20261220150915303",
   "http://www.yonhapnewstv.co.kr/news/MYH2026122018100210c",
   "https://www.newsian.co.kr/news/articleView.html?idxno=103532",
-  "https://www.etoday.co.kr/news/view/2662834"
+  "https://www.etoday.co.kr/news/view/2662834",
+  "https://www.kmib.co.kr/article/20261217501956",
+  "https://www.segye.com/newsView/20261220508434?OutUrl=naver",
+  "https://www.fnnews.com/news/202612201810304842",
+  "https://www.hankyung.com/article/2026122013181",
+  "https://www.fnnews.com/news/202612201819564504",
+  "http://www.yonhapnewstv.co.kr/news/MYH20261220181618px9",
+  "https://www.kyeonggi.com/article/20261220580285"
  ],
  "seen_titles": [
-  "불황에도빛난성과…저력보여준충청권기업들",
-  "“결국믿을건미장?”유명한글로벌IB들,코스피내년전망보수적...",
-  "트럼프·시진핑이몰고온반도체해빙기류",
-  "[기자칼럼]바뀐건‘이사회’이름뿐?",
-  "SK쉴더스,올해국내침해사고190건분석…공급망침해가최다",
-  "SK하이닉스,차세대HBM에모놀리식3DD램적용하나…시뮬레이션검증",
-  "공급난에손잡은앙숙…애플·마이크론85억弗‘메모리동맹’",
   "SK하이닉스14조원배당까지…연말증시상승장기대커졌다",
   "SK하이닉스,20조원규모자사주매입완료…넉달새60조원",
   "잇단호재에반도체주강세…코스피5,153마감",
@@ -6001,7 +5994,14 @@
   "[한미정상회담]美'다음청구서'는D램공장?…삼성·SK,내달USTR공청...",
   "경제외교넓히고'한미정상화'…통상은과제",
   "기타법인89조순매수의착시…삼전·하닉빼면1.8조'팔자'",
-  "[주간수급리포트]3대수급주체모두외면…SK하이닉스2.5조순매도"
+  "[주간수급리포트]3대수급주체모두외면…SK하이닉스2.5조순매도",
+  "AI데이터센터·전기선박핵심기술잡는다…부울경전력반도체개발",
+  "트럼프“한미무역불공정”불만노골화…추가투자·관세압박우려...",
+  "'핵잠협력'당부한李대통령…트럼프는'무역적자해소'압박[한미정...",
+  "\"삼전닉스,美가허락한곳에만HBM팔아야\"",
+  "삼성은베트남,SK는말레이…반도체후공정'동남아'로이동",
+  "이번주尹'무상여론조사'대법판단…최태원·노소영도",
+  "“금요일동네한바퀴는나의힘”…2026년이훈기의원,의정보고회개..."
  ],
  "recent_sigs": [
   [
@@ -6555,9 +6555,25 @@
   [
    "2026-12-20T18:11:28.840998+09:00",
    "외면 3대 모두 주체 SK하이닉스 5조 순매도 수급"
+  ],
+  [
+   "2026-12-20T18:21:23.271837+09:00",
+   "곳에만 팔아야 허락한 삼전닉스 HBM"
+  ],
+  [
+   "2026-12-20T18:21:23.271837+09:00",
+   "베트남 후공정 반도체 삼성은 이동 동남아 말레이 SK는"
+  ],
+  [
+   "2026-12-20T18:21:23.271837+09:00",
+   "무상 대법 최태원 노소영도 판단 여론조사"
+  ],
+  [
+   "2026-12-20T18:21:23.271837+09:00",
+   "이훈기 나의 동네한바퀴는 의정보고회 2026년 의원 금요일"
   ]
  ],
- "last_run": "2026-12-20T18:11:39.938889+09:00",
+ "last_run": "2026-12-20T18:21:36.745960+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
