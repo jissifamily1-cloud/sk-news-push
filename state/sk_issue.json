@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ekn.kr/web/view.php?key=20261210026121324",
-  "https://www.pointe.co.kr/news/articleView.html?idxno=89149",
   "http://www.inews24.com/view/2035972",
   "https://www.edaily.co.kr/News/Read?newsId=02889686645677208&mediaCodeNo=257",
   "https://okfashion.co.kr/detail.php?number=64514&thread=81r46",
@@ -2999,11 +2997,11 @@
   "https://www.jemin.com/news/articleView.html?idxno=853816",
   "https://www.smartbizn.com/news/articleView.html?idxno=162642",
   "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294922&CMPT_CD=P0010",
-  "http://www.rightknow.co.kr/news/articleView.html?idxno=35604"
+  "http://www.rightknow.co.kr/news/articleView.html?idxno=35604",
+  "https://www.bloter.net/news/articleView.html?idxno=681796",
+  "https://www.seoulfn.com/news/articleView.html?idxno=645986"
  ],
  "seen_titles": [
-  "[단독]LNG·LPG‘청정연료’지위사라진다…정부,이달중명칭삭제",
-  "\"작은매장은물건못시킨다\"아디다스,대리점주문제한…공정위,과...",
   "공정위중점조사기획단,아디다스'매장등급별주문제한'제재…과징...",
   "'피습자작극'정이한부친도재판행…선거법위반기소",
   "섬산련,EUESPR등지속가능성규제대응세미나개최",
@@ -6001,10 +5999,17 @@
   "겨울아침입냄새가심하다면,양치보다'침'부터챙기세요",
   "[기업DNA대해부]무신사②'10조IPO'문턱서멈춘시계···'라펠·직...",
   "\"특검파견거부하라\"는국힘...그럼에도밝혀야할것들",
-  "[기획]'주인없는KAI',구주매각만으론못푼다…새자본·고용보장..."
+  "[기획]'주인없는KAI',구주매각만으론못푼다…새자본·고용보장...",
+  "[디깅노트]최태원의철학과최창원의약속",
+  "[202610대뉴스]수출1조달러시대···반도체호황에가려진양극화"
  ],
- "recent_sigs": [],
- "last_run": "2026-12-21T08:11:16.228446+09:00",
+ "recent_sigs": [
+  [
+   "2026-12-21T08:21:07.457670+09:00",
+   "수출 반도체 가려진 호황에 시대 1조달러 양극화"
+  ]
+ ],
+ "last_run": "2026-12-21T08:21:14.311123+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
