@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.etoday.co.kr/news/view/2662382",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515384",
-  "https://www.news1.kr/industry/general-industry/6390439",
-  "https://www.imaeil.com/page/view/2026121716240232513",
-  "https://www.press9.kr/news/articleView.html?idxno=90429",
-  "https://www.etoday.co.kr/news/view/2662350",
   "https://www.livesnews.com/news/article.html?no=67208",
   "https://www.etoday.co.kr/news/view/2662342",
   "https://www.fetv.co.kr/news/articleView.html?idxno=315580",
@@ -2999,15 +2993,15 @@
   "https://www.daejonilbo.com/news/articleView.html?idxno=2321829",
   "https://www.webeconomy.co.kr/news/articleView.html?idxno=2423649",
   "http://www.cctimes.kr/news/articleView.html?idxno=943256",
-  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612201013575700041"
+  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612201013575700041",
+  "https://www.ddaily.co.kr/page/view/2026122013263563562",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=307782",
+  "https://news.tf.co.kr/read/economy/2403279.htm",
+  "https://www.asiatime.co.kr/article/20261220500039",
+  "http://www.cctimes.kr/news/articleView.html?idxno=943276",
+  "https://www.sedaily.com/article/20128831"
  ],
  "seen_titles": [
-  "SK인텔릭스,나무엑스맞춤형AI확대[뉴스큐]",
-  "[데일리픽]비트코인,최악시3만달러간다…구글,보안전용AI'제미나...",
-  "SK인텔릭스,나무엑스개인건강기록연동업데이트",
-  "SK이노,인천석화지분50%비톨에매각…9185억원규모",
-  "SK하이닉스,AI서비스별맞춤형HBM설계플랫폼공개",
-  "SK이노베이션,비톨에SK인천석유화학지분50%매각…9185억원규모",
   "SK이노,세계최대에너지트레이딩사비톨과맞손…인천석화공동경영",
   "‘제4차미래기술전략포럼’22일국회서개최…미래기술동향·발전방...",
   "철근수요4년새32.5%감소,주택공급확대대비책은",
@@ -6001,7 +5995,13 @@
   "음성'감곡을전력반도체특화단지로'음성군,충북반도체클러스터지...",
   "[은행]하나금융,맞춤형행복상자111개…우리은행,5819억원규모해남...",
   "음성군,감곡전력반도체특화단지육성'시동'",
-  "[금융레이더]우리은행/신한카드"
+  "[금융레이더]우리은행/신한카드",
+  "솔루스첨단소재,유럽전지박특허소송1심항소추진…\"폴란드등주요...",
+  "SK넥실리스,뮌헨서솔루스에승소…유럽동박특허소송'1승1패'",
+  "우리은행,국내최대태양광발전사업에5819억원금융주선",
+  "삼성·TSMC,텍사스서'2나노대전'예고",
+  "충주곳곳이웃사랑온기가득",
+  "하락장에ETF서도반도체존재감뚝…해외비중26%→53%[마켓시그널]"
  ],
  "recent_sigs": [
   [
@@ -6447,9 +6447,21 @@
   [
    "2026-12-20T13:21:32.025888+09:00",
    "신한카드 우리은행"
+  ],
+  [
+   "2026-12-20T13:31:15.690602+09:00",
+   "삼성 텍사스서 TSMC 예고 2나노 대전"
+  ],
+  [
+   "2026-12-20T13:31:15.690602+09:00",
+   "이웃사랑 가득 곳곳 온기 충주"
+  ],
+  [
+   "2026-12-20T13:31:15.690602+09:00",
+   "존재감 해외비중 하락장에 ETF서도 반도체"
   ]
  ],
- "last_run": "2026-12-20T13:21:40.644159+09:00",
+ "last_run": "2026-12-20T13:31:26.792676+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
