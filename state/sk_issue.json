@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "http://www.newstomato.com/ReadNews.aspx?no=1323690&inflow=N",
-  "https://www.fnnews.com/news/202612101439354647",
   "https://sateconomy.co.kr/news/view/1065590306630721",
   "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093728",
   "https://www.ceoscoredaily.com/page/view/2026121010514977257",
@@ -2999,11 +2997,11 @@
   "https://www.hankookilbo.com/news/article/A2026122109240003339?did=NA",
   "https://www.edaily.co.kr/News/Read?newsId=01908966645680816&mediaCodeNo=257",
   "https://www.yna.co.kr/view/AKR20261221064700054?input=1195m",
-  "https://www.newsis.com/view/NISX20261221_0003917296"
+  "https://www.newsis.com/view/NISX20261221_0003917296",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=896597",
+  "https://www.medipana.com/news/articleView.html?idxno=424684"
  ],
  "seen_titles": [
-  "(단독)한솔제지,인쇄업계반발에인쇄용지가격인상보류",
-  "등급낮으면주문도못한다…아디다스코리아,과징금2.55억",
   "공정위,'대리점상품주문제한한'아디다스코리아에과징금부과",
   "무신사·올리브영입점갈등…플랫폼경쟁에브랜드만속앓이",
   "“38년만에韓새바코드시대”…881코드로‘상품바코드1억개’확...",
@@ -6001,7 +5999,9 @@
   "특검,'공추비지급의혹'허철훈전사무총장2차피의자소환",
   "선관위특검,'공추비부당지급'허철훈前사무총장2차조사",
   "광주중수청,'수사기밀유출의혹'등완도해경간부들강제수사",
-  "광주중수청,'완도해경경찰관비위'서해해경청등압수수색"
+  "광주중수청,'완도해경경찰관비위'서해해경청등압수수색",
+  "테팔,겨울철아침루틴돕는'모닝스노우화이트'소개",
+  "셀트리온제약,공정위CP등급평가첫평가에서A등급"
  ],
  "recent_sigs": [
   [
@@ -6009,7 +6009,7 @@
    "1조달러 수출 양극화 호황에 반도체 시대 가려진"
   ]
  ],
- "last_run": "2026-12-21T11:11:18.226185+09:00",
+ "last_run": "2026-12-21T11:21:17.894145+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
