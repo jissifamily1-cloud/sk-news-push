@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.kukinews.com/article/view/kuk202612110078?mtm_campaign=naver",
-  "https://www.dailypharm.com/user/news/345556?REFERER=NP",
-  "https://www.munhwa.com/article/11638069",
-  "https://www.woodkorea.co.kr/news/articleView.html?idxno=93142",
   "https://www.etoday.co.kr/news/view/2659876",
   "https://www.insight.co.kr/news/585768",
   "https://www.lcnews.co.kr/news/articleView.html?idxno=212952",
@@ -2999,13 +2995,13 @@
   "https://www.dt.co.kr/article/12101777",
   "https://www.segye.com/newsView/20261221516663?OutUrl=naver",
   "https://newstapa.org/article/TtLAG",
-  "http://www.inews24.com/view/9990554"
+  "http://www.inews24.com/view/9990554",
+  "http://www.bizwnews.com/news/articleView.html?idxno=156027",
+  "https://www.kmib.co.kr/article/20261221501752",
+  "http://www.jndn.com/article.php?aid=1797848540445409005",
+  "http://www.jndn.com/article.php?aid=1797848543445404101"
  ],
  "seen_titles": [
-  "3900억들인삼성반도체기술유출혐의…로펌전대표구속기소",
-  "7평허가에1800평홍보…남대문대형약국오픈연기속사정",
-  "OECD도주목한한국기업제재…“지난해담합처분2배늘어나”",
-  "가온기사,대리기사보험'건당·월보험'직접선택지원…일하는날수...",
   "‘반도체기술유출혐의’로펌前대표변호사구속기소",
   "12세소녀'의제강간'공기업직원...불송치됐다가'와플사진'한장에...",
   "K뷰티오프라인패권다툼…무신사의'외압프레임',올리브영의27년투...",
@@ -6001,7 +5997,11 @@
   "[사설]기업사냥꾼에판깔아준상법개정…이러니누가기업하겠나",
   "“배달비낮추고경쟁촉진”…쿠팡끼워팔기규제에자유기업원등반...",
   "‘검찰범죄’특검이밝혀야할50가지의혹⑲셀프감찰과'전광석화'",
-  "쿠팡이츠무료배달이끼워팔기?⋯학계서과잉규제우려"
+  "쿠팡이츠무료배달이끼워팔기?⋯학계서과잉규제우려",
+  "\"과도한규제가소비자후생망친다\"…전문가들,'공정위끼워팔기'규...",
+  "디플러스기아,임금체불최소3개월…지급유예요청도",
+  "‘수사기밀유출의혹’광주중수청,해경간부들강제수사",
+  "직장동료차도로밀어살해50대구속송치"
  ],
  "recent_sigs": [
   [
@@ -6009,7 +6009,7 @@
    "반도체 이찬진 SK하이닉스 삼성전자 매일 모니터링 쏠림 우려"
   ]
  ],
- "last_run": "2026-12-21T19:21:01.550629+09:00",
+ "last_run": "2026-12-21T19:31:30.464301+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
