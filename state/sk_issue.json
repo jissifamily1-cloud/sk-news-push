@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://biz.heraldcorp.com/article/10965958",
-  "https://www.e-science.co.kr/news/articleView.html?idxno=141995",
-  "https://www.thepublic.kr/news/articleView.html?idxno=330925",
-  "https://www.thepublic.kr/news/articleView.html?idxno=330936",
-  "https://www.pennmike.com/news/articleView.html?idxno=133941",
-  "https://www.bloter.net/news/articleView.html?idxno=680961",
-  "https://www.getnews.co.kr/news/articleView.html?idxno=890317",
-  "https://www.ajunews.com/view/20261210172926096",
   "https://www.khan.co.kr/article/202612101800001",
   "https://www.asiatoday.co.kr/kn/view.php?key=20261211010004510",
   "https://www.bloter.net/news/articleView.html?idxno=681015",
@@ -2999,17 +2991,17 @@
   "http://www.srtimes.kr/news/articleView.html?idxno=220959",
   "https://www.straightnews.co.kr/news/articleView.html?idxno=318217",
   "https://www.hidomin.com/news/articleView.html?idxno=734760",
-  "https://biz.heraldcorp.com/article/10976062"
+  "https://biz.heraldcorp.com/article/10976062",
+  "https://www.mk.co.kr/article/12239238",
+  "https://www.etoday.co.kr/news/view/2663288",
+  "https://www.intn.co.kr/news/articleView.html?idxno=3001122",
+  "https://www.newsis.com/view/NISX20261221_0003917595",
+  "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506665",
+  "https://news.bbsi.co.kr/news/articleView.html?idxno=4126244",
+  "https://www.mt.co.kr/society/2026/12/21/2026121713442099810",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=896772"
  ],
  "seen_titles": [
-  "“하도급대금지급기한단축,외려中企자금난심화초래”",
-  "대한항공,통합앞두고운임인상·기내식차질·전산장애겹쳐",
-  "대형증권사6곳,퇴직연금수익률담합의혹…공정위현장조사",
-  "[종합]장동혁\"언론무너지면민주주의도무너져\"…김영덕\"의혹제기막...",
-  "\"민주당입법독재\"…당사폭파암시글올린20대체포",
-  "'초격차'자부심에'오만함'직격…올리브영·무신사날선진실공방",
-  "무신사vs올리브영'입점방해'갈등격화…K-뷰티유통업계진실공방",
-  "개표마감하려상황표위조혐의…선관위특검첫기소",
   "조원태“미주·동남아신규노선검토중”···호반겨냥해“꿈꾸는...",
   "[한진가3代,수송보국의길⑧]어려움속품은아시아나…'통합대한항...",
   "하이트진로'390억주주대표소송'장기화…증거확보지연",
@@ -6001,10 +5993,23 @@
   "해약환급금안돌려준상조업체조흥…공정위,과태료500만원",
   "檢미래위,'서해피격사건'부당기소판단…검찰권남용방지책제시",
   "檢미래위\"서해피격사건,수사·기소과정서권한남용\"…관련자조치...",
-  "한동훈의혹서울청광수단이직접수사한다…‘김승원자료유출·딸허..."
+  "한동훈의혹서울청광수단이직접수사한다…‘김승원자료유출·딸허...",
+  "“산사람마다별점5개”…목칼칼해지는요즘가습기‘불티’",
+  "소비자정책152개과제확정⋯가전렌탈‘총비용’전품목표시권고",
+  "제18차소비자정책위원회21일개최",
+  "가전렌탈총비용표시확대추진…중고전기차보증기준마련",
+  "외식불황에떠나는점주들···위기의프차,존폐기로섰다",
+  "완도해경간부2명수사기밀유출·금품수수의혹…10곳압색",
+  "1년반특검7곳에1000억원쓰인다…역대13개특검쓴돈2배",
+  "이찬진\"반도체쏠림우려…삼성전자·SK하이닉스매일모니터링\""
  ],
- "recent_sigs": [],
- "last_run": "2026-12-21T14:51:16.837579+09:00",
+ "recent_sigs": [
+  [
+   "2026-12-21T15:01:04.114616+09:00",
+   "반도체 이찬진 SK하이닉스 삼성전자 매일 모니터링 쏠림 우려"
+  ]
+ ],
+ "last_run": "2026-12-21T15:01:11.074734+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
