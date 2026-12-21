@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://news.tf.co.kr/read/national/2402767.htm",
-  "http://www.yonhapnewstv.co.kr/news/AKR20261218104315Np0",
-  "https://www.news2day.co.kr/article/20261217500266",
-  "https://platum.kr/archives/301605",
-  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612171617431700856",
-  "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000565114",
-  "https://www.segye.com/newsView/20261218505862?OutUrl=naver",
-  "https://www.bloter.net/news/articleView.html?idxno=681754",
-  "https://isplus.com/article/view/isp202612180030",
-  "https://www.incheontoday.com/news/articleView.html?idxno=328002",
   "http://www.queen.co.kr/news/articleView.html?idxno=468184",
   "http://www.seouleconews.com/news/articleView.html?idxno=95746",
   "https://www.dailian.co.kr/news/view/1729017/?sc=Naver",
@@ -2999,19 +2989,19 @@
   "https://www.naeil.com/news/read/613142",
   "https://www.naeil.com/news/read/613096",
   "https://www.khan.co.kr/article/202612211301001",
-  "https://www.chosun.com/economy/stock-finance/2026/12/21/PFJIZTL2RRF57PMDIKZQWZM2AA/"
+  "https://www.chosun.com/economy/stock-finance/2026/12/21/PFJIZTL2RRF57PMDIKZQWZM2AA/",
+  "http://www.yonhapnewstv.co.kr/news/MYH20261221131948pm4",
+  "https://www.catchnews.kr/news/articleView.html?idxno=131795",
+  "http://www.newsroad.co.kr/news/articleView.html?idxno=69941",
+  "http://www.e2news.com/news/articleView.html?idxno=337339",
+  "https://www.joongdo.co.kr/web/view.php?key=20261221010007172",
+  "https://www.bntnews.co.kr/article/view/bnt202612210227",
+  "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92425",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=307912",
+  "https://www.enetnews.co.kr/news/articleView.html?idxno=57701",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16305906"
  ],
  "seen_titles": [
-  "블룸에너지대박SKSPE,성진종합전기에550억베팅",
-  "비만약부터ADC까지…'빅딜'노리는K바이오,샌프란시스코집결",
-  "삼전닉스7조원팔아치운외국인…삼성SDI는왜샀을까[stock&톡]",
-  "[2026재계10대뉴스]인수·합병에서사업재편까지…기업들의새로운...",
-  "[전격시사]대통령지지율20%대바닥더치나?반등하나?(김준일)“민...",
-  "부산대,160억원규모‘차세대전력반도체국산화’나선다",
-  "코스피5,145.57출발뒤상승전환…코스닥은시가부터747.56",
-  "중국반도체생산능력확대…삼성·SK,AI중심글로벌경쟁력강화",
-  "충북도,SK하이닉스등5개기업과반도체클러스터지정협약",
-  "SK렌터카,세스코와제주렌터카2900대위생관리나선다",
   "안도걸의원\"자사주소각의무화하는상법개정효과나타나\"",
   "방미통위\"2026방송대상수상작,무료로시청하세요\"",
   "단가·물량다잡았다…수출족쇄풀린정유업계,내년실적‘맑음’",
@@ -6001,7 +5991,17 @@
   "[이번주증시전망]기술주반등에산타랠리기대해도될까…미국물가...",
   "미국상원,대중국반도체통제강화",
   "AI에이전트이용자확보전…네이버,‘버드’친구초대하면포인트지...",
-  "삼전·닉스데자뷔된마이크론…바닥탈출?추가하락?"
+  "삼전·닉스데자뷔된마이크론…바닥탈출?추가하락?",
+  "美상원,반도체수출통제법통과…韓영향도주목",
+  "\"AI기반업무혁신·사업경쟁력강화\"NH증권,신설AX본부장에이형주상...",
+  "삼전·닉스·포스코투자비가르는한중산업정책…직접보조금비중中...",
+  "엔라이튼,전력시장활성화공로로기후부장관표창",
+  "인천서해구,발전사4곳손잡고'자율환경거버넌스'구축",
+  "오늘프로농구중계일정·경기시간",
+  "[금융브리핑]대신증권·교보증권·NH투자증권·한국투자증권",
+  "홀리데이로보틱스,현대차가베팅한7000억몸값로봇기업…내년연산...",
+  "기가팡,인터넷속도별요금·결합할인비교서비스운영",
+  "페이커·아이유,'냉부해'동반출연"
  ],
  "recent_sigs": [
   [
@@ -6799,9 +6799,25 @@
   [
    "2026-12-21T13:11:36.438249+09:00",
    "마이크론 데자뷔 닉스 삼전 하락 바닥 추가 탈출"
+  ],
+  [
+   "2026-12-21T13:21:34.741782+09:00",
+   "한국투자증권 대신증권 NH투자증권 교보증권"
+  ],
+  [
+   "2026-12-21T13:21:34.741782+09:00",
+   "현대차가 로봇기업 베팅한 몸값 연산 7000억 홀리데이로보틱스 내년"
+  ],
+  [
+   "2026-12-21T13:21:34.741782+09:00",
+   "운영 요금 비교 서비스 인터넷 결합할인 기가팡 속도별"
+  ],
+  [
+   "2026-12-21T13:21:34.741782+09:00",
+   "아이유 출연 동반 페이커 냉부해"
   ]
  ],
- "last_run": "2026-12-21T13:12:07.726578+09:00",
+ "last_run": "2026-12-21T13:21:48.312101+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
