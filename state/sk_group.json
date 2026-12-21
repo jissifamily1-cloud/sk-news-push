@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newspim.com/news/view/20261218000864",
-  "https://www.mdtoday.co.kr/news/articleView.html?idxno=632563",
-  "https://www.mt.co.kr/industry/2026/12/18/2026121809430815929",
-  "https://www.segye.com/newsView/20261218509860?OutUrl=naver",
-  "http://www.techholic.co.kr/news/articleView.html?idxno=224131",
-  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065592979816821",
-  "http://www.beyondpost.co.kr/view.php?ud=2026121815034682142aaae0046f_30",
   "https://news.bbsi.co.kr/news/articleView.html?idxno=4125829",
   "https://www.joongangenews.com/news/articleView.html?idxno=572143",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515778",
@@ -2999,16 +2992,16 @@
   "http://www.joseilbo.com/news/news_read.php?uid=582314&class=17",
   "https://www.edaily.co.kr/News/Read?newsId=03243926645680816&mediaCodeNo=257",
   "http://www.inews24.com/view/9990420",
-  "https://www.seoul.co.kr/news/economy/securities/2026/12/21/20261221500217?wlog_tag3=naver"
+  "https://www.seoul.co.kr/news/economy/securities/2026/12/21/20261221500217?wlog_tag3=naver",
+  "https://www.munhwa.com/article/11639810",
+  "https://www.hankyung.com/article/202612213218i",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516410",
+  "https://www.wsobi.com/news/articleView.html?idxno=400723",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000003880",
+  "https://www.seoulfn.com/news/articleView.html?idxno=646365",
+  "https://www.mt.co.kr/stock/2026/12/21/2026122116124884805"
  ],
  "seen_titles": [
-  "정재헌SK텔레콤CEO,AI승부수…HYAICO·하이퍼에석달새7000억투입",
-  "2차전지소재주다시움직이…POSCO홀딩스·LG화학거래집중",
-  "스마트폰값고공행진…지원금·자급제2년비용따져보니",
-  "\"SKT,앤스로픽등지분가치올라3조자본확충효과\"",
-  "﻿SK스토아노조,내년1월4차총파업예고…\"라포랩스인수승인불허...",
-  "[단독]석유화학업계구원투수'SK지오센트릭'..김원기사장협회이끈다",
-  "‘존경하는리더1위’올해도이재용…2위는바뀌었다",
   "SK,취약계층2,094세대에김치2만4천포기전달",
   "SK에코플랜트,공정거래자율준수평가4년연속'AAA'…제도도입후최...",
   "삼성전자올해D램매출1위복귀전망...카운터포인트리서치,38%로SK하...",
@@ -6001,7 +5994,14 @@
   "'HBM은하이닉스'도옛말되나…삼성전자,2027년왕좌넘본다",
   "피지컬AI유망세에도주가랠리는언제쯤",
   "메모리초호황언제까지⋯2028년'장기호황vs실적절벽'",
-  "[서울데이터랩]마감직후인기검색종목20選"
+  "[서울데이터랩]마감직후인기검색종목20選",
+  "전자팩스하던곳이AI전문기업됐다…기업혁신대상받은지미션의‘...",
+  "오늘의프리미엄9콘텐츠다이제스트(12월21일)",
+  "[코스피지수선물옵션]삼성전자·SK하이닉스선물거래집중…자동차...",
+  "SKT·SK네트웍스,연말맞아T멤버십혜택확대·FSKL&S지분인수로A...",
+  "[마감]코스피,기관1.3조순매수5300선턱밑…현대차급등",
+  "산타랠리기대감키운코스피···2.72%오른5290선마감",
+  "NH투자증권,신임AX본부장에이형주카카오페이증권상무"
  ],
  "recent_sigs": [
   [
@@ -7047,9 +7047,13 @@
   [
    "2026-12-21T16:41:24.520942+09:00",
    "검색 마감 인기 직후 종목"
+  ],
+  [
+   "2026-12-21T16:43:48.957622+09:00",
+   "AX 상무 카카오페이증권 이형주 신임 NH투자증권 본부장에"
   ]
  ],
- "last_run": "2026-12-21T16:41:47.396378+09:00",
+ "last_run": "2026-12-21T16:43:55.392320+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
