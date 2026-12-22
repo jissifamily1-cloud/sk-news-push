@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.lawtv.kr/news/articleView.html?idxno=61708",
-  "http://www.newstomato.com/ReadNews.aspx?no=1324101&inflow=N",
-  "https://www.jasm.co.kr/news/view/328201/?sc=Naver",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738017",
-  "https://www.chosun.com/national/court_law/2026/12/14/Q36YXS6SQ5ASFAWMNEQFXKVJSQ/",
-  "https://imnews.imbc.com/news/2026/society/article/10000393_36918.html",
-  "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564402",
-  "https://www.mstoday.co.kr/news/articleView.html?idxno=200780",
-  "http://www.biztribune.co.kr/news/articleView.html?idxno=364332",
-  "https://www.newspost.kr/news/articleView.html?idxno=228446",
   "https://www.news2day.co.kr/article/20261214500170",
   "https://www.wikileaks-kr.org/news/articleView.html?idxno=196277",
   "https://www.news1.kr/society/court-prosecution/6386200",
@@ -2999,19 +2989,19 @@
   "https://www.ytn.co.kr/_ln/0103_202612221706325052",
   "https://www.ppss.kr/news/articleView.html?idxno=328121",
   "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5237738",
-  "https://www.news1.kr/industry/general-industry/6395549"
+  "https://www.news1.kr/industry/general-industry/6395549",
+  "https://www.idomin.com/news/articleView.html?idxno=2022864",
+  "https://www.wikitree.co.kr/articles/1185483",
+  "https://www.hankookilbo.com/news/article/A2026122216430000443?did=NA",
+  "https://www.nongmin.com/article/20261222500398",
+  "https://www.news1.kr/society/court-prosecution/6395583",
+  "https://www.mydaily.co.kr/page/view/2026122217124812653",
+  "https://www.kukinews.com/article/view/kuk202612220173?mtm_campaign=naver",
+  "https://www.busan.com/view/busan/view.php?code=2026122217033093916",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745384",
+  "http://www.newskr.kr/news/articleView.html?idxno=109168"
  ],
  "seen_titles": [
-  "쿠팡로저스,1년만의공식석상서도\"정부와협력\"되풀이",
-  "공정위·거래소공시제재'엇박자'…감경폐지vs벌점대체",
-  "특검,'금품수수의혹'중앙선관위전사무총장압색...\"선거장비수주...",
-  "특검,‘금품수수의혹’중앙선관위전사무총장압수수색",
-  "특검,前중앙선관위사무총장자택압수수색…금품수수정황",
-  "[속보]특검,'금품수수의혹'중앙선관위前사무총장압수수색",
-  "특검,前선관위사무총장압수수색…금품수수정황",
-  "[백성수의IP인사이트]지식재산권으로여는중소기업ESG경영②",
-  "종근당,소비자중심경영명예의전당올라…코웨이·다이소등지정잇...",
-  "공정위,대형건설사9곳현장조사…정비사업담합·리베이트의혹",
   "흥국생명·흥국화재,CCM3회연속지정…생명은'예방',화재는'디지털...",
   "코웨이,고객불만분석해선제대응…CCM우수기업첫수상",
   "특검,前중앙선관위사무총장자택압색…금품수수정황포착(종합)",
@@ -6001,7 +5991,17 @@
   "중수청,'경쟁사기술유출의혹'한화오션압수수색",
   "DL이앤씨중대재해강제수사착수…조직문화·현장안전관리'동시시험...",
   "'노태우비자금'수사중수청으로…노소영증인신문은계속",
-  "한화오션\"FLNG독보적인기술보유,삼성重기술자료받은적없어\""
+  "한화오션\"FLNG독보적인기술보유,삼성重기술자료받은적없어\"",
+  "[지면평가위원회]\"청소년·장애인목소리더담고후속취재강화해야...",
+  "[위키꿀팁]소한전건조대바닥물기확인하는법,다리밑·벽·물받이...",
+  "공정위\"다우·CJ컨소시엄의중앙일보인수승인\"",
+  "수백만원내는데항목별요금은‘깜깜이’…산후조리원요금공개강화",
+  "중수청,'삼성중공업기술유출의혹'한화오션압수수색(종합2보)",
+  "한화오션\"FLNG독자기술보유…삼성重자료받을이유없어\"",
+  "한화오션,삼성重FLNG기술유출의혹에“자료받은사실없어”",
+  "삼성중FLNG기술유출의혹…한화오션“기술자료받은적없어”(종합...",
+  "중수청,한화오션압수수색…“기술유출의혹”",
+  "최창원,2492억상당주식담보해지…대출약정515억그대로"
  ],
  "recent_sigs": [
   [
@@ -6011,9 +6011,13 @@
   [
    "2026-12-22T15:01:18.342360+09:00",
    "이첩 공소청 않기로 중수첩 기소 전망 노재헌 비자금 의혹"
+  ],
+  [
+   "2026-12-22T17:21:00.723127+09:00",
+   "515억 2492억 최창원 주식 상당 대출약정 해지 담보 그대로"
   ]
  ],
- "last_run": "2026-12-22T17:11:26.443638+09:00",
+ "last_run": "2026-12-22T17:21:07.428641+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
