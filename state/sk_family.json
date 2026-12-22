@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.nocutnews.co.kr/news/6617718",
-  "https://www.the-today.com/news/articleView.html?idxno=94081",
-  "https://www.newspost.kr/news/articleView.html?idxno=226471",
   "https://www.dailian.co.kr/news/view/1702731/?sc=Naver",
   "https://www.lecturernews.com/news/articleView.html?idxno=212100",
   "https://www.nextdaily.co.kr/news/articleView.html?idxno=253937",
@@ -2999,12 +2996,12 @@
   "https://www.businessplus.kr/news/articleView.html?idxno=121904",
   "https://www.ggilbo.com/news/articleView.html?idxno=1201192",
   "https://www.hani.co.kr/arti/society/society_general/1293166.html",
-  "https://www.mk.co.kr/article/12240457"
+  "https://www.mk.co.kr/article/12240457",
+  "https://www.dailian.co.kr/news/view/1730664/?sc=Naver",
+  "https://news.tvchosun.com/site/data/html_dir/2026/12/22/2026122290229.html",
+  "https://www.1conomynews.co.kr/news/articleView.html?idxno=52272"
  ],
  "seen_titles": [
-  "개인전노골드아쉬움지웠다…韓쇼트트랙계주서금메달2개수확",
-  "SK하이닉스,日조직격상하고키옥시아도41조베팅…글로벌소부장과...",
-  "\"소부장협력중요해진다\"…SK하이닉스,日조직강화배경은?",
   "최태원發SPC,글로벌사회혁신이끈다…텐센트·BYD등도'주목'",
   "‘은퇴시즌맞나’최민정,또아웃코스부스터→‘혼성계주금빛질...",
   "'이렇게잘하는데무슨은퇴야'최민정,1000m5연패실패→혼성계주서...",
@@ -6001,7 +5998,10 @@
   "[뉴스+]AI시대빨라진재계세대교체…오너家신세대경영전면에",
   "공주시새해정기인사···오승종면장홍보미디어실장복귀",
   "공소청,‘노태우비자금은닉’사건중수청으로…“노재헌출석불응...",
-  "노재헌소환불발…공소청,노태우비자금의혹중수청이송"
+  "노재헌소환불발…공소청,노태우비자금의혹중수청이송",
+  "공소청,'노태우일가비자금은닉사건'중수청이송예정",
+  "공소청,'노태우비자금은닉의혹'사건중수청에넘기기로",
+  "박윤영KT사장,AI토큰승부수…'토큰리셀러'오명씻을까"
  ],
  "recent_sigs": [
   [
@@ -6047,9 +6047,13 @@
   [
    "2026-12-22T16:30:21.620106+09:00",
    "신세대 경영 시대 AI 빨라진 세대교체 전면에 오너 재계"
+  ],
+  [
+   "2026-12-22T16:50:20.558636+09:00",
+   "토큰 사장 KT 승부수 리셀러 씻을까 오명 AI 박윤영"
   ]
  ],
- "last_run": "2026-12-22T16:40:48.489468+09:00",
+ "last_run": "2026-12-22T16:50:32.628471+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
