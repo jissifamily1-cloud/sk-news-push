@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.nocutnews.co.kr/news/6603299",
-  "https://www.sportsworldi.com/newsView/20261106504231",
   "https://www.kmib.co.kr/article/20261122501159",
   "https://www.khan.co.kr/article/202611222002005",
   "https://www.news1.kr/sports/general-sport/6377708",
@@ -2999,11 +2997,11 @@
   "https://www.kado.net/news/articleView.html?idxno=2093219",
   "http://www.kjdaily.com/article.php?aid=1797934172696176002",
   "https://www.gukjenews.com/news/articleView.html?idxno=3790155",
-  "https://news.jtbc.co.kr/article/NB12334329?influxDiv=NAVER"
+  "https://news.jtbc.co.kr/article/NB12334329?influxDiv=NAVER",
+  "https://www.cjb.co.kr/home/sub.php?menukey=61&mod=view&P_NO=261222506&PRO_CODE=4",
+  "https://www.mk.co.kr/article/12237740"
  ],
  "seen_titles": [
-  "최종건교수,북미대화재개분석…\"비핵화는평화의결과이고,평화는...",
-  "\"SK주가사상최고가찍던날\"…최태원친족남매,67억현금화",
   "[초점]'리밸런싱완수'최창원가고…새SK수펙스수장올까",
   "최태원5촌조카들,증여받은SK주식100억원넘게팔았다",
   "올재계인사'변화'보다'안정'택했다",
@@ -6001,13 +5999,11 @@
   "횡성군,겨울취약어르신1000여명에게'한파꾸러미'지원",
   "호남반도체클러스터조성‘컨트롤타워’가동",
   "[인사]공주시,2027년상반기정기인사단행",
-  "노노남매버티자'비자금기소포기'…중수청에넘긴다"
+  "노노남매버티자'비자금기소포기'…중수청에넘긴다",
+  "충주건국대AX데이터센터건립...지역AI혁신주도",
+  "병오년빛낸‘올해의CEO’50인"
  ],
  "recent_sigs": [
-  [
-   "2026-12-22T15:00:27.853657+09:00",
-   "의혹 이첩 기소 않기로 비자금 전망 공소청 중수첩 노재헌"
-  ],
   [
    "2026-12-22T15:20:20.161831+09:00",
    "행사 이용욱 취득 사장 6년 전량 스톡옵션 SK온 주식 130억"
@@ -6059,9 +6055,13 @@
   [
    "2026-12-22T19:30:23.396262+09:00",
    "조성 컨트롤타워 반도체 클러스터 호남 가동"
+  ],
+  [
+   "2026-12-22T21:10:31.526490+09:00",
+   "병오년 올해의 빛낸 CEO 50인"
   ]
  ],
- "last_run": "2026-12-22T21:00:39.203051+09:00",
+ "last_run": "2026-12-22T21:10:43.930743+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
