@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://news.tf.co.kr/read/economy/2403279.htm",
-  "https://www.asiatime.co.kr/article/20261220500039",
-  "http://www.cctimes.kr/news/articleView.html?idxno=943276",
-  "https://www.sedaily.com/article/20128831",
-  "https://m.sports.naver.com/basketball/article/065/0000306530",
   "https://zdnet.co.kr/view/?no=20261220132222",
   "http://www.srtimes.kr/news/articleView.html?idxno=220861",
   "https://www.dailian.co.kr/news/view/1729522/?sc=Naver",
@@ -2999,14 +2994,14 @@
   "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098025",
   "https://www.newsworks.co.kr/news/articleView.html?idxno=907670",
   "https://www.econovill.com/news/articleView.html?idxno=761856",
-  "https://www.raonnews.com/news/article.html?no=63850"
+  "https://www.raonnews.com/news/article.html?no=63850",
+  "http://www.newsroad.co.kr/news/articleView.html?idxno=70013",
+  "http://www.kjdaily.com/article.php?aid=1797910827696087276",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=308159",
+  "https://www.newsis.com/view/NISX20261222_0003919259",
+  "https://www.tokenpost.kr/news/blockchain/458497"
  ],
  "seen_titles": [
-  "우리은행,국내최대태양광발전사업에5819억원금융주선",
-  "삼성·TSMC,텍사스서'2나노대전'예고",
-  "충주곳곳이웃사랑온기가득",
-  "하락장에ETF서도반도체존재감뚝…해외비중26%→53%[마켓시그널]",
-  "공수양면에서빛난존재감,강남삼성U10한지후의우승도전",
   "SK넥실리스,유럽서도특허소송승소…솔루스첨단소재\"즉각항소\"",
   "SK넥실리스,유럽동박특허침해소송승소…핵심기술인정받아",
   "SK넥실리스,유럽동박특허소송승소…솔루스첨단소재항소",
@@ -6001,7 +5996,12 @@
   "의정부시가능동SK뷰아파트부녀회,이웃돕기성금50만원기탁",
   "잠재성장률3%목표…정부'메가프로젝트·K-GX·7대시드'본격추진",
   "SK텔레콤신뢰회복64%\"유심교체가마음돌렸다\"",
-  "생산적금융에333조공급…KB풍력·신한반도체·우리태양광"
+  "생산적금융에333조공급…KB풍력·신한반도체·우리태양광",
+  "[2026IT결산]삼성전자·SK하이닉스,반도체장기계약의이면",
+  "데스틴파워116%급등…한컴위드24.45%↑",
+  "美,HBM장비까지中수출규제…삼성·SK현지공장은예외가능성",
+  "소유,금수저설입연뒤\"지금은공격형주식도한다\"",
+  "[로빈후드온체인]유나이티드스테이츠오일펀드거래대금이하루만..."
  ],
  "recent_sigs": [
   [
@@ -7011,9 +7011,17 @@
   [
    "2026-12-22T12:41:16.469398+09:00",
    "신한 생산적 풍력 태양광 KB 금융에 우리 반도체 333조 공급"
+  ],
+  [
+   "2026-12-22T12:51:13.553712+09:00",
+   "주식도 지금은 소유 공격형 한다 금수저설"
+  ],
+  [
+   "2026-12-22T12:51:13.553712+09:00",
+   "오일 펀드 스테이츠 하루 거래대금이 유나이티드"
   ]
  ],
- "last_run": "2026-12-22T12:41:29.994039+09:00",
+ "last_run": "2026-12-22T12:51:21.900167+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
