@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://zdnet.co.kr/view/?no=20261221135750",
-  "https://biz.chosun.com/stock/finance/2026/12/21/7NSXDQCSDZBIRGKNXRCGMIEXBQ/",
-  "https://www.greened.kr/news/articleView.html?idxno=358106",
-  "http://www.whitepaper.co.kr/news/articleView.html?idxno=269929",
-  "https://www.g-enews.com/view.php?ud=202612211408245118923c501012_1",
-  "https://www.news2day.co.kr/article/20261221500173",
-  "https://zdnet.co.kr/view/?no=20261215175353",
-  "https://biz.heraldcorp.com/article/10976092",
-  "https://www.mk.co.kr/article/12239221",
-  "https://www.metroseoul.co.kr/article/20261221500267",
   "https://zdnet.co.kr/view/?no=20261218110403",
   "https://www.kyeonggi.com/article/20261221580279",
   "https://www.seoul.co.kr/news/sport/golf/2026/12/21/20261221500151?wlog_tag3=naver",
@@ -2999,19 +2989,19 @@
   "http://kor.theasian.asia/archives/426842",
   "http://www.econonews.co.kr/news/articleView.html?idxno=449067",
   "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005989984",
-  "https://www.bntnews.co.kr/article/view/bnt202612230018"
+  "https://www.bntnews.co.kr/article/view/bnt202612230018",
+  "https://www.joongang.co.kr/article/25490072",
+  "http://www.opinionnews.co.kr/news/articleView.html?idxno=148752",
+  "https://www.smartbizn.com/news/articleView.html?idxno=163251",
+  "http://www.newsroad.co.kr/news/articleView.html?idxno=70086",
+  "https://biz.heraldcorp.com/article/10977826",
+  "https://biz.sbs.co.kr/article_hub/20000354529?division=NAVER",
+  "https://www.m-economynews.com/news/article.html?no=74721",
+  "https://www.the-today.com/news/articleView.html?idxno=95598",
+  "https://biz.sbs.co.kr/article_hub/20000354530?division=NAVER",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=308281"
  ],
  "seen_titles": [
-  "\"삼성전자,내년HBM시장점유율40%로1위\"",
-  "이억원금융위원장“국민성장펀드,바이오산업에금융지원확대”",
-  "부산진해경제자유구역청건축인허가급증…물류·데이터산업투자본...",
-  "삼성전자,내년HBM출하량점유율40%'1위전망'···2위는SK하닉",
-  "코스피,기관매수세에2%이상강세…5300선턱밑추격",
-  "[공시Pick]유니테스트,SK하이닉스와356억수주에장중10%대급등",
-  "삼성·SK,메모리고점론'정면돌파'…설비투자·R&D속도전",
-  "최경주,31년만에슈페리어와재결합…“내년재도약”",
-  "삼전닉스주가더오른다?...하나證“실적악화우려선반영”",
-  "SK바이오사이언스,RSV백신임상1b상승인..글로벌개발본격화",
   "AI가AI에일시킨다…에이전트패권전쟁본격화",
   "3연패정관장도,2연패KT도물러설곳없다…수원서격돌",
   "기름칠하고35년차준비하는‘탱크’최경주…“초심의모자쓰고...",
@@ -6001,7 +5991,17 @@
   "[아침신문깊이읽기·12.23]국회로향하는대학생들,239만명일자리...",
   "뉴욕증시,반도체주급락등영향하락⋯엔비딩4%대,AMD5%대-엔스로픽...",
   "증시오늘'핫이슈'…\"'역사상최저'中국채금리가의미하는것\"",
-  "50조민생지원대책…일자리·금융·주거700만명혜택"
+  "50조민생지원대책…일자리·금융·주거700만명혜택",
+  "뉴욕증시,반도체통제법·엔비디아강등에하락…나스닥1.1%↓",
+  "[오늘의글로벌마켓]뉴욕증시,반도체주중심하락세...나스닥1.1%↓",
+  "엔비디아신용등급강등에기술주급락···나스닥1.08%↓",
+  "반도체통제법에꺾인뉴욕증시…엔비디아강등에나스닥1%넘게밀렸다",
+  "美대중반도체수출규제강화에기술주급락…나스닥1.08%↓[투자360]",
+  "美의회,대중반도체수출통제초당적가결후폭풍[마켓브리핑]",
+  "뉴욕증시,대중반도체수출통제강화에하락...AI데이터센터관련주도...",
+  "뉴욕증시,美반도체급락에코스피도긴장…금리·유가부담",
+  "美수출규제우려에코스피'휘청'…멀어지는'산타'[마켓프리뷰]",
+  "안현미주총괄·빅테크전담팀이어산호세테스트베드…SK하이닉스메..."
  ],
  "recent_sigs": [
   [
@@ -6359,9 +6359,21 @@
   [
    "2026-12-23T07:31:24.299548+09:00",
    "민생지원 일자리 혜택 대책 700만명 주거 50조 금융"
+  ],
+  [
+   "2026-12-23T07:41:20.250333+09:00",
+   "유가 뉴욕증시 급락에 금리 부담 반도체 코스피도 긴장"
+  ],
+  [
+   "2026-12-23T07:41:20.250333+09:00",
+   "우려에 휘청 수출규제 멀어지는 산타 코스피"
+  ],
+  [
+   "2026-12-23T07:41:20.250333+09:00",
+   "SK하이닉스 안현 테스트베드 이어 산호세 전담팀 총괄 빅테크 미주"
   ]
  ],
- "last_run": "2026-12-23T07:31:53.061411+09:00",
+ "last_run": "2026-12-23T07:41:31.397424+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
