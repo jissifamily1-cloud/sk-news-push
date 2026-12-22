@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "http://www.whitepaper.co.kr/news/articleView.html?idxno=269732",
-  "https://www.updownnews.co.kr/news/articleView.html?idxno=320025",
-  "https://www.moneystorm.kr/news/articleView.html?idxno=9563",
-  "https://www.mt.co.kr/economy/2026/12/14/2026121415003888869",
-  "https://www.yna.co.kr/view/AKR20261214129300052?input=1195m",
-  "https://www.hankookilbo.com/news/article/A2026121411260003141?did=NA",
   "https://news.tf.co.kr/read/life/2400776.htm",
   "https://news.tf.co.kr/read/life/2400802.htm",
   "https://www.insight.co.kr/news/586049",
@@ -2999,15 +2993,15 @@
   "https://news.bizwatch.co.kr/article/industry/2026/12/22/0034",
   "https://zdnet.co.kr/view/?no=20261222174356",
   "https://www.sisajournal.com/news/articleView.html?idxno=398439",
-  "https://www.hankyung.com/article/2026122262301"
+  "https://www.hankyung.com/article/2026122262301",
+  "https://www.thepublic.kr/news/articleView.html?idxno=332757",
+  "https://www.newsis.com/view/NISX20261222_0003920005",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3790064",
+  "https://www.mt.co.kr/industry/2026/12/22/2026122217033689788",
+  "http://www.gndomin.com/news/articleView.html?idxno=502219",
+  "https://www.lawtimes.co.kr/news/articleView.html?idxno=231616"
  ],
  "seen_titles": [
-  "공정위,건설사9곳현장조사···입찰담합·리베이트의혹",
-  "유진투자증권,공정위'소비자중심경영사업자'지정...금융사고예방활...",
-  "한섬,공정위소비자중심경영사업자지정…고객의견반영성과",
-  "공정위,건설사9곳'담합·리베이트의혹'현장조사…DL이앤씨포함",
-  "잠수함기술유출방산업체대표,실물장비밀반출혐의추가",
-  "첫내란죄확정이상민9년…대법\"단전·단수안됐어도중요임무\"",
   "선관위특검,'선거장비특혜·금품수수'전사무총장압수수색",
   "경찰,'리트만점자'고려대합격수능시험지확보",
   "17살반려견사랑이와'마지막인사'...동물농장눈물바다된이별이야...",
@@ -6001,7 +5995,13 @@
   "FLNG기술유출의혹압수수색에한화오션측'부인'",
   "한화오션,'바다위LNG공장'재도전길목서압수수색…삼성重도면유...",
   "'노태우비자금은닉의혹'수사,중수청으로…노재헌대면조사불발",
-  "중수청기술유출1호사건,한화오션본사압수수색"
+  "중수청기술유출1호사건,한화오션본사압수수색",
+  "점주들은173억소송,대주주는매각협상…약손명가의씁쓸한두얼굴",
+  "진료중환자불법촬영…경찰,강남여성의원압수수색",
+  "노태우일가비자금의혹중수청이송…노소영증인신문계속",
+  "한화오션\"FLNG독보적기술보유,자료받을이유없어\"",
+  "서울중수청,한화오션압수수색…직원들전직장기술유출관련",
+  "공소청,'노태우비자금'사건중수청이송"
  ],
  "recent_sigs": [
   [
@@ -6017,7 +6017,7 @@
    "515억 2492억 최창원 주식 상당 대출약정 해지 담보 그대로"
   ]
  ],
- "last_run": "2026-12-22T18:01:22.062087+09:00",
+ "last_run": "2026-12-22T18:11:15.494170+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
