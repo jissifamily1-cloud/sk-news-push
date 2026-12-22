@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.viva100.com/article/20261207500602",
-  "https://www.greened.kr/news/articleView.html?idxno=356632",
-  "https://www.veritas-a.com/news/articleView.html?idxno=641457",
-  "https://www.ccdn.co.kr/news/articleView.html?idxno=1115938",
   "http://www.popcornnews.net/news/articleView.html?idxno=143061",
   "https://kpenews.com/View.aspx?No=4346690",
   "http://www.knpnews.com/news/articleView.html?idxno=34896",
@@ -2999,13 +2995,13 @@
   "https://biz.sbs.co.kr/article_hub/20000354526?division=NAVER",
   "https://www.kyeonggi.com/article/20261223580006",
   "https://www.kmib.co.kr/article/20261223500085",
-  "https://www.ceoscoredaily.com/page/view/2026121814502782366"
+  "https://www.ceoscoredaily.com/page/view/2026121814502782366",
+  "https://www.hankyung.com/article/202612236622H",
+  "https://www.slist.kr/news/articleView.html?idxno=791790",
+  "https://weeklytrade.co.kr/news/view.html?no=102882",
+  "https://www.greened.kr/news/articleView.html?idxno=358353"
  ],
  "seen_titles": [
-  "SK하이닉스,美고객사·日소부장·대만파운드리잇는다",
-  "부산연제구의회,신중년지원방안모색정책토론회개최",
-  "하이닉스,지정학이슈부각에미·일·대만과R&D강화",
-  "의왕시필하모닉오케스트라제40회정기연주송년음악회",
   "'10조빅딜'15년···최태원·정의선날때꺾인이재현의CJ대한통운",
   "'쇼트트랙여왕'성남시청최민정,월드투어5차대회혼성계주금빛질...",
   "[포토]의왕시,필하모닉정기연주회'귀에익은클래식'성료",
@@ -6001,7 +5997,11 @@
   "올해주식부호100인재산18조원증가…이재용39조원'1위'",
   "이재용주식재산39조원시대…13세에308억원보유한주식부호도",
   "한국주식부호1위이재용회장…1년새14조원늘어39조",
-  "주식부호100인,1년새주식가치18조늘었다…이재용39조1위,최태원..."
+  "주식부호100인,1년새주식가치18조늘었다…이재용39조1위,최태원...",
+  "이재용,39조원으로주식부호1위…올해만14조늘었다",
+  "올해주식부호1위이재용39조....최태원·조현준'톱10'진입",
+  "[김시래대기자의시선]SK디스커버리3세최영근·최민근의나란한장...",
+  "이재용·이부진·이서현·홍라희,주식부자'톱5'싹쓸이…삼성가4인비..."
  ],
  "recent_sigs": [
   [
@@ -6019,9 +6019,17 @@
   [
    "2026-12-23T06:30:22.995651+09:00",
    "13세에 이재용 39조원 주식부호도 시대 보유한 주식재산 308억원"
+  ],
+  [
+   "2026-12-23T07:20:21.133678+09:00",
+   "3세 SK디스커버리 나란한 최민근의"
+  ],
+  [
+   "2026-12-23T07:20:21.133678+09:00",
+   "주식부자 톱5 이부진 이재용 4인 홍라희 삼성가 이서현 싹쓸이"
   ]
  ],
- "last_run": "2026-12-23T07:10:28.304564+09:00",
+ "last_run": "2026-12-23T07:20:38.866234+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
@@ -6432,6 +6440,7 @@
   "ccdn.co.kr": "충청매일",
   "lak.co.kr": "lak.co.kr",
   "enetnews.co.kr": "이넷뉴스",
-  "babytimes.co.kr": "베이비타임즈"
+  "babytimes.co.kr": "베이비타임즈",
+  "weeklytrade.co.kr": "weeklytrade.co.kr"
  }
 }
