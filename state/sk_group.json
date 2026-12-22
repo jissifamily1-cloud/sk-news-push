@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.topstarnews.net/news/articleView.html?idxno=16305906",
-  "https://www.yna.co.kr/view/AKR20261221078300002?input=1195m",
-  "https://www.newsis.com/view/NISX20261221_0003917096",
-  "https://www.mt.co.kr/finance/2026/12/21/2026122109591652621",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=307907",
-  "https://www.hankyung.com/article/202612212363i",
   "https://www.etnews.com/20261221000234",
   "https://www.news1.kr/finance/general-finance/6393298",
   "https://www.sidae.com/article/2026122109010634952",
@@ -2999,15 +2993,15 @@
   "https://www.news1.kr/finance/general-stock/6395453",
   "https://www.newsis.com/view/NISX20261222_0003919491",
   "https://www.khan.co.kr/article/202612230600121",
-  "https://www.newspim.com/news/view/20261217000697"
+  "https://www.newspim.com/news/view/20261217000697",
+  "https://www.news1.kr/finance/blockchain-fintech/6394919",
+  "https://biz.sbs.co.kr/article_hub/20000354526?division=NAVER",
+  "https://www.seoul.co.kr/news/economy/2026/12/23/20261223500005?wlog_tag3=naver",
+  "https://www.cbci.co.kr/news/articleView.html?idxno=638462",
+  "https://www.yna.co.kr/view/AKR20261222174500007?input=1195m",
+  "https://www.hitnews.co.kr/news/articleView.html?idxno=81910"
  ],
  "seen_titles": [
-  "페이커·아이유,'냉부해'동반출연",
-  "이억원\"국민성장펀드,바이오산업1조원투융자…성장마중물\"",
-  "이억원금융위원장\"국민성장펀드,K-바이오글로벌도약마중물로\"",
-  "국민성장펀드,올해바이오에1조원투·융자…내년지원분야확대",
-  "반도체수출237%폭증'역대최대'…美'매치법'경고등켜졌다",
-  "AI깔면돈준다고?…네이버,이용자쟁탈전참전",
   "삼성전자,내년HBM출하량1위전망…점유율40%",
   "이억원\"국민성장펀드,글로벌신약에대규모'인내자본'공급\"",
   "\"세계3위신약경쟁력\"국민성장펀드,K바이오투자확대",
@@ -6001,7 +5995,13 @@
   "삼전닉스ETF흥행주역\"내년포트폴리오중심은미국기업\"[인터마켓...",
   "'천덕꾸러기'서'귀하신몸'으로…통신사도손내민AI비서'피클'",
   "중국반도체업계2028년내다보며기술자립총력···“한국과의협력...",
-  "[AI에권한을준기업들](完)美AI,삼성·SK·LG손잡고韓기업경영까..."
+  "[AI에권한을준기업들](完)美AI,삼성·SK·LG손잡고韓기업경영까...",
+  "장마감없는해외코인판…'삼전닉스'무기한선물지난달106조거래",
+  "올해주식부호100인재산18조원증가…이재용39조원'1위'",
+  "[서울데이터랩]미증시혼조마감…반도체급락에나스닥1%넘게하락",
+  "CXL주전반약세…SK하이닉스6%대,오킨스전자8%대하락",
+  "◇오늘의경기(23일)",
+  "다케다제품잇달아챙긴보령,'판토록'도가져가나"
  ],
  "recent_sigs": [
   [
@@ -6087,9 +6087,21 @@
   [
    "2026-12-23T06:11:41.899406+09:00",
    "삼성 기업 LG 경영까 AI 손잡고"
+  ],
+  [
+   "2026-12-23T06:21:36.918846+09:00",
+   "SK하이닉스 전반 오킨스전자 약세 CXL주 하락"
+  ],
+  [
+   "2026-12-23T06:21:36.918846+09:00",
+   "경기 23일 오늘의"
+  ],
+  [
+   "2026-12-23T06:21:36.918846+09:00",
+   "다케다 가져가나 보령 판토록 제품 잇달아 챙긴"
   ]
  ],
- "last_run": "2026-12-23T06:12:26.938933+09:00",
+ "last_run": "2026-12-23T06:21:47.760522+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
