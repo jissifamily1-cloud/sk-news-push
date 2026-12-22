@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.mdtoday.co.kr/news/articleView.html?idxno=631428",
-  "http://www.newsroad.co.kr/news/articleView.html?idxno=69501",
-  "https://www.yna.co.kr/view/AKR20261214115100030?input=1195m",
-  "https://www.donga.com/news/Economy/article/all/20261214/135196121/1",
-  "https://www.ikbc.co.kr/article/view/kbc202612140050",
-  "https://www.imaeil.com/page/view/2026121413490398400",
-  "https://www.insight.co.kr/news/586110",
-  "https://www.joongang.co.kr/article/25487377",
   "http://www.4th.kr/news/articleView.html?idxno=2124107",
   "https://www.insight.co.kr/news/586102",
   "https://biz.sbs.co.kr/article_hub/20000352662?division=NAVER",
@@ -2999,17 +2991,17 @@
   "https://www.hankyung.com/article/2026122262251",
   "https://www.hankyung.com/article/2026122261361",
   "https://www.cjb.co.kr/home/sub.php?menukey=61&mod=view&P_NO=261222510&PRO_CODE=99",
-  "https://www.korea.kr/news/policyNewsView.do?newsId=148978518&call_from=naver_news"
+  "https://www.korea.kr/news/policyNewsView.do?newsId=148978518&call_from=naver_news",
+  "https://www.segye.com/newsView/20261222516269?OutUrl=naver",
+  "https://www.gokorea.kr/news/articleView.html?idxno=890172",
+  "https://www.ntoday.co.kr/news/articleView.html?idxno=131897",
+  "https://www.pointe.co.kr/news/articleView.html?idxno=89686",
+  "https://www.segye.com/newsView/20261222516262?OutUrl=naver",
+  "https://www.ytn.co.kr/_ln/0103_202612221824069426",
+  "https://www.segye.com/newsView/20261222516274?OutUrl=naver",
+  "https://www.fnnews.com/news/202612221821429216"
  ],
  "seen_titles": [
-  "공정위,마이스터건설에미지급하도급대금1억4700만원지급명령",
-  "공정위,현대건설·GS건설등9곳전격동시조사…수도권재건축입찰...",
-  "오프라인뷰티시장놓고정면충돌…무신사·올리브영갈등격화",
-  "공정위,DL이앤씨등건설사9곳입찰담합현장조사착수",
-  "\"100억대수의계약대가로퇴직후뒷돈?\"…특검,전선관위사무총장압...",
-  "[속보]'리트만점'이진우3년전'고대합격'수능시험지남아있었다",
-  "'리트만점'이진우,고대합격미스터리풀리나...폐기된줄알았던수...",
-  "특검,선관위전사무총장압수수색…금품수수의혹등혐의",
   "제약업계소비자중심경영확산…환자목소리제품개발에반영",
   "고객중심경영결실...롯데GRS,공정위인증'소비자중심경영(CCM)'신...",
   "소진공,공정위'소비자중심경영'기업신규지정",
@@ -6001,7 +5993,15 @@
   "李\"국가채무늘더라도가계빚덜어줘야\"",
   "\"화가날정도예요\"…미국서40억쓴쿠팡에한국급기야",
   "[속보]진료중환자불법촬영…강남여성의원압수수색",
-  "중수청·경찰청·해경,중대범죄인지통보·이첩기준합의"
+  "중수청·경찰청·해경,중대범죄인지통보·이첩기준합의",
+  "재판소원시행9개월만에…헌재,23일첫선고",
+  "청와대\"미국,공정위원장교체요구보도사실아냐\"…유감·시정요구",
+  "한화오션압수수색…\"기술유출혐의무관\"",
+  "한화오션\"타사FLNG기술받을이유없어\"…경쟁사기술확보의혹부인",
+  "前직장서핵심기술빼돌린의혹…중수청,한화오션거제본사압색",
+  "내일첫재판소원선고...'대법관재제청'권한쟁의결론",
+  "MBK김병주‘기소’무게…노태우비자금은중수청이송",
+  "중수청'기술유출인지수사1호'한화오션압수수색"
  ],
  "recent_sigs": [
   [
@@ -6017,7 +6017,7 @@
    "515억 2492억 최창원 주식 상당 대출약정 해지 담보 그대로"
   ]
  ],
- "last_run": "2026-12-22T18:21:05.268957+09:00",
+ "last_run": "2026-12-22T18:31:17.729339+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
