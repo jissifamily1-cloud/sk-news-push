@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.daejonilbo.com/news/articleView.html?idxno=2320624",
-  "https://www.mt.co.kr/society/2026/12/14/2026121414303298576",
-  "https://www.newsworker.co.kr/news/articleView.html?idxno=519567",
-  "https://www.ezyeconomy.com/news/articleView.html?idxno=242833",
-  "https://www.pointdaily.co.kr/news/articleView.html?idxno=329897",
-  "https://news.tvchosun.com/site/data/html_dir/2026/12/14/2026121490176.html",
-  "https://www.m-economynews.com/news/article.html?no=74387",
-  "https://www.arunews.com/news/articleView.html?idxno=70730",
-  "https://www.esgeconomy.com/news/articleView.html?idxno=17759",
   "https://www.lawtv.kr/news/articleView.html?idxno=61708",
   "http://www.newstomato.com/ReadNews.aspx?no=1324101&inflow=N",
   "https://www.jasm.co.kr/news/view/328201/?sc=Naver",
@@ -2999,18 +2990,18 @@
   "http://www.iminju.net/news/articleView.html?idxno=174542",
   "https://www.topstarnews.net/news/articleView.html?idxno=16307053",
   "https://www.m-i.kr/news/articleView.html?idxno=2034252",
-  "https://www.medipana.com/news/articleView.html?idxno=424839"
+  "https://www.medipana.com/news/articleView.html?idxno=424839",
+  "http://www.srtimes.kr/news/articleView.html?idxno=221095",
+  "https://www.ajunews.com/view/20261222163004138",
+  "https://biz.heraldcorp.com/article/10977605",
+  "https://www.ddaily.co.kr/page/view/2026122214472720996",
+  "https://www.fnnews.com/news/202612221705288926",
+  "https://www.ytn.co.kr/_ln/0103_202612221706325052",
+  "https://www.ppss.kr/news/articleView.html?idxno=328121",
+  "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5237738",
+  "https://www.news1.kr/industry/general-industry/6395549"
  ],
  "seen_titles": [
-  "특검,'선거장비수주특혜·금품수수의혹'전사무총장압수수색",
-  "특검,전중앙선관위사무총장주거지압수수색…'금품수수정황'포착",
-  "[CEO신년사검증③한진그룹]조원태회장,'고객신뢰'신년사15일뒤...",
-  "공정위,건설사9곳현장조사…재건축·재개발담합·리베이트정조준",
-  "[2026결산-정유]호르무즈봉쇄부터역대급실적까지…격동의K정유",
-  "공정위,'재건축·재개발입찰'건설사9곳조사…현대건설·DL이앤씨등...",
-  "공정위,현대건설·GS건설등대형건설사9곳현장조사...입찰담합의...",
-  "재건축·재개발불법행위전방위조사…정비사업비리칼빼들었다",
-  "쿠팡美증권집단소송재점화...韓공정위조사결과가핵심변수",
   "쿠팡로저스,1년만의공식석상서도\"정부와협력\"되풀이",
   "공정위·거래소공시제재'엇박자'…감경폐지vs벌점대체",
   "특검,'금품수수의혹'중앙선관위전사무총장압색...\"선거장비수주...",
@@ -6001,7 +5992,16 @@
   "한화오션\"FLNG기술자료받은사실없다…회사차원의기술유출도없...",
   "환자불법촬영혐의강남여성의원압수수색…진료중신체접촉판단...",
   "중수청,'FLNG도면유출의혹'한화오션압수수색…사측\"자료받은적...",
-  "전국으로번지는특사경반대…의료계,지역정치권압박"
+  "전국으로번지는특사경반대…의료계,지역정치권압박",
+  "공정위,다우키움·CJ중앙일보공동인수승인…5200억원납입초읽기",
+  "평균286만원산후조리원,이제'추가요금'까지한눈에…예비부모체...",
+  "공정위,다우·CJ컨소시엄의중앙일보경영권인수승인",
+  "광고촬영전계약서발급해야…공정위,광고대행사5곳제재",
+  "환자신체몰래촬영한혐의…경찰,강남여성의원압수수색",
+  "중수청,'경쟁사기술유출의혹'한화오션압수수색",
+  "DL이앤씨중대재해강제수사착수…조직문화·현장안전관리'동시시험...",
+  "'노태우비자금'수사중수청으로…노소영증인신문은계속",
+  "한화오션\"FLNG독보적인기술보유,삼성重기술자료받은적없어\""
  ],
  "recent_sigs": [
   [
@@ -6013,7 +6013,7 @@
    "이첩 공소청 않기로 중수첩 기소 전망 노재헌 비자금 의혹"
   ]
  ],
- "last_run": "2026-12-22T17:01:16.514611+09:00",
+ "last_run": "2026-12-22T17:11:26.443638+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
