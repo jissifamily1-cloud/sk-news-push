@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.busan.com/view/busan/view.php?code=2026121017380048741",
-  "https://www.newstopkorea.com/ko-kr/articles/49669",
-  "https://biz.heraldcorp.com/article/10967667",
-  "https://news.tvchosun.com/site/data/html_dir/2026/12/13/2026121390011.html",
-  "https://weekly.hankooki.com/news/articleView.html?idxno=7198408",
-  "https://www.mk.co.kr/article/12232768",
-  "https://www.cbci.co.kr/news/articleView.html?idxno=635484",
-  "https://www.etoday.co.kr/news/view/2660095",
-  "http://www.econonews.co.kr/news/articleView.html?idxno=448574",
   "http://www.press9.kr/news/articleView.html?idxno=88241",
   "https://view.asiae.co.kr/article/2026121309251308363",
   "https://news.ifm.kr/news/articleView.html?idxno=487055",
@@ -2999,18 +2990,18 @@
   "https://www.mt.co.kr/society/2026/12/22/2026122211150186082",
   "https://www.dt.co.kr/article/12101877",
   "https://www.newspim.com/news/view/20261222000614",
-  "https://www.ytn.co.kr/_ln/0103_202612221110564197"
+  "https://www.ytn.co.kr/_ln/0103_202612221110564197",
+  "https://www.nocutnews.co.kr/news/6625449",
+  "https://sateconomy.co.kr/news/view/1065573888265602",
+  "http://www.dailypop.kr/news/articleView.html?idxno=106052",
+  "https://www.nocutnews.co.kr/news/6625446",
+  "https://zdnet.co.kr/view/?no=20261222111616",
+  "https://www.hemophilia.co.kr/news/articleView.html?idxno=46400",
+  "https://www.ajunews.com/view/20261222103633487",
+  "http://www.whosaeng.com/sub_read.html?uid=176402",
+  "https://www.ikbc.co.kr/article/view/kbc202612220030"
  ],
  "seen_titles": [
-  "[비즈앤피플]꽁꽁닫은지갑블프때열었다",
-  "여천NCC3사통합시동…\"연3000억비용줄인다\"",
-  "‘경제범죄수사통’모으는조작기소특검…대북송금겨누나[세상&]",
-  "자금추적전문가모으는조작기소특검…'李대북송금사건'뒤집기나...",
-  "'무신사vs올리브영'입점방해갈등격화...공정위까지본격나섰다",
-  "“K뷰티잘나가는데,왜집안싸움해요?”…무신사·올리브영‘정면충...",
-  "12월13일캐시워크돈버는퀴즈정답…픽스전동에어펌프·미니가습기",
-  "[정부주요일정]경제·사회부처주간일정(12월14일~12월18일)",
-  "현대차넥쏘,수소전기차최장주행거리세계기록달성배경은",
   "기네스기록경신한현대차'넥쏘',연비기술주목",
   "일본서1468㎞달린현대차넥쏘…토요타꺾은기네스신기록비결",
   "[영상]물류센터안거쳤는데수수료107억…하나로마트운영농협유통...",
@@ -6001,7 +5992,16 @@
   "중수청'기술유출1호사건'수사착수…한화오션압수수색",
   "수목원시공현장피트작업자‘6m추락사’DL이앤씨압수수색…중처법...",
   "노동부·경찰,DL이앤씨새만금수목원추락사고압수수색착수",
-  "헌재,내일재판소원첫선고...제도시행9개월만"
+  "헌재,내일재판소원첫선고...제도시행9개월만",
+  "산후조리원2주에2900만원도…추가요금공개의무화",
+  "가맹본부연2%대자금이점주에겐18%대출…금융·공정·과세당국공동...",
+  "공정위,'일룸'사다리차비용대리점전가에시정명령",
+  "헌재,23일재판소원첫선고…'대법관재제청'권한쟁의심판도",
+  "이랜드,내년1월'호카'홈페이지연다…성수동등매장20여개출점",
+  "산후조리원기본·부가서비스요금분리공개…항목별가격게시의무화",
+  "헌재,재판소원도입9개월만에내일첫선고…녹십자·김영수변호사...",
+  "산후조리원요금공개강화…불공정행위엄중단속",
+  "대법원확정판결도뒤집히나…헌재,23일'재판소원'첫선고"
  ],
  "recent_sigs": [
   [
@@ -6009,7 +6009,7 @@
    "회장 정태순 장금상선 대표이사"
   ]
  ],
- "last_run": "2026-12-22T11:21:06.908093+09:00",
+ "last_run": "2026-12-22T11:31:44.914562+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
