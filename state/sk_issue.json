@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://news.tf.co.kr/read/life/2400776.htm",
-  "https://news.tf.co.kr/read/life/2400802.htm",
-  "https://www.insight.co.kr/news/586049",
-  "https://www.chosun.com/economy/economy_general/2026/12/14/NBMMRJZ46NAEFBJ36IMJDXC4QI/",
-  "https://www.livebiz.today/news/articleView.html?idxno=207600",
   "https://www.mdtoday.co.kr/news/articleView.html?idxno=631428",
   "http://www.newsroad.co.kr/news/articleView.html?idxno=69501",
   "https://www.yna.co.kr/view/AKR20261214115100030?input=1195m",
@@ -2999,14 +2994,14 @@
   "https://www.gukjenews.com/news/articleView.html?idxno=3790064",
   "https://www.mt.co.kr/industry/2026/12/22/2026122217033689788",
   "http://www.gndomin.com/news/articleView.html?idxno=502219",
-  "https://www.lawtimes.co.kr/news/articleView.html?idxno=231616"
+  "https://www.lawtimes.co.kr/news/articleView.html?idxno=231616",
+  "https://www.gokorea.kr/news/articleView.html?idxno=890170",
+  "https://www.hankyung.com/article/2026122262251",
+  "https://www.hankyung.com/article/2026122261361",
+  "https://www.cjb.co.kr/home/sub.php?menukey=61&mod=view&P_NO=261222510&PRO_CODE=99",
+  "https://www.korea.kr/news/policyNewsView.do?newsId=148978518&call_from=naver_news"
  ],
  "seen_titles": [
-  "선관위특검,'선거장비특혜·금품수수'전사무총장압수수색",
-  "경찰,'리트만점자'고려대합격수능시험지확보",
-  "17살반려견사랑이와'마지막인사'...동물농장눈물바다된이별이야...",
-  "공정위,현대건설등대형건설사9곳현장조사...담합·리베이트의혹",
-  "'재계저승사자'공정위중점조사기획단,현대건설·DL이앤씨등대형건...",
   "공정위,마이스터건설에미지급하도급대금1억4700만원지급명령",
   "공정위,현대건설·GS건설등9곳전격동시조사…수도권재건축입찰...",
   "오프라인뷰티시장놓고정면충돌…무신사·올리브영갈등격화",
@@ -6001,7 +5996,12 @@
   "노태우일가비자금의혹중수청이송…노소영증인신문계속",
   "한화오션\"FLNG독보적기술보유,자료받을이유없어\"",
   "서울중수청,한화오션압수수색…직원들전직장기술유출관련",
-  "공소청,'노태우비자금'사건중수청이송"
+  "공소청,'노태우비자금'사건중수청이송",
+  "헌재,23일'재판소원'첫선고…'심리불속행'·영장사본쟁점",
+  "李\"국가채무늘더라도가계빚덜어줘야\"",
+  "\"화가날정도예요\"…미국서40억쓴쿠팡에한국급기야",
+  "[속보]진료중환자불법촬영…강남여성의원압수수색",
+  "중수청·경찰청·해경,중대범죄인지통보·이첩기준합의"
  ],
  "recent_sigs": [
   [
@@ -6017,7 +6017,7 @@
    "515억 2492억 최창원 주식 상당 대출약정 해지 담보 그대로"
   ]
  ],
- "last_run": "2026-12-22T18:11:15.494170+09:00",
+ "last_run": "2026-12-22T18:21:05.268957+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
