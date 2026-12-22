@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.thepublic.kr/news/articleView.html?idxno=331379",
-  "http://www.whosaeng.com/176159",
-  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612140117&t=NN",
-  "https://www.fntoday.co.kr/news/articleView.html?idxno=406699",
-  "https://www.ekn.kr/web/view.php?key=20261214023522958",
-  "https://biz.chosun.com/topics/law_firm/2026/12/14/6QHW3F77AFALZBXURZHA374N2U/",
-  "http://www.iminju.net/news/articleView.html?idxno=174073",
-  "https://www.newspim.com/news/view/20261214001050",
-  "http://www.issuenbiz.com/news/articleView.html?idxno=82621",
-  "https://imnews.imbc.com/news/2026/econo/article/10000406_36932.html",
   "https://biz.chosun.com/distribution/channel/2026/12/14/6K2YOZAKGVFP3GVPL4PSLNHLSA/",
   "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5236276",
   "https://news.bbsi.co.kr/news/articleView.html?idxno=4124673",
@@ -2999,19 +2989,19 @@
   "https://www.mk.co.kr/article/12240565",
   "https://www.mk.co.kr/article/12240569",
   "https://news.knn.co.kr/news/article/196122",
-  "https://www.fntimes.com/html/view.php?ud=202612221702485115fa6b69a559_18"
+  "https://www.fntimes.com/html/view.php?ud=202612221702485115fa6b69a559_18",
+  "https://www.edaily.co.kr/News/Read?newsId=05146326645681144&mediaCodeNo=257",
+  "https://theviewers.co.kr/View.aspx?No=4370372",
+  "https://www.businesspost.co.kr/BP?command=article_view&num=455104",
+  "https://www.sedaily.com/article/20129893",
+  "https://www.g-enews.com/view.php?ud=20261222170208260824debea800_1",
+  "http://www.finomy.com/news/articleView.html?idxno=270764",
+  "https://www.donga.com/news/Society/article/all/20261222/135249199/1",
+  "https://news.mtn.co.kr/article/2026122217290516450",
+  "http://www.srtimes.kr/news/articleView.html?idxno=221097",
+  "https://www.seoultimes.news/news/article.html?no=2000103890"
  ],
  "seen_titles": [
-  "공정위,지마켓·알리데이터공유여부점검…IP·접속기록까지확인",
-  "일동제약,공정위‘소비자중심경영’기업지정…2연연속",
-  "한섬,공정위소비자중심경영사업자선정",
-  "선관위전직간부금품수수의혹…특검,전사무총장자택압수수색",
-  "[지역정가]백종헌측근들잇단‘사법리스크’…윤일현도거론",
-  "선관위특검,前중앙선관위사무총장자택등압수수색",
-  "공정위,정비사업담합정조준…대형건설사9곳조사",
-  "공정위,현대건설·DL이앤씨등건설사9곳현장조사…입찰담합혐의",
-  "유진투자증권,소비자중심경영사업자지정…금융사기예방성과인정",
-  "공정위,대형건설사9곳현장조사‥정비사업담합·리베이트의혹",
   "[Why]유니클로이어올리브영까지…무신사는왜‘1위’만저격하나",
   "특검,'금품수수의혹'중앙선관위전사무총장자택압수수색",
   "특검,중앙선관위前사무총장압수수색...금품수수포착",
@@ -6001,7 +5991,17 @@
   "'대법판결취소1호'나올까…헌재,23일재판소원첫선고",
   "중수청,한화오션압수수색…삼성重핵심기술빼돌린혐의",
   "중수청,기술유출의혹한화오션압수수색",
-  "중수청'1호기술유출'수사…한화오션“FLNG자료받은사실없다”"
+  "중수청'1호기술유출'수사…한화오션“FLNG자료받은사실없다”",
+  "[마켓인]펄프적자·담합과징금겹쳐…무림페이퍼,A급서‘BBB+’로강...",
+  "[N-제약Bio]보령,2026공정위CP평가‘AA등급’획득外",
+  "공정위·금융위·국세청·금감원,불법사금융·부당대출불법행위공동...",
+  "삼성重FLNG기술유출의혹…한화오션“자료받은적없다”",
+  "한화오션“삼성중공업FLNG기술자료받은사실없어”",
+  "한화오션,FLNG도면유출의혹에\"자료받은사실없어\"",
+  "수술상담환자신체몰래찍은강남여성의원의사…경찰강제수사착...",
+  "중수청,한화오션압수수색...삼성重직원기술유출혐의",
+  "HD현대중,페루에잠수함첫수출'눈앞'…한화오션위협?",
+  "[이슈]중수청,'삼성중공업기술유출의혹'한화오션압수수색...한화..."
  ],
  "recent_sigs": [
   [
@@ -6017,7 +6017,7 @@
    "515억 2492억 최창원 주식 상당 대출약정 해지 담보 그대로"
   ]
  ],
- "last_run": "2026-12-22T17:41:04.241484+09:00",
+ "last_run": "2026-12-22T17:51:09.423066+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
