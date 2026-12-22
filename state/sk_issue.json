@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "http://www.econonews.co.kr/news/articleView.html?idxno=448616",
-  "http://www.thevaluenews.co.kr/news/view.php?idx=204367",
-  "https://www.greened.kr/news/articleView.html?idxno=357276",
-  "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308350",
-  "https://www.dt.co.kr/article/12100546",
-  "https://www.safetimes.co.kr/news/articleView.html?idxno=248567",
   "https://www.kgnews.co.kr/news/article.html?no=923738",
   "https://www.jasm.co.kr/news/view/328216/?sc=Naver",
   "https://www.seoul.co.kr/news/society/2026/12/14/20261214500239?wlog_tag3=naver",
@@ -2999,15 +2993,15 @@
   "http://www.srtimes.kr/news/articleView.html?idxno=221107",
   "https://www.donga.com/news/Society/article/all/20261222/135246194/1",
   "https://www.mt.co.kr/industry/2026/12/22/2026122219071886112",
-  "https://www.gnnews.co.kr/news/articleView.html?idxno=652179"
+  "https://www.gnnews.co.kr/news/articleView.html?idxno=652179",
+  "https://www.donga.com/news/Economy/article/all/20261222/135248185/1",
+  "http://www.newsroad.co.kr/news/articleView.html?idxno=70061",
+  "https://www.gokorea.kr/news/articleView.html?idxno=890184",
+  "https://www.yna.co.kr/view/AKR20261222181000063?input=1195m",
+  "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261223.22008007561",
+  "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261223.22006007563"
  ],
  "seen_titles": [
-  "소진공,공정위'소비자중심경영(CCM)사업자'로신규지정",
-  "[더밸류브리핑]오늘의금융계소식...농협금융지주·BNK금융그룹·한화...",
-  "보람상조,고객정보는통합·계열사6곳은자본잠식…과징금감경요구...",
-  "종근당,12년이어온'고객의소리'···CCM명예의전당입성",
-  "내수빙하기에규제·AI파고까지…2027유통업계,‘생존방정식’",
-  "현대건설등대형건설사9곳'담합·리베이트'의혹조사",
   "선거장비일감몰아주고,퇴직후뒷돈?…선관위전사무총장압수수색",
   "공정위,대형건설사9곳조사…수도권정비사업담합·리베이트의혹",
   "선관위특검,전사무총장주거지등압수수색…장비수주특혜·금품수...",
@@ -6001,7 +5995,13 @@
   "노동부,'노동자추락사망'DL이앤씨시공현장압수수색",
   "대법원이내린판결,헌재가깰까…첫재판소원23일선고",
   "기술유출의혹...경찰,한화솔루션·한화오션동시압수수색",
-  "서울중수청,기술유출의혹한화오션거제본사등압수수색"
+  "서울중수청,기술유출의혹한화오션거제본사등압수수색",
+  "공정위,다우-CJ컨소시엄의중앙일보인수승인",
+  "공정위,애드쿠아·대홍기획등광고대행사5곳하도급법위반제재…과...",
+  "계약서없이광고제작부터…공정위,HS애드·대홍기획등5곳제재",
+  "경찰,'중소기업기술탈취의혹'한화솔루션압수수색",
+  "중수청,기술유출의혹한화오션압색",
+  "불법도박사이트29개,1조9000억규모운영…총책등37명대거구속"
  ],
  "recent_sigs": [
   [
@@ -6017,7 +6017,7 @@
    "515억 2492억 최창원 주식 상당 대출약정 해지 담보 그대로"
   ]
  ],
- "last_run": "2026-12-22T20:11:33.164769+09:00",
+ "last_run": "2026-12-22T20:21:04.062957+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
