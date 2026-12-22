@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.etnews.com/20261221000234",
-  "https://www.news1.kr/finance/general-finance/6393298",
-  "https://www.sidae.com/article/2026122109010634952",
-  "https://www.etoday.co.kr/news/view/2663408",
-  "https://www.ajunews.com/view/20261221101429500",
-  "http://www.yonhapnewstv.co.kr/news/MYH20261221132312Apr",
-  "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308419",
-  "http://www.osen.co.kr/article/G1112925763",
-  "https://www.lawissue.co.kr/view.php?ud=2026122111290355939817d053b9_12",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3788429",
   "https://www.inthenews.co.kr/news/article.html?no=96203",
   "https://www.dynews.co.kr/news/articleView.html?idxno=879459",
   "https://news.skbroadband.com/news/articleView.html?idxno=246499",
@@ -2999,19 +2989,19 @@
   "https://www.seoul.co.kr/news/economy/2026/12/23/20261223500005?wlog_tag3=naver",
   "https://www.cbci.co.kr/news/articleView.html?idxno=638462",
   "https://www.yna.co.kr/view/AKR20261222174500007?input=1195m",
-  "https://www.hitnews.co.kr/news/articleView.html?idxno=81910"
+  "https://www.hitnews.co.kr/news/articleView.html?idxno=81910",
+  "https://sports.hankooki.com/news/articleView.html?idxno=6945748",
+  "https://www.cbci.co.kr/news/articleView.html?idxno=638464",
+  "https://www.news2day.co.kr/article/20261222500044",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4450911",
+  "https://biz.sbs.co.kr/article_hub/20000354519?division=NAVER",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516957",
+  "https://www.dailian.co.kr/news/view/1730786/?sc=Naver",
+  "https://www.kyeonggi.com/article/20261223580006",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516956",
+  "https://www.news1.kr/world/international-economy/6395820"
  ],
  "seen_titles": [
-  "삼성전자,내년HBM출하량1위전망…점유율40%",
-  "이억원\"국민성장펀드,글로벌신약에대규모'인내자본'공급\"",
-  "\"세계3위신약경쟁력\"국민성장펀드,K바이오투자확대",
-  "리브테크놀로지,스마트워크플레이스솔루션'올플레이스'구독형12월...",
-  "이억원\"K-바이오,미래이끌新성장축…생태계전반투자강화\"",
-  "[경제읽기]한은지방이전이번주결론…찬반갈등격화",
-  "'1984년생'이규호코오롱회장시대개막…창립70주년앞둔'4세'승부...",
-  "“아이유가뭐하는아이유?”…페이커,15년전남긴글이현실로[Oh!쎈...",
-  "NH투자증권,AX본부신설",
-  "서해구,4개발전사와ESG환경분야상생협력협약",
   "NH투자증권,신설AX본부장에외부전문가이형주상무영입",
   "천안시제야행사31일천안시민의종서개최⋯타종식·불꽃놀이진행",
   "방류수고삼저수지비켜간다…용인반도체클러스터'상생협약'",
@@ -6001,7 +5991,17 @@
   "[서울데이터랩]미증시혼조마감…반도체급락에나스닥1%넘게하락",
   "CXL주전반약세…SK하이닉스6%대,오킨스전자8%대하락",
   "◇오늘의경기(23일)",
-  "다케다제품잇달아챙긴보령,'판토록'도가져가나"
+  "다케다제품잇달아챙긴보령,'판토록'도가져가나",
+  "'계급장뗀벤치전쟁'…신예반란과베테랑추락이남긴것[2026K리그...",
+  "삼성SDI·롯데에너지머티리얼즈6~8%대하락…전고체배터리주약세",
+  "[N2모닝경제브리핑-12월23일]美증시,반도체수출통제우려에3대...",
+  "[뉴욕증시]美반도체규제속엔비디아신용강등…필리4.6%급락",
+  "칩수출통제법통과에中보복예고…딜레마에빠진트럼프[글로벌뉴...",
+  "뉴욕증시낙관론식었다…미국소비둔화에경기방어주노려라",
+  "23일대학생'대법원장탄핵규탄'총궐기집회·행진…연세로·여의도일...",
+  "이재용주식재산39조원시대…13세에308억원보유한주식부호도",
+  "삼성전자·SK하이닉스가이끈다…증권가내년증시낙관론확산",
+  "美반도체지수4.6%급락…대중수출규제·엔비디아신용등급강등"
  ],
  "recent_sigs": [
   [
@@ -6099,9 +6099,29 @@
   [
    "2026-12-23T06:21:36.918846+09:00",
    "다케다 가져가나 보령 판토록 제품 잇달아 챙긴"
+  ],
+  [
+   "2026-12-23T06:31:21.199272+09:00",
+   "경기방어주 노려라 식었다 소비 미국 낙관론 둔화에 뉴욕증시"
+  ],
+  [
+   "2026-12-23T06:31:21.199272+09:00",
+   "대법원장 행진 탄핵 23일 여의도 연세로 대학생 총궐기집회 규탄"
+  ],
+  [
+   "2026-12-23T06:31:21.199272+09:00",
+   "주식부호도 보유한 308억원 39조원 이재용 주식재산 시대 13세에"
+  ],
+  [
+   "2026-12-23T06:31:21.199272+09:00",
+   "증시 증권가 확산 내년 낙관론 이끈다 삼성전자 SK하이닉스가"
+  ],
+  [
+   "2026-12-23T06:31:21.199272+09:00",
+   "수출 대중 반도체지수 엔비디아 신용등급 급락 강등 규제"
   ]
  ],
- "last_run": "2026-12-23T06:21:47.760522+09:00",
+ "last_run": "2026-12-23T06:31:37.255267+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
