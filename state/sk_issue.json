@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.kgnews.co.kr/news/article.html?no=923738",
-  "https://www.jasm.co.kr/news/view/328216/?sc=Naver",
-  "https://www.seoul.co.kr/news/society/2026/12/14/20261214500239?wlog_tag3=naver",
-  "https://www.idomin.com/news/articleView.html?idxno=2022192",
   "https://www.seoul.co.kr/news/society/accident/2026/12/14/20261214500238?wlog_tag3=naver",
   "https://www.donga.com/news/Society/article/all/20261214/135196781/1",
   "https://kookbang.dema.mil.kr/newsWeb/20261215/14/ATCE_CTGR_0010030000/view.do",
@@ -2999,13 +2995,13 @@
   "https://www.gokorea.kr/news/articleView.html?idxno=890184",
   "https://www.yna.co.kr/view/AKR20261222181000063?input=1195m",
   "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261223.22008007561",
-  "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261223.22006007563"
+  "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261223.22006007563",
+  "https://www.k-health.com/news/articleView.html?idxno=103042",
+  "https://kjmbc.co.kr/NewsArticle/1551489",
+  "https://news.jtbc.co.kr/article/NB12334302?influxDiv=NAVER",
+  "https://www.hani.co.kr/arti/society/society_general/1293242.html"
  ],
  "seen_titles": [
-  "선거장비일감몰아주고,퇴직후뒷돈?…선관위전사무총장압수수색",
-  "공정위,대형건설사9곳조사…수도권정비사업담합·리베이트의혹",
-  "선관위특검,전사무총장주거지등압수수색…장비수주특혜·금품수...",
-  "방산기술무단유출방산업체대표'실물장비밀반출혐의'추가입건",
   "잠수함기술유출방산업체대표,실물장비밀반출혐의도",
   "경찰,숨진‘리트만점자’2024학년도수능시험지추가확보",
   "더자주더가까이…온정을함께마음넘어실천으로나눔의가치잇다",
@@ -6001,7 +5997,11 @@
   "계약서없이광고제작부터…공정위,HS애드·대홍기획등5곳제재",
   "경찰,'중소기업기술탈취의혹'한화솔루션압수수색",
   "중수청,기술유출의혹한화오션압색",
-  "불법도박사이트29개,1조9000억규모운영…총책등37명대거구속"
+  "불법도박사이트29개,1조9000억규모운영…총책등37명대거구속",
+  "산후조리원가격비교쉬워진다…불공정행위대응도강화",
+  "중수청,해경간부강제수사…정치권관여의혹수사는?",
+  "[단독]취재가시작되자…경찰,'몰래소송'사건전면재수사",
+  "중수청에사건통지시점‘입건전조사’로앞당긴다…중수청·경찰·..."
  ],
  "recent_sigs": [
   [
@@ -6013,7 +6013,7 @@
    "515억 2492억 최창원 주식 상당 대출약정 해지 담보 그대로"
   ]
  ],
- "last_run": "2026-12-22T20:31:09.803004+09:00",
+ "last_run": "2026-12-22T20:41:05.512570+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
