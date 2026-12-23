@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.donga.com/news/Society/article/all/20261215/135199905/2",
-  "https://www.donga.com/news/Society/article/all/20261214/135199940/2",
-  "https://www.ytn.co.kr/_ln/0103_202612150034028360",
-  "https://www.joongang.co.kr/article/25487518",
-  "https://www.chosun.com/opinion/journalist_view/2026/12/14/SRZL4DCXRVBDLINAU52AVY5KFU/",
-  "https://www.munhwa.com/article/11638647",
-  "https://www.munhwa.com/article/11638643",
   "https://www.dailian.co.kr/news/view/1727201/?sc=Naver",
   "https://www.segye.com/newsView/20261214518137?OutUrl=naver",
   "https://www.etoday.co.kr/news/view/2660726",
@@ -2999,16 +2992,16 @@
   "https://news.tf.co.kr/read/life/2404535.htm",
   "https://www.mt.co.kr/society/2026/12/23/2026122310040724331",
   "https://www.chosun.com/national/2026/12/23/SHYEP3P5EBDV7NDOFHLCH7DMF4/",
-  "https://www.yna.co.kr/view/AKR20261223057600052?input=1195m"
+  "https://www.yna.co.kr/view/AKR20261223057600052?input=1195m",
+  "https://www.chosun.com/economy/economy_general/2026/12/23/ZDEEBD62HJDXDAXAHG5ZMCJ2ME/",
+  "https://www.fnnews.com/news/202612231000164360",
+  "https://www.fnnews.com/news/202612230956387513",
+  "http://www.the-biz.co.kr/news/articleView.html?idxno=733962",
+  "https://www.jemin.com/news/articleView.html?idxno=854464",
+  "https://www.ikbc.co.kr/article/view/kbc202612230025",
+  "https://hbnpress.com/news/view/1065572547390958"
  ],
  "seen_titles": [
-  "경찰,숨진‘리트만점자’2024학년도수능시험지도확보",
-  "선관위특검,10억받은의혹김용희前총장압수수색",
-  "현직경찰관,아내더러음주뺑소니자백..블랙박스조작했지만'이걸'...",
-  "잠수함도면만넘긴줄알았는데…방산대표,실물장비도밀반출의혹",
-  "[기자의시각]법어기며“법지키라”는노동부",
-  "‘금품수수의혹’선관위前사무총장압색…“143억사업서특정업체...",
-  "‘리트만점자’고대합격시험지발견…경찰“공범가능성배제안해...",
   "[오늘부동산]LH개혁안해넘기나…이성훈사장\"충분한검토·협의필...",
   "대형건설사9곳동시조사…공정위,입찰담합등정조준",
   "[논현논단-이덕환칼럼]최고가격제출구전략‘윈윈’모색을",
@@ -6001,7 +5994,14 @@
   "'투표지분류기의혹'선관위직원2명구속기로…묵묵부답",
   "'147억선거장비납품비리'전·현직선관위직원구속심사",
   "AI안경으로국가자격시험줄줄이합격…30대남성첫구속",
-  "양산스마트안경부정행위30대구속송치…자격시험7건서범행"
+  "양산스마트안경부정행위30대구속송치…자격시험7건서범행",
+  "증권사마음대로계약해지,마일리지일방종료막는다...공정위,금융...",
+  "공소청,'배터리정보은폐'벤츠코리아불기소...사실관계확인뒤'무...",
+  "네이버,공정거래자율준수3년연속'AA'…IT플랫폼최초",
+  "FLNG시장재도전나선한화오션…삼성重기술유출의혹에압수수색",
+  "브라질경찰,보우소나루장남전격압수수색…스포츠베팅자금세탁의...",
+  "7차례자격시험서AI부정행위30대..\"감독관적발은1건뿐\"",
+  "한화솔루션,기술탈취의혹에본사압수수색...독자개발여부쟁점"
  ],
  "recent_sigs": [
   [
@@ -6009,7 +6009,7 @@
    "만든다 테스트베드 SK하이닉스 실리콘밸리에 AI"
   ]
  ],
- "last_run": "2026-12-23T10:31:28.292636+09:00",
+ "last_run": "2026-12-23T10:41:29.941923+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
