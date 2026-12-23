@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.edaily.co.kr/News/Read?newsId=04001606645680816&mediaCodeNo=257",
-  "http://www.00news.co.kr/news/articleView.html?idxno=109013",
   "https://www.pointe.co.kr/news/articleView.html?idxno=89620",
   "https://www.newsis.com/view/NISX20261221_0003918315",
   "https://www.obsnews.co.kr/news/articleView.html?idxno=1547875",
@@ -2996,14 +2994,14 @@
   "http://www.kjdaily.com/article.php?aid=1797993182696210276",
   "https://www.mydaily.co.kr/page/view/2026122310470548468",
   "http://www.srtimes.kr/news/articleView.html?idxno=220999",
+  "http://www.econonews.co.kr/news/articleView.html?idxno=449108",
   "https://www.energy-news.co.kr/news/articleView.html?idxno=230849",
   "https://www.sedaily.com/article/20130187",
+  "http://www.babytimes.co.kr/news/articleView.html?idxno=75164",
   "http://www.kjdaily.com/article.php?aid=1797996849696214276",
-  "http://www.babytimes.co.kr/news/articleView.html?idxno=75164"
+  "https://www.tokenpost.kr/news/blockchain/459257"
  ],
  "seen_titles": [
-  "회사채발행17조증발…비우량채설자리잃었다[only이데일리]",
-  "특구법묶고정년연장재촉...노동계엇갈린시계",
   "부산진해경자청,불황에도건축인허가면적1.6배↑···쿠팡·BGF몰려",
   "[올댓차이나]홍콩증시,주말美기술주강세에상승마감…H주1.18%↑",
   "미의회,대중반도체수출규제강화…한국도영향",
@@ -5998,10 +5996,12 @@
   "반도체3배ETF속슬(SOXL)·속스(SOXS)동반순매도",
   "'크리스마스에잠실S더비라니!'프로농구SK,크리스마스연휴2연전서...",
   "SK주식169억쥔이용욱…부회장도제친6년전스톡옵션'대박'",
+  "포스코퓨처엠,국내첫LFP양극재양산품출하…\"북미ESS공급망진입...",
   "리츠2026년12월브랜드평판...SK리츠,롯데리츠,KB스타리츠順",
   "배경훈“모두의AI,이용자20%증가…웬만한서비스보다사용자잘모...",
+  "외국인소폭순매수-두산에너등에너지주강세로코스피하락간신히...",
   "삼성전자거래대금21.9%↑…SK하이닉스와격차확대",
-  "외국인소폭순매수-두산에너등에너지주강세로코스피하락간신히..."
+  "[로빈후드온체인]마이크론토큰이12만달러어치새로발행돼...제네시..."
  ],
  "recent_sigs": [
   [
@@ -7123,9 +7123,13 @@
   [
    "2026-12-23T12:31:22.056673+09:00",
    "SOXL 속스 반도체 순매도 SOXS 3배 속슬 ETF 동반"
+  ],
+  [
+   "2026-12-23T12:43:09.627487+09:00",
+   "발행돼 토큰이 새로 12만달러어치 마이크론 제네시"
   ]
  ],
- "last_run": "2026-12-23T12:41:59.519857+09:00",
+ "last_run": "2026-12-23T12:43:16.123293+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
