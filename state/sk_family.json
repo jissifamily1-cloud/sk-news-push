@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.viva100.com/article/20261006500983",
-  "https://www.thelec.kr/news/articleView.html?idxno=63275",
-  "https://www.aitimes.com/news/articleView.html?idxno=215996",
-  "http://www.inews24.com/view/2012053",
-  "https://www.ddaily.co.kr/page/view/2026100609313260712",
-  "https://www.m-i.kr/news/articleView.html?idxno=2002387",
-  "https://www.ziksir.com/news/articleView.html?idxno=156009",
   "https://www.segye.com/newsView/20261207518330?OutUrl=naver",
   "https://www.newsis.com/view/NISX20261207_0003899182",
   "https://realty.chosun.com/site/data/html_dir/2026/12/07/2026120702540.html",
@@ -2999,16 +2992,16 @@
   "https://www.thepowernews.co.kr/view.php?ud=202612230956354162de3f0aa1be_7",
   "https://www.chosun.com/economy/industry-company/2026/12/23/3DNGYSWSWZAP3CHGFOHXJVALBA/",
   "https://www.delighti.co.kr/news/articleView.html?idxno=127264",
-  "http://www.00news.co.kr/news/articleView.html?idxno=109044"
+  "http://www.00news.co.kr/news/articleView.html?idxno=109044",
+  "https://www.news2day.co.kr/article/20261223500112",
+  "https://www.seoultimes.news/news/article.html?no=2000103900",
+  "http://www.inews24.com/view/9991196",
+  "https://www.aitimes.kr/news/articleView.html?idxno=43379",
+  "https://www.sisajournal.com/news/articleView.html?idxno=398498",
+  "https://www.dailian.co.kr/news/view/1730948/?sc=Naver",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=897531"
  ],
  "seen_titles": [
-  "한국정부의초기벤처투자정책연구,벤처창업학회학술공헌상수상",
-  "[생보社인사전망종합]연말인사본격화…책임자교체에대표연임...",
-  "재계사장단인사시즌돌입…안정지향소폭인사속'AX'키워드부상",
-  "SK,올해도10월인사유력…사장단인사폭·2년연속부회장승진여부...",
-  "[재계인사②]'예고편'공개한SK,반도체·AI중심재편···글로벌밀...",
-  "하루종일‘까르르’…오늘도행복‘완전충전’",
-  "실적잔치속삼전닉스전영현·노태문,곽노정·장용호인사촉각",
   "헨켈,SEDEX2026참가…AI·HBM패키징소재기술공개",
   "헨켈,SEDEX2026서AI·HBM시대첨단패키징소재솔루션선보여",
   "헨켈,SEDEX2026서‘언더필·TIM’등첨단패키징소재솔루션공개",
@@ -6001,7 +5994,14 @@
   "국내주식부호100인주식가치18조원증가…이재용39조원‘1위’",
   "주식부호100명자산1년새18조늘어...SK최태원·효성조현준톱1...",
   "주식부호100인1년새18조원불어…삼성일가비중37.3%로'쏠림심화...",
-  "AI반도체가밀고이재용웃었다"
+  "AI반도체가밀고이재용웃었다",
+  "최종현학술원\"HBM호황넘어장기경쟁력갖춰야\"",
+  "최종현학술원“메모리기업,AI반도체설계초기부터참여해야”",
+  "이재용주식가치39조원'1위'⋯최태원·조현준톱10진입",
+  "\"HBM호황의덫을넘어라\"…한국메모리반도체,공동설계·메모리파운...",
+  "주식부호10위권'지각변동'…최태원진입·방시혁이탈",
+  "[단독]SK하이닉스·日나믹스,HBM핵심소재공동특허한·일등록",
+  "HBM호황에안주해선안된다…삼성·SK의다음승부처는"
  ],
  "recent_sigs": [
   [
@@ -6059,9 +6059,21 @@
   [
    "2026-12-23T10:00:26.596378+09:00",
    "반도체가 밀고 웃었다 AI 이재용"
+  ],
+  [
+   "2026-12-23T10:10:19.600732+09:00",
+   "진입 10위권 주식부호 지각변동 방시혁 이탈"
+  ],
+  [
+   "2026-12-23T10:10:19.600732+09:00",
+   "나믹스 공동특허 HBM SK하이닉스 핵심소재 등록"
+  ],
+  [
+   "2026-12-23T10:10:19.600732+09:00",
+   "호황에 HBM SK의 삼성 안주해선 승부처는 다음 된다"
   ]
  ],
- "last_run": "2026-12-23T10:00:38.699472+09:00",
+ "last_run": "2026-12-23T10:10:35.387170+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
