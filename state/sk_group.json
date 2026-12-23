@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "http://www.ftoday.co.kr/news/articleView.html?idxno=372613",
-  "https://www.sedaily.com/article/20129585",
-  "https://www.newspost.kr/news/articleView.html?idxno=228720",
   "https://www.joongangenews.com/news/articleView.html?idxno=572783",
   "https://www.sedaily.com/article/20129583",
   "https://www.ddaily.co.kr/page/view/2026122209332514874",
@@ -2999,12 +2996,12 @@
   "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230169&t=NN",
   "https://www.businesspost.co.kr/BP?command=article_view&num=455232",
   "https://www.lawissue.co.kr/view.php?ud=202612232100303052204ead0791_12",
-  "https://www.edaily.co.kr/News/Read?newsId=05926966645681472&mediaCodeNo=257"
+  "https://www.edaily.co.kr/News/Read?newsId=05926966645681472&mediaCodeNo=257",
+  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065615309431355",
+  "https://www.segye.com/newsView/20261223516000?OutUrl=naver",
+  "https://www.newsis.com/view/NISX20261223_0003921995"
  ],
  "seen_titles": [
-  "코스피,5,200선내림세…코스닥도하락",
-  "위치확인부터유해이미지감지…LGU+,키즈폰'무너폰3'선봬",
-  "KB운용AI데이터센터·한화운용나스닥100공략ETF출시",
   "美상원,대중반도체수출통제강화법만장일치통과",
   "SK에코플랜트,용인반도체클러스터인근마을회관개보수",
   "[개장시황]반도체팔고자동차샀다…코스피5231.89로후퇴",
@@ -6001,7 +5998,10 @@
   "엔비디아등급강등됐는데…골드만도눈높이올린삼성HBM[딥시그널]",
   "[12월24일자]비즈니스포스트아침의주요기사",
   "SK그룹,서민금융지원에800억원출연…7개계열사참여",
-  "[단독]SK그룹,‘노조위원장특혜의혹’SK인텔릭스자체감사착수"
+  "[단독]SK그룹,‘노조위원장특혜의혹’SK인텔릭스자체감사착수",
+  "SK,미소금융에800억원출연…금융취약계층자립돕는다",
+  "삼성,2027년HBM1위정조준…비메모리‘적자탈출’반격",
+  "프로농구소노,한국가스공사6연승저지…시즌맞대결3전전승"
  ],
  "recent_sigs": [
   [
@@ -6799,9 +6799,13 @@
   [
    "2026-12-23T21:11:41.165299+09:00",
    "착수 의혹 자체 SK인텔릭스 특혜 노조위원장 감사 SK그룹"
+  ],
+  [
+   "2026-12-23T21:21:32.782499+09:00",
+   "저지 소노 전승 프로농구 6연승 한국가스공사 시즌 3전 맞대결"
   ]
  ],
- "last_run": "2026-12-23T21:11:46.713627+09:00",
+ "last_run": "2026-12-23T21:21:38.504592+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
