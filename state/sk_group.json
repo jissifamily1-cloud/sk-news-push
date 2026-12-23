@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261222.22011006144",
-  "https://www.hankyung.com/article/202612213804i",
-  "https://www.job-post.co.kr/news/articleView.html?idxno=246553",
-  "https://www.newscj.com/news/articleView.html?idxno=3459361",
-  "https://news.jtbc.co.kr/article/NB12334133?influxDiv=NAVER",
-  "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075779",
   "https://www.edaily.co.kr/News/Read?newsId=04001606645680816&mediaCodeNo=257",
   "http://www.00news.co.kr/news/articleView.html?idxno=109013",
   "https://www.pointe.co.kr/news/articleView.html?idxno=89620",
@@ -2999,15 +2993,15 @@
   "https://www.huffingtonpost.kr/article/263176",
   "https://news.bizwatch.co.kr/article/industry/2026/12/23/0009",
   "https://www.joongang.co.kr/article/25490154",
-  "http://www.kjdaily.com/article.php?aid=1797993182696210276"
+  "http://www.kjdaily.com/article.php?aid=1797993182696210276",
+  "https://www.mydaily.co.kr/page/view/2026122310470548468",
+  "http://www.srtimes.kr/news/articleView.html?idxno=220999",
+  "https://www.energy-news.co.kr/news/articleView.html?idxno=230849",
+  "https://www.sedaily.com/article/20130187",
+  "http://www.kjdaily.com/article.php?aid=1797996849696214276",
+  "http://www.babytimes.co.kr/news/articleView.html?idxno=75164"
  ],
  "seen_titles": [
-  "어종·부위가려내는AI…부산물활용길열어",
-  "팔아놓은장비수리도허가…美매치법'두얼굴'",
-  "SK하이닉스,기획예산처와탄소제거산업육성협력…기후테크기업지...",
-  "일주일새100만명늘었다…피클'AI에이전트전쟁'선두질주",
-  "단일종목레버리지ETF\"지금도후회한다\"금감원장고백",
-  "울산분산에너지확대로연간전기료최대4300억절감",
   "회사채발행17조증발…비우량채설자리잃었다[only이데일리]",
   "특구법묶고정년연장재촉...노동계엇갈린시계",
   "부산진해경자청,불황에도건축인허가면적1.6배↑···쿠팡·BGF몰려",
@@ -6001,25 +5995,15 @@
   "SK텔레콤싱가포르최대통신사싱텔과6G공동백서발간,2029년까지2...",
   "SK이노,SKIET합병안승인…주주선택만남았다",
   "‘화양연화’보낸K반도체의2026년…“이젠‘메모리판TSMC’도전할...",
-  "반도체3배ETF속슬(SOXL)·속스(SOXS)동반순매도"
+  "반도체3배ETF속슬(SOXL)·속스(SOXS)동반순매도",
+  "'크리스마스에잠실S더비라니!'프로농구SK,크리스마스연휴2연전서...",
+  "SK주식169억쥔이용욱…부회장도제친6년전스톡옵션'대박'",
+  "리츠2026년12월브랜드평판...SK리츠,롯데리츠,KB스타리츠順",
+  "배경훈“모두의AI,이용자20%증가…웬만한서비스보다사용자잘모...",
+  "삼성전자거래대금21.9%↑…SK하이닉스와격차확대",
+  "외국인소폭순매수-두산에너등에너지주강세로코스피하락간신히..."
  ],
  "recent_sigs": [
-  [
-   "2026-12-23T06:41:23.630453+09:00",
-   "데이터센터 불똥 수출통제 AI 관련주 강타"
-  ],
-  [
-   "2026-12-23T06:41:23.630453+09:00",
-   "액화천연가스 LNG 상장기업 삼성중공업 1위 12월"
-  ],
-  [
-   "2026-12-23T06:41:23.630453+09:00",
-   "기업 수도권 멀수록 옮길까 전기료 인하"
-  ],
-  [
-   "2026-12-23T06:41:23.630453+09:00",
-   "지형도 AI가 바꾼 사업 반도체부터 로봇까지"
-  ],
   [
    "2026-12-23T06:51:33.918755+09:00",
    "호황 반짝 45조원 넘어 시대 열었지만"
@@ -7141,7 +7125,7 @@
    "SOXL 속스 반도체 순매도 SOXS 3배 속슬 ETF 동반"
   ]
  ],
- "last_run": "2026-12-23T12:31:30.525579+09:00",
+ "last_run": "2026-12-23T12:41:59.519857+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
