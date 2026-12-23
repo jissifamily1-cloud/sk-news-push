@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://biz.heraldcorp.com/article/10961639",
-  "https://www.m-i.kr/news/articleView.html?idxno=2028066",
-  "https://www.ajunews.com/view/20261207170143536",
-  "https://www.sisajournal.com/news/articleView.html?idxno=396627",
   "https://www.dailian.co.kr/news/view/1724222/?sc=Naver",
   "https://www.joongboo.com/news/articleView.html?idxno=363744700",
   "https://www.edaily.co.kr/News/Read?newsId=03585046645676224&mediaCodeNo=257",
@@ -2999,13 +2995,13 @@
   "https://www.youthdaily.co.kr/news/article.html?no=231550",
   "https://view.asiae.co.kr/article/2026122308514061169",
   "https://www.g-enews.com/view.php?ud=202612230837417965139bf6e4b2_1",
-  "https://www.koreareport.co.kr/news/articleView.html?idxno=56327"
+  "https://www.koreareport.co.kr/news/articleView.html?idxno=56327",
+  "https://www.newsian.co.kr/news/articleView.html?idxno=103697",
+  "https://www.yna.co.kr/view/AKR20261223032700003?input=1195m",
+  "http://www.newscape.co.kr/news/articleView.html?idxno=126713",
+  "https://www.tjb.co.kr/news05/bodo/view/id/107569"
  ],
  "seen_titles": [
-  "[위클리오늘]강원도의회,윤리심사자문위원7명위촉",
-  "노소영,비자금의혹증인신문또불출석…법원구인장발부하나",
-  "노소영,'노태우비자금의혹'증인신문또불출석신고",
-  "의왕시필하모닉,제40회정기연주회성료…시민500여명관람",
   "신성대학교유아교육과,제28회교재·교구전시회개최",
   "중부일보임직원과함께하는사람의열매기부금전달식",
   "[산업직썰]트럼프'300%관세'압박…삼성·SK,美투자압박커진다",
@@ -6001,7 +5997,11 @@
   "'주식부호100인'총액199조…이재용등삼성일가37.3%",
   "국내주식부호100인보유가치18조원증가…이재용39조원으로1위유...",
   "\"메모리,부품넘어AI주인공으로\"…수성자의전략은",
-  "삼성·LG·현대차,'일하는AI'앞세워출격...\"CES2027은글로벌로봇..."
+  "삼성·LG·현대차,'일하는AI'앞세워출격...\"CES2027은글로벌로봇...",
+  "최종현학술원\"HBM한계·중국추격…메모리공동설계역량키워야\"",
+  "\"한국메모리,고객과공동설계강화해기술한계돌파해야\"",
+  "반도체훈풍에주식부호100인주가18조불었다",
+  "주식부호100인지분가치1년새18조↑…이재용39조로1위"
  ],
  "recent_sigs": [
   [
@@ -6049,7 +6049,7 @@
    "전략은 수성자의 부품 AI 넘어 메모리 주인공으로"
   ]
  ],
- "last_run": "2026-12-23T09:00:42.382436+09:00",
+ "last_run": "2026-12-23T09:10:32.543141+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
