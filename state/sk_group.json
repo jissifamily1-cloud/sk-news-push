@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://biz.heraldcorp.com/article/10977133",
-  "https://biz.heraldcorp.com/article/10977132",
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4450798",
-  "https://www.ziksir.com/news/articleView.html?idxno=157972",
-  "https://www.mediapen.com/news/view/1146449",
-  "https://biz.heraldcorp.com/article/10977124",
   "https://www.m-i.kr/news/articleView.html?idxno=2034017",
   "http://www.dailypop.kr/news/articleView.html?idxno=106084",
   "https://biz.heraldcorp.com/article/10977137",
@@ -2999,15 +2993,15 @@
   "https://www.wolyo.co.kr/news/articleView.html?idxno=322633",
   "https://www.cbci.co.kr/news/articleView.html?idxno=638866",
   "https://www.consumernews.co.kr/news/articleView.html?idxno=771238",
-  "https://www.consumernews.co.kr/news/articleView.html?idxno=771226"
+  "https://www.consumernews.co.kr/news/articleView.html?idxno=771226",
+  "https://www.jemin.com/news/articleView.html?idxno=854740",
+  "https://www.hankyung.com/article/2026122493547",
+  "https://www.kukinews.com/article/view/kuk202612240008?mtm_campaign=naver",
+  "https://www.cbci.co.kr/news/articleView.html?idxno=638871",
+  "https://www.fnnews.com/news/202612240623455105",
+  "http://www.ferrotimes.com/news/articleView.html?idxno=52269"
  ],
  "seen_titles": [
-  "국민연금평가액108조줄어열린31조여력..증시방어·노후자금충돌",
-  "[특징주]브리핑]외국인DB·기관엠비디순매수…기아동반매수",
-  "내수기업인줄알았는데…SK,반도체·정유업고수출254조‘잭팟’...",
-  "AI칩대중수출통제법美하원도통과…트럼프서명만남았다",
-  "[외환]코스피약세속소폭상승…1.80원↑",
-  "동부건설,앰코테크놀로지송도사업장반도체테스트동준공",
   "[2026결산-증권②]'빚투'·단일종목레버리지ETF광풍과뒤늦은규제칼...",
   "SK온·현대글로비스‘맞손’...전기차배터리공급망강화",
   "엔비디아發수출통제후폭풍…삼성전자·SK하이닉스도'촉각'",
@@ -6001,7 +5995,13 @@
   "\"상품명몰라도됩니다\"...온라인쇼핑의검색공식을바꾸는버즈니",
   "전고체배터리주소폭혼조…삼성SDI1%대하락,SK이노베이션·레이크머...",
   "한미약품,유한양행제치고시총'톱'…10대제약사4.8조증발,DK센텔리...",
-  "SK㈜내년브랜드사용료8621억…하이닉스6500억'5배폭증',텔레콤·..."
+  "SK㈜내년브랜드사용료8621억…하이닉스6500억'5배폭증',텔레콤·...",
+  "마이크론,771.03달러마감…메모리반도체투자심리위축",
+  "최태원·노소영재산분할오늘결론…9년법정공방끝나나",
+  "최태원·노소영재산분할재상고심오늘선고…9년법정다툼마침표찍...",
+  "CXL주엇갈린방향…파두·엑시콘오르고티엘비·오픈엣지테크놀로지...",
+  "[뉴욕증시]기술주반등에하루만에상승전환…엔비디아,4.4%급등",
+  "SK오션플랜트,1.15兆고성신야드투자기간연장…2028년3월까지"
  ],
  "recent_sigs": [
   [
@@ -6163,9 +6163,21 @@
   [
    "2026-12-24T06:21:19.396778+09:00",
    "사용료 내년 5배 8621억 브랜드 6500억 텔레콤 하이닉스 폭증"
+  ],
+  [
+   "2026-12-24T06:31:17.964362+09:00",
+   "파두 오르고 티엘비 엇갈린 방향 오픈엣지테크놀로지 CXL주 엑시콘"
+  ],
+  [
+   "2026-12-24T06:31:17.964362+09:00",
+   "엔비디아 상승 하루 급등 기술주 반등에 만에"
+  ],
+  [
+   "2026-12-24T06:31:17.964362+09:00",
+   "투자기간 고성 3월까지 신야드 연장 SK오션플랜트 2028년"
   ]
  ],
- "last_run": "2026-12-24T06:21:58.336068+09:00",
+ "last_run": "2026-12-24T06:31:29.156885+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
