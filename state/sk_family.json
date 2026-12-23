@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.dailian.co.kr/news/view/1724222/?sc=Naver",
-  "https://www.joongboo.com/news/articleView.html?idxno=363744700",
-  "https://www.edaily.co.kr/News/Read?newsId=03585046645676224&mediaCodeNo=257",
-  "https://www.kfenews.co.kr/news/articleView.html?idxno=669525",
-  "https://www.fnnews.com/news/202612071718302647",
-  "https://www.chosun.com/national/court_law/2026/12/07/Y7IDIM3C2RCCPLUBX7VTAAY4LY/",
-  "https://www.asiatoday.co.kr/kn/view.php?key=20261207010002756",
-  "http://www.yonhapnewstv.co.kr/news/MYH20261207174942IBR",
   "https://www.newscj.com/news/articleView.html?idxno=3455456",
   "https://www.todaykorea.co.kr/news/articleView.html?idxno=409627",
   "https://www.lawtimes.co.kr/news/articleView.html?idxno=230744",
@@ -2999,17 +2991,17 @@
   "https://www.newsian.co.kr/news/articleView.html?idxno=103697",
   "https://www.yna.co.kr/view/AKR20261223032700003?input=1195m",
   "http://www.newscape.co.kr/news/articleView.html?idxno=126713",
-  "https://www.tjb.co.kr/news05/bodo/view/id/107569"
+  "https://www.tjb.co.kr/news05/bodo/view/id/107569",
+  "https://www.businesskorea.co.kr/news/articleView.html?idxno=284457",
+  "https://www.mk.co.kr/article/12240962",
+  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065571359164170",
+  "https://www.viva100.com/article/20261223500184",
+  "https://www.wikitree.co.kr/articles/1185615",
+  "https://www.getnews.co.kr/news/articleView.html?idxno=891710",
+  "https://www.straightnews.co.kr/news/articleView.html?idxno=318363",
+  "https://www.joongangenews.com/news/articleView.html?idxno=573032"
  ],
  "seen_titles": [
-  "신성대학교유아교육과,제28회교재·교구전시회개최",
-  "중부일보임직원과함께하는사람의열매기부금전달식",
-  "[산업직썰]트럼프'300%관세'압박…삼성·SK,美투자압박커진다",
-  "노소영,‘노태우비자금의혹’증인신문또불출석신고",
-  "노소영,‘노태우비자금의혹’증인신문하루전불출석신고",
-  "노소영,‘비자금의혹’증인신문또불출석신고…구인장발부가능...",
-  "의왕시필하모닉오케스트라,제40회정기연주송년음악회개최",
-  "노소영,'노태우비자금은닉의혹'증인신문재차불출석의사",
   "'과태료100만원'에도버틴노소영,'노태우비자금'증인또불출석",
   "노소영,'노태우비자금의혹'증인신문불출석신고…法,구인장발부...",
   "4년연속기부금전달…'착한일터'중부일보,끝전모으기로이웃사랑...",
@@ -6001,7 +5993,15 @@
   "최종현학술원\"HBM한계·중국추격…메모리공동설계역량키워야\"",
   "\"한국메모리,고객과공동설계강화해기술한계돌파해야\"",
   "반도체훈풍에주식부호100인주가18조불었다",
-  "주식부호100인지분가치1년새18조↑…이재용39조로1위"
+  "주식부호100인지분가치1년새18조↑…이재용39조로1위",
+  "최종현학술원,AI반도체미래전략시리즈제2권발간...'AI반도체전략...",
+  "“HBM호황에안주해선안돼…한국메모리,고객과공동설계나서야”",
+  "HBM호황에안주하면'독'…K-메모리,양산넘어설계주도권잡아야",
+  "HBM호황에안주하면추격당한다⋯최종현학술원“고객과공동설계해야...",
+  "\"대한민국대통령이그러한모욕을당하다니...\"",
+  "'주식부호'가치올해18조이상↑...이재용39조1위",
+  "이재용주식가치39조원…최태원·조현준도톱10진입",
+  "\"HBM호황이오히려덫\"…삼성전자·SK하이닉스,메모리파운드리로승..."
  ],
  "recent_sigs": [
   [
@@ -6049,7 +6049,7 @@
    "전략은 수성자의 부품 AI 넘어 메모리 주인공으로"
   ]
  ],
- "last_run": "2026-12-23T09:10:32.543141+09:00",
+ "last_run": "2026-12-23T09:20:33.184887+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
