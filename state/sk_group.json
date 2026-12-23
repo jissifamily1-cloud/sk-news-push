@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "http://www.whitepaper.co.kr/news/articleView.html?idxno=269957",
-  "https://www.m-i.kr/news/articleView.html?idxno=2033908",
-  "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526835",
-  "https://www.press9.kr/news/articleView.html?idxno=90711",
-  "http://www.epj.co.kr/news/articleView.html?idxno=40077",
-  "https://www.koreabiomed.com/news/articleView.html?idxno=34273",
   "https://www.seoul.co.kr/news/economy/2026/12/22/20261222500046?wlog_tag3=naver",
   "http://www.kjdaily.com/article.php?aid=1797900872696079276",
   "http://www.weeklytoday.com/news/articleView.html?idxno=806454",
@@ -2999,15 +2993,15 @@
   "https://www.khan.co.kr/article/202612232024015",
   "https://www.cnbizm.com/news/articleView.html?idxno=325907",
   "https://www.kfenews.co.kr/news/articleView.html?idxno=670610",
-  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230156&t=NN"
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230156&t=NN",
+  "https://www.medipana.com/news/articleView.html?idxno=424986",
+  "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508174",
+  "http://www.breaknews.com/1263498",
+  "https://www.tokenpost.kr/news/economy/459515",
+  "https://www.newstnt.com/news/articleView.html?idxno=735709",
+  "https://biz.heraldcorp.com/article/10978555"
  ],
  "seen_titles": [
-  "현대글로비스,북미배터리물류사업확대…SK온과협력",
-  "SK온,현대글로비스와북미ESS물류협력…배터리운송범위확대",
-  "SK온,현대글로비스와물류협력···美배터리공급망강화",
-  "미래에셋운용,'TIGER글로벌메모리반도체TOP10'ETF상장",
-  "미래에셋자산운용,HBM부터HDD까지…글로벌메모리제조사10곳담은...",
-  "신한금융,27년주주환원수익률10%가시권진입하나",
   "[기고]데이터센터를햇빛과바람으로돌리려면(上)",
   "SKBiopharmaceuticalsdoses1stpatientinphase1trialofradiopharm",
   "“10년전하이닉스1억투자?연예인안하죠”…소유,‘대박설’직...",
@@ -6001,45 +5995,15 @@
   "포스코인터“LNG베팅”인니가스전인수",
   "신한금융,자본시장·보안전담조직신설…2027년조직개편",
   "SK,미소금융재원800억원출연…금융사각지대해소",
-  "삼전닉스가쏜'역대급배당'…개미들\"팔까,더들고갈까\""
+  "삼전닉스가쏜'역대급배당'…개미들\"팔까,더들고갈까\"",
+  "국산1호코로나19백신'스카이코비원'…4년반만에허가취하추진",
+  "SK렌터카,'세컨카전용관'오픈···생애주기4대라인업완성",
+  "대신증권\"SKT,AIDC투자실탄8조원넘어\"목표가11만원",
+  "삼성전자두고엇갈린외인·기관…기관은1조1천억원샀다",
+  "[특징주]온코크로스'단일가매매',한국정보인증·이글루·인스피언'...",
+  "“외국인대체왜이래?”코스피팔아도이정도일줄…무려‘13거래..."
  ],
  "recent_sigs": [
-  [
-   "2026-12-23T14:51:40.859119+09:00",
-   "디아이티 평가 차세대 반도체 승인 장비 고객사 기술 일부 개발"
-  ],
-  [
-   "2026-12-23T14:51:40.859119+09:00",
-   "성장한 내우외 그러나 산업 반도체로 경제 커지는"
-  ],
-  [
-   "2026-12-23T14:51:40.859119+09:00",
-   "황의 삼성 젠슨 로봇 출격 CES 이슈파이 반등할까 LG 귀환 테크주"
-  ],
-  [
-   "2026-12-23T14:51:40.859119+09:00",
-   "부는 감독 K리그에 이유는 외국인 프로축구 바람"
-  ],
-  [
-   "2026-12-23T14:51:40.859119+09:00",
-   "나르던 데이터 통신망 연산까지 맡는다 AI"
-  ],
-  [
-   "2026-12-23T14:51:40.859119+09:00",
-   "에크노글루타이드 식약처 3상 지정 HK이노엔 임상 국내 신속심사"
-  ],
-  [
-   "2026-12-23T14:51:40.859119+09:00",
-   "ESS로 추격자 노린다 좁힐까 벌어진 반전 SK온 격차"
-  ],
-  [
-   "2026-12-23T14:51:40.859119+09:00",
-   "상생협력 인천 장기근속 하청 석유화학업종 도움 결실"
-  ],
-  [
-   "2026-12-23T14:51:40.859119+09:00",
-   "재정비 EU 관세 전략 탄소 시장별 수출"
-  ],
   [
    "2026-12-23T15:01:43.301678+09:00",
    "예외 기존 적용 남아 서명 삼성 트럼프 공장은 매치법 중국"
@@ -6899,9 +6863,21 @@
   [
    "2026-12-23T20:41:21.549273+09:00",
    "갈까 팔까 삼전닉스가 역대급 들고 배당 개미들"
+  ],
+  [
+   "2026-12-23T20:51:42.018426+09:00",
+   "1조 엇갈린 기관은 1천억 외인 삼성전자 기관 두고 샀다"
+  ],
+  [
+   "2026-12-23T20:51:42.018426+09:00",
+   "한국정보인증 인스피언 이글루 단일가 매매 온코크로스"
+  ],
+  [
+   "2026-12-23T20:51:42.018426+09:00",
+   "이래 대체 팔아도 외국인 무려 13거래 정도일 코스피"
   ]
  ],
- "last_run": "2026-12-23T20:41:27.350972+09:00",
+ "last_run": "2026-12-23T20:51:53.354638+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
