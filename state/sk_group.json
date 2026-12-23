@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.womennews.co.kr/news/articleView.html?idxno=285981",
-  "https://www.mk.co.kr/article/12240175",
-  "http://www.whitepaper.co.kr/news/articleView.html?idxno=269969",
-  "https://biz.heraldcorp.com/article/10977158",
-  "https://www.100ssd.co.kr/news/articleView.html?idxno=215572",
-  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221016355900351",
-  "https://www.goodkyung.com/news/articleView.html?idxno=294728",
-  "http://www.4th.kr/news/articleView.html?idxno=2124665",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724484",
-  "https://www.munhwa.com/article/11640451",
-  "https://zdnet.co.kr/view/?no=20261222115939",
   "https://www.datasom.co.kr/news/articleView.html?idxno=211401",
   "https://www.munhwa.com/article/11640490",
   "https://www.jemin.com/news/articleView.html?idxno=854207",
@@ -2999,20 +2988,20 @@
   "https://www.news2day.co.kr/article/20261222500333",
   "https://www.enetnews.co.kr/news/articleView.html?idxno=57784",
   "https://www.news2day.co.kr/article/20261223500202",
-  "https://www.sedaily.com/article/20130492"
+  "https://www.sedaily.com/article/20130492",
+  "https://www.newsian.co.kr/news/articleView.html?idxno=103783",
+  "https://www.newsian.co.kr/news/articleView.html?idxno=103782",
+  "https://www.ebn.co.kr/news/articleView.html?idxno=1735109",
+  "https://www.mediapen.com/news/view/1146874",
+  "https://www.news2day.co.kr/article/20261223500268",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747039",
+  "https://www.wolyo.co.kr/news/articleView.html?idxno=322609",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517475",
+  "https://www.sedaily.com/article/20130525",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517470",
+  "https://www.the-today.com/news/articleView.html?idxno=95661"
  ],
  "seen_titles": [
-  "美,대중반도체수출통제강화…삼전·닉스中공장투자전략에도'변...",
-  "SMR·양자컴퓨터…7대미래산업에4조쓴다[2027경제정책방향]",
-  "17개대기업그룹임원승진2년연속증가…여성승진자수공개는5곳...",
-  "“경복궁잡상은자금성것,가봉은가방추천”…‘모두의AI’엉뚱답...",
-  "대기업임원승진5년새9.7%줄어···신규임원도감소",
-  "트럼프압박·세액공제종료·수출통제…韓반도체,美투자‘삼중고’",
-  "미래에셋자산운용,'AI데이터센터메모리'전영역투자",
-  "대기업임원승진2년째늘었지만…LG36%↑삼성16%↓",
-  "[굿모닝!22일건설업계소식]현대건설·GS건설·포스코이앤씨·롯데건...",
-  "국산전투함50년…대형구축함'두뇌'까지국산화",
-  "통신업계,'피클'과협력가속…AI에이전트사업경쟁력강화",
   "對中반도체봉쇄극대화하는美,K반도체도비상[사설]",
   "목베개로변하는후드티가단체복으로…키크,스타자동차에공급",
   "[분석]정부는왜AI반도체풀스택에투자하나",
@@ -6001,7 +5990,18 @@
   "[2026제약·바이오10대뉴스]약가인하에흔들린제약업계...K-바이오...",
   "[이넷뉴스브랜드평판]SK이노베이션,석유화학상장기업12월1위...LG화...",
   "[N2포커스]배터리3사,AI·전력망ESS로'승부수'…전기차캐즘돌파...",
-  "5년도짧다는빅테크…삼성·SK,메모리계약7년“2033년물량까지달..."
+  "5년도짧다는빅테크…삼성·SK,메모리계약7년“2033년물량까지달...",
+  "대법원,오늘최태원·노소영재산분할최종판단…윤석열'무상여론조...",
+  "뉴욕증시,반도체규제완화기대에반등…3대지수동반상승",
+  "연휴앞둔코스피,반도체株반등에상승무게…차익실현경계",
+  "[美증시]인플레악화에도엔비디아급등에3대지수상승...반도체강세",
+  "[N2포커스]서빙로봇접는이통3사…AI데이터센터·AX로‘선택과집...",
+  "최태원·노소영‘9440억’재산분할오늘재상고심선고",
+  "종합가전꿈꾸는쿠쿠...R&D비중은'1%'미만",
+  "트럼프·시진핑다시손잡았다…반도체·배터리주웃을까",
+  "뉴욕증시,기술주강세에반등...미중,관세휴전6개월연장[데일리국...",
+  "미국기술주다시날았다…SK하이닉스·한미반도체에볕드나",
+  "나스닥1.14%반등…코스피5300선재도전"
  ],
  "recent_sigs": [
   [
@@ -6199,9 +6199,29 @@
   [
    "2026-12-24T06:41:15.421748+09:00",
    "계약 짧다는 5년도 7년 2033년 삼성 빅테크 메모리 물량까지"
+  ],
+  [
+   "2026-12-24T06:51:26.280057+09:00",
+   "쿠쿠 비중은 미만 종합가전 꿈꾸는"
+  ],
+  [
+   "2026-12-24T06:51:26.280057+09:00",
+   "반도체 트럼프 다시 시진핑 배터리주 손잡았다 웃을까"
+  ],
+  [
+   "2026-12-24T06:51:26.280057+09:00",
+   "관세휴전 반등 6개월 미중 연장 강세에 뉴욕 기술주 데일리국 증시"
+  ],
+  [
+   "2026-12-24T06:51:26.280057+09:00",
+   "한미반도체에 미국 SK하이닉스 날았다 다시 기술주 드나"
+  ],
+  [
+   "2026-12-24T06:51:26.280057+09:00",
+   "반등 나스닥 코스피 5300선 재도전"
   ]
  ],
- "last_run": "2026-12-24T06:41:34.156858+09:00",
+ "last_run": "2026-12-24T06:51:42.469701+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
