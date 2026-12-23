@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "http://www.newspim.com/news/view/20230601001061",
-  "https://www.khan.co.kr/article/202305121706001",
-  "https://www.khan.co.kr/article/202305051637001",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1007180650&plink=ORI&cooper=NAVER",
-  "http://www.pennmike.com/news/articleView.html?idxno=63322",
-  "https://news.kmib.co.kr/article/view.asp?arcid=0018230889&code=61121311&cp=nv",
   "https://www.munhwa.com/news/view.html?no=2023050501039910021002",
   "http://www.dt.co.kr/contents.html?article_no=2023050502109919608001",
   "https://www.newscj.com/news/articleView.html?idxno=3024812",
@@ -2999,15 +2993,15 @@
   "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098380",
   "https://www.etnews.com/20261223000057",
   "https://www.smartbizn.com/news/articleView.html?idxno=163262",
-  "https://www.etoday.co.kr/news/view/2664352"
+  "https://www.etoday.co.kr/news/view/2664352",
+  "https://www.fnnews.com/news/202612230917005861",
+  "https://www.newdaily.co.kr/site/data/html/2026/12/23/2026122350049.html",
+  "https://news.tf.co.kr/read/economy/2404562.htm",
+  "http://www.e-platform.net/news/articleView.html?idxno=108171",
+  "https://www.dailian.co.kr/news/view/1730897/?sc=Naver",
+  "https://www.sejungilbo.com/news/articleView.html?idxno=61705"
  ],
  "seen_titles": [
-  "檢,'천화동인6호실소유의혹'조우형소환조사",
-  "‘대장동개발’조우형,“천화동인6호실소유주?지분공유했을뿐”",
-  "검찰,대장동‘숨은핵심’조우형구속실패···‘50억클럽’수사...",
-  "'천화동인6호'조우형영장기각에…검찰,보강수사착수",
-  "법원,'천화동인6호'조우형구속영장도기각",
-  "“공범들도”…‘천화동인6호’조우형구속영장기각이유",
   "‘천화동인6호실소유주의심’조우형구속영장기각…“구속필요성...",
   "‘천화동인6호’실소유주의심조우형구속영장기각",
   "'천화동인6호실소유주의혹'조우형구속영장기각",
@@ -6001,7 +5995,13 @@
   "헌재,23일재판소원첫선고…'대법관재제청'권한쟁의도결론",
   "네이버,공정거래자율준수평가서3년연속AA등급획득",
   "네이버,공정거래자율준수평가3년연속AA",
-  "네이버,공정거래자율준수평가3년연속AA등급획득"
+  "네이버,공정거래자율준수평가3년연속AA등급획득",
+  "데이터유니버스,영등포청소년문화의집에‘가습기’나눔...의료취약...",
+  "헌재,오늘'재판소원'첫본안선고…대법원확정판결취소여부주목",
+  "네이버,공정거래자율준수평가3년연속AA…\"플랫폼업계최초\"",
+  "알뜰보다매력적?…200원/ℓ할인유혹주유소조합경찰수사",
+  "감기약이라더니환각목적…향정신성의약품5066정밀수한남녀검거",
+  "서울세관,마약성의약품5066정밀수입한10·20대2명검거"
  ],
  "recent_sigs": [
   [
@@ -6009,7 +6009,7 @@
    "만든다 테스트베드 SK하이닉스 실리콘밸리에 AI"
   ]
  ],
- "last_run": "2026-12-23T09:21:07.636196+09:00",
+ "last_run": "2026-12-23T09:31:16.043651+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
