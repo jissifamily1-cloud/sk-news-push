@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "http://www.newskr.kr/news/articleView.html?idxno=109191",
-  "http://www.joseilbo.com/news/news_read.php?uid=582473&class=53",
-  "http://www.newswell.co.kr/news/articleView.html?idxno=24801",
-  "https://www.naeil.com/news/read/613478",
-  "http://www.enewstoday.co.kr/news/articleView.html?idxno=2507726",
-  "https://www.naeil.com/news/read/613408",
   "https://www.newscj.com/news/articleView.html?idxno=3459871",
   "http://www.the-biz.co.kr/news/articleView.html?idxno=733976",
   "https://www.naeil.com/news/read/613456",
@@ -2999,15 +2993,15 @@
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517879",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517877",
   "http://www.bizwnews.com/news/articleView.html?idxno=156208",
-  "https://www.jemin.com/news/articleView.html?idxno=855049"
+  "https://www.jemin.com/news/articleView.html?idxno=855049",
+  "https://www.getnews.co.kr/news/articleView.html?idxno=891989",
+  "https://www.hankyung.com/article/2026122517667",
+  "https://www.g-enews.com/view.php?ud=2026122507261487669a1f309431_1",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517883",
+  "https://dealsite.co.kr/articles/175237",
+  "https://www.theguru.co.kr/news/article.html?no=111469"
  ],
  "seen_titles": [
-  "실물자산쪼개파는판열렸다…뱅크웨어글로벌불기둥,신한·한투지주...",
-  "폭스바겐기관주주들,지배주주일가에반기…\"혈연보다자질\"",
-  "전남광주4대미래산업에8조1000억투자수요…산업구조대전환속도",
-  "실적반등에도힘못쓴게임주,내년엔웃을까",
-  "뉴욕증시,美수출통제강화에반도체주직격탄…필라델피아반도체지...",
-  "美수출통제강화에中비상…CXMT·YMTC장비재고점검",
   "SK쉴더스,협력사와'안전보건파트너스데이'개최",
   "신흥국증시2년랠리…외국인은올해주식에서1658억달러뺐다[마켓프...",
   "SK브로드밴드'Btv에이닷',생활밀착형'AI서비스'자리매김",
@@ -6001,7 +5995,13 @@
   "국제유가엇갈렸다…호르무즈해협긴장에정유·해운주'촉각'",
   "나스닥100편입후급락딛고반등…앤트로픽의질주어디까지",
   "'한지붕두수장'…증권사,각자대표체제확산",
-  "'KBL최연소더블더블'김건하,몽골1부리그TLG바가나합류…\"실전감..."
+  "'KBL최연소더블더블'김건하,몽골1부리그TLG바가나합류…\"실전감...",
+  "뉴욕증시,'산타랠리'기대감에상승마감...반도체주약세",
+  "'산타랠리'기대감커진美증시…반도체주는나홀로약세[뉴욕증시브...",
+  "트럼프,對中AI칩통제법서명키로…中“단호히대응”",
+  "앤트로픽클로드,챗GPT추월…AI·반도체주어디가웃나",
+  "[AI시프트]LG그룹3조들인파주AI데이터센터…구글이쓴다",
+  "헝가리,배터리공장감독기관수장에환경전문법조인임명..한국기업..."
  ],
  "recent_sigs": [
   [
@@ -6251,9 +6251,25 @@
   [
    "2026-12-25T07:21:15.001172+09:00",
    "최연소 합류 TLG 바가나 더블더블 실전 1부리그 몽골 KBL 김건하"
+  ],
+  [
+   "2026-12-25T07:31:33.861590+09:00",
+   "단호히 트럼프 통제법 서명키로 대응 AI칩"
+  ],
+  [
+   "2026-12-25T07:31:33.861590+09:00",
+   "챗GPT 반도체주 AI 어디가 클로드 추월 웃나 앤트로픽"
+  ],
+  [
+   "2026-12-25T07:31:33.861590+09:00",
+   "들인 쓴다 3조 구글이 AI데이터센터 파주 LG그룹"
+  ],
+  [
+   "2026-12-25T07:31:33.861590+09:00",
+   "한국 감독기관 헝가리 임명 법조인 환경전문 기업 수장에 배터리공장"
   ]
  ],
- "last_run": "2026-12-25T07:21:31.142964+09:00",
+ "last_run": "2026-12-25T07:31:47.173957+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
