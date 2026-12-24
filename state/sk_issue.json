@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.dailian.co.kr/news/view/1728911/?sc=Naver",
-  "http://www.popcornnews.net/news/articleView.html?idxno=144655",
-  "https://www.hankyung.com/article/202612187809i",
-  "http://www.srtimes.kr/news/articleView.html?idxno=220707",
-  "https://news.tf.co.kr/read/economy/2402657.htm",
-  "https://www.topdaily.kr/articles/113523",
-  "http://www.segye.com/newsView/20240430514424?OutUrl=naver",
   "https://www.mdtoday.co.kr/news/articleView.html?idxno=632472",
   "http://www.popcornnews.net/news/articleView.html?idxno=144674",
   "https://www.fnnews.com/news/202612180833224439",
@@ -2999,16 +2992,16 @@
   "https://www.jemin.com/news/articleView.html?idxno=854939",
   "http://www.4th.kr/news/articleView.html?idxno=2124927",
   "https://www.seoultimes.news/news/article.html?no=2000104010",
-  "https://www.gokorea.kr/news/articleView.html?idxno=890487"
+  "https://www.gokorea.kr/news/articleView.html?idxno=890487",
+  "https://www.hankyung.com/article/2026122414667",
+  "https://www.fnnews.com/news/202612241837554530",
+  "https://www.safetimes.co.kr/news/articleView.html?idxno=248973",
+  "https://www.fnnews.com/news/202612241837577328",
+  "https://www.hani.co.kr/arti/society/society_general/1293585.html",
+  "http://www.newskr.kr/news/articleView.html?idxno=109287",
+  "https://www.bloter.net/news/articleView.html?idxno=682366"
  ],
  "seen_titles": [
-  "해운조합,UIBKorea와겨울철나눔활동",
-  "HMM,공정위자율준수평가첫도전서'AA등급'획득",
-  "'차기총리'고이즈미최대위기…자위대장교사망은폐에사퇴론까지...",
-  "HMM,공정위'2026년CP등급평가'첫참여에'AA'등급획득",
-  "HMM,공정거래자율준수평가서'AA'등급획득",
-  "[담합,그이후]한국제지,본업회복에도재무부담…순손실에잔여과...",
-  "공정위,SK계열사부당채무보증제재",
   "제일파마홀딩스,계열사준법관리체계성과…공정위CP평가'A'",
   "HK이노엔,공정위CP등급평가서네번째'AA등급'획득",
   "현대위아,공정거래위CP평가서3년연속AA등급선정",
@@ -6001,7 +5994,14 @@
   "크리스마스파티서목청껏노래불렀더니목소리실종…속삭임이더망...",
   "GS건설안산현장사망사고..두달새건설사5곳서6명숨져",
   "[이슈]경찰,효성조석래명예회장사망관련서울대병원의료진살인...",
-  "노태악전선관위원장,외유성출장의혹첫소환…'배우자동행'경위..."
+  "노태악전선관위원장,외유성출장의혹첫소환…'배우자동행'경위...",
+  "故조석래효성명예회장살해의혹…경찰,서울대병원압수수색",
+  "재판소원인용사건대법관후속재판서주심못맡는다",
+  "조석래명예회장사망수사'서울대병원압수수색'",
+  "'숙환별세'조석래효성명예회장살해의혹",
+  "[단독]경찰,고조석래회장‘생존유지치료중단’등혐의로서울대...",
+  "'숙환별세'라던효성조석래명예회장…피살의혹에본격수사",
+  "'경쟁사방해혐의'대웅제약,2심서벌금늘어1억5000만원"
  ],
  "recent_sigs": [
   [
@@ -6009,7 +6009,7 @@
    "확정 9440억원 노소영 지배구조 영향 재산분할 미칠까 최태원"
   ]
  ],
- "last_run": "2026-12-24T18:31:11.952601+09:00",
+ "last_run": "2026-12-24T18:41:08.913835+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
