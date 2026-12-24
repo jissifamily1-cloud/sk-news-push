@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.businesskorea.co.kr/news/articleView.html?idxno=284510",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517159",
-  "https://www.esgeconomy.com/news/articleView.html?idxno=17893",
-  "http://www.kwangju.co.kr/article.php?aid=1797997500806627277",
-  "https://sports.hankooki.com/news/articleView.html?idxno=6945769",
-  "https://www.thepublic.kr/news/articleView.html?idxno=332886",
-  "https://www.sedaily.com/article/20130194",
   "http://www.newskr.kr/news/articleView.html?idxno=109191",
   "http://www.joseilbo.com/news/news_read.php?uid=582473&class=53",
   "http://www.newswell.co.kr/news/articleView.html?idxno=24801",
@@ -2999,16 +2992,16 @@
   "https://www.seoulfn.com/news/articleView.html?idxno=646862",
   "https://www.newsway.co.kr/news/view?ud=2026122409310444125",
   "https://view.asiae.co.kr/article/2026122316333840001",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909367&plink=ORI&cooper=NAVER"
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909367&plink=ORI&cooper=NAVER",
+  "https://www.job-post.co.kr/news/articleView.html?idxno=246553",
+  "https://www.wolyo.co.kr/news/articleView.html?idxno=322700",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517882",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517879",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517877",
+  "http://www.bizwnews.com/news/articleView.html?idxno=156208",
+  "https://www.jemin.com/news/articleView.html?idxno=855049"
  ],
  "seen_titles": [
-  "SK텔레콤·싱텔,AI가스스로운영하는6G개발…2029년까지협력확대",
-  "배경훈부총리\"모두의AI이용자주말보다20%늘었다\"",
-  "'선수들이직접준비한크리스마스선물'서울SK나이츠,크리스마스특...",
-  "시행사2026년12월브랜드평판...DK아시아,호반건설,BS산업順",
-  "美매치법통과에中·EU부글…무역전쟁뇌관으로'부상'",
-  "[건설사체력점검–태영건설②]끝나지않은PF부실과의싸움",
-  "EightBrokeragesSeeKOSPIReboundingto7,500orHigherin2027,butOn",
   "실물자산쪼개파는판열렸다…뱅크웨어글로벌불기둥,신한·한투지주...",
   "폭스바겐기관주주들,지배주주일가에반기…\"혈연보다자질\"",
   "전남광주4대미래산업에8조1000억투자수요…산업구조대전환속도",
@@ -6001,7 +5994,14 @@
   "[뉴욕증시]산타랠리시동,빅테크웃고반도체울상···뜨거운물가...",
   "JPM2027앞둔K-바이오,승부수는'임상데이터'",
   "\"백지화했다다시살렸다가…발전기금할당까지\"지역정치에몸살앓는...",
-  "\"최태원,노소영에9,440억현금지급\"확정"
+  "\"최태원,노소영에9,440억현금지급\"확정",
+  "SK하이닉스,기획예산처와탄소제거산업육성협력…기후테크기업지...",
+  "'산타랠리'기대감에뉴욕증시상승마감…반도체는제외",
+  "미국의반도체압박에중국반발…한국반도체장비주희비갈리나",
+  "국제유가엇갈렸다…호르무즈해협긴장에정유·해운주'촉각'",
+  "나스닥100편입후급락딛고반등…앤트로픽의질주어디까지",
+  "'한지붕두수장'…증권사,각자대표체제확산",
+  "'KBL최연소더블더블'김건하,몽골1부리그TLG바가나합류…\"실전감..."
  ],
  "recent_sigs": [
   [
@@ -6231,9 +6231,29 @@
   [
    "2026-12-25T07:11:40.395737+09:00",
    "최태원 노소영에 지급 440억 현금 확정"
+  ],
+  [
+   "2026-12-25T07:21:15.001172+09:00",
+   "미국의 장비주 한국 중국 반도체 희비 압박에 반발 갈리나"
+  ],
+  [
+   "2026-12-25T07:21:15.001172+09:00",
+   "해운주 호르무즈 긴장에 해협 엇갈렸다 촉각 정유 국제유가"
+  ],
+  [
+   "2026-12-25T07:21:15.001172+09:00",
+   "나스닥100 질주 반등 앤트로픽의 어디까지 딛고 편입 급락"
+  ],
+  [
+   "2026-12-25T07:21:15.001172+09:00",
+   "수장 체제 확산 각자대표 지붕 증권사"
+  ],
+  [
+   "2026-12-25T07:21:15.001172+09:00",
+   "최연소 합류 TLG 바가나 더블더블 실전 1부리그 몽골 KBL 김건하"
   ]
  ],
- "last_run": "2026-12-25T07:11:51.650770+09:00",
+ "last_run": "2026-12-25T07:21:31.142964+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
