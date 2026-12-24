@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611130741215240101069",
-  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611120814510500108741",
-  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611112232531840109310",
-  "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611121525391560104427",
   "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611130546063240104433",
   "https://www.job-post.co.kr/news/articleView.html?idxno=247316",
   "https://news.tf.co.kr/read/economy/2404733.htm",
@@ -2999,13 +2995,13 @@
   "https://www.news1.kr/local/busan-gyeongnam/6398629",
   "https://www.yna.co.kr/view/AKR20261224157700002?input=1195m",
   "https://news.einfomax.co.kr/news/articleView.html?idxno=4451315",
-  "https://www.newspim.com/news/view/20261224000601"
+  "https://www.newspim.com/news/view/20261224000601",
+  "https://www.mt.co.kr/tech/2026/12/25/2026122508064136947",
+  "https://www.gokorea.kr/news/articleView.html?idxno=890536",
+  "https://www.etoday.co.kr/news/view/2665341",
+  "https://zdnet.co.kr/view/?no=20261225080148"
  ],
  "seen_titles": [
-  "[더벨][MarketOutlook|OutlookReport]中추격·AI버블론타격?삼전닉...",
-  "코스피2.21%급락…외국인13거래일연속순매도",
-  "美매치법의회통과…韓HBM장비업계대중수출비상",
-  "설치협력사27곳안전점검…SK쉴더스,내년위험성평가교육확대",
   "구미산업지도바꿀5000억승부수…반도체·방산판키운다",
   "[오늘의주요뉴스]GTX-A전구간개통'청신호'…이르면내년5월",
   "[더벨][MarketOutlook|EquityCapital]‘주주보호에갇힌’IPO·증자,...",
@@ -6001,7 +5997,11 @@
   "전재수부산시장\"해수부부산시대1년…청년이모이는해양수도만들...",
   "잇단해킹에달라진기업들…사이버보험료작년연간추월",
   "韓밸류업어디까지왔나…ACGA\"이사회역할여전히불분명\"",
-  "[2027해외유망주]ASML①2030년까지주문줄섰다'AI승자'"
+  "[2027해외유망주]ASML①2030년까지주문줄섰다'AI승자'",
+  "티맵모빌리티주인바뀐다…골드만삭스,6000억에경영권인수",
+  "뉴욕증시,일제히상승마감…'산타랠리'기대에다우0.86%↑",
+  "재계,올해도‘조용한연말’…종무식대신자율휴가",
+  "해외여행은1번지는일본,로밍데이터는프랑스서펑펑"
  ],
  "recent_sigs": [
   [
@@ -6315,9 +6315,13 @@
   [
    "2026-12-25T08:11:21.767599+09:00",
    "주문 ASML 승자 2030년까지 AI 줄섰다"
+  ],
+  [
+   "2026-12-25T08:21:30.561374+09:00",
+   "해외여행은 펑펑 1번지는 데이터는 프랑스서 로밍 일본"
   ]
  ],
- "last_run": "2026-12-25T08:11:35.434146+09:00",
+ "last_run": "2026-12-25T08:21:36.121668+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
