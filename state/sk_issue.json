@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.insight.co.kr/news/586625",
-  "https://www.news1.kr/bio/pharmaceutical-bio/6391106",
   "http://www.worktoday.co.kr/news/articleView.html?idxno=94020",
   "http://www.medisobizanews.com/news/articleView.html?idxno=145709",
   "https://www.etnews.com/20261218000087",
@@ -2999,11 +2997,11 @@
   "http://www.breaknews.com/1264001",
   "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490234.html",
   "https://imnews.imbc.com/replay/2026/nwdesk/article/10003058_37004.html",
-  "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238226"
+  "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238226",
+  "https://news.jtbc.co.kr/article/NB12334713?influxDiv=NAVER",
+  "https://imnews.imbc.com/replay/2026/nwdesk/article/10003061_37004.html"
  ],
  "seen_titles": [
-  "기술력만큼중요한기업의신뢰...한화에어로스페이스,공정거래평가...",
-  "셀트리온제약,공정위자율준수등급평가서'A등급'획득",
   "종근당,공정거래CP평가서7회연속'AA'등급획득",
   "종근당,2016년부터7차례공정위CP등급평가'AA'등급",
   "현대위아,공정위CP평가3년연속'AA'등급",
@@ -6001,7 +5999,9 @@
   "서울시,원산지속인김장재료판매업소등6곳적발",
   "12월24일'뉴스9'예고",
   "극한대치에멈춘국회‥'청년고용'등민생법폐기위기",
-  "경찰,조석래효성그룹명예회장치료의료진살인혐의압수수색"
+  "경찰,조석래효성그룹명예회장치료의료진살인혐의압수수색",
+  "'치사량투약'조석래회장살인혐의…서울대병원\"사실무근\"",
+  "고조석래명예회장의료진'살인혐의'강제수사‥\"숙환아니었나\""
  ],
  "recent_sigs": [
   [
@@ -6009,7 +6009,7 @@
    "확정 9440억원 노소영 지배구조 영향 재산분할 미칠까 최태원"
   ]
  ],
- "last_run": "2026-12-24T20:11:12.970278+09:00",
+ "last_run": "2026-12-24T20:21:06.760497+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
