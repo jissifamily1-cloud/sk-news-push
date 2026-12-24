@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "http://www.medisobizanews.com/news/articleView.html?idxno=145725",
-  "https://www.m-i.kr/news/articleView.html?idxno=2032771",
   "http://www.medical-tribune.co.kr/news/articleView.html?idxno=216427",
   "http://www.newsdream.kr/news/articleView.html?idxno=124740",
   "http://www.yonhapnewstv.co.kr/news/MYH20261218101729HyA",
@@ -2999,11 +2997,11 @@
   "http://www.newsmp.com/news/articleView.html?idxno=260158",
   "https://www.segye.com/newsView/20261224516023?OutUrl=naver",
   "https://www.newspim.com/news/view/20261224000991",
-  "https://www.jasm.co.kr/news/view/329173/?sc=Naver"
+  "https://www.jasm.co.kr/news/view/329173/?sc=Naver",
+  "http://www.newsdream.kr/news/articleView.html?idxno=125179",
+  "https://jhealthmedia.joins.com/news/articleView.html?idxno=34400"
  ],
  "seen_titles": [
-  "GC녹십자웰빙,공정위CP등급평가'AA등급'...첫참여성과",
-  "동반위,방산·온라인플랫폼상생평가발표…한화시스템·땡겨요·네이...",
   "GC녹십자웰빙공정위CP등급첫'AA'",
   "파리크라상,공정거래자율준수(CP)첫평가서'AA등급'획득",
   "[뉴스초점]'통합대한항공'출범…초대형국적항공사탄생",
@@ -6001,10 +5999,17 @@
   "대한소아응급의학회,응급실수사가이드라인세부기준보완촉구",
   "[사사건건]“치사량이상약물투여”…경찰,효성명예회장사망관련...",
   "\"조기각하\"vs\"법관26명증인신청\"…'曺탄핵심판'내주심리속도윤...",
-  "중앙신문12월24일아침뉴스...고조석래효성명예회장사망경위배현..."
+  "중앙신문12월24일아침뉴스...고조석래효성명예회장사망경위배현...",
+  "[2026취재後]통합대한항공띄운산업은행,이젠평가받을때",
+  "故조석래회장살인혐의수사…서울대병원\"적절한치료했다\""
  ],
- "recent_sigs": [],
- "last_run": "2026-12-25T06:51:05.121540+09:00",
+ "recent_sigs": [
+  [
+   "2026-12-25T07:01:05.208269+09:00",
+   "통합 대한항공 평가받을 이젠 산업은행 띄운"
+  ]
+ ],
+ "last_run": "2026-12-25T07:01:14.155515+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
@@ -6141,6 +6146,7 @@
   "4th.kr": "포쓰저널",
   "newsworker.co.kr": "뉴스워커",
   "viva100.com": "브릿지경제",
-  "ilyo.co.kr": "일요신문"
+  "ilyo.co.kr": "일요신문",
+  "newsdream.kr": "뉴스드림"
  }
 }
