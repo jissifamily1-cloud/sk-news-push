@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://news.tf.co.kr/read/life/2402645.htm",
-  "https://news.tf.co.kr/read/life/2402624.htm",
-  "https://www.news1.kr/world/europe/6390887",
-  "https://www.ytn.co.kr/_ln/0101_202612172207083244",
-  "https://biz.chosun.com/topics/law_firm/2026/12/17/DZAGUB6AFFHQFOA7AVP6HFA4EQ/",
-  "https://www.seoulfn.com/news/articleView.html?idxno=631863",
-  "https://www.ceoscoredaily.com/page/view/2025090409414501029",
   "https://ilyo.co.kr/?ac=article_view&entry_id=493285",
   "http://www.inews24.com/view/1800053",
   "https://www.bizhankook.com/bk/article/28701",
@@ -2999,16 +2992,16 @@
   "https://www.kdpress.co.kr/news/articleView.html?idxno=210516",
   "https://www.slist.kr/news/articleView.html?idxno=792357",
   "https://www.joongang.co.kr/article/25490648",
-  "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490222.html"
+  "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490222.html",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000004170",
+  "https://www.mt.co.kr/society/2026/12/24/2026122414275914017",
+  "https://biz.heraldcorp.com/article/10980053",
+  "https://www.mk.co.kr/article/12242544",
+  "https://www.viva100.com/article/20261224500655",
+  "https://www.mk.co.kr/article/12242543",
+  "https://www.mediapen.com/news/view/1147129"
  ],
  "seen_titles": [
-  "조작기소특검출범에미래위입지모호…'행정낭비'비판불가피",
-  "삼성전자'로봇기업인수'정보로24억챙긴12명재판행",
-  "스페인극우당,사기혐의로압수수색…\"정치적동기\"반발",
-  "\"당분위기일신용\"설화...이해충돌논란속취임",
-  "공소청사건심의위,‘홈플러스사태’MBK파트너스김병주회장기소...",
-  "[SK오너가복귀③]최태원회장의'든든한지원군'최기원행복나눔재...",
-  "농심삼남신동익친족기업간‘채무보증’…“유동성악화속동반부실...",
   "[단독]SK'최태원여동생'실질적지배회사'플레이스포'논란끝청산...",
   "SK최태원회장공정거래법위반⋯공정위'경고'",
   "[단독]최기원SK행복나눔재단이사장,개인회사설립해부동산임대사...",
@@ -6001,7 +5994,14 @@
   "조석래효성명예회장사망관련서울대병원압수수색…의료진수사확...",
   "故조석래명예회장피살의혹수사...효성\"놀랍고당황,엄정수사바라...",
   "“이건간첩행위”재판부격노…中에기술빼돌린LG직원들결말",
-  "서울대병원,조석래사망의혹반박…\"압수수색은맞지만사실무근\""
+  "서울대병원,조석래사망의혹반박…\"압수수색은맞지만사실무근\"",
+  "\"허위특허로경쟁사막았다\"…대웅제약,2심서벌금1억5000만원",
+  "'통일교정교유착'한학자2심징역2년4개월…형늘어난이유는",
+  "2년여만에살해의혹터졌다…경찰,조석래효성명예회장‘약물과...",
+  "선관위특검,노태악前선관위원장첫소환",
+  "조석래전효성회장사망놓고의료진수사…치사량이상약물투여의...",
+  "故조석래회장살해혐의…서울대병원의료진입건",
+  "조석래명예회장사망의혹…효성“엄정수사로사실관계밝혀야”"
  ],
  "recent_sigs": [
   [
@@ -6013,7 +6013,7 @@
    "확정 9440억원 노소영 지배구조 영향 재산분할 미칠까 최태원"
   ]
  ],
- "last_run": "2026-12-24T17:41:26.363744+09:00",
+ "last_run": "2026-12-24T17:51:05.737195+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
