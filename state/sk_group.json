@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.segye.com/newsView/20261221516906?OutUrl=naver",
-  "https://www.econovill.com/news/articleView.html?idxno=762026",
-  "https://www.etoday.co.kr/news/view/2664546",
-  "https://www.m-i.kr/news/articleView.html?idxno=2034617",
-  "http://www.babytimes.co.kr/news/articleView.html?idxno=75167",
-  "https://www.ziksir.com/news/articleView.html?idxno=158175",
-  "https://www.mstoday.co.kr/news/articleView.html?idxno=200883",
-  "https://www.sedaily.com/article/20130203",
   "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611120000316750105172",
   "https://www.sedaily.com/article/20130196",
   "https://www.sedaily.com/article/20130195",
@@ -2999,17 +2991,17 @@
   "https://imnews.imbc.com/replay/2026/nwtoday/article/10003128_37012.html",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517889",
   "https://biz.heraldcorp.com/article/10980157",
-  "https://www.topstarnews.net/news/articleView.html?idxno=16309049"
+  "https://www.topstarnews.net/news/articleView.html?idxno=16309049",
+  "https://view.asiae.co.kr/article/2026122412310421483",
+  "https://www.chosun.com/economy/int_economy/2026/12/25/2TL7GTVA3VHD3DYHUOUKIXACCM/",
+  "https://www.banronbodo.com/news/articleView.html?idxno=33605",
+  "https://view.asiae.co.kr/article/2026121708051243797",
+  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099028",
+  "https://www.newsis.com/view/NISX20261224_0003923228",
+  "http://www.breaknews.com/1264053",
+  "https://dealsite.co.kr/articles/175238"
  ],
  "seen_titles": [
-  "렌탈업계,온라인경험·시즌혜택경쟁본격화…고객접점확대",
-  "[2026IPO결산㊦]코스피9000뚫을때도상장신청'0'…공모액18년만...",
-  "최태원·노소영‘세기의재산분할’결론D-1",
-  "반도체수출규제에진퇴양난빠진트럼프",
-  "[더벨][2026PE애뉴얼리포트]누적AUM7조한국투자PE,조단위딜단...",
-  "AI칩'1년외상'까지...엔비디아독주위기",
-  "SK하이닉스,해외‘무기한선물’11월한달98조…본주거래액맞먹어",
-  "한화건설부문시공,'한화포레나청주센트럴밸리'1월선봬",
   "코스피,5300선터치후상승폭축소…외인ㆍ기관'사자'에5190선수성",
   "SKT,싱텔과6G공동백서발간…2029년까지기술협력",
   "SKT-싱텔\"6G는AI-자율주행-휴머노이드로봇기반기술\"협력강화",
@@ -6001,7 +5993,15 @@
   "9년걸친분쟁끝‥\"노소영에'9천440억'지급\"",
   "코스피1만시대다시거론…삼성전자·SK하이닉스상승이어갈까",
   "“기술경쟁력걱정끼쳐송구”사과까지했던삼성반도체…‘2년절...",
-  "미국증시산타랠리첫날상승…트럼프반도체규제에SK하이닉스ADR·마..."
+  "미국증시산타랠리첫날상승…트럼프반도체규제에SK하이닉스ADR·마...",
+  "재계내년신년사키워드는'AI'…사업화경쟁본격화",
+  "‘산타랠리’첫날다우0.86%상승…트럼프수출규제법서명예고에...",
+  "[주간기업동향]구광모LG그룹회장,신년사서AI협력확대강조外",
+  "[미리보는CES2027]①\"AI,시연끝내고돈벌러간다\"…60주년라스베...",
+  "[은행실속한눈에]최고연8%적금부터연금·쇼핑혜택까지",
+  "해외여행가장많이간곳은'일본',데이터가장많이쓴곳은'프랑스...",
+  "티맵,6000억원에팔렸다..골드만삭스경영권인수",
+  "[AI시프트]구광모의파주AI승부수…구글은수도권10년선점"
  ],
  "recent_sigs": [
   [
@@ -6275,9 +6275,33 @@
   [
    "2026-12-25T07:41:20.776769+09:00",
    "경쟁력 끼쳐 반도체 걱정 송구 2년 기술 삼성 사과까지 했던"
+  ],
+  [
+   "2026-12-25T08:01:43.824475+09:00",
+   "협력 LG그룹 구광모 신년사서 확대 강조 회장 AI"
+  ],
+  [
+   "2026-12-25T08:01:43.824475+09:00",
+   "벌러 라스베 60주년 끝내고 간다 시연 AI"
+  ],
+  [
+   "2026-12-25T08:01:43.824475+09:00",
+   "적금부터 혜택까지 연금 쇼핑 최고"
+  ],
+  [
+   "2026-12-25T08:01:43.824475+09:00",
+   "가장 여행 해외 곳은 많이 데이터 프랑스 일본"
+  ],
+  [
+   "2026-12-25T08:01:43.824475+09:00",
+   "골드만삭스 경영권 6000억원에 팔렸다 인수 티맵"
+  ],
+  [
+   "2026-12-25T08:01:43.824475+09:00",
+   "승부수 10년 파주 수도권 구광모의 선점 구글은 AI"
   ]
  ],
- "last_run": "2026-12-25T07:51:23.088934+09:00",
+ "last_run": "2026-12-25T08:02:02.689782+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
