@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.kmaeil.com/news/articleView.html?idxno=661455",
-  "https://www.yna.co.kr/view/AKR20261209047500003?input=1195m",
-  "https://www.news1.kr/local/daegu-gyeongbuk/6380834",
-  "https://www.newsian.co.kr/news/articleView.html?idxno=102881",
   "https://www.e-science.co.kr/news/articleView.html?idxno=141808",
   "https://www.womentimes.co.kr/news/articleView.html?idxno=108652",
   "https://www.etoday.co.kr/news/view/2658696",
@@ -2999,13 +2995,13 @@
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908353&plink=ORI&cooper=NAVER",
   "http://www.newstown.co.kr/news/articleView.html?idxno=726686",
   "https://www.wikileaks-kr.org/news/articleView.html?idxno=196891",
-  "https://vop.co.kr/A00001698286.html"
+  "https://vop.co.kr/A00001698286.html",
+  "https://www.peoplewatch.co.kr/article/view/ppw202612090006",
+  "https://www.bloter.net/news/articleView.html?idxno=682341",
+  "https://imnews.imbc.com/replay/2026/nw1200/article/10002927_36967.html",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747446"
  ],
  "seen_titles": [
-  "정기선HD현대회장\"아이들이마음껏,더큰꿈을키워가길\"",
-  "정기선HD현대회장\"아이들이마음껏꿈키워가길\"…아동복지시설환경...",
-  "\"아이들바람대로\"HD현대,노후아동복지시설환경개선",
-  "HD현대정기선“아이들이더큰꿈키워가길”…아동복지시설에1억원...",
   "최종현학술원\"한국AI반도체,시스템경쟁력강화해야\"…미래전략제...",
   "남종섭경기도의회의장,조계종진우총무원장예방...종교계소통확...",
   "\"한국반도체,선수는있지만팀이없어…시스템적경쟁력필요\"",
@@ -6001,7 +5997,11 @@
   "\"최태원,노소영에9천440억원지급\"…9년만에소송마무리",
   "대법,'세기의이혼,최태원은노소영에9,440억원지급'최종명령",
   "최태원SK회장,기나긴소송전마무리…AIDC·반도체투자'본업'전념[...",
-  "대법원“최태원,노소영에재산분할금9,440억원지급”확정9년법정..."
+  "대법원“최태원,노소영에재산분할금9,440억원지급”확정9년법정...",
+  "[2026재계승계지도]①바이오에서수펙스로…SK최윤정,그룹경영수업...",
+  "[최태원노소영재산분할]9년법적분쟁마침표…SK\"미래경영에전력...",
+  "\"최태원,노소영에9천440억원현금지급\"확정",
+  "‘세기의재산분할’마침표…“9440억원지급”확정"
  ],
  "recent_sigs": [
   [
@@ -6169,7 +6169,7 @@
    "주요뉴스 오늘의"
   ]
  ],
- "last_run": "2026-12-24T12:20:31.413610+09:00",
+ "last_run": "2026-12-24T12:30:32.686206+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
