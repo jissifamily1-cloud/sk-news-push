@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.sidae.com/article/2026120913331124476",
-  "https://www.seoulfn.com/news/articleView.html?idxno=645350",
-  "https://www.wsobi.com/news/articleView.html?idxno=400319",
-  "https://www.metroseoul.co.kr/article/20261209500722",
-  "https://www.yna.co.kr/view/PYH20261209158900013?input=1196m",
-  "https://www.yna.co.kr/view/PYH20261209157700013?input=1196m",
-  "https://www.yna.co.kr/view/PYH20261209158700013?input=1196m",
-  "https://www.news1.kr/photos/8255268",
   "https://www.news1.kr/photos/8255266",
   "https://www.news1.kr/photos/8255262",
   "https://www.news1.kr/photos/8255263",
@@ -2999,17 +2991,17 @@
   "http://www.opinionnews.co.kr/news/articleView.html?idxno=148871",
   "https://www.asiatoday.co.kr/kn/view.php?key=20261224010010242",
   "https://www.busan.com/view/busan/view.php?code=2026122415595072852",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000004116"
+  "https://it.chosun.com/news/articleView.html?idxno=3000000004116",
+  "https://zdnet.co.kr/view/?no=20261224152840",
+  "https://www.etnews.com/20261224000184",
+  "https://www.wolyo.co.kr/news/articleView.html?idxno=322688",
+  "https://www.fntimes.com/html/view.php?ud=2026122416070823157de3572ddd_18",
+  "https://www.kmib.co.kr/article/20261224501118",
+  "https://www.mk.co.kr/article/12242373",
+  "https://ilyo.co.kr/?ac=article_view&entry_id=514243",
+  "https://www.insightkorea.co.kr/news/articleView.html?idxno=262209"
  ],
  "seen_titles": [
-  "[ESG]정기선·최태원,대구아동복지시설찾아…노후시설개선·아동...",
-  "한준호청문회D-1...해명에도늘어나는의혹[뉴스퀘어2PM]",
-  "젠슨황'깐부',이재용·최태원·정의선·구광모·이해진웃고운1년[재...",
-  "정기선HD현대회장,아동복지시설환경개선앞장…전국73곳지원",
-  "HD현대1%나눔재단아동복지시설환경개선,정기선회장\"쾌적한곳,꿈...",
-  "추경호대구시장\"기업나눔문화확산될수있도록적극지원\"",
-  "\"韓반도체,선수는있지만팀은없다···성과단위'칩'에서'시스템...",
-  "HD현대1%나눔재단'제7차다함께나눔프로젝트'행사진행·'제4회HD현대...",
   "대한상의,HD현대·SK와취약계층아동주거환경개선…기업참여확대...",
   "발언하는최태원대한상공회의소회장",
   "발언하는문신학경제성장수석",
@@ -6001,7 +5993,15 @@
   "최태원SK회장,재산분할금9440억원당일완납…9년'오너리스크'마...",
   "[종합]최태원,노소영에9440억원지급완료…재산분할공방'매듭'",
   "9년소송마침표찍은최태원…지배력유지·AI수익성시험대",
-  "최태원·노소영9년소송마침표…9440억확정후남은과제는"
+  "최태원·노소영9년소송마침표…9440억확정후남은과제는",
+  "최태원,이혼소송재산분할금9440억전액지급완료",
+  "최태원SK회장,노소영에재산분할금9440억원전액지급…9년소송마...",
+  "최태원·노소영재산분할소송마침표…9440억원현금지급확정",
+  "SK하이닉스,13.4조AI·반도체펀드투자",
+  "판결직후9440억현금지급…최태원“기업인책임다할것”",
+  "최태원·노소영9440억원재산분할확정…11년만에갈등마침표",
+  "최태원·노소영재산분할마침표…SK(주)165만주매각이지배구조에미...",
+  "트럼프반대에도안심못하는삼성·SK…中추가투자'진퇴양난'"
  ],
  "recent_sigs": [
   [
@@ -6183,9 +6183,17 @@
   [
    "2026-12-24T15:50:18.958549+09:00",
    "벗은 소송 최태원은 AI에 쐈다 9년 족쇄 100억달러"
+  ],
+  [
+   "2026-12-24T16:20:19.108976+09:00",
+   "지배구조에 마침표 매각이 재산분할 165만"
+  ],
+  [
+   "2026-12-24T16:20:19.108976+09:00",
+   "진퇴양난 추가 안심 반대에도 삼성 하는 투자 트럼프"
   ]
  ],
- "last_run": "2026-12-24T16:10:31.761503+09:00",
+ "last_run": "2026-12-24T16:20:35.213812+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
