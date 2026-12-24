@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502435",
-  "https://sports.hankooki.com/news/articleView.html?idxno=6945037",
-  "https://www.m-i.kr/news/articleView.html?idxno=2028878",
-  "https://www.businessplus.kr/news/articleView.html?idxno=121177",
   "https://www.donga.com/news/Sports/article/all/20261209/135166975/1",
   "https://www.sedaily.com/article/20124559",
   "http://www.4th.kr/news/articleView.html?idxno=2123770",
@@ -2999,13 +2995,13 @@
   "https://www.greened.kr/news/articleView.html?idxno=358562",
   "https://www.nongmin.com/article/20261224500143",
   "https://www.ntoday.co.kr/news/articleView.html?idxno=131960",
-  "https://www.newsway.co.kr/news/view?ud=2026122411275376649"
+  "https://www.newsway.co.kr/news/view?ud=2026122411275376649",
+  "http://www.yonhapnewstv.co.kr/news/MYH2026122413343792g",
+  "https://www.cfnews.kr/news/article.html?no=114640",
+  "http://www.fieldnews.kr/news/articleView.html?idxno=34205",
+  "https://www.newsis.com/view/NISX20261224_0003922845"
  ],
  "seen_titles": [
-  "'올림픽금빛질주'여자쇼트트랙계주대표팀,ANOC어워즈수상",
-  "최종현학술원\"한국AI반도체,칩넘어시스템경쟁력확보해야\"",
-  "최종현학술원“한국AI반도체,시스템통합역량부족”",
-  "최종현학술원“한국반도체,선수는있지만팀없어…기업들역량집...",
   "[2026결산-재계]재계의선택...보상·투자·승계·빅딜",
   "HD현대1%나눔재단,아이들의꿈키우는공간조성",
   "HD현대1%나눔재단,아동복지시설개선지원…정기선회장\"더쾌적한곳...",
@@ -6001,7 +5997,11 @@
   "최태원,노소영에재산분할금9440억원지급확정…9년법정공방마무...",
   "최태원-노소영‘9년소송종지부’…대법“노소영에9440억원지급하라...",
   "최태원,재산분할9440억확정…\"그룹미래경쟁력강화에전념\"",
-  "하늘위에서도HBM전쟁…SK하이닉스,전용기유지비만209억쓴다"
+  "하늘위에서도HBM전쟁…SK하이닉스,전용기유지비만209억쓴다",
+  "최태원9,440억재산분할확정…尹여조무죄도",
+  "[법정24]최태원·노소영재산분할9440억원확정…미지급시하루이자...",
+  "대법,최태원SK그룹회장에9440억원지급판결…세기의이혼소송9년...",
+  "최태원·노소영'세기의재산분할'끝났다…665억→9440억확정까지"
  ],
  "recent_sigs": [
   [
@@ -6185,7 +6185,7 @@
    "전쟁 유지비만 하늘 HBM 쓴다 위에서도 전용기 209억 SK하이닉스"
   ]
  ],
- "last_run": "2026-12-24T13:30:38.616226+09:00",
+ "last_run": "2026-12-24T13:40:29.086343+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
