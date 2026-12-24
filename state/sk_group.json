@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://biz.sbs.co.kr/article_hub/20000354462?division=NAVER",
-  "https://www.dt.co.kr/article/12102031",
-  "https://www.kfenews.co.kr/news/articleView.html?idxno=670517",
-  "https://biz.heraldcorp.com/article/10977665",
-  "https://dealsite.co.kr/articles/175151",
-  "https://www.insight.co.kr/news/587159",
-  "https://www.lawtimes.co.kr/news/articleView.html?idxno=231616",
-  "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308436",
   "https://www.fnnews.com/news/202612221808577293",
   "https://www.hankyung.com/article/2026122261891",
   "https://www.sedaily.com/article/20129928",
@@ -2999,17 +2991,17 @@
   "https://www.bloter.net/news/articleView.html?idxno=682341",
   "https://imnews.imbc.com/replay/2026/nw1200/article/10002927_36967.html",
   "https://www.businesskorea.co.kr/news/articleView.html?idxno=284628",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747446"
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747446",
+  "https://www.etoday.co.kr/news/view/2665084",
+  "https://www.lawissue.co.kr/view.php?ud=202612241233098862204ead0791_12",
+  "https://www.eroun.net/news/articleView.html?idxno=100448",
+  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099074",
+  "https://www.lawissue.co.kr/view.php?ud=202612241230165061204ead0791_12",
+  "https://www.joongang.co.kr/article/25490553",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747453",
+  "http://www.iminju.net/news/articleView.html?idxno=174655"
  ],
  "seen_titles": [
-  "동부건설,AI반도체투자수혜…광주서만7189억원수주",
-  "[2026년10대뉴스⑩]이재명정부'AI3강'승부수…1500조원3대메가프...",
-  "[데스크칼럼]2026년충북경제가남긴숙제",
-  "SK가오너3세최영근·최민근,SK디스커버리지분추가매수…도합10%...",
-  "노태우일가비자금의혹중수청이송…노소영증인신문계속",
-  "삼전닉스휘청…코스피5100선'도돌이표'",
-  "윤상현“6조원대손실부른레버리지ETF…도입책임자문책해야”",
-  "동부건설,1903억원규모앰코송도사업장준공",
   "“드러누워서막았어야했나”…후회남긴단일종목레버리지존폐기로...",
   "반도체호황에도팍팍한민생…정부,내년3.9%성장전망",
   "최창원장남최민근,SK디스커버리25만주매수...사촌형과격차는'102...",
@@ -6001,33 +5993,17 @@
   "[최태원노소영재산분할]9년법적분쟁마침표…SK\"미래경영에전력...",
   "\"최태원,노소영에9천440억원현금지급\"확정",
   "SKInnovation,S-OilMayBenefitasRefiningBottlenecksKeepFuelPri",
-  "‘세기의재산분할’마침표…“9440억원지급”확정"
+  "‘세기의재산분할’마침표…“9440억원지급”확정",
+  "기관1조원순매수에코스피5250선강보합⋯코스닥하락전환",
+  "SK스토아,패션취급고6.1%증가…헬렌카렌주문액27%늘어",
+  "민선9기경기도출범첫해…재정혁신으로미래산업·민생해법열었다",
+  "'최태원-노소영재산분할'종지부…\"9440억지급\"확정",
+  "SK인텔릭스,취약계층에희망상자100개전달",
+  "대법“최태원,노소영에재산분할9440억”확정…9년소송종지부",
+  "SK하이닉스“AI·반도체펀드13조4천억출자”",
+  "[민주유통가]한샘·우아한형제들·SK인텔릭스"
  ],
  "recent_sigs": [
-  [
-   "2026-12-24T06:41:15.421748+09:00",
-   "삼성전자 반도체에 주가에 SK하이닉스 쏟아붓는 334조원 스페이스X AI"
-  ],
-  [
-   "2026-12-24T06:41:15.421748+09:00",
-   "묻는 산업지도 용광로 뒷마당 포스코의 마오의 수소환원제철이"
-  ],
-  [
-   "2026-12-24T06:41:15.421748+09:00",
-   "바이오 흔들린 제약업계 약가 인하에"
-  ],
-  [
-   "2026-12-24T06:41:15.421748+09:00",
-   "상장기업 석유화학 SK이노베이션 LG화 1위 12월"
-  ],
-  [
-   "2026-12-24T06:41:15.421748+09:00",
-   "돌파 전기차 전력망 3사 ESS로 배터리 캐즘 AI 승부수"
-  ],
-  [
-   "2026-12-24T06:41:15.421748+09:00",
-   "계약 짧다는 5년도 7년 2033년 삼성 빅테크 메모리 물량까지"
-  ],
   [
    "2026-12-24T06:51:26.280057+09:00",
    "쿠쿠 비중은 미만 종합가전 꿈꾸는"
@@ -6919,9 +6895,13 @@
   [
    "2026-12-24T12:31:36.678590+09:00",
    "9440억 마침표 재산분할 세기의 지급 확정"
+  ],
+  [
+   "2026-12-24T12:41:21.216281+09:00",
+   "우아한형제들 SK인텔릭스 한샘"
   ]
  ],
- "last_run": "2026-12-24T12:31:44.846773+09:00",
+ "last_run": "2026-12-24T12:41:26.586748+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
