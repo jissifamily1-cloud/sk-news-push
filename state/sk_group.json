@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.kukinews.com/article/view/kuk202612230172?mtm_campaign=naver",
-  "https://www.tvreport.co.kr/entertainment/article/1100819/",
   "http://www.popcornnews.net/news/articleView.html?idxno=145351",
   "http://www.smarttimes.co.kr/news/articleView.html?idxno=51706",
   "https://www.koreabiomed.com/news/articleView.html?idxno=34307",
@@ -2999,11 +2997,11 @@
   "https://view.asiae.co.kr/article/2026122210440661181",
   "https://www.joongangenews.com/news/articleView.html?idxno=573533",
   "https://basketkorea.com/news/newsview.php?ncode=1065616140153534",
-  "https://imnews.imbc.com/replay/2026/nwtoday/article/10003258_37012.html"
+  "https://imnews.imbc.com/replay/2026/nwtoday/article/10003258_37012.html",
+  "https://www.cbci.co.kr/news/articleView.html?idxno=639287",
+  "https://view.asiae.co.kr/article/2026122415222758783"
  ],
  "seen_titles": [
-  "SKT,싱텔과6G백서발간…기술협력3년연장",
-  "SK그룹,서민금융지원에800억원출연…금융취약계층자립돕는다",
   "SK,미소금융에800억원출연…금융취약계층대출지원",
   "삼성전자·SK하이닉스공매도1104억…절반넘는업틱룰예외거래,주가...",
   "SK,금융취약계층지원재원으로800억원출연한다",
@@ -6001,7 +5999,9 @@
   "삼전닉스DRAM아니네…요즘AI칩에쓰는이메모리[테크토크]",
   "12월4주차SK하이닉스주가117만원대거래마감",
   "[게임리포트]기본에충실한한국가스공사,엔딩은역전승",
-  "네이버클라우드도뚫렸다‥고객사정보유출"
+  "네이버클라우드도뚫렸다‥고객사정보유출",
+  "한솔테크닉스·OCI나란히강세…신재생에너지주,대명에너지1%대후반...",
+  "연준이금리인상을멈추면…어떤주식이주목받을까[주末머니]"
  ],
  "recent_sigs": [
   [
@@ -6187,9 +6187,17 @@
   [
    "2026-12-26T07:31:27.617859+09:00",
    "클라우드도 고객사 뚫렸다 정보 네이버 유출"
+  ],
+  [
+   "2026-12-26T07:41:33.795723+09:00",
+   "신재생에너지주 한솔테크닉스 강세 대명에너지 나란히 후반 OCI"
+  ],
+  [
+   "2026-12-26T07:41:33.795723+09:00",
+   "연준이 주식이 금리인상을 주목받을까 멈추면 어떤"
   ]
  ],
- "last_run": "2026-12-26T07:31:39.772313+09:00",
+ "last_run": "2026-12-26T07:41:42.232910+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
