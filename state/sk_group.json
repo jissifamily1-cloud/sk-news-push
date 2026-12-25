@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.kgnews.co.kr/news/article.html?no=924959",
-  "https://www.m-i.kr/news/articleView.html?idxno=2034669",
-  "https://www.xportsnews.com/article/2231439",
-  "https://www.newsis.com/view/NISX20261223_0003920869",
   "https://www.fnnews.com/news/202612231416260484",
   "https://www.nytimes.com/2026/12/23/opinion/south-korea-artificial-intelligence-us-china.html?partner=naver",
   "https://www.ajunews.com/view/20261223143548532",
@@ -2999,13 +2995,13 @@
   "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005991806",
   "https://www.edaily.co.kr/News/Read?newsId=01544886645682128&mediaCodeNo=257",
   "https://www.hankyung.com/article/2026121133756",
-  "http://www.ftoday.co.kr/news/articleView.html?idxno=372824"
+  "http://www.ftoday.co.kr/news/articleView.html?idxno=372824",
+  "https://www.kfenews.co.kr/news/articleView.html?idxno=670731",
+  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098766",
+  "https://biz.newdaily.co.kr/site/data/html/2026/12/25/2026122550037.html",
+  "http://www.smedaily.co.kr/news/articleView.html?idxno=368068"
  ],
  "seen_titles": [
-  "삼성·LG로봇출격,젠슨황의귀환…CES發테크주반등할까[이슈파이...",
-  "프로축구K리그에부는'외국인감독바람',이유는",
-  "데이터나르던통신망,AI연산까지맡는다",
-  "HK이노엔,'에크노글루타이드'국내임상3상중식약처신속심사지정...",
   "'추격자'SK온,ESS로반전노린다…벌어진격차좁힐까",
   "인천석유화학업종원·하청상생협력결실…“장기근속도움”93.1%달...",
   "[기획]美관세·EU탄소…K-수출,시장별전략재정비",
@@ -6001,7 +5997,11 @@
   "미증시한주간반도체만뒷걸음…반도체지수4.4%하락",
   "[마켓인]재고에돈묶이고수주까지줄었다…알루코빚부담가중",
   "'개미들,이번에도실수하면안됩니다'…뼈때리는조언[2027증시를묻...",
-  "[2026전자·반도체업계결산]호황과고전사이…2027년AI수익화승부"
+  "[2026전자·반도체업계결산]호황과고전사이…2027년AI수익화승부",
+  "석유최고가'2주더'…단계적종료수순",
+  "이통3사,'노타·피클'AI스타트업파트너십강화…영역확장속도",
+  "반도체로번돈다시AI에베팅…외신도SK하이닉스'13조원투자'주...",
+  "AI주저가매수에뉴욕증시상승…나스닥0.6%↑"
  ],
  "recent_sigs": [
   [
@@ -6375,9 +6375,21 @@
   [
    "2026-12-25T13:41:22.407939+09:00",
    "고전 사이 호황과 수익화 AI 승부 2027년"
+  ],
+  [
+   "2026-12-25T13:51:15.940594+09:00",
+   "속도 이통3사 강화 AI 파트너십 확장 노타 영역 스타트업 피클"
+  ],
+  [
+   "2026-12-25T13:51:15.940594+09:00",
+   "반도체로 투자 외신도 AI에 SK하이닉스 다시 13조원 베팅"
+  ],
+  [
+   "2026-12-25T13:51:15.940594+09:00",
+   "나스닥 상승 저가매수에 뉴욕증시 AI주"
   ]
  ],
- "last_run": "2026-12-25T13:41:30.574018+09:00",
+ "last_run": "2026-12-25T13:51:27.308405+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
