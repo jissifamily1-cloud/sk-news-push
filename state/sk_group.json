@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.mediapen.com/news/view/1146649",
-  "https://www.pointdaily.co.kr/news/articleView.html?idxno=331129",
-  "https://www.jnilbo.com/news/articleView.html?idxno=90000096899",
   "http://www.e-platform.net/news/articleView.html?idxno=108174",
   "https://www.newsquest.co.kr/news/articleView.html?idxno=307680",
   "https://www.ebn.co.kr/news/articleView.html?idxno=1735054",
@@ -2999,12 +2996,12 @@
   "https://www.tjb.co.kr/news05/bodo/view/id/107666",
   "https://www.hankookilbo.com/news/article/A2026122510130004206?did=NA",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517907",
-  "https://www.seoulfn.com/news/articleView.html?idxno=646523"
+  "https://www.seoulfn.com/news/articleView.html?idxno=646523",
+  "https://m.sports.naver.com/basketball/article/065/0000306798",
+  "https://www.getnews.co.kr/news/articleView.html?idxno=892006",
+  "https://news.jtbc.co.kr/article/NB12334787?influxDiv=NAVER"
  ],
  "seen_titles": [
-  "SK하이닉스,美AI검증시설구축추진…맞춤형HBM선제대응",
-  "반도체수출내년30%성장전망…하반기엔중국공급확대·가격둔화...",
-  "코스피5200선지켰지만상승폭축소…외국인'팔자'전환[fn오후시황]",
   "200조원육박한주식부호자산…삼성家에쏠린'부의무게추'",
   "워커힐,일본항공과MOU…일본서워커힐포함한국여행상품판매확대",
   "外人vs개인,삼전·닉스정반대베팅…수급'손바뀜'뚜렷",
@@ -6001,7 +5998,10 @@
   "산타랠리첫날다우0.86%상승…반도체는트럼프발언에하락",
   "해외여행로밍데이터사용량2년새49%증가…최다방문국은일본",
   "AI학습데이터부터GPU까지…분산형인프라시장커지나",
-  "中배터리못끊은유럽···전기차규제또미루나"
+  "中배터리못끊은유럽···전기차규제또미루나",
+  "[뒷북STAT]SK크리스마스이색기록도전,5연승달리면최다14승가능",
+  "'차분한연말모드'....재계,종무식없이재충전후신년집중",
+  "'국민내비'티맵주인바뀐다...골드만삭스6000억원에경영권인수"
  ],
  "recent_sigs": [
   [
@@ -6497,7 +6497,7 @@
    "규제 미루나 전기차 유럽 끊은 배터리"
   ]
  ],
- "last_run": "2026-12-25T10:41:36.713014+09:00",
+ "last_run": "2026-12-25T10:51:19.189781+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
