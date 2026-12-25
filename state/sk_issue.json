@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.delighti.co.kr/news/articleView.html?idxno=127032",
-  "https://www.asiatime.co.kr/article/20261218500078",
-  "https://www.press9.kr/news/articleView.html?idxno=90477",
-  "https://www.socialvalue.kr/news/view/1065576238109068",
   "http://www.newsdream.kr/news/articleView.html?idxno=124745",
   "http://www.bokuennews.com/news/article.html?no=288928",
   "http://www.worktoday.co.kr/news/articleView.html?idxno=94034",
@@ -2999,13 +2995,13 @@
   "https://news.tf.co.kr/read/life/2405588.htm",
   "https://www.ibabynews.com/news/articleView.html?idxno=158962",
   "https://www.newsis.com/view/NISX20261224_0003923392",
-  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297354&CMPT_CD=P0010"
+  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297354&CMPT_CD=P0010",
+  "https://www.news1.kr/society/incident-accident/6398661",
+  "https://www.newsis.com/view/NISX20261224_0003923697",
+  "https://www.fnnews.com/news/202612250249353822",
+  "https://www.mt.co.kr/society/2026/12/25/2026122416553961853"
  ],
  "seen_titles": [
-  "HMM,공정거래자율준수평가첫참여에'AA'등급획득",
-  "종근당\"공정위자율준수프로그램평가7회연속AA\"",
-  "셀트리온제약,공정위CP첫등급평가서A등급",
-  "삼성중공업,공정위CP평가‘AA’획득…협력사공정거래강화",
   "동아ST,공정거래자율준수(CP)등급평가'AA등급'획득",
   "동아에스티,공정위CP등급평가'AA등급'획득",
   "HMM,첫공정거래CP평가서'AA'등급획득…준법경영역량입증",
@@ -6001,7 +5997,11 @@
   "'외유성출장'노태악전중앙선관위원장11시간특검조사",
   "아이화상,흐르는찬물로20분이상식히고물집은터뜨리지마세요",
   "설탕·밀가루·전분당…식품원재료가격담합파문[다사다난식품업계...",
-  "[박순찬의장도리카툰]우는아이는선물을안주신대"
+  "[박순찬의장도리카툰]우는아이는선물을안주신대",
+  "국내대학·기업4곳랜섬웨어공격…국제범죄조직원7년만에송환",
+  "국내대학·기업해킹한'클롭랜섬웨어'조직원7년만에송환",
+  "국내대학·기업전산망마비시킨랜섬웨어조직원…7년여추적끝국내...",
+  "국내대학·기업마비시킨'클롭랜섬웨어'…우크라조직원,7년만에송..."
  ],
  "recent_sigs": [
   [
@@ -6013,7 +6013,7 @@
    "전말 삼성 대표의 동기 SK하닉 협력사 유출 기술 3900억 등록 로펌"
   ]
  ],
- "last_run": "2026-12-25T10:21:04.611141+09:00",
+ "last_run": "2026-12-25T10:31:10.092298+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
