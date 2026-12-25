@@ -1,6 +1,5 @@
 {
  "seen_urls": [
-  "http://www.cctimes.kr/news/articleView.html?idxno=939151",
   "https://www.ajunews.com/view/20261125164040042",
   "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=923049",
   "https://www.nspna.com/news/?newsid=837723",
@@ -2999,10 +2998,10 @@
   "https://www.financialpost.co.kr/news/articleView.html?idxno=308864",
   "https://www.incheontoday.com/news/articleView.html?idxno=327693",
   "https://www.yna.co.kr/view/AKR20261225030700505?input=1195m",
-  "https://www.mt.co.kr/tech/2026/12/26/2026122414255972804"
+  "https://www.mt.co.kr/tech/2026/12/26/2026122414255972804",
+  "https://www.wikileaks-kr.org/news/articleView.html?idxno=196964"
  ],
  "seen_titles": [
-  "[단독]'노태우비자금'관련상장사대표조사…최태원도부를까",
   "[사설]SK와손잡은대구,AI산업생태계구축의기회로",
   "[출근길포인트]최태원자산규모기업구분비판…S&P내년한국성장...",
   "HD현대1%나눔재단·상의,아동복지시설환경개선지원",
@@ -6001,7 +6000,8 @@
   "종무식건너뛴재계,새해화두는'AI수익화'",
   "[연재]넙치를세워놓은듯한얼굴,인천부평동최종태'얼굴'",
   "[금주의관심인물]'영원한카우보이'이스트우드·'세기의재산분할'최...",
-  "[겜플]NC김택진의'천하제일검'박병무"
+  "[겜플]NC김택진의'천하제일검'박병무",
+  "[이코노줌인]1인당GDP3년연속日앞선한국…'경제공동체'내민韓..."
  ],
  "recent_sigs": [
   [
@@ -6023,9 +6023,13 @@
   [
    "2026-12-26T08:10:22.630705+09:00",
    "재산분할 카우보이 세기의 이스트우드 영원한"
+  ],
+  [
+   "2026-12-26T08:20:25.224505+09:00",
+   "앞선 GDP 경제공동체 1인당 3년 연속 내민 한국"
   ]
  ],
- "last_run": "2026-12-26T08:10:37.295201+09:00",
+ "last_run": "2026-12-26T08:20:38.978454+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
