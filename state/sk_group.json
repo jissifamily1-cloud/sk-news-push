@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "http://www.popcornnews.net/news/articleView.html?idxno=145351",
-  "http://www.smarttimes.co.kr/news/articleView.html?idxno=51706",
-  "https://www.koreabiomed.com/news/articleView.html?idxno=34307",
   "https://news.bizwatch.co.kr/article/market/2026/12/23/0041",
   "https://www.bloter.net/news/articleView.html?idxno=682174",
   "http://www.financialreview.co.kr/news/articleView.html?idxno=47441",
@@ -2999,12 +2996,12 @@
   "https://basketkorea.com/news/newsview.php?ncode=1065616140153534",
   "https://imnews.imbc.com/replay/2026/nwtoday/article/10003258_37012.html",
   "https://www.cbci.co.kr/news/articleView.html?idxno=639287",
-  "https://view.asiae.co.kr/article/2026122415222758783"
+  "https://view.asiae.co.kr/article/2026122415222758783",
+  "https://www.thepublic.kr/news/articleView.html?idxno=333226",
+  "https://www.betanews.net/article/view/beta202612260001",
+  "https://www.thepublic.kr/news/articleView.html?idxno=333205"
  ],
  "seen_titles": [
-  "SK,미소금융에800억원출연…금융취약계층대출지원",
-  "삼성전자·SK하이닉스공매도1104억…절반넘는업틱룰예외거래,주가...",
-  "SK,금융취약계층지원재원으로800억원출연한다",
   "SK그룹,미소금융재원800억원출연...금융취약계층자립지원",
   "SK,서민금융지원확대…미소금융에800억기부",
   "SK,서민금융지원위해미소금융재원800억원출연",
@@ -6001,7 +5998,10 @@
   "[게임리포트]기본에충실한한국가스공사,엔딩은역전승",
   "네이버클라우드도뚫렸다‥고객사정보유출",
   "한솔테크닉스·OCI나란히강세…신재생에너지주,대명에너지1%대후반...",
-  "연준이금리인상을멈추면…어떤주식이주목받을까[주末머니]"
+  "연준이금리인상을멈추면…어떤주식이주목받을까[주末머니]",
+  "코스피·반도체·방산내년향방은…한국투자증권,26~27일증시전망특...",
+  "외국인,12월코스피서11.5조순매도…삼성전자보유비중17년만에최...",
+  "미래대응기금운용첫날코스피0.97%상승"
  ],
  "recent_sigs": [
   [
@@ -6195,9 +6195,13 @@
   [
    "2026-12-26T07:41:33.795723+09:00",
    "연준이 주식이 금리인상을 주목받을까 멈추면 어떤"
+  ],
+  [
+   "2026-12-26T07:51:41.548883+09:00",
+   "미래대응기금 첫날 코스피 운용 상승"
   ]
  ],
- "last_run": "2026-12-26T07:41:42.232910+09:00",
+ "last_run": "2026-12-26T07:51:47.428335+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
