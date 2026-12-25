@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.thepublic.kr/news/articleView.html?idxno=330756",
-  "https://sjbnews.com/news/news.php?number=894897",
-  "https://www.dt.co.kr/article/12099866",
-  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086234",
   "http://www.yonhapnewstv.co.kr/news/MYH20261209192058lQO",
   "https://www.kbmaeil.com/article/20261209500146",
   "https://www.hankyung.com/article/202612090272h",
@@ -2999,13 +2995,13 @@
   "https://www.metroseoul.co.kr/article/20261224500595",
   "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238233",
   "http://www.yonhapnewstv.co.kr/news/MYH20261225091832ZrW",
-  "http://www.joseilbo.com/news/news_read.php?uid=582606&class=33"
+  "http://www.joseilbo.com/news/news_read.php?uid=582606&class=33",
+  "https://www.newsis.com/view/NISX20261225_0003923898",
+  "https://www.newsis.com/view/NISX20261225_0003923831",
+  "https://www.fnnews.com/news/202612250350350527",
+  "https://www.news1.kr/life-culture/performance-exhibition/6398578"
  ],
  "seen_titles": [
-  "HD현대·SK,취약층아동주거개선확대",
-  "추경호대구시장,최태원SK그룹회장만나대구투자확대요청",
-  "충북수출신기록행진...역대최대실적'자축'",
-  "최종현경기도의원\"경기도립동물병원설립조례제정추진\"",
   "\"AI반도체경쟁,칩에서시스템으로…한국,개별기업기술력결집해야...",
   "HD현대1%나눔재단,노후아동복지시설환경개선…아동성장지원",
   "익산아이들의꿈을담은특별한연말공연",
@@ -6001,7 +5997,11 @@
   "용인특례시의회,반도체클러스터현장점검…상임위개편논의본격화",
   "'세기의이혼'다섯번선고끝9년만에확정…9440억원즉시송금",
   "'세기의이혼'9년만에종지부…우여곡절재산분할",
-  "최태원,판결확정당일9440억원송금…SK경영권지켰다"
+  "최태원,판결확정당일9440억원송금…SK경영권지켰다",
+  "김희영“고통의반대말은수용”…포도뮤지엄'다정한응시'[문화人터...",
+  "김희영의다섯번째공감…144점자화상이말하는'나는존재한다'[현장...",
+  "화가도모델도셀리아폴…자화상144점에담긴'다정한응시'[fn아트스...",
+  "27개국작가72명이마주한'나'…포도뮤지엄'다정한응시'展"
  ],
  "recent_sigs": [
   [
@@ -6031,9 +6031,13 @@
   [
    "2026-12-25T09:40:17.765123+09:00",
    "송금 경영권 확정 당일 지켰다 9440억원 판결"
+  ],
+  [
+   "2026-12-25T10:10:17.831283+09:00",
+   "144점 김희영의 말하는 나는 공감 존재한다 다섯 자화상이 현장 번째"
   ]
  ],
- "last_run": "2026-12-25T10:00:54.269582+09:00",
+ "last_run": "2026-12-25T10:10:29.214883+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
