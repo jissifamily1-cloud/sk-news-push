@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.fnnews.com/news/202612231359289531",
-  "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526925",
-  "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/23/2026122380129.html",
-  "https://www.g-enews.com/view.php?ud=20261223132248418923c501012_1",
   "https://www.mediapen.com/news/view/1146649",
   "https://www.pointdaily.co.kr/news/articleView.html?idxno=331129",
   "https://www.jnilbo.com/news/articleView.html?idxno=90000096899",
@@ -2999,13 +2995,13 @@
   "https://economist.co.kr/article/view/ecn202612250002",
   "https://www.busan.com/view/busan/view.php?code=2026122510155139745",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517902",
-  "https://basketkorea.com/news/newsview.php?ncode=1065576158907351"
+  "https://basketkorea.com/news/newsview.php?ncode=1065576158907351",
+  "https://www.tjb.co.kr/news05/bodo/view/id/107666",
+  "https://www.hankookilbo.com/news/article/A2026122510130004206?did=NA",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517907",
+  "https://www.seoulfn.com/news/articleView.html?idxno=646523"
  ],
  "seen_titles": [
-  "해외특허분쟁겪는중소기업보험료'0원':DB손해보험소송비최대...",
-  "[TOP'sPick]아이텍,넥스플렉스인수본궤도…신성장동력확보",
-  "[스포츠동아-한국스포츠레저공동기획]‘외국인교체-연말연초빡빡한...",
-  "[기자수첩]재계전면에선8090오너가...기대보다무거운검증의무게",
   "SK하이닉스,美AI검증시설구축추진…맞춤형HBM선제대응",
   "반도체수출내년30%성장전망…하반기엔중국공급확대·가격둔화...",
   "코스피5200선지켰지만상승폭축소…외국인'팔자'전환[fn오후시황]",
@@ -6001,7 +5997,11 @@
   "‘현대’에돈몰렸다…한달새79%폭등한이종목",
   "S&P500기업들,자사주매입1.2조달러…사상최대",
   "달러7.9%급등했는데원화는7.8%강세…대한항공·진에어에'쏠리는눈...",
-  "[BK프리뷰]현대모비스전6연승소노,베즐리돌아온‘다른모비스’..."
+  "[BK프리뷰]현대모비스전6연승소노,베즐리돌아온‘다른모비스’...",
+  "산타랠리첫날다우0.86%상승…반도체는트럼프발언에하락",
+  "해외여행로밍데이터사용량2년새49%증가…최다방문국은일본",
+  "AI학습데이터부터GPU까지…분산형인프라시장커지나",
+  "中배터리못끊은유럽···전기차규제또미루나"
  ],
  "recent_sigs": [
   [
@@ -6487,9 +6487,17 @@
   [
    "2026-12-25T10:31:22.848470+09:00",
    "현대모비스전 다른 모비스 베즐리 소노 돌아온 6연승"
+  ],
+  [
+   "2026-12-25T10:41:28.257872+09:00",
+   "학습 커지나 인프라 데이터부터 GPU까지 AI 분산형 시장"
+  ],
+  [
+   "2026-12-25T10:41:28.257872+09:00",
+   "규제 미루나 전기차 유럽 끊은 배터리"
   ]
  ],
- "last_run": "2026-12-25T10:31:30.988782+09:00",
+ "last_run": "2026-12-25T10:41:36.713014+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
