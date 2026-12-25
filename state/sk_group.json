@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.mediawatch.kr/news/article.html?no=262239",
-  "https://www.raonnews.com/news/article.html?no=63891",
-  "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5237868",
-  "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92459",
-  "https://www.ytn.co.kr/_ln/0134_202612231343178902",
   "https://www.insightkorea.co.kr/news/articleView.html?idxno=261754",
   "https://kpenews.com/View.aspx?No=4371671",
   "https://www.discoverynews.kr/news/articleView.html?idxno=1110671",
@@ -2999,14 +2994,14 @@
   "http://www.yonhapnewstv.co.kr/news/MYH20261225091832ZrW",
   "https://news.mtn.co.kr/article/2026122509191132119",
   "https://www.newsian.co.kr/news/articleView.html?idxno=103832",
-  "http://www.fins.co.kr/news/articleView.html?idxno=111117"
+  "http://www.fins.co.kr/news/articleView.html?idxno=111117",
+  "https://www.joongangenews.com/news/articleView.html?idxno=573518",
+  "https://www.thepublic.kr/news/articleView.html?idxno=333183",
+  "http://www.rookie.co.kr/news/articleView.html?idxno=133102",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4451320",
+  "https://www.thepublic.kr/news/articleView.html?idxno=333199"
  ],
  "seen_titles": [
-  "4대그룹총수,연말경영화두는'AI수익화'…사업성과창출본격화",
-  "세종시,장애인체육발전이끈유공자격려",
-  "'AI활용능력',취업필수스펙일까…기업과취준생의동상이몽",
-  "SK브로드밴드Btv에이닷대화뜯어보니리모컨버튼대신말한마디",
-  "'상승반납'코스피5200선…'미중갈등'외인다시'팔자'[장중시황]",
   "경기용인SK반도체클러스터공사현장서끼임사고‥리프트수리하던...",
   "반도체훈풍에주식부호100인주식가치18조증가…이재용39조로1위",
   "성시경,'성발라'귀환...오는24일신곡발매",
@@ -6001,7 +5996,12 @@
   "'세기의이혼'9년만에종지부…우여곡절재산분할",
   "찐링\"美반도체추가제재오히려환영…中빅테크,국산칩외선택지...",
   "내년조직새판짠4대금융지주…'보안·AI'전면에",
-  "사이버보험시장확대…패키지보험성장세뚜렷"
+  "사이버보험시장확대…패키지보험성장세뚜렷",
+  "삼성·SK·현대차·LG,종무식대신재충전…재계최장11일연휴",
+  "신한금융,자본시장·AI보안중심조직개편…롯데손보인수대비협업...",
+  "꽁꽁언연말,따뜻한소식전해져…남모르게선행베풀어온SK김기만...",
+  "삼전·하닉성과급만60조원전망…달러얼마나풀까",
+  "[집중분석]병오년K-메모리의빛과그림자…수출은황금기,주가는혹..."
  ],
  "recent_sigs": [
   [
@@ -6407,9 +6407,21 @@
   [
    "2026-12-25T09:21:13.590824+09:00",
    "패키지보험 확대 성장세 시장 사이버보험 뚜렷"
+  ],
+  [
+   "2026-12-25T09:31:15.969351+09:00",
+   "연말 전해져 김기만 선행 남모르게 베풀어 꽁꽁 따뜻한 소식"
+  ],
+  [
+   "2026-12-25T09:31:15.969351+09:00",
+   "전망 얼마나 성과급만 달러 60조원 풀까 삼전 하닉"
+  ],
+  [
+   "2026-12-25T09:31:15.969351+09:00",
+   "수출은 빛과 메모리의 주가는 병오년 그림자 황금기"
   ]
  ],
- "last_run": "2026-12-25T09:21:24.480207+09:00",
+ "last_run": "2026-12-25T09:31:27.059567+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
