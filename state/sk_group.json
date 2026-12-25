@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=308401",
-  "https://www.newsis.com/view/NISX20261223_0003921204",
-  "http://www.enewstoday.co.kr/news/articleView.html?idxno=2507681",
-  "https://www.ziksir.com/news/articleView.html?idxno=158177",
-  "https://www.newsian.co.kr/news/articleView.html?idxno=103727",
-  "https://www.betanews.net/article/view/beta202612230079",
   "http://www.4th.kr/news/articleView.html?idxno=2124783",
   "https://www.kukinews.com/article/view/kuk202612230101?mtm_campaign=naver",
   "https://zdnet.co.kr/view/?no=20261223131647",
@@ -2999,15 +2993,15 @@
   "https://www.mk.co.kr/article/12242729",
   "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005991739",
   "https://www.mk.co.kr/article/12242730",
-  "https://www.edaily.co.kr/News/Read?newsId=01436646645682128&mediaCodeNo=257"
+  "https://www.edaily.co.kr/News/Read?newsId=01436646645682128&mediaCodeNo=257",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16308998",
+  "http://www.dailypop.kr/news/articleView.html?idxno=106278",
+  "https://www.mkhealth.co.kr/news/articleView.html?idxno=81384",
+  "https://news.bizwatch.co.kr/article/healthcare/2026/12/21/0010",
+  "https://www.youthdaily.co.kr/news/article.html?no=231625",
+  "https://magazine.hankyung.com/business/article/202612164927b"
  ],
  "seen_titles": [
-  "기업실무자가직접과제제시…위시켓,FDE해커톤통해AX실무역량...",
-  "HBM완판에도안심못하는삼성·SK…커지는빅테크의존도",
-  "SKT·싱텔,6G공동백서발간…미래통신기술협력강화",
-  "김동명LG엔솔·남석우삼성전자사장등48명,공학한림원정회원선정",
-  "'AI비서'경쟁2라운드…이용자넘어동맹확보전",
-  "[영상]이재용회장,주식가치14조원늘어…39조원으로1위",
   "\"AI품은6G시대\"…SKT·싱텔,공동백서발간",
   "SK하이닉스용인공장서40대작업자끼임중상",
   "美로몰리는삼성·SK·마이크론···반도체슈퍼사이클속'증설의역...",
@@ -6001,7 +5995,13 @@
   "“코스피1만간다던월가의변심”…외국계증권사내년전망보니",
   "사이버보험료,11월까지597억원…지난해연간규모추월",
   "핸드볼H리그남자부1라운드결산…출범후역대급‘초박빙판도’",
-  "삼전닉스주춤할때현대차그룹달렸다…한달새시총56조'쑥'"
+  "삼전닉스주춤할때현대차그룹달렸다…한달새시총56조'쑥'",
+  "프로농구오늘(25일)경기일정…중계채널→현재순위?",
+  "[사회공헌]SK그룹,연말성금400억원기탁…농협중앙회재해복구무이...",
+  "뇌전증파이프라인확대·항암제임상돌입…SK바이오팜,매출다변화'...",
+  "[미리보는2027]바이오투자나침반…삼성·셀트대형사가채운다",
+  "[청년발언대]SK하이닉스일본거점검토둘러싼시선…산업공학으로읽...",
+  "84조산개미들의다음선택…‘매달따박따박’월배당·연5.9%특판뜬..."
  ],
  "recent_sigs": [
   [
@@ -6435,9 +6435,29 @@
   [
    "2026-12-25T09:51:35.112589+09:00",
    "주춤할 달렸다 시총 현대차그룹 삼전닉스 56조"
+  ],
+  [
+   "2026-12-25T10:01:41.284526+09:00",
+   "다변화 뇌전증 확대 항암제 파이프라인 임상 돌입 SK바이오팜 매출"
+  ],
+  [
+   "2026-12-25T10:01:41.284526+09:00",
+   "투자 나침반 삼성 채운다 대형사가 셀트 바이오"
+  ],
+  [
+   "2026-12-25T10:01:41.284526+09:00",
+   "검토 SK하이닉스 일본 시선 거점 둘러싼 산업공학으로"
+  ],
+  [
+   "2026-12-25T10:01:41.284526+09:00",
+   "특판 다음 매달 월배당 84조 따박따박 개미들의 선택"
+  ],
+  [
+   "2026-12-25T10:01:41.284526+09:00",
+   "SK그룹 400억원 연말 무이 성금 농협중앙회 기탁 재해복구"
   ]
  ],
- "last_run": "2026-12-25T09:51:43.154267+09:00",
+ "last_run": "2026-12-25T10:01:58.274026+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
