@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=895888",
-  "https://weekly.hankooki.com/news/articleView.html?idxno=7199513",
-  "https://www.meconomynews.com/news/articleView.html?idxno=205032",
-  "https://www.news1.kr/bio/pharmaceutical-bio/6391207",
   "http://www.weeklytoday.com/news/articleView.html?idxno=805965",
   "https://www.press9.kr/news/articleView.html?idxno=90481",
   "http://www.bokuennews.com/news/article.html?no=288930",
@@ -2999,13 +2995,13 @@
   "https://www.newspim.com/news/view/20261225000039",
   "https://www.hankyung.com/article/202612251977i",
   "https://www.mydaily.co.kr/page/view/2026122510032534468",
-  "https://www.viva100.com/article/20261225500133"
+  "https://www.viva100.com/article/20261225500133",
+  "https://www.newscj.com/news/articleView.html?idxno=3460623",
+  "https://www.daejonilbo.com/news/articleView.html?idxno=2323084",
+  "https://www.m-economynews.com/news/article.html?no=74803",
+  "https://zdnet.co.kr/view/?no=20261225113221"
  ],
  "seen_titles": [
-  "종근당,김영주號준법경영의결실…7회연속'AA'",
-  "셀트리온제약,공정거래자율준수평가서첫도전에A등급",
-  "종근당,공정거래자율준수평가7회연속'AA'",
-  "제일파마홀딩스,공정위자율준수평가'A등급'획득",
   "[위클리오늘]산업일반소식_한미약품,제일파마홀딩스(12.18)",
   "GC녹십자웰빙,공정위CP등급평가'AA'...첫참여성과",
   "종근당,공정위CP등급평가'AA등급'…7회연속대기록",
@@ -6001,7 +5997,11 @@
   "국내대학·기업노린'클롭'랜섬웨어핵심조직원7년여만에송환",
   "과실아닌살인혐의에경기경찰이서울대병원수사…조석래사망미스...",
   "스포츠공정위이해도높였다!대한체육회,'스포츠공정위원회운영실무...",
-  "‘클롭’랜섬웨어조직원우크라인국내송환…대학·기업공격혐의"
+  "‘클롭’랜섬웨어조직원우크라인국내송환…대학·기업공격혐의",
+  "국내대학·기업해킹한'클롭'랜섬웨어조직원송환",
+  "명태균수사장기화에홍준표전시장\"권력남용대가혹독하게치를...",
+  "국내대학·기업해킹한국제랜섬웨어조직원송환...20개국국제공조...",
+  "싱가포르,엔비디아GPU中우회수출의혹'메가스피드'기소예정"
  ],
  "recent_sigs": [
   [
@@ -6013,7 +6013,7 @@
    "전말 삼성 대표의 동기 SK하닉 협력사 유출 기술 3900억 등록 로펌"
   ]
  ],
- "last_run": "2026-12-25T12:21:12.050929+09:00",
+ "last_run": "2026-12-25T12:31:26.912864+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
