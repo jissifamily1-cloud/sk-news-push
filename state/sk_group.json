@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.tjb.co.kr/news05/bodo/view/id/107603",
-  "https://www.m-i.kr/news/articleView.html?idxno=2034858",
-  "https://www.ezyeconomy.com/news/articleView.html?idxno=243219",
-  "https://www.insightkorea.co.kr/news/articleView.html?idxno=262124",
-  "https://www.seoultimes.news/news/article.html?no=2000103951",
-  "https://www.dt.co.kr/article/12102241",
-  "https://www.lawissue.co.kr/view.php?ud=202612231742034503204ead0791_12",
-  "https://www.edaily.co.kr/News/Read?newsId=05093846645681472&mediaCodeNo=257",
-  "https://www.polinews.co.kr/news/articleView.html?idxno=751531",
-  "https://www.donga.com/news/Economy/article/all/20261223/135257273/1",
-  "https://www.etnews.com/20261223000460",
   "https://news.tf.co.kr/read/economy/2405019.htm",
   "https://www.wikileaks-kr.org/news/articleView.html?idxno=196840",
   "https://www.businesspost.co.kr/BP?command=article_view&num=455221",
@@ -2999,20 +2988,20 @@
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910280&plink=ORI&cooper=NAVER",
   "https://www.etnews.com/20261223000012",
   "http://www.newsroad.co.kr/news/articleView.html?idxno=70282",
-  "http://www.4th.kr/news/articleView.html?idxno=2124958"
+  "http://www.4th.kr/news/articleView.html?idxno=2124958",
+  "https://sports.hankooki.com/news/articleView.html?idxno=6945876",
+  "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5238336",
+  "https://www.g-enews.com/view.php?ud=202612260956381942112616b072_1",
+  "https://www.sisajournal-e.com/news/articleView.html?idxno=426010",
+  "https://www.g-enews.com/view.php?ud=202612260951107024112616b072_1",
+  "https://www.kado.net/news/articleView.html?idxno=2093796",
+  "https://www.etnews.com/20261226000013",
+  "https://www.slist.kr/news/articleView.html?idxno=792701",
+  "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005992184",
+  "https://www.autodaily.co.kr/news/articleView.html?idxno=603245",
+  "http://www.opinionnews.co.kr/news/articleView.html?idxno=148874"
  ],
  "seen_titles": [
-  "12억까지세제혜택…수도권민간임대'숨통'",
-  "AI비서쓰지도않는데…내개인정보수집·보관'논란'",
-  "충북도,지역건설산업협의회개최…2027년활성화방안논의",
-  "80조몰렸던SKIET,5년만에증시퇴장..주주들에게남은건?",
-  "SKbiosciencetowithdrawKoreanapprovalforitsfirstCovid-19vacci",
-  "자사주매입100조중38조는삼전닉스직원용…주주환원‘글쎄’",
-  "SK그룹7개계열사,미소금융에800억원출연…금융취약계층대출지원",
-  "신한금융,자본시장·AI조직힘준다…1970년대생경영진전진배치",
-  "SK그룹,미소금융재원800억원출연…SK하이닉스등7개계열사참여",
-  "SK그룹,7개계열사와미소금융재원800억출연…금융취약계층지원",
-  "\"놀면뭐하니\"한마디에예능찾아준다…말통하는'Btv에이닷'인기",
   "'벤투원픽'서재민,전북현대행확정…제주·대전제치고바이아웃이...",
   "[카드]'서민금융지원'SK그룹,미소금융재원800억원출연",
   "신한금융,자본시장·AI보안조직신설",
@@ -6001,7 +5990,18 @@
   "주유소기름값32주째↓…서울휘발유1천850원대진입",
   "호남반도체클러스터내년첫삽…'제2의반도체생산거점'도약",
   "반도체주투매에코스피외국인비중37.27%…8개월만에최저",
-  "美수출통제고삐…中반도체굴기가능할까"
+  "美수출통제고삐…中반도체굴기가능할까",
+  "건설업계,불황에도연말나눔이어가…소아암환아지원부터연탄배달...",
+  "코스피외국인비중8개월만에최저…\"반도체투자심리위축영향\"",
+  "코스피외국인보유비중8개월만에최저…반도체株매도집중",
+  "코스피고점후매수위축된개인,ETF시장선'S&P500'최다순매수",
+  "주유소기름값32주연속하락…서울가솔린1850원대진입",
+  "주유소기름값32주연속하락……14차석유최고가격제동결유지",
+  "외인'팔자'지속…코스피보유비중8개월만에최저",
+  "주유소기름값32주째하락…서울휘발윳값1850원대진입",
+  "외국인'셀코리아'에코스피보유비중8개월만에최저",
+  "골드만삭스에넘어가는'티맵'⋯1500만이용자정보어떻게?",
+  "[위클리PICK3]美AI반도체수출규제강화부터소비심리3개월연속후..."
  ],
  "recent_sigs": [
   [
@@ -6359,9 +6359,17 @@
   [
    "2026-12-26T09:51:18.355423+09:00",
    "고삐 굴기 가능할까 수출통제 반도체"
+  ],
+  [
+   "2026-12-26T10:01:40.912117+09:00",
+   "티맵 이용자 1500만 정보 골드만삭스에 어떻게 넘어가는"
+  ],
+  [
+   "2026-12-26T10:01:40.912117+09:00",
+   "3개월 연속 수출규제 강화부터 소비심리 AI반도체"
   ]
  ],
- "last_run": "2026-12-26T09:51:24.539499+09:00",
+ "last_run": "2026-12-26T10:01:49.849999+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
