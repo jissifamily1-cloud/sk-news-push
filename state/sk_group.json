@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.thepublic.kr/news/articleView.html?idxno=332989",
-  "https://www.livebiz.today/news/articleView.html?idxno=208012",
   "https://magazine.hankyung.com/business/article/202612238972b",
   "http://www.ftoday.co.kr/news/articleView.html?idxno=372723",
   "http://www.ftoday.co.kr/news/articleView.html?idxno=372635",
@@ -2999,11 +2997,11 @@
   "https://www.hankyung.com/article/2026122493436",
   "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612260008&t=NN",
   "https://www.industrynews.co.kr/news/articleView.html?idxno=92296",
-  "https://www.ngonews.kr/news/articleView.html?idxno=247158"
+  "https://www.ngonews.kr/news/articleView.html?idxno=247158",
+  "https://www.mk.co.kr/article/12243191",
+  "https://www.job-post.co.kr/news/articleView.html?idxno=247904"
  ],
  "seen_titles": [
-  "AI보안·미래금융…금융지주통합관리체계구축",
-  "신한금융,자본시장·AI보안에힘준다…외부전문가잇단영입",
   "'사회적참사'규정1년…빗속광화문선가습기살균제피해자들\"온전...",
   "[더나은미래경제브리핑]“한국은행세종·농협전북간다”공공기관...",
   "삼성에피스홀딩스,에피스넥스랩신임대표에김용국부사장선임",
@@ -6001,7 +5999,9 @@
   "\"음의복리덫에빠졌다\"…삼전닉스단종레'상폐경고등'[이수의ETF줌...",
   "\"실적은참좋은데\"삼전비중금융위기후'최저'…외인,다시돌아올까",
   "주유소기름값32주째하락…휘발유·경유,ℓ당20원넘게↓",
-  "주유소기름값32주째하락…\"서울휘발윳값1천850원대진입\""
+  "주유소기름값32주째하락…\"서울휘발윳값1천850원대진입\"",
+  "“비싸게분양하더니이렇게밖에못짓나요?”…10대건설사하자봤더...",
+  "SK그룹,이웃사랑성금400억원전달…역대급나눔실천"
  ],
  "recent_sigs": [
   [
@@ -6215,9 +6215,17 @@
   [
    "2026-12-26T15:21:16.920821+09:00",
    "1천850원대 진입 기름값 하락 서울 32주째 주유소 휘발윳값"
+  ],
+  [
+   "2026-12-26T15:31:23.084091+09:00",
+   "10대 분양하더니 비싸게 봤더 이렇게 짓나요 밖에 건설사 하자"
+  ],
+  [
+   "2026-12-26T15:31:23.084091+09:00",
+   "400억원 전달 이웃사랑 실천 역대급 나눔 SK그룹 성금"
   ]
  ],
- "last_run": "2026-12-26T15:21:23.357910+09:00",
+ "last_run": "2026-12-26T15:31:31.593333+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
