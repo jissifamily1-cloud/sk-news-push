@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.munhwa.com/article/11640932",
-  "https://www.thedailypost.kr/news/articleView.html?idxno=118247",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516612",
-  "https://www.hani.co.kr/arti/politics/bluehouse/1292751.html",
-  "https://economist.co.kr/article/view/ecn202612190009",
-  "https://www.hani.co.kr/arti/economy/economy_general/1292739.html",
-  "https://www.hani.co.kr/arti/politics/bluehouse/1292738.html",
-  "https://www.hani.co.kr/arti/culture/book/1292711.html",
   "https://biz.chosun.com/industry/company/2026/12/18/AXVN7LDJWFHV5KWVQMLSTQLLTA/",
   "https://www.newspim.com/news/view/20261218000997",
   "https://www.hani.co.kr/arti/area/capital/1292677.html",
@@ -2999,17 +2991,17 @@
   "https://www.sentv.co.kr/article/view/sentv202612270004",
   "https://www.moneystorm.kr/news/articleView.html?idxno=10050",
   "https://weekly.chosun.com/news/articleView.html?idxno=61122",
-  "https://www.tokenpost.kr/news/insights/460761"
+  "https://www.tokenpost.kr/news/insights/460761",
+  "https://www.socialvalue.kr/news/view/1065570315494284",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518054",
+  "https://www.dt.co.kr/article/12102464",
+  "https://www.news2day.co.kr/article/20261227500002",
+  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725502",
+  "https://www.etnews.com/20261227000005",
+  "http://www.popcornnews.net/news/articleView.html?idxno=145530",
+  "https://www.etoday.co.kr/news/view/2665437"
  ],
  "seen_titles": [
-  "\"1억넣었는데7000만원됐다\"…삼전닉스계속버텨도될까",
-  "외국인매도세꺾였나…삼성전자·SK하이닉스연말반등할까",
-  "\"외국인이가장많이판종목은삼성전자\"…반도체주흔드는불안한신...",
-  "삼성전자·SK하이닉스주가부진의역설…\"막대한이익,주주환원·투자...",
-  "삼전,1월주주환원발표앞두고기대감↑…배당확대·주가상승주목",
-  "신한금융,자본시장·정보보호조직신설…사업지원기능재편",
-  "미국증시혼조세,나스닥·엔비디아·테슬라약세…근원물가상승부담",
-  "누리호·AI기본법·마라톤완주로봇…올해과학뉴스10선",
   "재계연말기부행렬…금융취약층자립도돕는다",
   "동부건설,1903억원규모앰코테크놀로지송도테스트동준공",
   "신한금융,자본시장강화에KB출신영입…신임경영진전원'70년대생'",
@@ -6001,7 +5993,15 @@
   "SK하이닉스,7세대HBM4E개발완료·양산돌입",
   "[비즈인사이트]'AX'외친삼성,1년의성적표…이재용새해화두는'A...",
   "삼전·하닉취업보장에도…연고대반도체학과합격생60%가포기한이유",
-  "[온체인주식선물]삼성전자,정규장종가보다2.33%할인"
+  "[온체인주식선물]삼성전자,정규장종가보다2.33%할인",
+  "SK하이닉스,7세대고대역폭메모리‘HBM4E’양산…HBM주도권굳히기",
+  "악성AI스킬1만개포착…SK쉴더스·안랩등사이버보안주매수기회되...",
+  "SK하이닉스,‘HBM4E’개발완료…양산개시",
+  "반도체쏠림에흔들린증시…코스피연초대비24.49%상승",
+  "[증시전망]29일배당락·30일폐장...연말수급개선기대",
+  "SK하이닉스,업계최초'HBM4E'8단조기양산돌입",
+  "SK하이닉스,32GB'HBM4E8단'양산돌입…AI수요재편에선제대응",
+  "9000찍고5000으로…반도체에웃고외국인이탈에울었던2026년증시"
  ],
  "recent_sigs": [
   [
@@ -6305,7 +6305,7 @@
    "종가보다 할인 정규장 삼성전자"
   ]
  ],
- "last_run": "2026-12-27T08:41:36.727723+09:00",
+ "last_run": "2026-12-27T08:51:21.021304+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
