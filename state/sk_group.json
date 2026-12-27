@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4451209",
-  "https://www.ezyeconomy.com/news/articleView.html?idxno=243241",
-  "https://www.nextdaily.co.kr/news/articleView.html?idxno=256358",
-  "https://www.ytn.co.kr/_ln/0102_202612241127296982",
-  "http://www.joseilbo.com/news/news_read.php?uid=582556&class=32",
-  "http://www.seouleconews.com/news/articleView.html?idxno=95872",
   "https://biz.heraldcorp.com/article/10979585",
   "https://www.businesskorea.co.kr/news/articleView.html?idxno=284615",
   "https://www.econovill.com/news/articleView.html?idxno=762167",
@@ -2999,15 +2993,15 @@
   "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437189",
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911440&plink=ORI&cooper=NAVER",
   "https://imnews.imbc.com/replay/2026/nwdesk/article/10003446_37004.html",
-  "https://biz.heraldcorp.com/article/10980191"
+  "https://biz.heraldcorp.com/article/10980191",
+  "http://www.ujeil.com/news/articleView.html?idxno=397533",
+  "https://sateconomy.co.kr/news/view/1065612982024499",
+  "https://www.hankyung.com/article/2026122743647",
+  "http://coinreaders.com/281462",
+  "http://coinreaders.com/281463",
+  "https://www.koreajoongangdaily.com/business/samsung-electronics-braces-for-competing-trades-ahead-of-yearend-dividend-cutoff/13041631"
  ],
  "seen_titles": [
-  "[2027년인사]신한금융,종합금융그룹경쟁력강화를위한'조직재설계...",
-  "'반도체vs.희토류'2라운드가나?…칩통제법에美中또'불안불안'",
-  "서울성모병원김일수교수,소화기학회SK케미칼연구비수혜자선정",
-  "'세기의재산분할'9년만에종지부…최태원,노소영에9440억원지급확...",
-  "[최태원-노소영재산분할]대법원9440억지급확정…9년다툼마침표",
-  "최태원,노소영에'9440억원'지급확정…9년재산분할소송마무리",
   "한국투자증권,'2027증시대전망'특집방송",
   "[속보]“최태원,노소영에9440억원지급”대법원확정…9년법정다툼...",
   "[특징주]혜인,현대차그룹새만금AI데이터센터허가속관련주동반...",
@@ -6001,7 +5995,13 @@
   "19세안드레예바,사발렌카완파하고'더식스'정상…10대의힘증명",
   "'26.5m'…역대최장거리버저비터!",
   "26.5m짜리3점슛‥역대최장거리버저비터",
-  "하다하다코인까지SK하이닉스주가괴롭혀…무기한선물,현물의80%육..."
+  "하다하다코인까지SK하이닉스주가괴롭혀…무기한선물,현물의80%육...",
+  "[장원진감독의'울산이좋다']울산웨일즈,지역사회와함께호흡하다",
+  "한국이매각한멕시코볼레오광산,美상장추진…구리장기구매엔지...",
+  "삼전닉스취업보장돼도안간다…연고대반도체학과줄이탈한이유",
+  "[서학개미레이더]연말4거래일63%올랐지만…최근10년은4승6패",
+  "[서학개미생존공식]국채입찰·FOMC·중국보복경고…연말‘고비주...",
+  "SamsungElectronicsbracesforcompetingtradesaheadofyear-enddiv"
  ],
  "recent_sigs": [
   [
@@ -6499,9 +6499,29 @@
   [
    "2026-12-27T20:51:29.977611+09:00",
    "선물 SK하이닉스 하다하다 괴롭혀 무기한 현물의 코인까지 주가"
+  ],
+  [
+   "2026-12-27T21:01:20.902799+09:00",
+   "구리 구매엔 장기 광산 한국이 멕시코 상장 매각한 볼레오"
+  ],
+  [
+   "2026-12-27T21:01:20.902799+09:00",
+   "간다 연고대 삼전닉스 보장돼도 이유 반도체학과 줄이탈한 취업"
+  ],
+  [
+   "2026-12-27T21:01:20.902799+09:00",
+   "올랐지만 4승 4거래일 10년은 6패 연말 최근"
+  ],
+  [
+   "2026-12-27T21:01:20.902799+09:00",
+   "고비 경고 보복 연말 입찰 국채 FOMC 중국"
+  ],
+  [
+   "2026-12-27T21:01:20.902799+09:00",
+   "Electronics dividen trades ahead end competing Samsung for year braces of"
   ]
  ],
- "last_run": "2026-12-27T20:51:36.223534+09:00",
+ "last_run": "2026-12-27T21:01:39.007228+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
