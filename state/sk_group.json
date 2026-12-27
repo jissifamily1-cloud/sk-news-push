@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4451193",
-  "https://www.ccreview.co.kr/news/articleView.html?idxno=365967",
-  "https://www.koreaittimes.com/news/articleView.html?idxno=160521",
-  "https://www.m-i.kr/news/articleView.html?idxno=2035060",
-  "https://www.sisajournal.com/news/articleView.html?idxno=398699",
-  "http://www.newsdream.kr/news/articleView.html?idxno=125142",
-  "https://www.viva100.com/article/20261224500227",
-  "https://www.thebigdata.co.kr/view.php?ud=202612241017448981d0a8833aad_23",
   "http://www.kdfnews.com/news/articleView.html?idxno=192730",
   "https://www.newsworks.co.kr/news/articleView.html?idxno=907980",
   "https://www.cbci.co.kr/news/articleView.html?idxno=638941",
@@ -2999,17 +2991,17 @@
   "https://www.hankyung.com/article/2026122740961",
   "https://www.iusm.co.kr/news/articleView.html?idxno=1072046",
   "https://www.mk.co.kr/article/12243709",
-  "https://www.mk.co.kr/article/12243710"
+  "https://www.mk.co.kr/article/12243710",
+  "http://www.osen.co.kr/article/G1112928734",
+  "https://www.sedaily.com/article/20131326",
+  "https://www.etoday.co.kr/news/view/2665504",
+  "https://www.newsis.com/view/NISX20261227_0003924684",
+  "https://www.mk.co.kr/article/12243750",
+  "https://www.knnews.co.kr/news/articleView.php?idxno=1558412",
+  "https://www.asiatoday.co.kr/kn/view.php?key=20261228010010668",
+  "https://www.mk.co.kr/article/12243748"
  ],
  "seen_titles": [
-  "[속보]'최태원.노소영에재산분할9440억지급'대법확정",
-  "최태원·노소영'세기의이혼'9년만에마침표…재산분할9440억원확정",
-  "[속보]최태원,노소영에재산분할금9440억지급확정…9년5개월이혼...",
-  "'적자전환'알트,'케어로봇'통한사업영역확장",
-  "[연합뉴스이시각헤드라인]-10:30",
-  "[잘먹잘살+]맥도날드·파라다이스·SK인텔릭스·골든블루·G마켓·쿠팡",
-  "크리스마스온기나눈기업들…아이들곁에산타가왔다",
-  "무역협회차기회장안갯속…김현종·정세균에박용만도'부상'",
   "[2보]대법\"최태원,노소영에9천440억원현금지급\"최종확정",
   "안도걸의원\"전남광주AX,수도권AI기업30곳유치하겠다\"",
   "코스피장중외국인매도에상승폭축소5240선,코스닥은하락전환",
@@ -6001,7 +5993,15 @@
   "지역소상공인판로뚫은한국중소벤처유통원",
   "[2026년울산10대뉴스]시정교체·산업AI전환…변화의기로에선울...",
   "큰손엔비디아비중과반깨진다…차세대HBM은맞춤형이승부처",
-  "빅테크공급확대요청에…적층단수낮춰HBM생산50%늘려"
+  "빅테크공급확대요청에…적층단수낮춰HBM생산50%늘려",
+  "실물이예쁜조나현치어리더,아이돌비주얼[O!SPORTS숏폼]",
+  "하이닉스세계첫HBM4E양산…8단먼저찍는다",
+  "엔비디아독주흔들리자…삼성전자,HBM왕좌되찾나",
+  "\"삼전·하닉들고만있을때아냐…내년엔'이섹터'로갈아탈수도\"",
+  "“300만원벌면82만원이사회보험료”…20년뒤한국서벌어질일",
+  "두산핸드볼,시즌초반선전…세대교체통했다",
+  "반도체에울고웃은개미들...외신도주목한'롤러코스피'",
+  "[2027신년기획]\"버핏이50년간안판다던日종합상사…"
  ],
  "recent_sigs": [
   [
@@ -6491,9 +6491,29 @@
   [
    "2026-12-27T17:21:37.432001+09:00",
    "HBM 빅테크 적층단수 요청에 생산 확대 늘려 공급 낮춰"
+  ],
+  [
+   "2026-12-27T17:31:24.617731+09:00",
+   "섹터 들고만 하닉 아냐 있을 갈아탈 내년엔 수도 삼전"
+  ],
+  [
+   "2026-12-27T17:31:24.617731+09:00",
+   "20년뒤 벌면 82만원이 300만원 벌어질 사회보험료 한국서"
+  ],
+  [
+   "2026-12-27T17:31:24.617731+09:00",
+   "시즌 두산 초반 통했다 핸드볼 선전 세대교체"
+  ],
+  [
+   "2026-12-27T17:31:24.617731+09:00",
+   "반도체에 롤러코스피 주목한 웃은 울고 외신도 개미들"
+  ],
+  [
+   "2026-12-27T17:31:24.617731+09:00",
+   "판다던 50년간 버핏이 종합상사"
   ]
  ],
- "last_run": "2026-12-27T17:22:03.979164+09:00",
+ "last_run": "2026-12-27T17:31:40.823991+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
