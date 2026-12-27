@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "http://www.4th.kr/news/articleView.html?idxno=2124837",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517686",
-  "https://www.newscj.com/news/articleView.html?idxno=3460318",
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=898081",
-  "https://ilyo.co.kr/?ac=article_view&entry_id=514233",
-  "https://www.the-today.com/news/articleView.html?idxno=95607",
-  "https://www.goodnews1.com/news/articleView.html?idxno=467933",
-  "http://www.breaknews.com/1263713",
-  "https://www.intn.co.kr/news/articleView.html?idxno=3001241",
-  "http://www.yonhapnewstv.co.kr/news/MYH2026122413343792g",
   "https://www.lawtv.kr/news/articleView.html?idxno=61821",
   "https://www.cfnews.kr/news/article.html?no=114640",
   "https://www.etnews.com/20261224000146",
@@ -2999,19 +2989,19 @@
   "https://biz.chosun.com/industry/company/2026/12/28/B22F6DMLNZAT7INCYDLTGVVAGY/",
   "https://economist.co.kr/article/view/ecn202612230043",
   "https://www.newspim.com/news/view/20261227000056",
-  "https://www.newsis.com/view/NISX20261221_0003917627"
+  "https://www.newsis.com/view/NISX20261221_0003917627",
+  "http://www.osen.co.kr/article/G1112927102",
+  "https://www.consumernews.co.kr/news/articleView.html?idxno=771232",
+  "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437196",
+  "https://www.sedaily.com/article/20131309",
+  "https://www.g-enews.com/view.php?ud=202612280610176087fbbec65dfb_1",
+  "https://www.news1.kr/industry/sb-founded/6397808",
+  "https://www.news1.kr/it-science/internet-platform/6398242",
+  "https://www.monews.co.kr/news/articleView.html?idxno=416711",
+  "https://www.mk.co.kr/article/12243821",
+  "https://www.dailian.co.kr/news/view/1732371/?sc=Naver"
  ],
  "seen_titles": [
-  "유니테스트,HBMㆍSSD차세대규격장비대응…반도체풀캐파2000억준비...",
-  "SK트리켐,노사문화대상대통령상…안전·고용안정성과인정",
-  "하늘위에서도HBM전쟁…SK하이닉스,전용기유지비만209억쓴다",
-  "2학년때SK하닉·삼전중선택…서울대'반도체계약학과'신설",
-  "IEA\"향후25년에너지시장재편\"…韓기업,LNG공급망확보경쟁",
-  "최태원,노소영에재산분할금9440억원지급확정…9년법정공방마무...",
-  "AI장세'조변석개'에월가IB'돈방석'…아시아증시매출70%↑",
-  "SK하이닉스,AI·반도체펀드에13.4조출자…투자보폭넓힌다",
-  "최태원-노소영‘9년소송종지부’…대법“노소영에9440억원지급하라...",
-  "최태원,재산분할9440억확정…\"그룹미래경쟁력강화에전념\"",
   "YonhapNewsSummary",
   "에이전트'클릭',1월4일서비스재개…작업성공률99%로개선",
   "김장나눔부터예술축제까지…렌탈업계연말온정",
@@ -6001,7 +5991,17 @@
   "中이98%장악한LFP양극재…韓기업추격본격화",
   "문제적7인,그들이바꾼것은기업의운명만이아니었다",
   "[신년인터뷰]전재수부산시장\"새해시민성과보답…일하고,또일하겠...",
-  "SK하이닉스는왜일본에입성하려할까?…어떤메리트있길래"
+  "SK하이닉스는왜일본에입성하려할까?…어떤메리트있길래",
+  "성시경,오늘(24일)크리스마스선물같은신곡발표..명품발라드'기대...",
+  "2026년소비자민원1위기업은?...쿠팡2180건'최다',삼성전자·네이버...",
+  "대구한국가스공사,삼성4연승저지하며단독3위등극…현대모비스...",
+  "올해마지막3거래일…美금리·반도체규제에쏠린눈[주간증시전망...",
+  "한국수출절반이반도체…대만수출주문79.4%증가속‘중복발주’...",
+  "\"HBM4증설본게임\"…디아이·유니테스트,12월SK하닉848억동시수주",
+  "서랍속'AI스피커'의부활…8년전사은품에제미나이적용",
+  "제약바이오CEO21명내년임기만료···경영변화분수령",
+  "“삼전닉스도코스피도더갈수있다”…20년가치투자고수의통찰",
+  "[오늘부동산]부동산34억있어야상위1%…중산층과자산격차20배로"
  ],
  "recent_sigs": [
   [
@@ -6123,9 +6123,45 @@
   [
    "2026-12-28T06:12:05.594622+09:00",
    "할까 어떤 입성하려 메리트 있길래 SK하이닉스는 일본에"
+  ],
+  [
+   "2026-12-28T06:21:37.334706+09:00",
+   "최다 소비자 2026년 쿠팡 민원 기업은 2180건 삼성전자 1위 네이버"
+  ],
+  [
+   "2026-12-28T06:21:37.334706+09:00",
+   "현대모비스 저지하며 등극 4연승 3위 한국가스공사 대구 삼성"
+  ],
+  [
+   "2026-12-28T06:21:37.334706+09:00",
+   "주간 올해 쏠린 규제에 금리 3거래일 증시 마지막 반도체 전망"
+  ],
+  [
+   "2026-12-28T06:21:37.334706+09:00",
+   "발주 수출 한국 대만 증가 중복 반도체 절반이 주문"
+  ],
+  [
+   "2026-12-28T06:21:37.334706+09:00",
+   "디아이 유니테스트 SK하닉 848억 수주 증설 본게임 동시 12월 HBM4"
+  ],
+  [
+   "2026-12-28T06:21:37.334706+09:00",
+   "8년 적용 제미나이 부활 스피커 AI 사은품에 서랍"
+  ],
+  [
+   "2026-12-28T06:21:37.334706+09:00",
+   "임기 CEO 21명 분수령 경영변화 제약바이오 만료 내년"
+  ],
+  [
+   "2026-12-28T06:21:37.334706+09:00",
+   "고수의 있다 삼전닉스도 가치투자 20년 코스피도 통찰"
+  ],
+  [
+   "2026-12-28T06:21:37.334706+09:00",
+   "상위 있어야 자산 격차 20배로 부동산 34억 중산층과"
   ]
  ],
- "last_run": "2026-12-28T06:13:02.148491+09:00",
+ "last_run": "2026-12-28T06:22:04.468467+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
