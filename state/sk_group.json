@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://zdnet.co.kr/view/?no=20261224104815",
-  "https://www.seoulfn.com/news/articleView.html?idxno=646774",
-  "https://view.asiae.co.kr/article/2026122318204873987",
-  "http://www.seouleconews.com/news/articleView.html?idxno=95864",
-  "https://www.k-health.com/news/articleView.html?idxno=103100",
-  "http://www.4th.kr/news/articleView.html?idxno=2124848",
-  "https://www.economytalk.kr/news/articleView.html?idxno=426073",
-  "https://www.mydaily.co.kr/page/view/2026122410544750279",
-  "https://www.news2day.co.kr/article/20261216500269",
-  "http://www.inews24.com/view/9991751",
-  "http://www.yonhapnewstv.co.kr/news/MYH20261224105923TZP",
   "https://www.sedaily.com/article/20130634",
   "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262742",
   "https://www.cbci.co.kr/news/articleView.html?idxno=638954",
@@ -2999,20 +2988,20 @@
   "https://www.kmib.co.kr/article/20261227500887",
   "https://www.ccdn.co.kr/news/articleView.html?idxno=1120051",
   "https://www.financialpost.co.kr/news/articleView.html?idxno=308947",
-  "https://www.kyeonggi.com/article/20261227580303"
+  "https://www.kyeonggi.com/article/20261227580303",
+  "https://www.sportsworldi.com/newsView/20261227508154",
+  "https://www.sportsseoul.com/news/read/1659003",
+  "https://www.ajunews.com/view/20261227135534702",
+  "https://www.ajunews.com/view/20261227140914767",
+  "https://www.ajunews.com/view/20261227145616901",
+  "https://www.mk.co.kr/article/12243763",
+  "https://www.mk.co.kr/article/12243762",
+  "https://www.fnnews.com/news/202612271804439874",
+  "https://www.fnnews.com/news/202612271802234832",
+  "https://www.fnnews.com/news/202612271802214702",
+  "https://www.newsis.com/view/NISX20261227_0003924812"
  ],
  "seen_titles": [
-  "[상보]최태원·노소영9년소송마침표…재산분할9440억원현금지급...",
-  "최태원,노소영에재산분할금9440억원지급확정",
-  "‘AI거품론’에도돈몰리는데이터센터…빅테크계약이‘신용’됐다",
-  "한국투자증권,대표애널리스트총출동'2027증시대전망'유튜브서중...",
-  "대법\"최태원,노소영에9천440억원지급\"…9년소송종지부(종합)",
-  "SK하이닉스,AI펀드에13.4조출자…잉여현금으로중장기투자(종합)",
-  "최태원-노소영재산분할9440억확정...\"노태우비자금지원,노관장기...",
-  "法\"최태원,노소영에9440억원지급해야\"···9년법정다툼'종지부'",
-  "외국인'팔자'13거래일만에주춤,보유비중37%'4월수준'…환율안정...",
-  "대법\"최태원,노소영에9440억원지급\"확정…9년공방마무리",
-  "최태원·노소영'세기의이혼'재상고심선고…이시각대법원",
   "최태원·노소영재산분할9440억원확정...9년만에소송마무리",
   "재산분할재상고심선고관련입장전하는노소영관장측이상원변호...",
   "SK쉴더스,협력사안전체계점검결과공유",
@@ -6001,7 +5990,18 @@
   "SK하이닉스,‘HBM4E8단’으로선공…불붙는삼성과의패권경쟁",
   "SK하이닉스,차세대HBM4E양산시작",
   "미국對中규제본격화…삼성·SK中공장,구형낸드에발묶이나",
-  "25년만의기록경신…코트끝에서끝으로날아간‘기적의26.5m’"
+  "25년만의기록경신…코트끝에서끝으로날아간‘기적의26.5m’",
+  "[SW비하인드]‘25년만’버저비터새역사…“들어가겠는데?”vs“...",
+  "‘분명이겼는데’현대모비스이우석-박무빈,왜웃지않았을까…“이...",
+  "이의신청이냐행정소송이냐...정유업계,최고가격손실보전두고고심",
+  "[SK하이닉스승부수]HBM4E8단첫양산돌입…차세대AI메모리선점",
+  "[SK하이닉스승부수]\"HBM더많이\"빅테크요구에양산앞당겨…삼성과...",
+  "“삼전닉스취업이대수야?”…연고대반도체학과60%등록포기한이유",
+  "모비스베즐리,리그역대최장거리버저비터성공!모비스도SK제압",
+  "기관팔아도ETN산개미들…올매수상위종목모두손실",
+  "삼전닉스순매수절반‘뚝’…안랩등보안주에눈돌렸다[1%고수의...",
+  "배당도성장도잡는다…주주환원늘릴우량주에투자[이런펀드어때...",
+  "\"韓선진국지수편입,서두를필요없다…자본시장기초체력이먼저\""
  ],
  "recent_sigs": [
   [
@@ -6547,9 +6547,25 @@
   [
    "2026-12-27T18:01:38.769096+09:00",
    "코트 기적의 기록 만의 날아간 5m 25년 끝에서 경신 끝으로"
+  ],
+  [
+   "2026-12-27T18:11:20.168495+09:00",
+   "개미들 ETN 매수상위 종목 모두 팔아도 기관 손실"
+  ],
+  [
+   "2026-12-27T18:11:20.168495+09:00",
+   "고수의 보안주에 절반 돌렸다 순매수 삼전닉스 안랩"
+  ],
+  [
+   "2026-12-27T18:11:20.168495+09:00",
+   "늘릴 펀드 배당도 주주환원 어때 이런 우량주에 투자 성장도 잡는다"
+  ],
+  [
+   "2026-12-27T18:11:20.168495+09:00",
+   "선진국 기초 없다 자본시장 서두를 편입 체력이 지수 필요 먼저"
   ]
  ],
- "last_run": "2026-12-27T18:01:47.545748+09:00",
+ "last_run": "2026-12-27T18:11:33.874288+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
