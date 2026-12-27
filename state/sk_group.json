@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.news1.kr/world/international-economy/6397311",
-  "https://www.ceoscoredaily.com/page/view/2026122315244840515",
-  "https://en.yna.co.kr/view/AEN20261224000400315?input=2106m",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=308542",
-  "https://www.edaily.co.kr/News/Read?newsId=02177926645681800&mediaCodeNo=257",
-  "http://www.yonhapnewstv.co.kr/news/MYH20261224065121u2F",
-  "https://www.ikbc.co.kr/article/view/kbc202612240005",
-  "https://www.dailian.co.kr/news/view/1731186/?sc=Naver",
   "https://www.jasm.co.kr/news/view/329051/?sc=Naver",
   "https://www.topstarnews.net/news/articleView.html?idxno=16308217",
   "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612231735154680105423",
@@ -2999,17 +2991,17 @@
   "https://news.mtn.co.kr/article/2026122709413477860",
   "https://www.segye.com/newsView/20261227503267?OutUrl=naver",
   "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000566324",
-  "https://www.samdailbo.com/news/articleView.html?idxno=300328"
+  "https://www.samdailbo.com/news/articleView.html?idxno=300328",
+  "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5238444",
+  "https://www.ddaily.co.kr/page/view/2026122710265455869",
+  "https://www.munhwa.com/article/11641409",
+  "https://www.newsworks.co.kr/news/articleView.html?idxno=908167",
+  "https://www.m-economynews.com/news/article.html?no=74833",
+  "https://www.ytn.co.kr/_ln/0102_202612271101121864",
+  "https://www.news1.kr/finance/general-stock/6399328",
+  "https://www.bntnews.co.kr/article/view/bnt202612270004"
  ],
  "seen_titles": [
-  "뉴욕증시,반도체규제완화기대에반등…3대지수동반상승",
-  "연휴앞둔코스피,반도체株반등에상승무게…차익실현경계",
-  "[美증시]인플레악화에도엔비디아급등에3대지수상승...반도체강세",
-  "[N2포커스]서빙로봇접는이통3사…AI데이터센터·AX로‘선택과집...",
-  "최태원·노소영‘9440억’재산분할오늘재상고심선고",
-  "종합가전꿈꾸는쿠쿠...R&D비중은'1%'미만",
-  "트럼프·시진핑다시손잡았다…반도체·배터리주웃을까",
-  "뉴욕증시,기술주강세에반등...미중,관세휴전6개월연장[데일리국...",
   "미국기술주다시날았다…SK하이닉스·한미반도체에볕드나",
   "나스닥1.14%반등…코스피5300선재도전",
   "[글로벌마켓뷰]미·중관계에춤추는뉴욕증시…'규제충격'하루만...",
@@ -6001,7 +5993,15 @@
   "SK하이닉스,'HBM4E'개발완료…8단제품양산시작",
   "SK하이닉스,‘HBM4E’개발완료양산개시…차세대HBM경쟁격화",
   "SK하이닉스,차세대AI메모리‘HBM4E’개발완료…8단조기양산",
-  "'제주의주황불꽃은꺼지지않는다'"
+  "'제주의주황불꽃은꺼지지않는다'",
+  "SK하이닉스,7세대'HBM4E'개발완료…8단최초양산개시",
+  "SK하이닉스,HBM4E8단개발완료…조기양산돌입[반도체레이다]",
+  "SK하이닉스,7세대HBM4E개발완료…8단첫양산착수본격화",
+  "SK하이닉스,HBM4E8단양산시작…글로벌고객사검증추진",
+  "엔비디아독주약화...삼전·닉스,차세대HBM주도권경쟁본격화",
+  "SK하이닉스,차세대HBM4E8단제품양산개시",
+  "'1월효과'기대커지는증시…반도체실적·美금리가관건",
+  "[단독]캐시워크돈버는퀴즈정답12월27일"
  ],
  "recent_sigs": [
   [
@@ -6463,9 +6463,17 @@
   [
    "2026-12-27T11:02:21.275086+09:00",
    "않는다 주황 제주의 불꽃은 꺼지지"
+  ],
+  [
+   "2026-12-27T11:11:19.784302+09:00",
+   "관건 반도체 금리가 커지는 1월 효과 실적 증시 기대"
+  ],
+  [
+   "2026-12-27T11:11:19.784302+09:00",
+   "27일 캐시워크 정답 돈버는퀴즈 12월"
   ]
  ],
- "last_run": "2026-12-27T11:02:27.705442+09:00",
+ "last_run": "2026-12-27T11:11:28.347997+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
