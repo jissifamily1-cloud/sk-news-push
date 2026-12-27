@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517645",
-  "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725898",
-  "https://www.livebiz.today/news/articleView.html?idxno=208025",
-  "https://www.joongangenews.com/news/articleView.html?idxno=573314",
-  "https://www.koreareport.co.kr/news/articleView.html?idxno=56384",
-  "https://www.wikileaks-kr.org/news/articleView.html?idxno=196889",
-  "https://www.joongangenews.com/news/articleView.html?idxno=573317",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747418",
   "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5238090",
   "https://www.mk.co.kr/article/12242042",
   "https://www.apnews.kr/news/articleView.html?idxno=3054552",
@@ -2999,17 +2991,17 @@
   "https://www.dt.co.kr/article/12102589",
   "https://www.seoul.co.kr/news/sport/basketball/2026/12/27/20261227500088?wlog_tag3=naver",
   "https://www.kmib.co.kr/article/20261227501059",
-  "https://www.fnnews.com/news/202612271831401367"
+  "https://www.fnnews.com/news/202612271831401367",
+  "https://www.yna.co.kr/view/AKR20261227044751007?input=1195m",
+  "https://www.newsis.com/view/NISX20261227_0003924941",
+  "https://www.e-science.co.kr/news/articleView.html?idxno=143159",
+  "https://zdnet.co.kr/view/?no=20261227184147",
+  "https://www.sedaily.com/article/20131390",
+  "https://www.joongboo.com/news/articleView.html?idxno=363746297",
+  "https://www.webeconomy.co.kr/news/articleView.html?idxno=2431155",
+  "https://www.dt.co.kr/article/12102595"
  ],
  "seen_titles": [
-  "최태원회장\"대법원판단존중⋯SK미래경쟁력강화에전력\"",
-  "KB증권\"삼성전자·SK하이닉스,자사주소각확대기대…기업가치재평...",
-  "전기료지역차등,철강·석화웃고수도권반도체‘0원’…공장주소가...",
-  "SK하이닉스,강남부지매입…서울신사옥짓는다",
-  "최태원·노소영재산분할9440억원확정",
-  "최태원,노소영에9440억지급확정…9년소송마무리",
-  "세종시,재난방송협의회출범으로신속대응체계강화",
-  "최태원-노소영'세기의이혼'9년만에종지부…대법,9440억원재산분할...",
   "성시경,크리스마스이브에본업귀환…적재와완성한겨울감성[N이슈...",
   "전화상담부터예약·결제까지…AI비서가불러온편리함과혼란",
   "반려동물진료돕는AI…오진에대한책임도필요하다",
@@ -6001,7 +5993,15 @@
   "[기획]SK,7세대첫양산…‘HBM최강’굳히기",
   "이게된다고?역대최장거리버저비터터졌다…남녀농구동반기적의...",
   "中에안방내준K배터리소재…‘태양광악몽재현될라’비상",
-  "추운겨울기업들이웃들에'온정나눔'"
+  "추운겨울기업들이웃들에'온정나눔'",
+  "프로농구가스공사,삼성4연승저지하며단독3위…이주영19점(종합)",
+  "'베즐리역대최장버저비터'모비스,SK꺾고2연패탈출…소노,3연승...",
+  "SK하이닉스,HBM4E8단조기양산…속도높이고전력효율20%개선",
+  "국민주문에달라진‘모두의AI’...전화·길찾기불편고쳤다",
+  "공급량최대50%확대가능…빅테크수요맞춰전략수정",
+  "고양소노,창원LG꺾고3연승...오브라이언트24득점맹활약",
+  "[KB금융의생산적금융③]해상풍력·AI팩토리·반도체클러스터…\"산업...",
+  "정부지원업은일본반도체,검사부품도공격증설"
  ],
  "recent_sigs": [
   [
@@ -6579,9 +6579,21 @@
   [
    "2026-12-27T18:41:38.364983+09:00",
    "기업들 추운 겨울 온정 나눔 이웃들에"
+  ],
+  [
+   "2026-12-27T18:51:20.501259+09:00",
+   "3연승 꺾고 LG 고양 창원 맹활약 24득점 오브라이언트 소노"
+  ],
+  [
+   "2026-12-27T18:51:20.501259+09:00",
+   "AI팩토리 반도체클러스터 해상풍력 산업"
+  ],
+  [
+   "2026-12-27T18:51:20.501259+09:00",
+   "지원 업은 부품도 검사 증설 반도체 일본 공격 정부"
   ]
  ],
- "last_run": "2026-12-27T18:41:49.255606+09:00",
+ "last_run": "2026-12-27T18:51:31.967409+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
