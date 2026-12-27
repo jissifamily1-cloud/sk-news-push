@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.g-enews.com/view.php?ud=20261224102820491127fa31d75c_1",
-  "https://www.fnnews.com/news/202612241033231824",
-  "https://www.seoulfn.com/news/articleView.html?idxno=646777",
-  "http://www.queen.co.kr/news/articleView.html?idxno=468490",
-  "https://www.newsis.com/view/NISX20261224_0003922673",
-  "https://www.ytn.co.kr/replay/view.php?idx=21&key=202612241046418044",
-  "https://www.womennews.co.kr/news/articleView.html?idxno=286084",
-  "https://www.newsis.com/view/NISI20261224_0021579330",
   "https://zdnet.co.kr/view/?no=20261224104815",
   "https://www.seoulfn.com/news/articleView.html?idxno=646774",
   "https://view.asiae.co.kr/article/2026122318204873987",
@@ -2999,17 +2991,17 @@
   "https://www.sedaily.com/article/20131373",
   "https://www.sedaily.com/article/20131369",
   "https://www.sedaily.com/article/20131370",
-  "https://www.mk.co.kr/article/12243757"
+  "https://www.mk.co.kr/article/12243757",
+  "https://www.hani.co.kr/arti/sports/basketball/1293841.html",
+  "https://www.hani.co.kr/arti/economy/marketing/1293492.html",
+  "https://www.fnnews.com/news/202612271758559407",
+  "https://www.kado.net/news/articleView.html?idxno=2093917",
+  "https://www.kmib.co.kr/article/20261227500887",
+  "https://www.ccdn.co.kr/news/articleView.html?idxno=1120051",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=308947",
+  "https://www.kyeonggi.com/article/20261227580303"
  ],
  "seen_titles": [
-  "최태원“재산분할의무성실이행·경영에전념”",
-  "'세기의재산분할'마무리..대법\"최태원,노소영에9440억줘야\"",
-  "SK하이닉스,HBM으로번돈AI에재투자…13.4조펀드출자",
-  "[오늘증시]美·中'무역휴전'연장에코스피훈풍…5300선재도전",
-  "SK,미소금융에800억원출연…금융사각지대해소지원",
-  "'세기의재산분할'9440억원확정…최태원-노소영9년소송종지부",
-  "[Biz포커스]13.4조곳간채운SK하이닉스,'AI·반도체펀드'승부수",
-  "[굿모닝!24일유통가소식]쿠팡·GS25·아웃백·배민·맥도날드·KT&G·...",
   "[상보]최태원·노소영9년소송마침표…재산분할9440억원현금지급...",
   "최태원,노소영에재산분할금9440억원지급확정",
   "‘AI거품론’에도돈몰리는데이터센터…빅테크계약이‘신용’됐다",
@@ -6001,25 +5993,17 @@
   "‘2배’베팅하던개미,연말美지수·월배당으로이동",
   "밟힌물감튜브옆여인…모델아닌화가였다",
   "반도체만빛난‘K자형노동생산성’…피지컬AI시대오면자영업붕괴",
-  "“매수아닌고배당예금가입”…삼전닉스반토막으로흘린눈물닦아..."
+  "“매수아닌고배당예금가입”…삼전닉스반토막으로흘린눈물닦아...",
+  "현대모비스베즐리,26.5m프로농구최장거리버저비터쐈다!",
+  "SK하이닉스,반도체로번돈AI에투자…13.4조펀드출자",
+  "SK하닉,HBM4E8단조기양산…삼전은12단으로승부",
+  "'모두의AI'추론오류줄이기나섰다...유사유형문답102개추가학습",
+  "SK하이닉스,‘HBM4E8단’으로선공…불붙는삼성과의패권경쟁",
+  "SK하이닉스,차세대HBM4E양산시작",
+  "미국對中규제본격화…삼성·SK中공장,구형낸드에발묶이나",
+  "25년만의기록경신…코트끝에서끝으로날아간‘기적의26.5m’"
  ],
  "recent_sigs": [
-  [
-   "2026-12-27T12:01:26.985913+09:00",
-   "실적 확대 판도 위클리배터리 다가온 ESS가 배터리 떠받친 LFP 국산"
-  ],
-  [
-   "2026-12-27T12:01:26.985913+09:00",
-   "벤처 삼성 고용 못지않은 84만명 251조 현대차 매출"
-  ],
-  [
-   "2026-12-27T12:01:26.985913+09:00",
-   "최태원 9440억 삼성전자 노소영 마침표 재산분할"
-  ],
-  [
-   "2026-12-27T12:01:26.985913+09:00",
-   "외형 벤처기업 수익성 평균 성장 흑자전환 순이익 회복"
-  ],
   [
    "2026-12-27T12:11:30.060271+09:00",
    "경기 침체에도 경영 성과 소셜벤처 벤처 양호"
@@ -6555,9 +6539,17 @@
   [
    "2026-12-27T17:51:36.250831+09:00",
    "고배당 삼전닉스 매수 반토막으로 닦아 아닌 가입 예금 눈물 흘린"
+  ],
+  [
+   "2026-12-27T18:01:38.769096+09:00",
+   "삼성 구형 규제 공장 낸드에 묶이나 미국 본격화"
+  ],
+  [
+   "2026-12-27T18:01:38.769096+09:00",
+   "코트 기적의 기록 만의 날아간 5m 25년 끝에서 경신 끝으로"
   ]
  ],
- "last_run": "2026-12-27T17:51:55.284477+09:00",
+ "last_run": "2026-12-27T18:01:47.545748+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
