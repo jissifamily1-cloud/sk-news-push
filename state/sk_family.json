@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.siminsori.com/news/articleView.html?idxno=402561",
-  "https://www.kgnews.co.kr/news/article.html?no=921002",
   "https://www.newsis.com/view/NISI20261112_0021530286",
   "https://www.newsis.com/view/NISI20261112_0021530287",
   "https://www.newsis.com/view/NISI20261112_0021530289",
@@ -2999,11 +2997,11 @@
   "https://www.munhwa.com/article/11641471",
   "https://www.kmib.co.kr/article/20261209502391",
   "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010647",
-  "https://www.mk.co.kr/article/12243672"
+  "https://www.mk.co.kr/article/12243672",
+  "https://www.joongang.co.kr/article/25491081",
+  "https://www.ccdn.co.kr/news/articleView.html?idxno=1120023"
  ],
  "seen_titles": [
-  "[재계인사이드]샐러리맨의부회장승진...‘CFO대신CTO,CRO가대세’",
-  "최태원'AI풀스택'다음메시지는…SK,새사장단과CEO세미나열어",
   "'AI풀스택'굳히기나선최태원회장…올해'SKCEO세미나'서어떤메시...",
   "[Invest]올해자신감찾은SK그룹,반도체發주가부진이정기인사변수...",
   "SK그룹인사'안정'기조아래하이닉스대표곽노정위상변화주목,부...",
@@ -6001,7 +5999,9 @@
   "시비옹테크도사발렌카도속수무책…19세안드레예바,‘더식스’우승...",
   "기업현장의난제가졸업논문주제…건대글로컬캠퍼스의실험",
   "안드레예바,‘더식스’초대챔피언…사발렌카2-0완파",
-  "인천홀린'19세테니스신성'안드레예바,더식스챔피언"
+  "인천홀린'19세테니스신성'안드레예바,더식스챔피언",
+  "늙고부족한모습까지도…에곤실레부터호크니까지,72명의자화상",
+  "신용한충북지사,대형로펌선임"
  ],
  "recent_sigs": [
   [
@@ -6043,9 +6043,13 @@
   [
    "2026-12-27T16:20:19.342940+09:00",
    "경기 지켜보는 회장"
+  ],
+  [
+   "2026-12-27T17:10:20.157441+09:00",
+   "로펌 선임 신용한 충북지사 대형"
   ]
  ],
- "last_run": "2026-12-27T17:00:38.686313+09:00",
+ "last_run": "2026-12-27T17:10:30.778542+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
