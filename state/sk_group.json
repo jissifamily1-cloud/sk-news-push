@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.sisain.co.kr/news/articleView.html?idxno=58969",
-  "https://www.news2day.co.kr/article/20261222500333",
-  "https://www.enetnews.co.kr/news/articleView.html?idxno=57784",
-  "https://www.news2day.co.kr/article/20261223500202",
-  "https://www.sedaily.com/article/20130492",
-  "https://www.newsian.co.kr/news/articleView.html?idxno=103783",
-  "https://www.newsian.co.kr/news/articleView.html?idxno=103782",
-  "https://www.ebn.co.kr/news/articleView.html?idxno=1735109",
   "https://www.mediapen.com/news/view/1146874",
   "https://www.news2day.co.kr/article/20261223500268",
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747039",
@@ -2999,17 +2991,17 @@
   "https://www.mk.co.kr/article/12243472",
   "https://www.asiatime.co.kr/article/20261227500033",
   "https://www.etnews.com/20261223000431",
-  "https://economist.co.kr/article/view/ecn202612240029"
+  "https://economist.co.kr/article/view/ecn202612240029",
+  "https://www.m-i.kr/news/articleView.html?idxno=2035458",
+  "https://www.fnnews.com/news/202612271046558583",
+  "https://www.newsworks.co.kr/news/articleView.html?idxno=908159",
+  "https://www.ajunews.com/view/20261227103058319",
+  "https://www.businessplus.kr/news/articleView.html?idxno=122104",
+  "https://www.mediapen.com/news/view/1147297",
+  "https://www.namdonews.com/news/articleView.html?idxno=933210",
+  "https://www.econovill.com/news/articleView.html?idxno=762316"
  ],
  "seen_titles": [
-  "'취임1년'김은경서금원장8700억원실탄채우고외연확대...내년'신...",
-  "\"상품명몰라도됩니다\"...온라인쇼핑의검색공식을바꾸는버즈니",
-  "전고체배터리주소폭혼조…삼성SDI1%대하락,SK이노베이션·레이크머...",
-  "한미약품,유한양행제치고시총'톱'…10대제약사4.8조증발,DK센텔리...",
-  "SK㈜내년브랜드사용료8621억…하이닉스6500억'5배폭증',텔레콤·...",
-  "마이크론,771.03달러마감…메모리반도체투자심리위축",
-  "최태원·노소영재산분할오늘결론…9년법정공방끝나나",
-  "최태원·노소영재산분할재상고심오늘선고…9년법정다툼마침표찍...",
   "CXL주엇갈린방향…파두·엑시콘오르고티엘비·오픈엣지테크놀로지...",
   "[뉴욕증시]기술주반등에하루만에상승전환…엔비디아,4.4%급등",
   "SK오션플랜트,1.15兆고성신야드투자기간연장…2028년3월까지",
@@ -6001,7 +5993,15 @@
   "[속보]SK하이닉스,‘세계최초’7세대‘HBM4E’양산…차세대주도권...",
   "[이재환칼럼]반도체호황에가려진창원의경고",
   "5G식별암호도양자컴에취약…이통사,접속구간에PQC도입검토",
-  "삼전닉스레버리지도상폐기로…사라진ETF추적해보니[송현주의재.밌..."
+  "삼전닉스레버리지도상폐기로…사라진ETF추적해보니[송현주의재.밌...",
+  "SK하이닉스,'HBM4E'개발완료·조기양산개시",
+  "반도체계약학과60.2%이탈…의대쏠림에흔들리는인재판",
+  "이재명대통령\"국민AI역량부여는국가책임\"…학습비지원구상",
+  "10대건설사분양목표3분의2도못채웠다…GS건설만초과달성",
+  "[뉴스+]SK하이닉스,HBM4E8단양산…용량대신물량택한이유",
+  "SK하이닉스,HBM4E조기양산…고객사선택폭넓힌다",
+  "[주간증시전망]올해마지막거래주간…코스피상승세이어갈까",
+  "SK하이닉스,'7세대'HBM4E양산돌입…전력효율20%개선"
  ],
  "recent_sigs": [
   [
@@ -6461,7 +6461,7 @@
    "ETF 레버리지도 추적해보니 송현주의 사라진 삼전닉스 기로 상폐"
   ]
  ],
- "last_run": "2026-12-27T10:41:32.538294+09:00",
+ "last_run": "2026-12-27T10:51:19.109383+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
