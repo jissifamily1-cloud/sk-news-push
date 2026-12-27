@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.mediapen.com/news/view/1146874",
-  "https://www.news2day.co.kr/article/20261223500268",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747039",
-  "https://www.wolyo.co.kr/news/articleView.html?idxno=322609",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517475",
-  "https://www.sedaily.com/article/20130525",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517470",
-  "https://www.the-today.com/news/articleView.html?idxno=95661",
-  "https://www.moneystorm.kr/news/articleView.html?idxno=9984",
-  "https://www.topstarnews.net/news/articleView.html?idxno=16308213",
   "https://www.mk.co.kr/article/12241860",
   "https://www.edaily.co.kr/News/Read?newsId=02151686645681800&mediaCodeNo=257",
   "https://www.munhwa.com/article/11640958",
@@ -2999,19 +2989,19 @@
   "https://www.businessplus.kr/news/articleView.html?idxno=122104",
   "https://www.mediapen.com/news/view/1147297",
   "https://www.namdonews.com/news/articleView.html?idxno=933210",
-  "https://www.econovill.com/news/articleView.html?idxno=762316"
+  "https://www.econovill.com/news/articleView.html?idxno=762316",
+  "https://www.hankyung.com/article/2026122737237",
+  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297629&CMPT_CD=P0010",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=898530",
+  "https://www.techm.kr/news/articleView.html?idxno=158696",
+  "https://www.ngonews.kr/news/articleView.html?idxno=247193",
+  "https://dealsite.co.kr/articles/175359",
+  "https://www.newstnt.com/news/articleView.html?idxno=735913",
+  "https://news.mtn.co.kr/article/2026122709413477860",
+  "https://www.segye.com/newsView/20261227503267?OutUrl=naver",
+  "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000566324"
  ],
  "seen_titles": [
-  "CXL주엇갈린방향…파두·엑시콘오르고티엘비·오픈엣지테크놀로지...",
-  "[뉴욕증시]기술주반등에하루만에상승전환…엔비디아,4.4%급등",
-  "SK오션플랜트,1.15兆고성신야드투자기간연장…2028년3월까지",
-  "[뉴욕증시]트럼프'반도체규제'제동에랠리재개…3대지수↑",
-  "[브랜드평판]미래에셋증권,채권12월1위...한국투자증권,국민은행...",
-  "최태원·노소영'세기의재산분할'오늘선고",
-  "AI반도체에334조원쏟아붓는스페이스X…SK하이닉스·삼성전자주가에...",
-  "마오의뒷마당용광로,포스코의수소환원제철이묻는것[산업지도다...",
-  "[2026제약·바이오10대뉴스]약가인하에흔들린제약업계...K-바이오...",
-  "[이넷뉴스브랜드평판]SK이노베이션,석유화학상장기업12월1위...LG화...",
   "[N2포커스]배터리3사,AI·전력망ESS로'승부수'…전기차캐즘돌파...",
   "5년도짧다는빅테크…삼성·SK,메모리계약7년“2033년물량까지달...",
   "대법원,오늘최태원·노소영재산분할최종판단…윤석열'무상여론조...",
@@ -6001,7 +5991,17 @@
   "[뉴스+]SK하이닉스,HBM4E8단양산…용량대신물량택한이유",
   "SK하이닉스,HBM4E조기양산…고객사선택폭넓힌다",
   "[주간증시전망]올해마지막거래주간…코스피상승세이어갈까",
-  "SK하이닉스,'7세대'HBM4E양산돌입…전력효율20%개선"
+  "SK하이닉스,'7세대'HBM4E양산돌입…전력효율20%개선",
+  "반포66.9억vs거제5200만원…같은84㎡아파트,129배차이",
+  "박동원떠난쌍둥이네,'이주헌의시대'가올까",
+  "HBM시장판도흔들린다…삼성·SK,주도권격돌",
+  "SK하이닉스,HBM선두사수...'HBM4E8단'조기양산",
+  "\"삼전·닉스보다의대\"…연·고대반도체수시합격자60%등록포기",
+  "SK하이닉스,HBM4E조기양산…고객수요맞춰8단부터",
+  "[공시]12월28일,코스피상장사37개종목자사주매수신청",
+  "SK하이닉스,'HBM4E'개발완료…8단제품양산시작",
+  "SK하이닉스,‘HBM4E’개발완료양산개시…차세대HBM경쟁격화",
+  "SK하이닉스,차세대AI메모리‘HBM4E’개발완료…8단조기양산"
  ],
  "recent_sigs": [
   [
@@ -6461,7 +6461,7 @@
    "ETF 레버리지도 추적해보니 송현주의 사라진 삼전닉스 기로 상폐"
   ]
  ],
- "last_run": "2026-12-27T10:51:19.109383+09:00",
+ "last_run": "2026-12-27T11:01:05.533915+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
