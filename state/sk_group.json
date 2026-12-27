@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.hankyung.com/article/2026122407247",
-  "https://www.slist.kr/news/articleView.html?idxno=792286",
-  "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308469",
-  "https://www.newsis.com/view/NISX20261224_0003923038",
-  "http://www.yonhapnewstv.co.kr/news/MYH20261224141009UTu",
-  "https://www.ddaily.co.kr/page/view/2026122411384174126",
-  "https://www.etoday.co.kr/news/view/2665137",
   "http://www.popcornnews.net/news/articleView.html?idxno=145474",
   "https://www.catchnews.kr/news/articleView.html?idxno=132024",
   "https://www.econovill.com/news/articleView.html?idxno=762196",
@@ -2999,16 +2992,16 @@
   "http://www.ftoday.co.kr/news/articleView.html?idxno=372864",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518152",
   "https://www.greened.kr/news/articleView.html?idxno=358700",
-  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297364&CMPT_CD=P0010"
+  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297364&CMPT_CD=P0010",
+  "https://www.topstarnews.net/news/articleView.html?idxno=16308568",
+  "https://www.thebigdata.co.kr/view.php?ud=202612280654559371d0a8833aad_23",
+  "https://www.mk.co.kr/article/12243837",
+  "https://biz.chosun.com/stock/stock_general/2026/12/28/ZCOI2VKR5RAQBEXRYGKE32BLUA/",
+  "https://view.asiae.co.kr/article/2026122807305791699",
+  "https://www.fnnews.com/news/202612280649279298",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518153"
  ],
  "seen_titles": [
-  "대웅제약·삼성바이오에피스·종근당등'혁신형제약기업'합류…총57...",
-  "최태원,판결직후노소영에9440억원전액현금지급완료",
-  "‘최연소더블-더블’현대모비스김건하,몽골리그진출…“성장해서...",
-  "[산업소식]카카오게임즈'도깨비의세계'이용자와5천만원기부",
-  "SK하이닉스117만6000원약보합…AI메모리설계방향공개",
-  "SK,'희망2027나눔캠페인'성금400억기부…전년比200억증액",
-  "최태원,노소영에9440억지급확정…9년5개월만에법정공방종지부",
   "[미리보는CES2027②]삼성·LG휴머노이드경쟁예고…피지컬AI생...",
   "전년보다두배불린이웃사랑…SK그룹,희망나눔성금400억원쾌척",
   "최태원-노소영재산분할9440억원확정,비자금빼고도'3분의1인정'...",
@@ -6001,7 +5994,14 @@
   "﻿[2026산업결산-전자]같은반도체호황,엇갈린성적표…'이익디커플...",
   "재고쌓이고소비줄었다…새해증시업종별희비갈린다",
   "새해부터바쁜이재용·최태원·정의선·구광모'해외·AI데이터센터·...",
-  "'무례하고오만했던'외국인선수의속사정"
+  "'무례하고오만했던'외국인선수의속사정",
+  "세보엠이씨,매출11.29%규모용인구축공사2수주",
+  "[오늘의AI]'모두의AI',이름만말하면전화대행...CU는챗GPT로편의...",
+  "하나증권“SK하닉,주주환원기대감유효…280만원간다”",
+  "하나證“SK하이닉스,4분기무난한실적…미·중갈등·출하변수예의...",
+  "수원시,시민과함께하는'송년·새해맞이'행사연다",
+  "\"1억벌고,9100만원잃었어요\"…천국과지옥오간한국개미들,외신도...",
+  "중국컴퓨터제조업이익280%폭증…AI데이터센터가만든실적잔치"
  ],
  "recent_sigs": [
   [
@@ -6415,9 +6415,29 @@
   [
    "2026-12-28T07:31:24.074268+09:00",
    "무례하고 속사정 오만했던 선수의 외국인"
+  ],
+  [
+   "2026-12-28T07:41:21.031408+09:00",
+   "유효 기대감 주주환원 하나증권 SK하닉 280만원 간다"
+  ],
+  [
+   "2026-12-28T07:41:21.031408+09:00",
+   "4분기 변수 하나 갈등 예의 실적 출하 무난한 SK하이닉스"
+  ],
+  [
+   "2026-12-28T07:41:21.031408+09:00",
+   "새해맞이 수원시 연다 송년 함께하는 시민과 행사"
+  ],
+  [
+   "2026-12-28T07:41:21.031408+09:00",
+   "9100만원 천국과 외신도 개미들 한국 1억 오간 지옥 벌고 잃었어요"
+  ],
+  [
+   "2026-12-28T07:41:21.031408+09:00",
+   "데이터센터가 잔치 중국 만든 폭증 이익 제조업 AI 실적 컴퓨터"
   ]
  ],
- "last_run": "2026-12-28T07:31:52.950484+09:00",
+ "last_run": "2026-12-28T07:41:37.219945+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
