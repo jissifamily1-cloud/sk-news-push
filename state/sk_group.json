@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4451364",
-  "https://www.mt.co.kr/industry/2026/12/27/2026122708473162083",
-  "https://www.venturesquare.net/1140197/",
-  "https://www.viva100.com/article/20261227500091",
-  "https://www.inthenews.co.kr/news/article.html?no=96410",
-  "https://www.businesskorea.co.kr/news/articleView.html?idxno=284696",
-  "https://www.koreatimes.co.kr/path/A2026122709230004361",
-  "https://www.seoulfn.com/news/articleView.html?idxno=646888",
-  "https://biz.heraldcorp.com/article/10980753",
-  "https://www.newsis.com/view/NISX20261227_0003924601",
-  "https://biz.chosun.com/it-science/ict/2026/12/27/OOF6JLCCXFGH3HYHH4JM2KWBYI/",
   "https://biz.newdaily.co.kr/site/data/html/2026/12/27/2026122750020.html",
   "https://magazine.hankyung.com/business/article/202612273625b",
   "http://coinreaders.com/281412",
@@ -2999,20 +2988,20 @@
   "http://coinreaders.com/281717",
   "https://www.press9.kr/news/articleView.html?idxno=91132",
   "http://www.newswell.co.kr/news/articleView.html?idxno=24852",
-  "https://www.news1.kr/finance/market-exr/6401047"
+  "https://www.news1.kr/finance/market-exr/6401047",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518603",
+  "https://www.edaily.co.kr/News/Read?newsId=02601046645683440&mediaCodeNo=257",
+  "http://www.popcornnews.net/news/articleView.html?idxno=145709",
+  "https://www.segye.com/newsView/20261229502836?OutUrl=naver",
+  "https://www.dt.co.kr/article/12102863",
+  "https://biz.sbs.co.kr/article_hub/20000355493?division=NAVER",
+  "https://www.itdaily.kr/news/articleView.html?idxno=243937",
+  "https://www.tokenpost.kr/news/insights/461513",
+  "https://www.fnnews.com/news/202612290751580144",
+  "https://www.newspim.com/news/view/20261229000083",
+  "https://www.bntnews.co.kr/article/view/bnt202612290081"
  ],
  "seen_titles": [
-  "SK하이닉스,HBM4E8단조기양산…\"고객수요선제대응\"",
-  "SK하이닉스,차세대AI메모리'HBM4E'개발완료…양산개시",
-  "SK하이닉스,'HBM4E'양산개시",
-  "SK하이닉스,HBM4E양산개시…'삼전닉스'7세대경쟁본격화",
-  "“GPU,많이보다잘쓰는시대”…매니코어소프트,냉각으로AI인프라...",
-  "SK하이닉스,차세대HBM4E개발완료…조기양산돌입",
-  "SK하이닉스,‘HBM4E8단’조기양산돌입…시장선제대응",
-  "SK하이닉스,차세대HBM4E8단양산돌입",
-  "SKhynixbeginsmassproductionofHBM4E",
-  "12단대신8단···SK하이닉스,HBM4E조기양산돌입",
-  "삼성·하이닉스취업보다의대?…연고대반도체학과60%등록포기",
   "SK하이닉스,'HBM4E8단'업계첫양산돌입…AI수요변화선제대응",
   "SK하이닉스,7세대HBM4E조기양산돌입",
   "트럼프'칩수출통제법'서명임박…새해벽두'미중무역전쟁'또터...",
@@ -6001,7 +5990,18 @@
   "[서학개미생존공식]SOXL에4.8조쏠린서학개미…‘음의복리’경고",
   "SK바이오사이언스,폐렴구균백신기대에도적자지속우려-한투證",
   "포스코·롯데·CJ어디갔어?AI가바꾼'재계순위혁명'[오인경의그·...",
-  "美반도체주반등에프리마켓서SK하닉2%↑…삼성전자강보합"
+  "美반도체주반등에프리마켓서SK하닉2%↑…삼성전자강보합",
+  "비트코인5만달러사수실패…쿠바공습·미중갈등겹치며투자심리...",
+  "\"서진시스템,ESS·반도체·수소연료전지고른성장-병목해소적임자\"-...",
+  "NH투자증권\"SK스퀘어,올해주주환원4.9조…목표가↓\"",
+  "SK하이닉스최대주주SK스퀘어,배당금‘1만9000원’전망",
+  "美쿠바공습에도…프리마켓SK하닉2%강세·삼전강보합",
+  "산타대신한파…새해주도주바뀔까[어제장오늘장]",
+  "AI추론에SSD역할확대…낸드수요기반넓어진다",
+  "[온체인주식선물]SK하이닉스,정규장종가보다1.74%웃돈",
+  "美,中창신메모리제재일부풀어...D램업계'초긴장'",
+  "[모닝리포트]\"SK스퀘어,반도체업황회복땐반등기대\"",
+  "성시경,음악부터예능까지맹활약"
  ],
  "recent_sigs": [
   [
@@ -6523,9 +6523,33 @@
   [
    "2026-12-29T08:31:41.322333+09:00",
    "반도체주 반등에 강보합 SK하닉 삼성전자 프리마켓서"
+  ],
+  [
+   "2026-12-29T08:41:26.261118+09:00",
+   "산타 새해 한파 대신 주도주 바뀔까"
+  ],
+  [
+   "2026-12-29T08:41:26.261118+09:00",
+   "기반 AI 추론에 확대 낸드 넓어진다 수요 역할 SSD"
+  ],
+  [
+   "2026-12-29T08:41:26.261118+09:00",
+   "SK하이닉스 웃돈 종가보다 정규장"
+  ],
+  [
+   "2026-12-29T08:41:26.261118+09:00",
+   "풀어 제재 창신메모리 업계 D램 초긴장 일부"
+  ],
+  [
+   "2026-12-29T08:41:26.261118+09:00",
+   "SK스퀘어 반도체 회복 업황 기대 반등"
+  ],
+  [
+   "2026-12-29T08:41:26.261118+09:00",
+   "성시경 예능까지 맹활약 음악부터"
   ]
  ],
- "last_run": "2026-12-29T08:32:07.984292+09:00",
+ "last_run": "2026-12-29T08:41:45.131399+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
