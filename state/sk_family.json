@@ -1,6 +1,5 @@
 {
  "seen_urls": [
-  "http://www.yonhapnewstv.co.kr/news/MYH20261210230458Q6o",
   "https://www.segye.com/newsView/20261210520659?OutUrl=naver",
   "https://sports.khan.co.kr/article/202612110529003?pt=nv",
   "http://www.osen.co.kr/article/G1112922065",
@@ -2999,10 +2998,10 @@
   "http://www.breaknews.com/1264405",
   "https://www.esgeconomy.com/news/articleView.html?idxno=17924",
   "https://www.techm.kr/news/articleView.html?idxno=158714",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749620"
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749620",
+  "https://view.asiae.co.kr/article/2026122413211379025"
  ],
  "seen_titles": [
-  "용인특례시의회,도서관이용공백·위탁사업관리개선요구",
   "용인시의회행정사무감사8일차…시민안전·예산·공공성집중점검",
   "용인특례시의회문복위,3개구보건소감사…응급이송·난임지원점검",
   "충남도의회,AI경쟁력강화특위출범…위원장이지윤·부위원장김희...",
@@ -6001,7 +6000,8 @@
   "[인사]대구중구",
   "최태원의질문…한국은지속가능한성장의길을찾을수있을까",
   "파기확인서받고도개인정보유출...정부,수탁사감독기준손본다",
-  "[뉴스in뉴스]다사다난2026스포츠"
+  "[뉴스in뉴스]다사다난2026스포츠",
+  "SK의2027년은이미시작됐다…리스크털어낸최태원,'AI컴퍼니'박차"
  ],
  "recent_sigs": [
   [
@@ -6087,9 +6087,13 @@
   [
    "2026-12-28T12:30:24.601219+09:00",
    "최태원의 찾을 지속가능한 질문 성장의 있을까 길을 한국은"
+  ],
+  [
+   "2026-12-28T13:10:19.026729+09:00",
+   "AI컴퍼니 SK의 2027년은 박차 리스크 이미 시작됐다 털어낸"
   ]
  ],
- "last_run": "2026-12-28T13:00:38.109539+09:00",
+ "last_run": "2026-12-28T13:10:31.183011+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
