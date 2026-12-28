@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.yna.co.kr/view/AKR20261218176400002?input=1195m",
-  "https://view.asiae.co.kr/article/2026121812535904889",
-  "https://www.news1.kr/economy/trend/6392481",
-  "https://www.ajunews.com/view/20261220121045003",
-  "https://kpenews.com/View.aspx?No=4366700",
-  "https://www.kukinews.com/article/view/kuk202612180056?mtm_campaign=naver",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=307774",
-  "https://www.ytn.co.kr/_ln/0102_202612201230407850",
-  "https://news.tf.co.kr/read/life/2403290.htm",
   "https://www.yna.co.kr/view/AKR20261220027000004?input=1195m",
   "https://www.newsway.co.kr/news/view?ud=2026121816552433061",
   "https://www.nocutnews.co.kr/news/6624469",
@@ -2999,18 +2990,18 @@
   "https://news.ifm.kr/news/articleView.html?idxno=488469",
   "https://www.newscj.com/news/articleView.html?idxno=3461100",
   "https://www.chosun.com/national/incident/2026/12/28/T6ISF3FTTZF3XESVMWODNCA7JI/",
-  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065571053761990"
+  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065571053761990",
+  "http://www.ttlnews.com/news/articleView.html?idxno=3175994",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4451448",
+  "https://www.etoday.co.kr/news/view/2665738",
+  "https://www.newspost.kr/news/articleView.html?idxno=228823",
+  "https://www.newspim.com/news/view/20261228000299",
+  "https://www.ngonews.kr/news/articleView.html?idxno=247237",
+  "https://www.kizmom.com/news/articleView.html?idxno=114934",
+  "http://www.segyebiz.com/newsView/20261228504959?OutUrl=naver",
+  "http://www.4th.kr/news/articleView.html?idxno=2125012"
  ],
  "seen_titles": [
-  "사다리차비용대리점에떠넘긴일룸…공정위시정명령",
-  "일룸,대리점에사다리차비용떠넘겼다…공정위,시정명령",
-  "고객이안낸사다리차비용대리점에떠넘긴일룸…공정위제재",
-  "대리점에사다리차비용떠넘긴일룸…공정위시정명령",
-  "고객안낸사다리차비용,대리점수수료서차감..일룸제제",
-  "일룸,대리점에사다리차비용전가…공정위,시정명령",
-  "일룸,고객이안낸사다리차비용대리점에전가…공정위시정명령",
-  "공정위,사다리차비용대리점에떠넘긴일룸에시정명령",
-  "특검,허철훈전선관위사무총장내일2차조사",
   "열흘남은공소청수사…노태우비자금·홈플러스사태향방은",
   "'통합대한항공'출범에카드혜택도재편…마일리지전환은언제?",
   "'활동비부당지급'선관위허철훈…21일2차피의자조사",
@@ -6001,7 +5992,16 @@
   "평택위험물창고선반붕괴사고…경찰,업체4곳압수수색",
   "특검,'활동비부당지급'노태악前선관위원장재소환",
   "‘근로자2명사망’평택위험물창고붕괴…경찰,업체4곳압수수색",
-  "[메가C레벨분석]9대그룹수장의미리보는신년사'AI투자활용·성과..."
+  "[메가C레벨분석]9대그룹수장의미리보는신년사'AI투자활용·성과...",
+  "'락앤락신화'김준일회장의코비원,국내외선도사례로'ISO/UNDP53001:...",
+  "다이내믹했던한해,연말채권시장인사는…일부대형사'세대교체'",
+  "공연앞두고숙박예약일방취소하면'요금2배'배상",
+  "[2026유통결산②]수출신기록에M&A활기까지…K뷰티지형도변화",
+  "대형공연앞두고숙박업소일방적예약취소땐숙박비2배배상",
+  "대규모공연앞두고숙박예약일방취소하면…숙박요금2배배상",
+  "쇼핑몰가입은쉽고탈퇴는어렵게?…회원탈퇴버튼숨기면'법위반'",
+  "노태악,특검2차출석…공추비관여질문에고개저어",
+  "효성조석래타살의혹수사확대…29일영장심의위분수령"
  ],
  "recent_sigs": [
   [
@@ -6017,7 +6017,7 @@
    "성과 신년사 9대 활용 미리보는 AI투자 수장의"
   ]
  ],
- "last_run": "2026-12-28T10:21:11.927501+09:00",
+ "last_run": "2026-12-28T10:31:30.374141+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
