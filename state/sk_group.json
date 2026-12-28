@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://en.yna.co.kr/view/AEN20261222005300320?input=2106m",
-  "https://www.dailian.co.kr/news/view/1731580/?sc=Naver",
-  "https://view.asiae.co.kr/article/2026122412364628840",
-  "https://theviewers.co.kr/View.aspx?No=4374728",
-  "https://www.yna.co.kr/view/AKR20261225024700008?input=1195m",
-  "https://news.mtn.co.kr/article/2026122514030586595",
-  "https://news.dealsitetv.com/articles/180430",
-  "https://www.newsway.co.kr/news/view?ud=2026122410164365942",
   "https://www.yna.co.kr/view/AKR20261225046200008?input=1195m",
   "https://www.yna.co.kr/view/AKR20261225005800008?input=1195m",
   "https://www.yna.co.kr/view/AKR20261222102700054?input=1195m",
@@ -2999,17 +2991,17 @@
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725678",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518567",
   "https://dealsite.co.kr/articles/175350",
-  "https://www.thefairnews.co.kr/news/articleView.html?idxno=99160"
+  "https://www.thefairnews.co.kr/news/articleView.html?idxno=99160",
+  "https://www.sportsseoul.com/news/read/1659272",
+  "https://www.getnews.co.kr/news/articleView.html?idxno=892267",
+  "https://biz.sbs.co.kr/article_hub/20000355474?division=NAVER",
+  "https://news.tf.co.kr/read/world/2406281.htm",
+  "https://www.viewsnnews.com/article?q=240668",
+  "https://www.ytn.co.kr/_ln/0104_202612290729175690",
+  "https://biz.sbs.co.kr/article_hub/20000355475?division=NAVER",
+  "https://view.asiae.co.kr/article/2026122810452795843"
  ],
  "seen_titles": [
-  "[2026키워드-성과급]반도체서번진산업계'보상공식'재편",
-  "아직은잠잠한‘덩크머신’…하윤기가살아야KT도산다",
-  "(Yearender)S.KoreareapsbenefitsofAIboomin2026butworriesgrowo",
-  "연말치킨값벌어볼까…배당막차노릴투자처는",
-  "[주末머니]\"2027년원·달러환율1200원대가능성도\"…환율움직일핵...",
-  "레버리지열풍지고'월분배ETF'뜬다...새ISA도주목",
-  "[2026증시결산]⑤'기준금리인상·증시급등락'출렁였던채권시장(...",
-  "[2026년공공수주결산]남광토건,수위차지…1兆이상5곳",
   "[2027대전망]삼전·닉스,여전히'원픽'…반도체호황더간다",
   "지방소멸위기에도커지는충청권…산업벨트중심주거수요주목",
   "[2026증시결산]③ETF순자산500조신기록…개미85조샀다",
@@ -6001,7 +5993,15 @@
   "AI키우고R&D살린과기정통부…사이버보안은숙제로",
   "글로벌오일메이저투자방향바뀌나…한화오션·성광벤드수주기대",
   "[AI비서전쟁]AI가고른것만본다…새로운추천권력의등장",
-  "지정학적긴장과규제부담에멈춘산타랠리…뉴욕증시3대지수동반약..."
+  "지정학적긴장과규제부담에멈춘산타랠리…뉴욕증시3대지수동반약...",
+  "㈜강원중도개발공사,권규섭신임대표이사선임",
+  "뉴욕증시,美쿠바기습공습·반도체규제강화에하락…나스닥0.4%↓",
+  "반도체통제법에쿠바공격까지…위험자산회피심리↑[마켓브리핑]",
+  "뉴욕증시,쿠바공습에하락마감…나스닥0.38%↓",
+  "트럼프의쿠바공격에도美주가소폭하락",
+  "뉴욕증시,미국의쿠바공습에일제히하락마감",
+  "칩통제법불확실성에'휘청'…美쿠바공격'충격'[마켓프리뷰]",
+  "27만원vs.69만원…삼성전자주가전망'극과극'"
  ],
  "recent_sigs": [
   [
@@ -6363,9 +6363,17 @@
   [
    "2026-12-29T07:31:27.856318+09:00",
    "동반 멈춘 지정학적 뉴욕증시 긴장과 산타랠리 부담에 지수 3대 규제"
+  ],
+  [
+   "2026-12-29T07:41:18.706596+09:00",
+   "통제법 휘청 쿠바 불확실성에 공격 충격"
+  ],
+  [
+   "2026-12-29T07:41:18.706596+09:00",
+   "삼성전자 69만원 주가전망 극과 vs 27만원"
   ]
  ],
- "last_run": "2026-12-29T07:31:49.767144+09:00",
+ "last_run": "2026-12-29T07:41:26.818923+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "siminilbo.co.kr",
