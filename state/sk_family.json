@@ -1,6 +1,5 @@
 {
  "seen_urls": [
-  "https://www.news1.kr/photos/8259788",
   "http://www.4th.kr/news/articleView.html?idxno=2123999",
   "https://www.newsis.com/view/NISI20261211_0021565232",
   "https://www.newsis.com/view/NISI20261211_0021565237",
@@ -2999,10 +2998,10 @@
   "https://news.tf.co.kr/read/economy/2406121.htm",
   "http://www.inews24.com/view/9992635",
   "https://www.fetv.co.kr/news/articleView.html?idxno=316043",
-  "http://www.dailysmart.co.kr/news/articleView.html?idxno=134042"
+  "http://www.dailysmart.co.kr/news/articleView.html?idxno=134042",
+  "https://dealsite.co.kr/articles/175411"
  ],
  "seen_titles": [
-  "공동세미나참석하는신현송총재와김정관장관-최태원회장",
   "제5회한국은행-대한상의공동세미나",
   "신현송총재와최태원회장의특별대담",
   "한은총재와대한상의회장의특별대담",
@@ -6001,7 +6000,8 @@
   "노소영허리통증못믿겠다?…설문응답자76%'강제구인·직접조사'...",
   "강당대신카메라앞에선회장님들⋯재계신년사의진화",
   "[2026키워드-소버린AI]'국대선발전'넘어실사용경쟁으로",
-  "\"60억원통큰나눔이1000석문화무대로\"…건국대,'영산그랜드홀'..."
+  "\"60억원통큰나눔이1000석문화무대로\"…건국대,'영산그랜드홀'...",
+  "최태원,9440억줬더니2000억세금…실트론매각'촉각'"
  ],
  "recent_sigs": [
   [
@@ -6031,9 +6031,13 @@
   [
    "2026-12-29T07:10:19.181394+09:00",
    "선발전 국대 넘어 실사용 경쟁으로"
+  ],
+  [
+   "2026-12-29T08:10:20.844886+09:00",
+   "9440억 매각 줬더니 세금 촉각 2000억 실트론"
   ]
  ],
- "last_run": "2026-12-29T08:00:37.708488+09:00",
+ "last_run": "2026-12-29T08:10:31.465288+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
