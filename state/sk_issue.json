@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.busan.com/view/busan/view.php?code=2026122217033093916",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745384",
-  "http://www.newskr.kr/news/articleView.html?idxno=109168",
-  "https://www.idomin.com/news/articleView.html?idxno=2022868",
-  "https://www.seoul.co.kr/news/international/2026/12/22/20261222500246?wlog_tag3=naver",
-  "https://www.kmib.co.kr/article/20261222501704",
-  "https://www.mt.co.kr/politics/2026/12/22/2026122216533338718",
-  "http://www.smedaily.co.kr/news/articleView.html?idxno=367924",
   "https://www.donga.com/news/Society/article/all/20261222/135248799/1",
   "https://www.idomin.com/news/articleView.html?idxno=2022872",
   "https://www.hankyung.com/article/202612226054i",
@@ -2999,17 +2991,17 @@
   "https://biz.chosun.com/topics/law_firm/2026/12/29/5C4D3KJQFBDHZG2A3Q5NUESS24/",
   "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5238906",
   "https://www.yna.co.kr/view/AKR20261229153200704?input=1195m",
-  "https://www.dkilbo.com/news/articleView.html?idxno=566275"
+  "https://www.dkilbo.com/news/articleView.html?idxno=566275",
+  "https://www.ekn.kr/web/view.php?key=20261229020289244",
+  "https://www.huffingtonpost.kr/article/263352",
+  "https://www.hankyung.com/article/2026122991321",
+  "https://www.hankyung.com/article/2026122991361",
+  "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308507",
+  "https://www.mhj21.com/news/articleView.html?idxno=255575",
+  "https://www.edaily.co.kr/News/Read?newsId=04683846645683440&mediaCodeNo=257",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750891"
  ],
  "seen_titles": [
-  "삼성중FLNG기술유출의혹…한화오션“기술자료받은적없어”(종합...",
-  "중수청,한화오션압수수색…“기술유출의혹”",
-  "최창원,2492억상당주식담보해지…대출약정515억그대로",
-  "[지면평가위원회]최은주기자'잠든남편의숨부터…'등이달의좋은...",
-  "‘한미동맹,이제구독하세요’…삼성투자후李만난트럼프의속내[...",
-  "다우·CJ컨소시엄,중앙일보인수눈앞…공정위문턱넘어",
-  "李\"중소기업단체행동권도검토\"…공동협상입법속도붙나",
-  "이대통령\"중소기업에단결권·단체교섭권주자\"",
   "김기현부인,세비로결제한명품백김건희전달…특검,‘김기현1심무...",
   "중수청'삼성중공업기술유출의심'한화오션압색…\"자료받은적없...",
   "피의자체포하고압색영장받았다면…경찰,중수청이첩거부가능",
@@ -6001,7 +5993,15 @@
   "‘조석래사망의혹’영장심의위…압수수색영장불청구적절성심의",
   "이대통령\"반사회적가짜뉴스체계적대응\"…한준호에검토지시[짤e몽...",
   "[영상]'조석래사망'2년만에의혹확산…담당의혐의과실치사→살인",
-  "영덕군청산림과전격압수수색,산불피해목처리관련뇌물수수혐의"
+  "영덕군청산림과전격압수수색,산불피해목처리관련뇌물수수혐의",
+  "프랜차이즈점주들‘뭉쳐야’세진다",
+  "쿠팡김범석은왜'총수'지정을극구반대할까:공정위와싸움해를넘...",
+  "가맹점주5명만뭉쳐도'단체협상권'준다",
+  "AI로비슷해지는상품가격…공정위\"알고리즘담합우려\"",
+  "[2026유통결산]\"과징금1.3조·적자1.8조\"···해넘기는'ESG청구서...",
+  "앞으로'회원탈퇴'는첫화면에...공정위,다크패턴관련지침개정",
+  "‘조석래사망의혹’영장심의위개최…추가압색기로",
+  "‘조석래살인혐의’변경에검찰자문의감정반영"
  ],
  "recent_sigs": [
   [
@@ -6017,7 +6017,7 @@
    "삼성전자 SK하이닉스 초호황 반도체"
   ]
  ],
- "last_run": "2026-12-29T17:21:03.727629+09:00",
+ "last_run": "2026-12-29T17:31:26.186361+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
