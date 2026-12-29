@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.g-enews.com/view.php?ud=20261211165518524bb91c46fcd_1",
-  "https://www.news1.kr/industry/company/6384334",
-  "https://www.asiatoday.co.kr/kn/view.php?key=20261211010004820",
-  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612111630180020982",
   "https://www.etoday.co.kr/news/view/2659967",
   "https://www.mk.co.kr/article/12232235",
   "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503610",
@@ -2999,13 +2995,13 @@
   "http://www.00news.co.kr/news/articleView.html?idxno=109134",
   "https://news.jtbc.co.kr/article/NB12335302?influxDiv=NAVER",
   "https://www.ekn.kr/web/view.php?key=20261229022179215",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=309330"
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=309330",
+  "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261229.99099009479",
+  "https://www.jasm.co.kr/news/view/329408/?sc=Naver",
+  "https://www.newsis.com/view/NISX20261229_0003927747",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=899358"
  ],
  "seen_titles": [
-  "\"금리오르냐\"최태원돌발질문에신현송\"집무실에호미뒀다\"",
-  "최태원\"메모리반도체수요앞으로도견조할수밖에없어\"",
-  "최태원금리인상질문에신현송\"반드시그렇지않아,정책재량확보...",
-  "최태원\"AI에이전트·피지컬AI…명함10장갖는'멀티잡'시대로\"",
   "최태원\"AI에이전트트래픽연말최대100배증가…반도체수요계속\"",
   "최태원\"해외와같은속도로한은금리인상?\"...신현송총재“호미로...",
   "최태원의역설…\"AI쓰면10배바빠져,오히려일자리늘어난다\"[영상]",
@@ -6001,7 +5997,11 @@
   "K자로벌어진韓기업성장명암",
   "최태원대한상의회장\"수출1조달러성과,기술과사람에재투자\"",
   "[똑똑한소비]재능교육,미래엔,위버스브레인,EBS,에누마,YBM,올마이...",
-  "[신년사]최태원대한상의회장\"수출1조달러성과,기술·사람에재투..."
+  "[신년사]최태원대한상의회장\"수출1조달러성과,기술·사람에재투...",
+  "경제단체일제히신년사…“수출1조달러넘어지속가능한투자총력...",
+  "[신년사]최태원상의회장\"수출성과기술·사람에재투자…AI시대새...",
+  "4대경제단체장새해화두는'AI·신산업'…\"제도뒷받침돼야한국경제...",
+  "YBM,한경국립대학교와글로벌인재양성업무협약"
  ],
  "recent_sigs": [
   [
@@ -6089,7 +6089,7 @@
    "기업 벌어진 K자로 명암 성장"
   ]
  ],
- "last_run": "2026-12-29T14:40:31.325676+09:00",
+ "last_run": "2026-12-29T14:50:27.952230+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
