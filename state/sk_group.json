@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297364&CMPT_CD=P0010",
-  "https://www.topstarnews.net/news/articleView.html?idxno=16308568",
-  "https://www.thebigdata.co.kr/view.php?ud=202612280654559371d0a8833aad_23",
-  "https://www.mk.co.kr/article/12243837",
-  "https://biz.chosun.com/stock/stock_general/2026/12/28/ZCOI2VKR5RAQBEXRYGKE32BLUA/",
   "https://view.asiae.co.kr/article/2026122807305791699",
   "https://www.fnnews.com/news/202612280649279298",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518153",
@@ -2999,14 +2994,14 @@
   "https://www.newstnt.com/news/articleView.html?idxno=736336",
   "https://www.livebiz.today/news/articleView.html?idxno=208192",
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751127",
-  "https://www.tokenpost.kr/news/economy/461824"
+  "https://www.tokenpost.kr/news/economy/461824",
+  "https://www.mk.co.kr/article/12242387",
+  "https://www.bntnews.co.kr/article/view/bnt202612290211",
+  "https://www.khan.co.kr/article/202612292059005",
+  "https://www.hankyung.com/article/202612299456i",
+  "https://www.businesspost.co.kr/BP?command=article_view&num=455570"
  ],
  "seen_titles": [
-  "재고쌓이고소비줄었다…새해증시업종별희비갈린다",
-  "새해부터바쁜이재용·최태원·정의선·구광모'해외·AI데이터센터·...",
-  "'무례하고오만했던'외국인선수의속사정",
-  "세보엠이씨,매출11.29%규모용인구축공사2수주",
-  "[오늘의AI]'모두의AI',이름만말하면전화대행...CU는챗GPT로편의...",
   "하나증권“SK하닉,주주환원기대감유효…280만원간다”",
   "하나證“SK하이닉스,4분기무난한실적…미·중갈등·출하변수예의...",
   "수원시,시민과함께하는'송년·새해맞이'행사연다",
@@ -6001,7 +5996,12 @@
   "[공시]엠비디'거래정지·투자위험지정예고',소마젠·에이엘로봇·마...",
   "카카오,AI비서'하츠'시범서비스개시...카톡답장·송금까지말한...",
   "[경제톡톡]다사다난했던2026년경제…새해전망은?",
-  "외국인닷새동안삼성전자6,247억원어치팔아…대신담은건삼성SD..."
+  "외국인닷새동안삼성전자6,247억원어치팔아…대신담은건삼성SD...",
+  "자소서로채용하던시절은끝났다",
+  "구자욱'mbc연예대상에서포토타임갖는308억의사나이'[포토]",
+  "수도권2%성장할때비수도권0.2%…코로나이후최대격차",
+  "中반도체더막는다더니…美,中D램1위블랙리스트서뺀이유",
+  "[12월30일자]비즈니스포스트아침의주요기사"
  ],
  "recent_sigs": [
   [
@@ -6831,9 +6831,29 @@
   [
    "2026-12-29T20:51:21.069744+09:00",
    "담은 동안 닷새 대신 삼성전자 247억 팔아 외국인 삼성SD 원어치"
+  ],
+  [
+   "2026-12-29T21:01:54.320188+09:00",
+   "자소서로 끝났다 채용하던 시절은"
+  ],
+  [
+   "2026-12-29T21:01:54.320188+09:00",
+   "포토타임 구자욱 308억의 사나이 mbc연예대상에서 갖는"
+  ],
+  [
+   "2026-12-29T21:01:54.320188+09:00",
+   "비수도권 코로나 이후 격차 수도권 성장할"
+  ],
+  [
+   "2026-12-29T21:01:54.320188+09:00",
+   "블랙리스트서 D램1위 이유 반도체 막는다더니"
+  ],
+  [
+   "2026-12-29T21:01:54.320188+09:00",
+   "아침의 비즈니스포스트 주요기사"
   ]
  ],
- "last_run": "2026-12-29T20:51:27.067134+09:00",
+ "last_run": "2026-12-29T21:02:13.024630+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
