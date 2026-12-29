@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.gukjenews.com/news/articleView.html?idxno=3764969",
-  "http://www.newstown.co.kr/news/articleView.html?idxno=723497",
-  "https://www.m-i.kr/news/articleView.html?idxno=2024077",
-  "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=923345",
-  "https://www.jbnews.com/news/articleView.html?idxno=1517007",
-  "https://www.nspna.com/news/?newsid=837949",
-  "http://www.cctimes.kr/news/articleView.html?idxno=939358",
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=887689",
-  "https://www.newsworker.co.kr/news/articleView.html?idxno=516384",
-  "https://www.goodmorningcc.com/news/articleView.html?idxno=456620",
   "http://www.newstown.co.kr/news/articleView.html?idxno=723456",
   "https://www.ytn.co.kr/_ln/0103_202611261214237452",
   "https://www.sentv.co.kr/article/view/sentv202611260057",
@@ -2999,19 +2989,19 @@
   "http://www.whitepaper.co.kr/news/articleView.html?idxno=270174",
   "https://www.mt.co.kr/finance/2026/12/29/2026122917280926347",
   "https://www.jbnews.com/news/articleView.html?idxno=1519099",
-  "https://www.asiatoday.co.kr/kn/view.php?key=20261230010011576"
+  "https://www.asiatoday.co.kr/kn/view.php?key=20261230010011576",
+  "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950334.html",
+  "https://www.newsian.co.kr/news/articleView.html?idxno=104097",
+  "http://www.popcornnews.net/news/articleView.html?idxno=145841",
+  "https://www.getnews.co.kr/news/articleView.html?idxno=892389",
+  "https://www.etoday.co.kr/news/view/2666584",
+  "https://news.tf.co.kr/read/economy/2406807.htm",
+  "https://www.asiatime.co.kr/article/20261229500427",
+  "https://www.newstnt.com/news/articleView.html?idxno=736316",
+  "https://www.newstnt.com/news/articleView.html?idxno=736317",
+  "https://www.sentv.co.kr/article/view/sentv202612280099"
  ],
  "seen_titles": [
-  "충남도의회,지방의회독립성강화위한의원맞춤형교육실시",
-  "세브란스의학교1기의사의뜻밖의선택",
-  "송태성한농연충남도연합회장,22대한농연중앙연합회장출마선언",
-  "경기도일간기자단,2026우수의정·행정대상수상자확정",
-  "[금주의용인특례시의회]자치행정위,공공기관6곳현장점검…행정서...",
-  "남동문화재단,시민작가기획전개최",
-  "용인특례시의회,보건소지원공백·예산집행점검",
-  "김희영충남도의원,청소년연계교육활성화공로인정",
-  "[포토]충남도의회김희영의원,충남청소년수련시설협회와현장간담회...",
-  "김희영충남도의원,청소년시설연계교육활성화공로감사패",
   "김석훈안산갑당협위원장,본오2동김장나눔·통장협의회서숙원해결...",
   "김희영의원,충남청소년수련시설협회와현장간담회개최및감사패수...",
   "경기도일간기자단,제5회우수의정·행정대상수상자선정",
@@ -6001,7 +5991,17 @@
   "iM금융,정기인사·조직개편…AX·자금시장외부영입",
   "iM금융,AX·자금시장수장외부영입…계열사대표5명유임",
   "[인사]대전시서구·동구·중구·홍성군·예산군",
-  "신약1.1조승부수띄운이동훈…SK바이오팜새성장축시험대"
+  "신약1.1조승부수띄운이동훈…SK바이오팜새성장축시험대",
+  "제조업체감경기최악…재계수장들\"반도체호황안주안돼,노동개...",
+  "경제단체장2027년신년사\"수출1조달러는출발점\"…AI·민생·규제개...",
+  "최태원대한상의회장\"수출성과기술·인재에재투자...AI시대경쟁력...",
+  "[종합]경제계수장들신년사톺아보니…전례드문반도체수출등'성장...",
+  "[인사]iM뱅크",
+  "[인사]iM금융지주·iM뱅크,이창영부사장·이광원부행장승진",
+  "[인사]iM금융지주",
+  "[인사]공주시청(2027.1.1.자외)",
+  "[인사]홍성군청(2027.1.1.자.)",
+  "홍콩으로미국으로…분주한총수들,AI·로봇주도권경쟁"
  ],
  "recent_sigs": [
   [
@@ -6071,9 +6071,13 @@
   [
    "2026-12-29T17:50:34.656707+09:00",
    "승부수 띄운 시험대 SK바이오팜 성장축 1조 신약 이동훈"
+  ],
+  [
+   "2026-12-29T18:00:33.945626+09:00",
+   "미국으로 주도권 분주한 홍콩으로 경쟁 AI 로봇 총수들"
   ]
  ],
- "last_run": "2026-12-29T17:50:45.270979+09:00",
+ "last_run": "2026-12-29T18:00:44.429886+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
