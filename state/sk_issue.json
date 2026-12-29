@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.hankyung.com/article/2026122262301",
-  "https://www.thepublic.kr/news/articleView.html?idxno=332757",
-  "https://www.newsis.com/view/NISX20261222_0003920005",
   "https://www.gukjenews.com/news/articleView.html?idxno=3790064",
   "https://www.mt.co.kr/industry/2026/12/22/2026122217033689788",
   "http://www.gndomin.com/news/articleView.html?idxno=502219",
@@ -2999,12 +2996,12 @@
   "https://www.kukinews.com/article/view/kuk202612290195?mtm_campaign=naver",
   "https://www.kbmaeil.com/article/20261229500747",
   "https://www.dizzotv.com/site/data/html_dir/2026/12/29/2026122980121.html",
-  "https://www.ajunews.com/view/20261229081911396"
+  "https://www.ajunews.com/view/20261229081911396",
+  "http://www.newslock.co.kr/news/articleView.html?idxno=143552",
+  "https://www.edaily.co.kr/News/Read?newsId=04946246645683440&mediaCodeNo=257",
+  "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045600"
  ],
  "seen_titles": [
-  "중수청기술유출1호사건,한화오션본사압수수색",
-  "점주들은173억소송,대주주는매각협상…약손명가의씁쓸한두얼굴",
-  "진료중환자불법촬영…경찰,강남여성의원압수수색",
   "노태우일가비자금의혹중수청이송…노소영증인신문계속",
   "한화오션\"FLNG독보적기술보유,자료받을이유없어\"",
   "서울중수청,한화오션압수수색…직원들전직장기술유출관련",
@@ -6001,13 +5998,12 @@
   "경찰,원주시청압수수색나서…시민개인정보1900여건유출관련",
   "2보=경북경찰청,영덕군청산림과압수수색…",
   "LG유플러스해킹은폐의혹수사1년...경찰은최종법리검토",
-  "[전문가기고]대법원판결의무게"
+  "[전문가기고]대법원판결의무게",
+  "[2026증권시장10대뉴스]조용한날없던여의도…축포와경보음사이",
+  "[단독]국회초광역특위,내달11개부처업무보고…1월법안통과속도",
+  "영화같은효성그룹명예회장사망사건⋯경찰수사중"
  ],
  "recent_sigs": [
-  [
-   "2026-12-29T12:11:05.317081+09:00",
-   "5조 대기업 LG 지주사 절반 SK가 사용료 브랜드 가까이"
-  ],
   [
    "2026-12-29T16:23:47.824962+09:00",
    "총수 가능성 국외계열사 우회출자 꼼수 확대 지배력 최다"
@@ -6017,7 +6013,7 @@
    "삼성전자 SK하이닉스 초호황 반도체"
   ]
  ],
- "last_run": "2026-12-29T18:11:03.667093+09:00",
+ "last_run": "2026-12-29T18:21:13.833356+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
