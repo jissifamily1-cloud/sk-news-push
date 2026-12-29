@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.swtvnews.com/news/newsview.php?ncode=1065597974988192",
-  "https://m.skyedaily.com/news_view.html?ID=316637",
-  "https://imnews.imbc.com/news/2026/econo/article/10002422_36932.html",
-  "https://www.delighti.co.kr/news/articleView.html?idxno=127249",
-  "https://www.mk.co.kr/article/12240565",
-  "https://www.mk.co.kr/article/12240569",
-  "https://news.knn.co.kr/news/article/196122",
   "https://www.fntimes.com/html/view.php?ud=202612221702485115fa6b69a559_18",
   "https://www.edaily.co.kr/News/Read?newsId=05146326645681144&mediaCodeNo=257",
   "https://theviewers.co.kr/View.aspx?No=4370372",
@@ -2999,16 +2992,16 @@
   "https://www.mk.co.kr/article/12245328",
   "https://www.ajunews.com/view/20261229130844548",
   "https://www.mediaus.co.kr/news/articleView.html?idxno=319857",
-  "https://www.busan.com/view/busan/view.php?code=2026122917302837605"
+  "https://www.busan.com/view/busan/view.php?code=2026122917302837605",
+  "https://www.mydaily.co.kr/page/view/2026122917454946878",
+  "https://www.tfmedia.co.kr/news/article.html?no=210207",
+  "https://news.mtn.co.kr/article/2026122916193971478",
+  "https://www.hankyung.com/article/2026122992621",
+  "https://www.news1.kr/society/court-prosecution/6402148",
+  "https://www.mk.co.kr/article/12245339",
+  "https://www.yna.co.kr/view/AKR20261229161900004?input=1195m"
  ],
  "seen_titles": [
-  "정부,금융·과세당국과‘가맹본부우회고금리대출’공동대응…감...",
-  "“불법수익끝까지환수”…금융·조세·공정위‘원팀’공조",
-  "공정위,'다우·CJ컨소시엄'중앙일보기업결합승인",
-  "한화오션\"삼성중공업출신직원에FLNG기술자료받은적없어\"해명",
-  "'대법판결취소1호'나올까…헌재,23일재판소원첫선고",
-  "중수청,한화오션압수수색…삼성重핵심기술빼돌린혐의",
-  "중수청,기술유출의혹한화오션압수수색",
   "중수청'1호기술유출'수사…한화오션“FLNG자료받은사실없다”",
   "[마켓인]펄프적자·담합과징금겹쳐…무림페이퍼,A급서‘BBB+’로강...",
   "[N-제약Bio]보령,2026공정위CP평가‘AA등급’획득外",
@@ -6001,7 +5994,14 @@
   "담합조사시작되면자진신고해도제재",
   "[가맹점주협상권시험대]본사주도프랜차이즈관행에제동…필수품목...",
   "가맹점주목소리커진다…본사협의거부땐시정명령",
-  "‘닮은꼴전략’올리브영-무신사‘K뷰티신경전’"
+  "‘닮은꼴전략’올리브영-무신사‘K뷰티신경전’",
+  "무신사,올리브영에소송대신‘내용증명’꺼낸이유…공정위도주시",
+  "'공정거래법시행령개정안'국무회의통과…반복담합기업과징금감...",
+  "점주목소리키운다…5명이상모이면본사와협상",
+  "조석래담당의'과실치사→살인'…검찰자문의감정결과로변경됐다",
+  "'효성조석래회장사망의혹'영장심의위약4시간만에종료",
+  "'조석래사망의혹'수사분수령…경찰영장불청구적절성심의",
+  "공소청,'회삿돈으로경영권방어'고려아연의혹금명간결론"
  ],
  "recent_sigs": [
   [
@@ -6017,7 +6017,7 @@
    "삼성전자 SK하이닉스 초호황 반도체"
   ]
  ],
- "last_run": "2026-12-29T17:41:07.512585+09:00",
+ "last_run": "2026-12-29T17:51:22.879570+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
