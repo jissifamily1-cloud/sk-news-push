@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "http://www.finomy.com/news/articleView.html?idxno=270764",
-  "https://www.donga.com/news/Society/article/all/20261222/135249199/1",
-  "https://news.mtn.co.kr/article/2026122217290516450",
-  "http://www.srtimes.kr/news/articleView.html?idxno=221097",
-  "https://www.seoultimes.news/news/article.html?no=2000103890",
-  "https://www.hinews.co.kr/view.php?ud=202612221756397421cd8b879b3c_48",
-  "https://www.ajunews.com/view/20261222173338488",
-  "https://news.bizwatch.co.kr/article/industry/2026/12/22/0034",
-  "https://zdnet.co.kr/view/?no=20261222174356",
-  "https://www.sisajournal.com/news/articleView.html?idxno=398439",
   "https://www.hankyung.com/article/2026122262301",
   "https://www.thepublic.kr/news/articleView.html?idxno=332757",
   "https://www.newsis.com/view/NISX20261222_0003920005",
@@ -2999,19 +2989,19 @@
   "http://www.inews24.com/view/9993175",
   "https://newstapa.org/article/ZiLvz",
   "https://www.mk.co.kr/article/12245366",
-  "https://www.ppss.kr/news/articleView.html?idxno=329058"
+  "https://www.ppss.kr/news/articleView.html?idxno=329058",
+  "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308511",
+  "https://www.korea.kr/news/policyNewsView.do?newsId=148978957&call_from=naver_news",
+  "https://www.dt.co.kr/article/12103070",
+  "https://www.etoday.co.kr/news/view/2666514",
+  "https://www.dailian.co.kr/news/view/1733399/?sc=Naver",
+  "https://www.lawissue.co.kr/view.php?ud=202612291715292094b50722e900_12",
+  "https://www.kukinews.com/article/view/kuk202612290195?mtm_campaign=naver",
+  "https://www.kbmaeil.com/article/20261229500747",
+  "https://www.dizzotv.com/site/data/html_dir/2026/12/29/2026122980121.html",
+  "https://www.ajunews.com/view/20261229081911396"
  ],
  "seen_titles": [
-  "한화오션,FLNG도면유출의혹에\"자료받은사실없어\"",
-  "수술상담환자신체몰래찍은강남여성의원의사…경찰강제수사착...",
-  "중수청,한화오션압수수색...삼성重직원기술유출혐의",
-  "HD현대중,페루에잠수함첫수출'눈앞'…한화오션위협?",
-  "[이슈]중수청,'삼성중공업기술유출의혹'한화오션압수수색...한화...",
-  "하이트진로계열사돈250억,투자조합거쳐박태영사장회사M&A로",
-  "공소청,'노태우비자금은닉'중수청이첩…노소영증인신문계속",
-  "FLNG기술유출의혹압수수색에한화오션측'부인'",
-  "한화오션,'바다위LNG공장'재도전길목서압수수색…삼성重도면유...",
-  "'노태우비자금은닉의혹'수사,중수청으로…노재헌대면조사불발",
   "중수청기술유출1호사건,한화오션본사압수수색",
   "점주들은173억소송,대주주는매각협상…약손명가의씁쓸한두얼굴",
   "진료중환자불법촬영…경찰,강남여성의원압수수색",
@@ -6001,7 +5991,17 @@
   "[거버넌스모니터]롯데지주밖규제대상1곳→10곳…'신동주·최강용...",
   "‘검찰범죄’특검이밝혀야할50가지의혹⑳(종결편)조작기소의혹,...",
   "경찰,원주시청압수수색…개인정보유출수사",
-  "세무사시험AI부정행위수석합격자…경찰,여자친구도압수수색"
+  "세무사시험AI부정행위수석합격자…경찰,여자친구도압수수색",
+  "뚜레쥬르교환권냈더니,\"추가금내세요\"···CJ푸드빌'꼼수'논란",
+  "담합조사개시후1순위로자진신고해도과징금25%내야",
+  "[사설]AI가가격정하고상품추천…신종불공정거래선제차단해야",
+  "OK저축은행,연말에도계열사에부실채권매각⋯공정위심의촉각",
+  "가맹점주단체등록제환영한점주들…“재협의제한은개선해야”",
+  "서울공소청,'조석래사망의혹'영장심의위시작",
+  "경찰,원주시청압수수색나서…시민개인정보1900여건유출관련",
+  "2보=경북경찰청,영덕군청산림과압수수색…",
+  "LG유플러스해킹은폐의혹수사1년...경찰은최종법리검토",
+  "[전문가기고]대법원판결의무게"
  ],
  "recent_sigs": [
   [
@@ -6017,7 +6017,7 @@
    "삼성전자 SK하이닉스 초호황 반도체"
   ]
  ],
- "last_run": "2026-12-29T18:01:19.469151+09:00",
+ "last_run": "2026-12-29T18:11:03.667093+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
