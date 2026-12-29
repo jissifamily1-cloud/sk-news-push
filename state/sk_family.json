@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://news.tvchosun.com/site/data/html_dir/2026/12/11/2026121190208.html",
-  "https://www.m-economynews.com/news/article.html?no=74313",
   "https://www.newspim.com/news/view/20261211000870",
   "https://www.newsis.com/view/NISX20261211_0003905730",
   "https://www.newspim.com/news/view/20261211000862",
@@ -2999,11 +2997,11 @@
   "https://www.gpkorea.com/news/articleView.html?idxno=150057",
   "https://www.newsworks.co.kr/news/articleView.html?idxno=908381",
   "https://www.jnilbo.com/news/articleView.html?idxno=90000100093",
-  "https://www.news2day.co.kr/article/20261229500055"
+  "https://www.news2day.co.kr/article/20261229500055",
+  "http://www.weeklytoday.com/news/articleView.html?idxno=807133",
+  "https://www.press9.kr/news/articleView.html?idxno=91152"
  ],
  "seen_titles": [
-  "한국은행-대한상의공동세미나'AI시대,지속가능한성장을위한과제...",
-  "신현송한국은행총재와대담하는최태원회장",
   "특별대담하는신현송한국은행총재와최태원대한상의회장",
   "공동세미나에서신현송총재와대담하는최태원회장",
   "세미나에서만난최태원-신현송-김정관",
@@ -6001,7 +5999,9 @@
   "\"일냈다\"김아랑도놀랐다…'스피드퀸',최강자들사이대이변",
   "[신년사]최태원대한상의회장",
   "최태원,대한상의회장직마무리앞두고새해구상…SK'AI인프라'승부...",
-  "[신년사]최태원대한상의회장“AI시대경쟁력은사람”"
+  "[신년사]최태원대한상의회장“AI시대경쟁력은사람”",
+  "[위클리오늘]이해진,양띠주식부자1위…정몽윤·신동빈제쳤다",
+  "이재용,직장인이존경하는리더1위…2년연속과반지지"
  ],
  "recent_sigs": [
   [
@@ -6047,9 +6047,17 @@
   [
    "2026-12-29T09:30:21.992556+09:00",
    "AI 회장 시대 대한상의 사람 경쟁력은"
+  ],
+  [
+   "2026-12-29T09:40:19.859939+09:00",
+   "신동빈 이해진 1위 정몽윤 양띠 주식 제쳤다 부자"
+  ],
+  [
+   "2026-12-29T09:40:19.859939+09:00",
+   "이재용 존경하는 지지 2년 리더 1위 과반 직장인이 연속"
   ]
  ],
- "last_run": "2026-12-29T09:30:34.167207+09:00",
+ "last_run": "2026-12-29T09:40:35.586126+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
