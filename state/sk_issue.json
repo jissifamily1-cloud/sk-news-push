@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.fntimes.com/html/view.php?ud=202612221702485115fa6b69a559_18",
-  "https://www.edaily.co.kr/News/Read?newsId=05146326645681144&mediaCodeNo=257",
-  "https://theviewers.co.kr/View.aspx?No=4370372",
-  "https://www.businesspost.co.kr/BP?command=article_view&num=455104",
-  "https://www.sedaily.com/article/20129893",
-  "https://www.g-enews.com/view.php?ud=20261222170208260824debea800_1",
   "http://www.finomy.com/news/articleView.html?idxno=270764",
   "https://www.donga.com/news/Society/article/all/20261222/135249199/1",
   "https://news.mtn.co.kr/article/2026122217290516450",
@@ -2999,15 +2993,15 @@
   "https://www.hankyung.com/article/2026122992621",
   "https://www.news1.kr/society/court-prosecution/6402148",
   "https://www.mk.co.kr/article/12245339",
-  "https://www.yna.co.kr/view/AKR20261229161900004?input=1195m"
+  "https://www.yna.co.kr/view/AKR20261229161900004?input=1195m",
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612290078&t=NN",
+  "https://futurechosun.com/?p=171152",
+  "http://www.inews24.com/view/9993175",
+  "https://newstapa.org/article/ZiLvz",
+  "https://www.mk.co.kr/article/12245366",
+  "https://www.ppss.kr/news/articleView.html?idxno=329058"
  ],
  "seen_titles": [
-  "중수청'1호기술유출'수사…한화오션“FLNG자료받은사실없다”",
-  "[마켓인]펄프적자·담합과징금겹쳐…무림페이퍼,A급서‘BBB+’로강...",
-  "[N-제약Bio]보령,2026공정위CP평가‘AA등급’획득外",
-  "공정위·금융위·국세청·금감원,불법사금융·부당대출불법행위공동...",
-  "삼성重FLNG기술유출의혹…한화오션“자료받은적없다”",
-  "한화오션“삼성중공업FLNG기술자료받은사실없어”",
   "한화오션,FLNG도면유출의혹에\"자료받은사실없어\"",
   "수술상담환자신체몰래찍은강남여성의원의사…경찰강제수사착...",
   "중수청,한화오션압수수색...삼성重직원기술유출혐의",
@@ -6001,7 +5995,13 @@
   "조석래담당의'과실치사→살인'…검찰자문의감정결과로변경됐다",
   "'효성조석래회장사망의혹'영장심의위약4시간만에종료",
   "'조석래사망의혹'수사분수령…경찰영장불청구적절성심의",
-  "공소청,'회삿돈으로경영권방어'고려아연의혹금명간결론"
+  "공소청,'회삿돈으로경영권방어'고려아연의혹금명간결론",
+  "가맹점주협상권강화한다더니…결렬이후대책은빠졌다",
+  "[더나은미래경제브리핑]대기업총수지주사지분1년새4%올라,체제...",
+  "[거버넌스모니터]롯데지주밖규제대상1곳→10곳…'신동주·최강용...",
+  "‘검찰범죄’특검이밝혀야할50가지의혹⑳(종결편)조작기소의혹,...",
+  "경찰,원주시청압수수색…개인정보유출수사",
+  "세무사시험AI부정행위수석합격자…경찰,여자친구도압수수색"
  ],
  "recent_sigs": [
   [
@@ -6017,7 +6017,7 @@
    "삼성전자 SK하이닉스 초호황 반도체"
   ]
  ],
- "last_run": "2026-12-29T17:51:22.879570+09:00",
+ "last_run": "2026-12-29T18:01:19.469151+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
