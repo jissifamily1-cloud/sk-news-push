@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.gukjenews.com/news/articleView.html?idxno=3779638",
-  "https://www.dailian.co.kr/news/view/1726488/?sc=Naver",
-  "https://www.sedaily.com/article/20125785",
   "https://www.dailian.co.kr/news/view/1726472/?sc=Naver",
   "http://www.sisanews24.co.kr/20124",
   "https://www.newsworker.co.kr/news/articleView.html?idxno=519309",
@@ -2999,12 +2996,12 @@
   "https://www.fnnews.com/news/202612291555462097",
   "http://www.whitepaper.co.kr/news/articleView.html?idxno=270163",
   "https://www.metroseoul.co.kr/article/20261229500756",
-  "https://news.dealsitetv.com/articles/180622"
+  "https://news.dealsitetv.com/articles/180622",
+  "https://www.sportsseoul.com/news/read/1659441",
+  "https://www.wikitree.co.kr/articles/1187415",
+  "https://biz.chosun.com/topics/law_firm/2026/11/27/H6KKZGFQT5HMDPRF6RMM54GC4I/"
  ],
  "seen_titles": [
-  "'최태원의질문…'16일출간,AI시대한국경제방향제시",
-  "신현송,최태원금리질문에\"정책재량확보했다\"",
-  "최태원\"AI수요무궁무진,메모리견조\"…신현송\"집무실에호미\"",
   "최태원,반도체호황에재원활용묻자신현송\"우선순위선택해야\"",
   "신현송\"집무실에호미갖다놔\"…최태원\"메모리반도체수요지속\"",
   "충남도의회,의정활동기반마련논의…지방의회제도적한계진단",
@@ -6001,7 +5998,10 @@
   "한경국립대생에토익·IT자격증응시료깎아준다",
   "최태원대한상의회장\"AI시대핵심은사람···수출성과인재에투자...",
   "재계총수들새해신사업구상집중…이재용·최태원,AI전략가다듬기",
-  "[뉴스TOP5]삼성전자·NH농협은행·최태원·신창재"
+  "[뉴스TOP5]삼성전자·NH농협은행·최태원·신창재",
+  "최태원,정부·국회에규제개선주문…“기업커질수록규제늘어선안...",
+  "'허리통증'이유로불출석한노소영…응답자과반은믿지않았다",
+  "[법조인사이드]회사돈으로회원권사아내와골프‘무죄?’…오너..."
  ],
  "recent_sigs": [
   [
@@ -6079,9 +6079,13 @@
   [
    "2026-12-29T16:23:04.244454+09:00",
    "신창재 삼성전자 NH농협은행"
+  ],
+  [
+   "2026-12-29T16:30:24.688487+09:00",
+   "과반은 불출석한 허리통증 이유로 응답자 믿지 않았다"
   ]
  ],
- "last_run": "2026-12-29T16:23:15.781797+09:00",
+ "last_run": "2026-12-29T16:30:38.052273+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
