@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://medicalworldnews.co.kr/news/view.php?idx=1510979143",
-  "https://www.etnews.com/20261222000484",
   "https://www.kmib.co.kr/article/20261222501926",
   "https://www.g-enews.com/view.php?ud=20261222190728797112616b072_1",
   "http://www.newstomato.com/ReadNews.aspx?no=1325134&inflow=N",
@@ -2999,11 +2997,11 @@
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751007",
   "http://www.yonhapnewstv.co.kr/news/MYH20261229194317Au7",
   "https://imnews.imbc.com/news/2026/society/article/10003994_36918.html",
-  "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238944"
+  "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238944",
+  "https://www.yna.co.kr/view/AKR20261229109951004?input=1195m",
+  "http://www.yonhapnewstv.co.kr/news/MYH20261229201038TyH"
  ],
  "seen_titles": [
-  "특사경저지진료실·지역정치권으로확산…서울시의사회,경찰‘일률...",
-  "공정위,다우·CJ컨소시엄중앙일보인수승인",
   "[단독]‘기술탈취혐의’한화솔루션압수수색…김동관피의자적시",
   "한화오션압수수색…중수청,삼성중공업핵심기술유출시도의혹수사",
   "한화오션,중수청압색에“해당직원입사한적없어”",
@@ -6001,7 +5999,9 @@
   "원주시청압수수색…개인정보유출수사",
   "[이슈5]'조석래사망의혹'증폭…영장심의위,수사확대분수령外",
   "'조석래사망의혹'세번째영장심의위도'불청구적정'결론",
-  "[사건추적]효성조석래사망경위재수사…영장심의결과'비공개'"
+  "[사건추적]효성조석래사망경위재수사…영장심의결과'비공개'",
+  "'조석래사망의혹'영장심의위\"압수영장청구부적정\"판단(종합)",
+  "이번엔미국대입서AI커닝…유학원장등30명덜미"
  ],
  "recent_sigs": [
   [
@@ -6013,7 +6013,7 @@
    "삼성전자 SK하이닉스 초호황 반도체"
   ]
  ],
- "last_run": "2026-12-29T20:11:22.978376+09:00",
+ "last_run": "2026-12-29T20:21:05.193685+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
