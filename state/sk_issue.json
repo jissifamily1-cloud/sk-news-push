@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.mk.co.kr/article/12240466",
-  "https://www.dailian.co.kr/news/view/1729098/?sc=Naver",
-  "https://www.socialvalue.kr/news/view/1065588397964444",
   "https://www.socialvalue.kr/news/view/1065577123939508",
   "https://www.safetimes.co.kr/news/articleView.html?idxno=248836",
   "https://dealsite.co.kr/articles/175060",
@@ -2999,12 +2996,12 @@
   "https://www.bloter.net/news/articleView.html?idxno=682615",
   "https://www.businesspost.co.kr/BP?command=article_view&num=455565",
   "https://www.fnnews.com/news/202612300650010473",
-  "https://weekly.hankooki.com/news/articleView.html?idxno=7200426"
+  "https://weekly.hankooki.com/news/articleView.html?idxno=7200426",
+  "http://www.legaltimes.co.kr/news/articleView.html?idxno=97541",
+  "https://www.newsian.co.kr/news/articleView.html?idxno=104111",
+  "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238981"
  ],
  "seen_titles": [
-  "경쟁법인사이트를마치며[이창훈변호사의경쟁법인사이트]",
-  "[격변2026]마트는생존걱정,면세점은임차료부담…벼랑끝내몰린...",
-  "[2026유통결산㊦]K-라면날고백화점4조시대열고…격변하는유통시...",
   "[2026유통결산㊤]개인정보유출부터담합까지…논란으로얼룩진유통...",
   "[오늘의주요일정·23일]한성숙총리제2차공공기관지방이전계획발...",
   "[무신사대올리브영][무신사]뷰티안착'산넘어산'…소싱·수익성·...",
@@ -6001,7 +5998,10 @@
   "[데스크시각]쿠팡은왜법원으로갔을까",
   "[WhoIs?]이현준쌍용C&E대표집행임원사장",
   "'2시간만에2.2억'벌었다던유명주식강사...알고보니8년간주가조...",
-  "[아듀!2026]에너지업계한파...침체중인'석화·정유'·보릿고개뚫은..."
+  "[아듀!2026]에너지업계한파...침체중인'석화·정유'·보릿고개뚫은...",
+  "[Special]2026제약·의료,헬스케어분야리그테이블",
+  "[2026유통업계10대뉴스上]무너진소비자신뢰…정보유출·담합·불...",
+  "'조석래사망의혹'3번째영장심의위도\"영장청구부적정\"…추가수사..."
  ],
  "recent_sigs": [
   [
@@ -6009,7 +6009,7 @@
    "정유 중인 침체 한파 석화 보릿고개 뚫은 에너지업계"
   ]
  ],
- "last_run": "2026-12-30T07:31:10.710725+09:00",
+ "last_run": "2026-12-30T07:41:04.905154+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
