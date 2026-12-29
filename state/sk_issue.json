@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "http://www.yonhapnewstv.co.kr/news/AKR20261222113629twQ",
-  "https://www.news1.kr/economy/trend/6394603",
-  "https://www.tfmedia.co.kr/news/article.html?no=209996",
-  "https://biz.sbs.co.kr/article_hub/20000354364?division=NAVER",
-  "https://www.intn.co.kr/news/articleView.html?idxno=3001169",
   "https://www.news1.kr/society/court-prosecution/6395057",
   "https://biz.heraldcorp.com/article/10977174",
   "https://www.safetimes.co.kr/news/articleView.html?idxno=248850",
@@ -2999,14 +2994,14 @@
   "https://www.jemin.com/news/articleView.html?idxno=855948",
   "https://www.seoul.co.kr/news/society/law/2026/12/29/20261229500038?wlog_tag3=naver",
   "https://weekly.hankooki.com/news/articleView.html?idxno=7200958",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750580"
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750580",
+  "https://www.newsis.com/view/NISX20261229_0003927209",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750604",
+  "https://www.sedaily.com/article/20131988",
+  "https://view.asiae.co.kr/article/2026122910091567910",
+  "https://www.bloter.net/news/articleView.html?idxno=682612"
  ],
  "seen_titles": [
-  "서울중수청,한화오션거제본사압수수색…전직장기술유출의혹",
-  "계약서없이광고시안부터제작…대홍기획등광고대행사5곳제재",
-  "가족명의로재산빼돌리고돈없다배짱…고액상습체납자일가,줄줄이...",
-  "[속보]중수청,한화오션서울중구사무실도압수수색",
-  "국세청,고액·상습체납자백태공개…은닉재산끝까지추적",
   "서울중수청,한화오션거제본사압수수색…전직장기술유출혐의",
   "중수청,‘영업비밀유출’한화오션압수수색…부정경쟁방지법위반혐...",
   "중수청'직원기술유출'혐의한화오션거제본사압수수색",
@@ -6001,10 +5996,20 @@
   "가상자산과태료840억…FIU제재사례100건중85%쏠려",
   "‘베스트셀러’주식강사,94억대주가조작혐의로재판행",
   "효성조석래회장사인,담당의과실치사에서'살인'으로바뀌어",
-  "[단독]경찰,‘세무사수석’여자친구압수수색…부정행위공범수사"
+  "[단독]경찰,‘세무사수석’여자친구압수수색…부정행위공범수사",
+  "'여의도저승사자'13년만에수사종료…서울남부공소청,기소전담",
+  "조석래담당주치의,과실치사에서‘살인혐의’로…검찰자문의감정...",
+  "故조석래담당의혐의‘살인’으로…檢자문위감정결과반영",
+  "\"2시간만에2억\"베스트셀러쓴'주식고수',알고보니94억챙긴주가...",
+  "[거버넌스리포트]SK,보폭넓힌총수일가…무게추는투자·R&D"
  ],
- "recent_sigs": [],
- "last_run": "2026-12-29T10:31:08.487998+09:00",
+ "recent_sigs": [
+  [
+   "2026-12-29T10:41:10.854720+09:00",
+   "넓힌 총수일가 투자 보폭 무게추는"
+  ]
+ ],
+ "last_run": "2026-12-29T10:41:17.613839+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
