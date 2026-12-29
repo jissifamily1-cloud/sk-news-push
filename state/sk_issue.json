@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.yna.co.kr/view/AKR20261222181000063?input=1195m",
-  "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261223.22008007561",
-  "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261223.22006007563",
-  "https://www.k-health.com/news/articleView.html?idxno=103042",
   "https://kjmbc.co.kr/NewsArticle/1551489",
   "https://news.jtbc.co.kr/article/NB12334302?influxDiv=NAVER",
   "https://www.hani.co.kr/arti/society/society_general/1293242.html",
@@ -2999,13 +2995,13 @@
   "https://www.m-i.kr/news/articleView.html?idxno=2036512",
   "http://www.4th.kr/news/articleView.html?idxno=2125174",
   "https://www.news1.kr/society/court-prosecution/6402291",
-  "https://news.hidoc.co.kr/news/articleView.html?idxno=72007"
+  "https://news.hidoc.co.kr/news/articleView.html?idxno=72007",
+  "https://mpmbc.co.kr/NewsArticle/1552463",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915171&plink=ORI&cooper=NAVER",
+  "https://www.fnnews.com/news/202612292101320559",
+  "https://www.kukinews.com/article/view/kuk202612290213?mtm_campaign=naver"
  ],
  "seen_titles": [
-  "경찰,'중소기업기술탈취의혹'한화솔루션압수수색",
-  "중수청,기술유출의혹한화오션압색",
-  "불법도박사이트29개,1조9000억규모운영…총책등37명대거구속",
-  "산후조리원가격비교쉬워진다…불공정행위대응도강화",
   "중수청,해경간부강제수사…정치권관여의혹수사는?",
   "[단독]취재가시작되자…경찰,'몰래소송'사건전면재수사",
   "중수청에사건통지시점‘입건전조사’로앞당긴다…중수청·경찰·...",
@@ -6001,7 +5997,11 @@
   "조석래사망의혹추가압수수색또제동…세번째심의도불청구적정",
   "조석래타살의혹수사제동…영장심의위\"압색영장불청구적정\"",
   "'효성조석래사망의혹'영장심의위,영장청구'부적정'판단(종합)",
-  "바닥만닦으면끝?새해청소때점검할곳5"
+  "바닥만닦으면끝?새해청소때점검할곳5",
+  "참사2주기국가는무엇을했나..등돌린유가족",
+  "'필기합격률6.5%'시험서걸렸는데…아내충격의정체",
+  "故조석래회장사망의혹...영장심의위세번째'영장청구부적정'판...",
+  "‘故조석래사망의혹’…영장심의위“추가압수수색영장불청구는적..."
  ],
  "recent_sigs": [
   [
@@ -6013,7 +6013,7 @@
    "삼성전자 SK하이닉스 초호황 반도체"
   ]
  ],
- "last_run": "2026-12-29T21:01:40.419418+09:00",
+ "last_run": "2026-12-29T21:11:11.053401+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
