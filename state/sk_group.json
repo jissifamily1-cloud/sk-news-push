@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.mk.co.kr/article/12243914",
-  "https://biz.newdaily.co.kr/site/data/html/2026/12/28/2026122850062.html",
-  "https://www.newsworks.co.kr/news/articleView.html?idxno=908199",
-  "https://www.joongangenews.com/news/articleView.html?idxno=573693",
-  "https://www.newspim.com/news/view/20261228000167",
-  "https://www.viva100.com/article/20261228500212",
-  "https://www.lcnews.co.kr/news/articleView.html?idxno=213694",
-  "https://www.seoulfn.com/news/articleView.html?idxno=646943",
   "https://www.greened.kr/news/articleView.html?idxno=358711",
   "https://www.seoultimes.news/news/article.html?no=2000104054",
   "https://www.ddaily.co.kr/page/view/2026122809242626268",
@@ -2999,17 +2991,17 @@
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518994",
   "https://www.cbci.co.kr/news/articleView.html?idxno=639956",
   "https://www.ebn.co.kr/news/articleView.html?idxno=1735409",
-  "https://www.kmib.co.kr/article/20261230500102"
+  "https://www.kmib.co.kr/article/20261230500102",
+  "https://www.slist.kr/news/articleView.html?idxno=793467",
+  "https://www.dailyt.co.kr/article/view/dlt202612290015",
+  "https://www.dailyt.co.kr/article/view/dlt202612290014",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519001",
+  "https://www.enetnews.co.kr/news/articleView.html?idxno=57927",
+  "https://www.moneystorm.kr/news/articleView.html?idxno=10181",
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300006&t=NN",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518996"
  ],
  "seen_titles": [
-  "‘초유의대법원장탄핵’청년총궐기[202610대뉴스]",
-  "하나증권\"SK하이닉스,업황둔화우려이미주가에반영…목표가280만...",
-  "코스피소폭하락출발…외국인·기관,장초반3500억순매도",
-  "'미중반도체규제불안'코스피5100선약세…삼전닉스1~2%↓",
-  "[통신풍향계]KT'기업용앱슬라이싱도입'·LG유플러스'부산방문인구...",
-  "[개장시황]트럼프'서명않되거부권안쓴다'에반도체투심위축",
-  "[개장시황]외국인·기관'팔자'에코스피1.4%↓…코스닥도약세",
-  "삼성운용,KODEX200커버드콜액티브12월분배율2.44%기록",
   "[개장시황]코스피,'미반도체규제번복'에1.40%하락출발",
   "美반도체법발효수순···코스피1%대하락출발",
   "코스피,美대중반도체수출통제우려에약세…5200선하회",
@@ -6001,7 +5993,15 @@
   "국채금리급등에AI주흔들…삼성전자·SK하이닉스향방은?",
   "삼성SDI두자릿수상승…전고체배터리주일제히올라,LG에너지솔루션...",
   "美기술주약세부담…코스피폐장일5200선사수관건",
-  "[속보]마이크론4.5%급락…미뉴욕증시일제히파란불"
+  "[속보]마이크론4.5%급락…미뉴욕증시일제히파란불",
+  "[뉴욕증시]美국채금리상승·기술주약세…나스닥0.6%↓",
+  "‘모두의AI’오답개선착수…내년2500억원지원,신뢰성시험대",
+  "AI거품론에흔들리는증시…한국반도체최대실적에도불안",
+  "LG에너지솔루션12월브랜드평판1위…삼성SDI·에코프로비엠추격",
+  "[브랜드평판]LG에너지솔루션,전기제품상장기업12월1위...삼성SDI,에...",
+  "[글로벌마켓뷰]美국채금리5%대·AI투자우려에뉴욕증시이틀째하락...",
+  "구글해킹·국채금리부담에뉴욕증시이틀째하락-[글로벌마감시황]",
+  "마이크론7일연속추락…삼성전자·SK하이닉스에중국발'경고등'"
  ],
  "recent_sigs": [
   [
@@ -6147,9 +6147,17 @@
   [
    "2026-12-30T06:41:35.832063+09:00",
    "뉴욕증시 급락 파란불 마이크론 일제히"
+  ],
+  [
+   "2026-12-30T06:51:32.504673+09:00",
+   "국채금리 부담에 뉴욕증시 구글 이틀째 하락 해킹"
+  ],
+  [
+   "2026-12-30T06:51:32.504673+09:00",
+   "연속 SK하이닉스에 삼성전자 경고등 추락 마이크론 중국발 7일"
   ]
  ],
- "last_run": "2026-12-30T06:41:49.640546+09:00",
+ "last_run": "2026-12-30T06:51:40.629837+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
