@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.yna.co.kr/view/AKR20261229048200017?input=1195m",
-  "https://www.munhwa.com/article/11641903",
-  "https://www.kfenews.co.kr/news/articleView.html?idxno=670804",
-  "https://www.forbeskorea.co.kr/news/articleView.html?idxno=403157",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518647",
-  "http://www.4th.kr/news/articleView.html?idxno=2125096",
-  "https://weekly.hankooki.com/news/articleView.html?idxno=7200943",
-  "https://biz.heraldcorp.com/article/10982480",
-  "https://www.etoday.co.kr/news/view/2666216",
-  "https://www.etoday.co.kr/news/view/2666207",
-  "https://www.jemin.com/news/articleView.html?idxno=855942",
   "https://www.sedaily.com/article/20131951",
   "https://www.news1.kr/finance/general-stock/6401051",
   "https://www.inthenews.co.kr/news/article.html?no=96484",
@@ -2999,20 +2988,20 @@
   "https://www.dailian.co.kr/news/view/1733969/?sc=Naver",
   "https://www.news1.kr/industry/general-industry/6403519",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519454",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000004529"
+  "https://it.chosun.com/news/articleView.html?idxno=3000000004529",
+  "https://www.geconomy.co.kr/news/article.html?no=327276",
+  "https://www.getnews.co.kr/news/articleView.html?idxno=892553",
+  "http://www.newskr.kr/news/articleView.html?idxno=109432",
+  "https://www.edaily.co.kr/News/Read?newsId=01771206645684096&mediaCodeNo=257",
+  "https://www.fnnews.com/news/202612310717082132",
+  "https://www.polinews.co.kr/news/articleView.html?idxno=751929",
+  "http://www.newsdream.kr/news/articleView.html?idxno=125403",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519460",
+  "https://biz.sbs.co.kr/article_hub/20000356012?division=NAVER",
+  "https://biz.sbs.co.kr/article_hub/20000356013?division=NAVER",
+  "http://www.ferrotimes.com/news/articleView.html?idxno=52375"
  ],
  "seen_titles": [
-  "외국인'삼전닉스'다시산다",
-  "'국산1호'코로나백신스카이코비원,역사속으로…취하완료",
-  "수능위주전형,수능90%·학생부종합평가10%",
-  "[CES프리뷰]삼성·LG,CES로봇전주요계열사출격",
-  "김준구미래컴퍼니대표-아버지의유산,아들의혁신",
-  "원전·플랜트훈풍에몸값뛰는설비주…한텍·디티에스급부상",
-  "美,창신메모리군사기업지정해제…K반도체긴장",
-  "[ESG]KB·흥국證·대신저축銀대표'사람살리는금융'릴레이동참",
-  "SK하이닉스,첫태양광PPA2년만에해지…탑선매각추진여파[비즈3...",
-  "독일까지뚫은테슬라FSD⋯한국도문열수밖에없는이유[찐코노미]",
-  "‘부상병동’정관장,3연승도전⋯LG마레이복귀할까",
   "코스피,배당락부담딛고5,200선터치…SK하이닉스3%대반등",
   "美쿠바공습·배당락에도코스피5200선회복…반발매수세유입[마켓...",
   "NH證\"SK스퀘어목표가228만→130만원…SK하닉주가하락반영\"",
@@ -6001,7 +5990,18 @@
   "내년코스피기대치낮추고금리를지켜보라",
   "D램보다싸고낸드보다빠르게…SK하닉,차세대메모리난제도전",
   "90%가까이오른사이버보안ETF…안랩·지니언스도주시",
-  "마이크론8거래일새18.8%하락…700달러선붕괴"
+  "마이크론8거래일새18.8%하락…700달러선붕괴",
+  "[2026년결산]지이코노미가뽑은국내10대뉴스…수출1조달러시대,...",
+  "뉴욕증시,연준추가금리인상'확실시'ㆍ기술주약세에사흘연속하락",
+  "[오늘의이슈]올해마지막날연간물가확정…반도체中공장장비허...",
+  "\"11월에747만원벌어\"…SK하이닉스용인건설현장근로자,급여'깜짝'",
+  "외국인232조팔고떠난韓증시,반도체독주끝나나...큰손찍은새주...",
+  "[2026제약·바이오10대뉴스]국산비만약·CAR-T첫허가,미국공장...",
+  "[새해다시뛰는중공업]공장더짓고,줄이고…'투자·구조조정ing'",
+  "삼성전자·SK하이닉스만보면놓친다…AI수혜주전력·전자부품으로...",
+  "AI트레이드회복요원…뉴욕증시연일약세지속[마켓브리핑]",
+  "'유종의미'못거둔코스피…코스닥'산타반쪽선물[마켓프리뷰]",
+  "페로타임즈손바닥뉴스12월31일(목)"
  ],
  "recent_sigs": [
   [
@@ -6367,9 +6367,33 @@
   [
    "2026-12-31T07:21:16.591190+09:00",
    "붕괴 마이크론 700달러선 하락 8거래일"
+  ],
+  [
+   "2026-12-31T07:31:25.374350+09:00",
+   "공장 비만약 허가 국산 미국 CAR"
+  ],
+  [
+   "2026-12-31T07:31:25.374350+09:00",
+   "줄이고 공장 구조조정 ing 짓고 투자"
+  ],
+  [
+   "2026-12-31T07:31:25.374350+09:00",
+   "전자부품으로 삼성전자 보면 놓친다 AI 수혜주 SK하이닉스만 전력"
+  ],
+  [
+   "2026-12-31T07:31:25.374350+09:00",
+   "지속 회복 요원 뉴욕증시 AI 연일 트레이드 약세"
+  ],
+  [
+   "2026-12-31T07:31:25.374350+09:00",
+   "코스피 반쪽 선물 거둔 산타 코스닥 유종의"
+  ],
+  [
+   "2026-12-31T07:31:25.374350+09:00",
+   "12월31일 손바닥뉴스 페로타임즈"
   ]
  ],
- "last_run": "2026-12-31T07:21:38.067983+09:00",
+ "last_run": "2026-12-31T07:31:44.077359+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
