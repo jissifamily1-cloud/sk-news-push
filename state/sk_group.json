@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://monthly.chosun.com/news/articleView.html?idxno=72428",
-  "http://www.yonhapnewstv.co.kr/news/MYH20261228142526yzO",
-  "https://www.thefairnews.co.kr/news/articleView.html?idxno=99101",
-  "https://news.jtbc.co.kr/article/NB12335102?influxDiv=NAVER",
-  "https://www.fntimes.com/html/view.php?ud=2026122417002062861b5a221379_18",
-  "https://biz.heraldcorp.com/article/10981764",
-  "https://www.asiaa.co.kr/news/articleView.html?idxno=277841",
-  "https://www.newsis.com/view/NISX20261228_0003925887",
   "https://www.cstimes.com/news/articleView.html?idxno=733524",
   "https://www.donga.com/news/People/article/all/20261224/135264897/2",
   "https://www.dkilbo.com/news/articleView.html?idxno=566077",
@@ -2999,17 +2991,17 @@
   "http://www.newsprime.co.kr/news/article.html?no=761264",
   "https://www.meconomynews.com/news/articleView.html?idxno=205139",
   "http://www.newsprime.co.kr/news/article.html?no=761259",
-  "https://en.yna.co.kr/view/AEN20261230003800320?input=2106m"
+  "https://en.yna.co.kr/view/AEN20261230003800320?input=2106m",
+  "https://www.livebiz.today/news/articleView.html?idxno=208219",
+  "http://www.e2news.com/news/articleView.html?idxno=337639",
+  "https://www.newsworks.co.kr/news/articleView.html?idxno=908579",
+  "https://news-s.kr/view.html?id=L261230114439d38f",
+  "https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050116.html",
+  "https://www.tournews21.com/news/articleView.html?idxno=151386",
+  "https://www.jemin.com/news/articleView.html?idxno=856235",
+  "https://dgmbc.com/NewsArticle/881729"
  ],
  "seen_titles": [
-  "[서학개미레이더]비트코인4만8,283달러…‘무서명’여파에밀렸다",
-  "한국이지속적으로메모리산업에서글로벌우위를선점하려면?",
-  "엔비디아독주흔들…삼성·SK7세대HBM격돌",
-  "기부처선택부터모금까지구성원이주도…SK증권,소아암환아에자투...",
-  "농구코트가28m인데26.5m버저비터라니…보고도믿을수없는베즐리...",
-  "진옥동회장,그룹정보보호강화…'보안전문가'영입두달만에임원...",
-  "브이엠,454억규모반도체제조장비공급계약",
-  "출구전략논의들어간최고가격제...내년해제시점·손실보전정산과...",
   "원익IPS,美의대중국반도체규제변수…'오너2세'이규민부사장경영...",
   "반도체주춤하자로봇주강세…CES앞두고매수세",
   "SK그룹,이웃사랑성금400억…28년째기탁",
@@ -6001,7 +5993,15 @@
   "[2026코스닥결산②]서른살된'한국판나스닥'…성장보다생존이급...",
   "SK온헝가리공장,환경·안전벌금2억포린트...오염지하수등시설...",
   "[2026코스닥결산①]'삼천닥'꿈꾸다600선추락…반토막난성장주의...",
-  "SeoulstockssharplydownlateWed.morningonchiplosses"
+  "SeoulstockssharplydownlateWed.morningonchiplosses",
+  "동부건설,앰코테크놀로지이어SK하이닉스공사수주...올해반도체시...",
+  "LPG가격두달연속동결…2월에도동결에무게",
+  "단일종목레버리지ETF,상장7개월만에순자산급감…상폐가능성은",
+  "‘기후위기·AI시대’첫전력청사진2월확정…탄소중립시간표맞출...",
+  "오픈AI·MS전면에세운JP모건…K바이오,글로벌수주·기술수출경쟁",
+  "이상일의뚝심…\"아직끝나지않았다\"...용인철도망확충다시뛴다",
+  "현대차,연말폐장일상승분반납…31만6,000원거래",
+  "이번겨울가장뜨거운한국가스공사···2026마지막승부,울산에서..."
  ],
  "recent_sigs": [
   [
@@ -7095,9 +7095,33 @@
   [
    "2026-12-30T11:41:56.072518+09:00",
    "losses chip late on down Wed morning Seoul stocks sharply"
+  ],
+  [
+   "2026-12-30T11:51:33.990666+09:00",
+   "순자산 단일종목 7개월 상장 급감 레버리지 상폐 만에 가능성은 ETF"
+  ],
+  [
+   "2026-12-30T11:51:33.990666+09:00",
+   "시대 확정 시간표 기후위기 AI 맞출 전력 2월 청사진 탄소중립"
+  ],
+  [
+   "2026-12-30T11:51:33.990666+09:00",
+   "수주 JP모건 오픈AI 세운 경쟁 글로벌 기술수출 전면에 K바이오 MS"
+  ],
+  [
+   "2026-12-30T11:51:33.990666+09:00",
+   "아직 확충 다시 않았다 이상일의 뛴다 끝나지 뚝심 철도망 용인"
+  ],
+  [
+   "2026-12-30T11:51:33.990666+09:00",
+   "현대차 000원 반납 거래 상승분 31만 폐장일 연말"
+  ],
+  [
+   "2026-12-30T11:51:33.990666+09:00",
+   "승부 가장 겨울 울산에서 뜨거운 한국가스공사 마지막"
   ]
  ],
- "last_run": "2026-12-30T11:42:15.148998+09:00",
+ "last_run": "2026-12-30T11:51:54.505992+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
