@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.etoday.co.kr/news/view/2664352",
-  "https://www.fnnews.com/news/202612230917005861",
-  "https://www.newdaily.co.kr/site/data/html/2026/12/23/2026122350049.html",
-  "https://news.tf.co.kr/read/economy/2404562.htm",
-  "http://www.e-platform.net/news/articleView.html?idxno=108171",
-  "https://www.dailian.co.kr/news/view/1730897/?sc=Naver",
-  "https://www.sejungilbo.com/news/articleView.html?idxno=61705",
-  "https://www.thepublic.kr/news/articleView.html?idxno=332822",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517023",
   "https://www.newspost.kr/news/articleView.html?idxno=228728",
   "https://www.newsworks.co.kr/news/articleView.html?idxno=907773",
   "https://www.ytn.co.kr/_ln/0115_202612230934557966",
@@ -2999,18 +2990,18 @@
   "https://www.newsis.com/view/NISX20261230_0003928669",
   "https://biz.heraldcorp.com/article/10983753",
   "https://www.mk.co.kr/article/12245815",
-  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298585&CMPT_CD=P0010"
+  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298585&CMPT_CD=P0010",
+  "https://www.thepublic.kr/news/articleView.html?idxno=333784",
+  "http://www.newslock.co.kr/news/articleView.html?idxno=143672",
+  "https://www.ajunews.com/view/20261230080931692",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4451854",
+  "https://www.ajunews.com/view/20261230075629641",
+  "https://www.dailian.co.kr/news/view/1733593/?sc=Naver",
+  "https://www.news1.kr/economy/trend/6402415",
+  "https://www.news1.kr/economy/trend/6402480",
+  "https://www.nocutnews.co.kr/news/6628859"
  ],
  "seen_titles": [
-  "네이버,공정거래자율준수평가3년연속AA등급획득",
-  "데이터유니버스,영등포청소년문화의집에‘가습기’나눔...의료취약...",
-  "헌재,오늘'재판소원'첫본안선고…대법원확정판결취소여부주목",
-  "네이버,공정거래자율준수평가3년연속AA…\"플랫폼업계최초\"",
-  "알뜰보다매력적?…200원/ℓ할인유혹주유소조합경찰수사",
-  "감기약이라더니환각목적…향정신성의약품5066정밀수한남녀검거",
-  "서울세관,마약성의약품5066정밀수입한10·20대2명검거",
-  "워싱데이,현대자동차오사카팝업서일본첫선...현지시장진출모색",
-  "네이버,공정거래자율준수평가3년연속AA등급…IT플랫폼최초",
   "[CJ오너경영의이면①]계열사실적꺾여도'간판값'은오른다…지주사...",
   "[IT라운지]크릿벤처스'IT기업에529억투자'·덱스터'신과함께신작...",
   "경찰,'방열제품기술탈취'한화솔루션압수수색",
@@ -6001,7 +5992,16 @@
   "하도급임금따로지급·에너지비연동…23개업종표준계약손질",
   "본사vs.점주닭고기·원두‘공급가갈등’번지나…치킨·커피전문점...",
   "오로지포인트로1.5억원어치‘플렉스’…위스키·게임기쓸어간수상...",
-  "광주중수청,'고향사랑기부금횡령'전남광주시압수수색"
+  "광주중수청,'고향사랑기부금횡령'전남광주시압수수색",
+  "가맹점주5명만모여도단체협상…프랜차이즈본사'줄협의'부담커지...",
+  "[2026은행권10대뉴스]이익의풍년,신뢰의흉년",
+  "하도급대금에에너지비반영…공정위,23개업종표준계약서손질",
+  "대형유통업체판매수수료율하락…중소·대기업격차는확대",
+  "유통업체판매수수료율낮아졌지만…대·중소기업부담격차확대",
+  "기술유용피해최대5배배상청구…공정위표준계약서손질",
+  "대형유통업체수수료율하락…대·중소납품사간격차는확대",
+  "하도급대금부당감액분쟁…원사업자가정당한사유입증해야",
+  "경찰,산불피해목벌목사업의혹관련영덕군청압수수색"
  ],
  "recent_sigs": [
   [
@@ -6009,7 +6009,7 @@
    "정유 중인 침체 한파 석화 보릿고개 뚫은 에너지업계"
   ]
  ],
- "last_run": "2026-12-30T10:01:24.849064+09:00",
+ "last_run": "2026-12-30T10:11:12.648132+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
