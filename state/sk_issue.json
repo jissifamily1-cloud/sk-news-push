@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.kmib.co.kr/article/20261223502008",
-  "http://worknworld.kctu.org/news/articleView.html?idxno=510517",
-  "https://www.news1.kr/politics/assembly/6397171",
-  "https://www.gokorea.kr/news/articleView.html?idxno=890337",
-  "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5237970",
-  "https://www.joongang.co.kr/article/25490314",
-  "https://www.hani.co.kr/arti/opinion/because/1293426.html",
-  "https://www.newsis.com/view/NISX20261223_0003921978",
-  "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000565950",
-  "https://www.thepublic.kr/news/articleView.html?idxno=332994",
   "https://www.newspim.com/news/view/20261223001318",
   "http://www.kwangju.co.kr/article.php?aid=1798023600806646006",
   "https://www.obsnews.co.kr/news/articleView.html?idxno=1548172",
@@ -2999,19 +2989,19 @@
   "https://www.getnews.co.kr/news/articleView.html?idxno=892479",
   "https://imnews.imbc.com/news/2026/econo/article/10004216_36932.html",
   "https://www.yna.co.kr/view/AKR20261230081551002?input=1195m",
-  "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510202"
+  "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510202",
+  "https://www.mydaily.co.kr/page/view/2026123013550280107",
+  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301459308260382",
+  "https://www.newsian.co.kr/news/articleView.html?idxno=104163",
+  "https://news.ifm.kr/news/articleView.html?idxno=488768",
+  "https://www.businesspost.co.kr/BP?command=article_view&num=455616",
+  "https://www.techm.kr/news/articleView.html?idxno=158798",
+  "https://www.dailian.co.kr/news/view/1733832/?sc=Naver",
+  "https://www.seoulfn.com/news/articleView.html?idxno=647275",
+  "http://www.worktoday.co.kr/news/articleView.html?idxno=94658",
+  "https://www.newsis.com/view/NISX20261230_0003929635"
  ],
  "seen_titles": [
-  "헌재,재판소원첫인용…대법원확정판결취소했다",
-  "\"우호는복종이아냐\"…노동시민사회,쿠팡비호하는미국규탄",
-  "범여권,재판소원첫인용에\"사법개혁성과\"\"曺탄핵에도적용해야\"",
-  "대기업집단공시의무위반212건적발…과태료12억3808만원",
-  "대법원판결사상첫취소…헌법재판소,재판소원2건인용",
-  "헌재,대법원판결첫취소…“이대통령사건도재판소원가능”",
-  "조희대탄핵반대하는이들에게되묻는다[왜냐면]",
-  "[단독]공정위,쿠팡'조사방해'제재착수…자료열람막고제출지연혐...",
-  "헌재,대법판결첫취소…4심제현실로",
-  "녹십자백신입찰담합,형사재판은무죄인데과징금은20억원…헌재,대...",
   "[인도증시]브렌트유3%대급락에투자심리회복…사흘만에반등성공",
   "‘탱크데이’·‘가짜광주일보’…교묘해진5·18왜곡",
   "헌재,'재판소원'첫인용…대법판결무효화",
@@ -6001,7 +5991,17 @@
   "\"가맹본부,협의거부하면제재\"...개정가맹사업법31일시행",
   "화장품할인율부풀린업체6곳,과징금15억8천만원",
   "공정위,네이버·두나무합병불허…시장독과점우려(종합)",
-  "폐차중개플랫폼합법화추진,결국피해는소비자에게"
+  "폐차중개플랫폼합법화추진,결국피해는소비자에게",
+  "1년넘게심사받고보완책까지냈는데…네이버·두나무‘15조빅딜’무...",
+  "‘네이버동맹’무산된두나무…“혁신기회·글로벌경쟁력위축”우...",
+  "공정위,유통업계납품업체비용부담공개…신라면세점수수료율50.23...",
+  "공정위,네이버·두나무기업결합불허'파장'…글로벌디지털패권도전...",
+  "네이버\"공정위의두나무와기업결합불허유감,주식교환계약재협의...",
+  "[기자수첩]나무만보고숲은못보는공정위",
+  "법도없는데‘독과점’?…공정위,K코인날개꺾었나",
+  "백화점·면세점수수료내렸지만···중소·대기업부담격차확대",
+  "시흥유통상가횡령의혹?…경찰,지난2일고소인측소환조사",
+  "빗썸전·현직대표,'사택지원금유용의혹'불구속기소"
  ],
  "recent_sigs": [
   [
@@ -6009,7 +6009,7 @@
    "무산 호재 두나무 향방은 네이버 오히려 주가 결합"
   ]
  ],
- "last_run": "2026-12-30T15:31:12.157201+09:00",
+ "last_run": "2026-12-30T15:41:11.439423+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
