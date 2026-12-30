@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.hani.co.kr/arti/economy/marketing/1293787.html",
-  "https://www.lcnews.co.kr/news/articleView.html?idxno=213750",
-  "https://www.mediapen.com/news/view/1147637",
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4451628",
-  "http://www.opinionnews.co.kr/news/articleView.html?idxno=148991",
-  "http://www.finomy.com/news/articleView.html?idxno=271255",
-  "https://www.ddaily.co.kr/page/view/2026122909205217737",
   "https://www.kado.net/news/articleView.html?idxno=2094334",
   "https://www.ddaily.co.kr/page/view/2026122909200004586",
   "https://www.mstoday.co.kr/news/articleView.html?idxno=200909",
@@ -2999,16 +2992,16 @@
   "https://www.businessplus.kr/news/articleView.html?idxno=122372",
   "https://www.yna.co.kr/view/AKR20261230133500007?input=1195m",
   "https://www.ytn.co.kr/_ln/0102_202612310614077682",
-  "https://www.enetnews.co.kr/news/articleView.html?idxno=57977"
+  "https://www.enetnews.co.kr/news/articleView.html?idxno=57977",
+  "http://www.osen.co.kr/article/G1112930322",
+  "https://www.news1.kr/world/international-economy/6403825",
+  "https://it.chosun.com/news/articleView.html?idxno=3000000004440",
+  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098234",
+  "https://www.news2day.co.kr/article/20261231500012",
+  "https://www.fnnews.com/news/202612310619177433",
+  "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291736223040227"
  ],
  "seen_titles": [
-  "성시경,26년째전성기ing…본업도예능도잘나가네",
-  "SK하이닉스,차세대메모리‘HBM4E’8단양산개시",
-  "통신3사,연말연시네트워크관리…SKT는보신각서5GSA실증",
-  "코스피,개인매수세에반등…장중5200선회복",
-  "쿠바공습에도코스피1%대상승…개인순매수전환",
-  "코스피,장초반1.3%올라5200회복...美쿠바타격영향미미",
-  "[종목뷰]SK스퀘어,SK하이닉스주가하락목표가↓···\"반도체우려과...",
   "“美쿠바공습에도반등”…코스피,반도체주강세에5200선넘봐",
   "코스피,장초반1%대상승5200선탈환…코스닥도강세",
   "뉴욕증시,쿠바공습·대중반도체규제여파에일제히하락…나스닥...",
@@ -6001,7 +5994,14 @@
   "[비즈+]동부건설,SK하이닉스용인Y2수주…반도체공사1조원돌파",
   "◇내일의경기(1일)",
   "성큼다가온'AI시대'속...훈풍타고수출1조까지",
-  "[이넷뉴스브랜드평판]포스코인터내셔널,자원개발상장기업12월1위...."
+  "[이넷뉴스브랜드평판]포스코인터내셔널,자원개발상장기업12월1위....",
+  "[2026올해의낭만]\"수많은이들의낭만의근원\"2부에서도떠나지않은...",
+  "美반도체지수1.5%하락…엔비디아2.5%·마이크론2%↓",
+  "휴대전화쓰는것보다비싼일시정지요금",
+  "[규제Watch-2026]'나쁜규제'…자사주의무소각,부작용외면'졸속입법...",
+  "[N2모닝경제브리핑-12월31일]美증시,AI투자불안·긴축우려에3...",
+  "[뉴욕증시]연준추가인상예고속사흘내리하락…엔비디아,2.5%↓",
+  "반도체팹ㆍAIDC건립열풍에…PHC파일전성기맞았다"
  ],
  "recent_sigs": [
   [
@@ -6131,9 +6131,29 @@
   [
    "2026-12-31T06:21:15.162745+09:00",
    "1위 12월 포스코인터내셔널 자원개발 상장기업"
+  ],
+  [
+   "2026-12-31T06:31:19.891907+09:00",
+   "일시정지 요금 것보다 쓰는 비싼 휴대전화"
+  ],
+  [
+   "2026-12-31T06:31:19.891907+09:00",
+   "외면 나쁜규제 졸속입법 자사주 부작용 의무소각"
+  ],
+  [
+   "2026-12-31T06:31:19.891907+09:00",
+   "증시 투자 우려에 AI 불안 긴축"
+  ],
+  [
+   "2026-12-31T06:31:19.891907+09:00",
+   "연준 인상 엔비디아 추가 내리 예고 하락 사흘"
+  ],
+  [
+   "2026-12-31T06:31:19.891907+09:00",
+   "열풍에 맞았다 AIDC 건립 전성기 PHC파일 반도체"
   ]
  ],
- "last_run": "2026-12-31T06:21:32.071202+09:00",
+ "last_run": "2026-12-31T06:31:35.390308+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
