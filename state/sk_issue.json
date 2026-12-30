@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://nownews.seoul.co.kr/news/newsView.php?id=20261222601017&wlog_tag3=naver",
-  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746053",
   "https://www.edaily.co.kr/News/Read?newsId=02735526645681472&mediaCodeNo=257",
   "https://www.ilemonde.com/news/articleView.html?idxno=31271",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517020",
@@ -2999,11 +2997,11 @@
   "https://slownews.kr/171593",
   "https://www.ytn.co.kr/_ln/0103_202612300830420953",
   "https://news.bbsi.co.kr/news/articleView.html?idxno=4127800",
-  "https://news.tf.co.kr/read/national/2406876.htm"
+  "https://news.tf.co.kr/read/national/2406876.htm",
+  "https://www.nbntv.co.kr/news/articleView.html?idxno=4029927",
+  "https://news.jtbc.co.kr/article/NB12335422?influxDiv=NAVER"
  ],
  "seen_titles": [
-  "‘한국장비탈취의혹’대만첫잠수함,1년넘게인도지연…이유는...",
-  "초고층생활숙박시설둘러싼금품로비‘무죄’…배경은?",
   "네이버,IT플랫폼최초공정거래자율준수3년연속AA등급",
   "하나로마트,납품업체에대금미리주고'선지급이자'떼먹다공정위로...",
   "중수청,한화오션압수수색…삼성중공업출신직원기술유출의혹",
@@ -6001,7 +5999,9 @@
   "“가시밭길피하지않겠다”,국무회의에서말하지않은것:슬로우레터...",
   "'보안점수조작'선관위직원들영장실질심사내일로연기",
   "[아침저널]김병주\"김민석총선가점발언?시점아쉬워…탄핵책임은...",
-  "산림사업이권개입·뇌물수수의혹…경찰,영덕군청압수수색"
+  "산림사업이권개입·뇌물수수의혹…경찰,영덕군청압수수색",
+  "[이슈분석]뚜레쥬르,2만9000원케이크가5만8000원…프랜차이즈'고...",
+  "'경희냥이'도잡혔다…부정행위자입학취소처분[소셜픽]"
  ],
  "recent_sigs": [
   [
@@ -6009,7 +6009,7 @@
    "정유 중인 침체 한파 석화 보릿고개 뚫은 에너지업계"
   ]
  ],
- "last_run": "2026-12-30T08:51:05.074409+09:00",
+ "last_run": "2026-12-30T09:01:46.712697+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
