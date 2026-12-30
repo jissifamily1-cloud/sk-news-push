@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.sedaily.com/article/20131705",
-  "https://www.segye.com/newsView/20261228512408?OutUrl=naver",
-  "https://www.imaeil.com/page/view/2026122816051075542",
-  "https://cc.newdaily.co.kr/site/data/html/2026/12/28/2026122850264.html",
-  "https://www.jasm.co.kr/news/view/329324/?sc=Naver",
-  "https://www.stnsports.co.kr/news/articleView.html?idxno=327016",
-  "http://www.dailypop.kr/news/articleView.html?idxno=106278",
   "https://www.ddaily.co.kr/page/view/2026122816075338693",
   "http://www.choicenews.co.kr/news/articleView.html?idxno=174382",
   "https://www.newsway.co.kr/news/view?ud=2026122811374566442",
@@ -2999,16 +2992,16 @@
   "https://www.etoday.co.kr/news/view/2666925",
   "http://www.the-biz.co.kr/news/articleView.html?idxno=734378",
   "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300062&t=NNv",
-  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300086&t=NN"
+  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300086&t=NN",
+  "https://www.newsquest.co.kr/news/articleView.html?idxno=307985",
+  "https://www.joongboo.com/news/articleView.html?idxno=363746581",
+  "https://www.newscj.com/news/articleView.html?idxno=3461974",
+  "https://www.energy-news.co.kr/news/articleView.html?idxno=231029",
+  "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065590339069238",
+  "http://www.seouleconews.com/news/articleView.html?idxno=95960",
+  "https://www.etoday.co.kr/news/view/2666926"
  ],
  "seen_titles": [
-  "프로농구오늘(28일)경기일정…DBVSKT",
-  "1340원문턱서밀린원·달러환율…1.7원오른1335.8원[김혜란의FX]",
-  "염료제조법에서AI반도체까지…대한민국특허300만호시대",
-  "가스공사인기가이정도?1월2일경기4분만에매진",
-  "창업3~7년'성장통'돕는서원대,160억실탄확보",
-  "코스피,外人'사자'에도…3거래일만에5200선무너져",
-  "코치진구성마친NC...외야코디네이터엔'김강민'존재뚜렷",
   "[사회공헌]SK그룹,연말성금400억원기탁…농협중앙회재해복구무이...",
   "“SK하이닉스목표가280만원”…하나證“반도체불황우려선반영”",
   "개인투매,코스피'급락'...현대해상·농심은'껑충'",
@@ -6001,7 +5994,14 @@
   "주식무기한선물거래연초대비134배급증⋯국내기관,24시간결제ㆍ국...",
   "'일장춘몽'9000피…1월에갇힌지수·고점에남겨진개미",
   "'야수의심장'서학개미,'반도체3X'만67조원",
-  "삼전-29%·닉스-37%'이제팔아야하나'했는데…\"반등여력충분\"이유..."
+  "삼전-29%·닉스-37%'이제팔아야하나'했는데…\"반등여력충분\"이유...",
+  "\"공룡탄생안된다\"…공정위,네이버파이낸셜·두나무빅딜'전격불허...",
+  "[사람in]지인구이천대월농협조합장\"12년받은조합원사랑…이젠...",
+  "공정위,네이버·두나무합병불허…시장독과점우려",
+  "SK가스,2027년1월LPG가격'동결'…2개월연속",
+  "동부건설,반도체산업시설수주액1조원돌파…첨단산업시설사업확대",
+  "대졸신입채용기업3%p늘어도…'핀셋채용'규모는0.8%p감소",
+  "'TOP2ㆍTOP3'⋯간판바꾼반도체ETF,투자자관심끌었나"
  ],
  "recent_sigs": [
   [
@@ -7067,9 +7067,13 @@
   [
    "2026-12-30T14:21:33.903468+09:00",
    "삼전 닉스 했는데 반등 여력 팔아야 충분 이유 하나 이제"
+  ],
+  [
+   "2026-12-30T14:31:29.928535+09:00",
+   "TOP3 간판 끌었나 ETF 관심 투자자 바꾼 반도체 TOP2"
   ]
  ],
- "last_run": "2026-12-30T14:22:05.383881+09:00",
+ "last_run": "2026-12-30T14:31:36.444085+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
