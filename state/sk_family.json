@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ngonews.kr/news/articleView.html?idxno=246062",
-  "https://www.newsis.com/view/NISX20261215_0003908865",
-  "https://www.lecturernews.com/news/articleView.html?idxno=215311",
-  "http://www.inews24.com/view/2037325",
   "https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550030.html",
   "https://www.segye.com/newsView/20261215503068?OutUrl=naver",
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=894029",
@@ -2999,13 +2995,13 @@
   "https://www.khan.co.kr/article/202612301805001",
   "https://www.jemin.com/news/articleView.html?idxno=856331",
   "https://www.yna.co.kr/view/AKR20261230167300004?input=1195m",
-  "https://www.newsworker.co.kr/news/articleView.html?idxno=522646"
+  "https://www.newsworker.co.kr/news/articleView.html?idxno=522646",
+  "https://biz.heraldcorp.com/article/10984618",
+  "https://www.electimes.com/news/articleView.html?idxno=376844",
+  "https://www.kbmaeil.com/article/20261230500793",
+  "https://www.edaily.co.kr/News/Read?newsId=05234886645683768&mediaCodeNo=257"
  ],
  "seen_titles": [
-  "닛케이\"SK하이닉스,日미야기현에반도체후공정공장신설계획\"",
-  "[속보]SK하이닉스,일본에첫반도체생산기지추진…수천억엔투자전...",
-  "SK하이닉스,日에반도체공장짓나…닛케이“후공정시설추진”보도",
-  "SK하이닉스,日미야기현에반도체후공정신규공장건설계획...\"내년...",
   "SK하이닉스,日에반도체후공정공장신설추진",
   "SK하이닉스,일본미야기현에반도체후공정공장추진",
   "SK하이닉스,日미야기현반도체후공정팹추진설에\"확정된바없다\"",
@@ -6001,7 +5997,11 @@
   "검사들사건‘직접수사’에서완전히손뗀다…공소청분리후‘90일...",
   "[책마을]60년성장공식의끝…대한민국의다음길은",
   "공소청수사유예기간오늘만료…檢수사권완전히사라져",
-  "전남광주통합특별시의회,'교통망·정주여건혁신'...2027년선제대응"
+  "전남광주통합특별시의회,'교통망·정주여건혁신'...2027년선제대응",
+  "오늘로만료된공소청수사유예기간…檢수사권역사속으로",
+  "국가철도공단'시스템본부'3년만에부활",
+  "상주시인사",
+  "최태원뒤이을경제계맏형은…새해재계간판바뀐다"
  ],
  "recent_sigs": [
   [
@@ -6039,9 +6039,13 @@
   [
    "2026-12-30T18:00:30.209527+09:00",
    "기업 10명 취득 자사주 전문경영인 충청권 상위 5명"
+  ],
+  [
+   "2026-12-30T19:00:39.599448+09:00",
+   "이을 맏형은 바뀐다 새해 경제계 간판 재계"
   ]
  ],
- "last_run": "2026-12-30T18:50:29.823878+09:00",
+ "last_run": "2026-12-30T19:00:52.116098+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
