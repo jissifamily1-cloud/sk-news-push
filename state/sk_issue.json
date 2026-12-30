@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://view.asiae.co.kr/article/2026122309394478503",
-  "https://www.hankookilbo.com/news/article/A2026122211050000804?did=NA",
-  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296251&CMPT_CD=P0010",
-  "https://www.yna.co.kr/view/AKR20261223040300002?input=1195m",
-  "https://view.asiae.co.kr/article/2026122308443305171",
-  "https://www.nocutnews.co.kr/news/6625932",
-  "https://www.asiatime.co.kr/article/20261223500103",
-  "https://www.asiatoday.co.kr/kn/view.php?key=20261223010009519",
   "https://biz.sbs.co.kr/article_hub/20000354578?division=NAVER",
   "https://www.intn.co.kr/news/articleView.html?idxno=3001193",
   "http://www.dailypop.kr/news/articleView.html?idxno=106132",
@@ -2999,17 +2991,17 @@
   "https://www.news1.kr/local/jeonbuk/6402741",
   "https://www.newsis.com/view/NISX20261230_0003928994",
   "https://hbnpress.com/news/view/1065575077841395",
-  "https://kjmbc.co.kr/NewsArticle/1552572"
+  "https://kjmbc.co.kr/NewsArticle/1552572",
+  "https://www.junggi.co.kr/news/articleView.html?idxno=39100",
+  "http://www.the-biz.co.kr/news/articleView.html?idxno=734351",
+  "https://www.moneystorm.kr/news/articleView.html?idxno=10197",
+  "https://www.medigatenews.com/news/612229340",
+  "https://www.hankookilbo.com/news/article/A2026123010010000728?did=NA",
+  "https://www.domin.co.kr/news/articleView.html?idxno=1580336",
+  "https://www.yna.co.kr/view/AKR20261230065500054?input=1195m",
+  "https://news.jtbc.co.kr/article/NB12335460?influxDiv=NAVER"
  ],
  "seen_titles": [
-  "\"SNS서정보공유\"마약류의약품밀수입10·20대덜미",
-  "급수수고,남은물기걱정줄인가습기...공기청정까지한번에",
-  "피해자서명없는조사표가배상의잣대가된다",
-  "증권사맘대로계약해지·마일리지소멸…불공정약관적발",
-  "\"경영정책바뀌면마일리지끝\"…증권·신탁사불공정약관무더기시정...",
-  "공정위,다우·CJ의중앙일보인수승인",
-  "삼성중공업,고부가선박넘어해양·AI로성장축확대",
-  "스마트안경쓰고국가자격시험7차례부정행위…양산경찰,30대전국첫...",
   "흑채서미생물기준치2만배…해외직구화장품무더기적발",
   "공정위,증권사·신탁사불공정약관시정요청",
   "쿠팡와우멤버십,무료배달'갑론을박'…소비자혜택인가불공정거래인...",
@@ -6001,7 +5993,15 @@
   "'인사개입의혹'최경식전남원시장경찰출석",
   "'인사비리의혹'최경식전남원시장,경찰소환조사중",
   "[줌-in]시흥유통상가100억원대횡령의혹?…30여년분쟁,경찰수사...",
-  "광주중수청,광주특별시압수수색..고향사랑기부금횡령혐의"
+  "광주중수청,광주특별시압수수색..고향사랑기부금횡령혐의",
+  "[사모펀드열전⑨]어피니티에쿼티파트너스는어떻게'롯데렌탈불발'...",
+  "점주단체와협의의무화…달라지는프랜차이즈본사·가맹점관계",
+  "[시장추적]광주에첫'래미안'깃발꼽은삼성물산,연말까지현대건설...",
+  "이삭토스트이순채와약침사전조제",
+  "고향사랑기부금15억횡령의혹…광주중수청,전남광주시압수수색",
+  "'인사비리의혹'최경식전남원시장,보완수사로경찰재출석",
+  "광주중수청,고향사랑기금15억횡령사건통합시청압수수색",
+  "'조석래사망의혹'경찰수사또제동…세번째심의도공소청손들어..."
  ],
  "recent_sigs": [
   [
@@ -6009,7 +6009,7 @@
    "정유 중인 침체 한파 석화 보릿고개 뚫은 에너지업계"
   ]
  ],
- "last_run": "2026-12-30T10:21:05.582182+09:00",
+ "last_run": "2026-12-30T10:31:10.865799+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
