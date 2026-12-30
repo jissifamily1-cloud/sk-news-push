@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newsis.com/view/NISX20261215_0003908962",
-  "https://www.fnnews.com/news/202612150857323879",
   "https://www.fnnews.com/news/202612150848017246",
   "https://www.mydaily.co.kr/page/view/2026121509163016090",
   "https://www.pharmnews.com/news/articleView.html?idxno=308940",
@@ -2999,11 +2997,11 @@
   "https://www.edaily.co.kr/News/Read?newsId=05664566645683768&mediaCodeNo=257",
   "https://www.businesspost.co.kr/BP?command=article_view&num=455662",
   "https://www.mk.co.kr/article/12242051",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917072&plink=ORI&cooper=NAVER"
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917072&plink=ORI&cooper=NAVER",
+  "https://www.pointdaily.co.kr/news/articleView.html?idxno=331892",
+  "http://www.yonhapnewstv.co.kr/news/MYH20261230212504PZa"
  ],
  "seen_titles": [
-  "대웅제약,경산세명종합병원에AI모니터링'씽크'공급",
-  "대웅제약,세명종합병원90병상에AI모니터링시스템‘씽크’공급",
   "\"SK하이닉스,日미야기현에반도체후공정공장신설계획\"<닛케이>(종합...",
   "SK하이닉스,日미야기현반도체공장추진설…\"확정된바없다\"",
   "“일본땅밟나”최태원1325조승부수",
@@ -6001,7 +5999,9 @@
   "[미리보는이데일리신문]킹달러VS킹위안…G2통화전쟁격화",
   "[12월31일자]비즈니스포스트아침의주요기사",
   "2030평균인간추적보고서[스페셜리포트]",
-  "폭락장인데\"사라\"매수의견…증권사보고서는대체왜"
+  "폭락장인데\"사라\"매수의견…증권사보고서는대체왜",
+  "김희영충남도의원,행복교육대상수상",
+  "삼성노태문·SK곽노정…경영인자사주1·2위"
  ],
  "recent_sigs": [
   [
@@ -6035,9 +6035,13 @@
   [
    "2026-12-30T21:00:32.456410+09:00",
    "비즈니스포스트 아침의 주요기사"
+  ],
+  [
+   "2026-12-30T21:30:25.139109+09:00",
+   "경영인 곽노정 노태문 자사주 삼성 2위"
   ]
  ],
- "last_run": "2026-12-30T21:20:33.484917+09:00",
+ "last_run": "2026-12-30T21:30:38.046834+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
