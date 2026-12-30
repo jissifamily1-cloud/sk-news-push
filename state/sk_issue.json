@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://biz.sbs.co.kr/article_hub/20000354578?division=NAVER",
-  "https://www.intn.co.kr/news/articleView.html?idxno=3001193",
-  "http://www.dailypop.kr/news/articleView.html?idxno=106132",
   "https://www.edaily.co.kr/News/Read?newsId=03214406645681472&mediaCodeNo=257",
   "https://www.newsis.com/view/NISX20261223_0003920637",
   "https://www.ajunews.com/view/20261223093735456",
@@ -2999,12 +2996,12 @@
   "https://www.hankookilbo.com/news/article/A2026123010010000728?did=NA",
   "https://www.domin.co.kr/news/articleView.html?idxno=1580336",
   "https://www.yna.co.kr/view/AKR20261230065500054?input=1195m",
-  "https://news.jtbc.co.kr/article/NB12335460?influxDiv=NAVER"
+  "https://news.jtbc.co.kr/article/NB12335460?influxDiv=NAVER",
+  "https://www.dailian.co.kr/news/view/1733599/?sc=Naver",
+  "http://www.4th.kr/news/articleView.html?idxno=2125197",
+  "https://www.news1.kr/local/gwangju-jeonnam/6402801"
  ],
  "seen_titles": [
-  "흑채서미생물기준치2만배…해외직구화장품무더기적발",
-  "공정위,증권사·신탁사불공정약관시정요청",
-  "쿠팡와우멤버십,무료배달'갑론을박'…소비자혜택인가불공정거래인...",
   "증권사맘대로계약해지하고금리변경…공정위,불공정약관손본다",
   "모호한사유로계약해지·마일리지종료…금융투자불공정약관시정요...",
   "증권사일방적계약해지·서비스중단제동…공정위시정요청",
@@ -6001,7 +5998,10 @@
   "고향사랑기부금15억횡령의혹…광주중수청,전남광주시압수수색",
   "'인사비리의혹'최경식전남원시장,보완수사로경찰재출석",
   "광주중수청,고향사랑기금15억횡령사건통합시청압수수색",
-  "'조석래사망의혹'경찰수사또제동…세번째심의도공소청손들어..."
+  "'조석래사망의혹'경찰수사또제동…세번째심의도공소청손들어...",
+  "[격변2026]의대증원·특사경·비대면진료…숨가빴던2026년의료계",
+  "12대1기소권고외면한공소청…MBK김병주불기소논란증폭",
+  "광주중수청,전남광주시압수수색…고향사랑기부금횡령의혹"
  ],
  "recent_sigs": [
   [
@@ -6009,7 +6009,7 @@
    "정유 중인 침체 한파 석화 보릿고개 뚫은 에너지업계"
   ]
  ],
- "last_run": "2026-12-30T10:31:10.865799+09:00",
+ "last_run": "2026-12-30T10:41:18.454157+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
