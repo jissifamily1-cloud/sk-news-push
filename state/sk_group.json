@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ajunews.com/view/20261229095315799",
-  "https://www.ntoday.co.kr/news/articleView.html?idxno=132020",
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4451639",
-  "https://www.newspim.com/news/view/20261229000226",
-  "https://www.smartbizn.com/news/articleView.html?idxno=163705",
-  "https://www.tennis.co.kr/news/articleView.html?idxno=54581",
   "http://www.4th.kr/news/articleView.html?idxno=2125099",
   "https://www.financialpost.co.kr/news/articleView.html?idxno=309216",
   "http://www.finomy.com/news/articleView.html?idxno=271262",
@@ -2999,15 +2993,15 @@
   "https://www.financialpost.co.kr/news/articleView.html?idxno=309684",
   "https://www.kbmaeil.com/article/20261231500037",
   "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612282236505840103194",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=309682"
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=309682",
+  "https://m.sports.naver.com/basketball/article/065/0000307131",
+  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089352",
+  "https://biz.sbs.co.kr/article_hub/20000356016?division=NAVER",
+  "https://www.fntimes.com/html/view.php?ud=202612310729282744141825007d_18",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=309685",
+  "https://www.newspim.com/news/view/20261230000617"
  ],
  "seen_titles": [
-  "코스피,배당락·美쿠바공습에도1%대↑···5200선회복",
-  "[핫타임]美반도체규제우려딛고…삼전·닉스동반강세",
-  "[마켓펄스]미·쿠바긴장에도코스피상승…반도체대형주강세",
-  "더강해진미국압박…중국의삼전닉스메모리수요줄어들까",
-  "[특징주]전날급락한반도체株반등…삼성전자·SK하이닉스강세",
-  "통신3사,연말맞아보신각·해맞이명소통신망보강",
   "[김종석의그라운드]우즈도샤라포바도알카라스도그가불렀다…세마...",
   "AI가기지국까지제어한다…글로벌통신망자율화경쟁",
   "이재용·최태원·정의선·구광모연말연시,키워드는AI보다'검증'",
@@ -6001,7 +5995,13 @@
   "미국,법으로막고허가는미뤄…삼성전자·SK하이닉스연말시험대",
   "2027년코스피전망4300~9000…AI이익·금리가가른다",
   "[더벨][thebellinterview|CES2027]CTA회장이본60주년CES\"로봇상...",
-  "[김규태의시선]호남클러스터마지막퍼즐,미워싱턴에달려있다"
+  "[김규태의시선]호남클러스터마지막퍼즐,미워싱턴에달려있다",
+  "벨란겔결장,정성우와우동현이수비로메웠다",
+  "SK텔레콤채용·연봉·복지…정재헌대표와실적회복",
+  "강원에너지,자회사강원이솔루션흡수합병결정[애프터마켓리뷰]",
+  "[KFT모닝브리프]2026.12.31—오늘꼭알아야할국내외경제뉴스",
+  "석유화학재편,승인2곳뿐…LG화학·에쓰오일·SK지오센트릭합의내년...",
+  "[데스크칼럼]SK하이닉스1주가가르쳐준것"
  ],
  "recent_sigs": [
   [
@@ -6415,9 +6415,29 @@
   [
    "2026-12-31T07:41:26.699989+09:00",
    "마지막 워싱턴에 퍼즐 호남클러스터 달려있다"
+  ],
+  [
+   "2026-12-31T07:51:17.264888+09:00",
+   "강원에너지 결정 흡수합병 자회사 강원이솔루션"
+  ],
+  [
+   "2026-12-31T07:51:17.264888+09:00",
+   "경제뉴스 국내외 알아야"
+  ],
+  [
+   "2026-12-31T07:51:17.264888+09:00",
+   "회복 채용 SK텔레콤 복지 대표와 실적 정재헌 연봉"
+  ],
+  [
+   "2026-12-31T07:51:17.264888+09:00",
+   "재편 LG화학 2곳뿐 SK지오센트릭 내년 에쓰오일 승인 석유화학 합의"
+  ],
+  [
+   "2026-12-31T07:51:17.264888+09:00",
+   "SK하이닉스 1주가 가르쳐"
   ]
  ],
- "last_run": "2026-12-31T07:41:46.991982+09:00",
+ "last_run": "2026-12-31T07:51:33.754113+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
