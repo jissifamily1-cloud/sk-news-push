@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.etoday.co.kr/news/view/2666000",
-  "http://www.inews24.com/view/9992635",
-  "https://news.tf.co.kr/read/economy/2406121.htm",
-  "https://www.newsis.com/view/NISX20261228_0003926454",
   "https://www.koreatimes.co.kr/path/A2026122417160005798",
   "https://www.newspim.com/news/view/20261224000677",
   "https://www.topstarnews.net/news/articleView.html?idxno=16312398",
@@ -2999,13 +2995,13 @@
   "https://www.khan.co.kr/article/202612302059005",
   "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612302053209890454",
   "http://www.stoo.com/article.php?aid=110621718779",
-  "https://www.moneystorm.kr/news/articleView.html?idxno=10244"
+  "https://www.moneystorm.kr/news/articleView.html?idxno=10244",
+  "https://www.autodaily.co.kr/news/articleView.html?idxno=603296",
+  "http://www.econonews.co.kr/news/articleView.html?idxno=449499",
+  "https://www.betanews.net/article/view/beta202612300121",
+  "http://www.yonhapnewstv.co.kr/news/MYH20261230212504PZa"
  ],
  "seen_titles": [
-  "[Invest]13조원굴릴운용사찾는SK하이닉스…위탁운용시장'큰손'부상",
-  "[전일주요공시]현대로템ㆍDL이앤씨ㆍSNT에너지등",
-  "강당대신카메라앞에선회장님들⋯재계신년사의진화",
-  "노소영허리통증못믿겠다?…설문응답자76%'강제구인·직접조사'...",
   "실적우려에꺾인현대차…반등열쇠는'로봇·SDV'",
   "[Interview]EcuadorseeksstrongerfootholdinAsiathroughnewtrade",
   "[AI신곡]스키즈현진·롱샷·유스피어·성시경까지…12월넷째주신곡",
@@ -6001,33 +5997,13 @@
   "거품과공포사이…요동친‘롤러코스피’[올해의10대뉴스:국내]",
   "맥쿼리인프라,잠실MICE조성사업에8000억원투자완료",
   "'이주영+라건아44점'한국가스공사,현대모비스89-81제압…3연승질주",
-  "SK하이닉스,ASML서9.3조DUV장비확보…AI메모리투자확대"
+  "SK하이닉스,ASML서9.3조DUV장비확보…AI메모리투자확대",
+  "SK하이닉스,올해21조규모EUV·DUV장비발주…차세대D램·HBM생산",
+  "코스피,1%대낙폭에5200선밑으로...삼성바이오로직스,셀트리온등상...",
+  "코스피,올해마지막거래일5,177선'마감'",
+  "삼성노태문·SK곽노정…경영인자사주1·2위"
  ],
  "recent_sigs": [
-  [
-   "2026-12-30T15:31:26.090685+09:00",
-   "강화 밸류체인 창원기전 인수 2000억에 엘티씨"
-  ],
-  [
-   "2026-12-30T15:31:26.090685+09:00",
-   "배당 연말까지 반토 3년 버텼는데 배당받으려고 종목 연말"
-  ],
-  [
-   "2026-12-30T15:31:26.090685+09:00",
-   "한국가스공사 매진 모두 새해 열기 뜨겁네 농구 경기 대구"
-  ],
-  [
-   "2026-12-30T15:31:26.090685+09:00",
-   "목욕탕 뛰어들고 마트마다 포모 주식 얘기였는데 온통"
-  ],
-  [
-   "2026-12-30T15:31:26.090685+09:00",
-   "공격이냐 갈라진 건설업계 내년에도 내실이냐"
-  ],
-  [
-   "2026-12-30T15:31:26.090685+09:00",
-   "목표가 SOXX 마이크론 주가 50억달러 갈렸 털렸다"
-  ],
   [
    "2026-12-30T15:41:23.624470+09:00",
    "D램 모바일용 낸드는 메모리도 하락 양극화 스마트폰"
@@ -6907,9 +6883,13 @@
   [
    "2026-12-30T21:11:32.398597+09:00",
    "거품과 공포 사이 요동친 롤러코스피"
+  ],
+  [
+   "2026-12-30T21:31:43.678904+09:00",
+   "삼성 2위 곽노정 자사주 노태문 경영인"
   ]
  ],
- "last_run": "2026-12-30T21:21:41.173297+09:00",
+ "last_run": "2026-12-30T21:31:49.466625+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
