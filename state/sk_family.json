@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.sedaily.com/article/20108453",
-  "http://www.newskr.kr/news/articleView.html?idxno=107591",
-  "https://www.newsis.com/view/NISX20261030_0003848018",
-  "https://www.jemin.com/news/articleView.html?idxno=851772",
   "https://isplus.com/article/view/isp202612130069",
   "https://www.segye.com/newsView/20261213508136?OutUrl=naver",
   "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065591080209017",
@@ -2999,13 +2995,13 @@
   "https://www.dailian.co.kr/news/view/1733579/?sc=Naver",
   "http://www.inews24.com/view/9993331",
   "https://news.jtbc.co.kr/article/NB12335445?influxDiv=NAVER",
-  "http://www.choicenews.co.kr/news/articleView.html?idxno=174425"
+  "http://www.choicenews.co.kr/news/articleView.html?idxno=174425",
+  "https://biz.chosun.com/stock/stock_general/2026/12/30/GUZBCZ4MCVAU7NAPRUXA7BNH2M/",
+  "https://www.livebiz.today/news/articleView.html?idxno=208197",
+  "https://www.wikitree.co.kr/articles/1187567",
+  "https://magazine.hankyung.com/business/article/202612300116b"
  ],
  "seen_titles": [
-  "수출1조달러시대,서민의살림은어떤가[김학준칼럼]",
-  "세계최고가전·車제조역량활용…'온디바이스AI칩'승부걸어야",
-  "[SK인사줌인]②'최창원수펙스4년차'권영수합류배경은",
-  "'금4개'활약빛났지만…과제도남긴한국펜싱",
   "부경원협·부산과학기술대,화훼산업발전·전문인력양성협력",
   "SK‘안정속쇄신’…곽노정유임·정승일발탁",
   "SK하이닉스사장단인사,곽노정단독대표유지하고미주총괄신설",
@@ -6001,7 +5997,11 @@
   "삼성노태문144억·SK곽노정91억…전문경영인자사주취득'투톱'",
   "삼성전자노태문,올해자사주144억원취득⋯전문경영인1위",
   "올해자사주취득액휩쓴삼성전자·SK하이닉스…노태문144억·곽노정9...",
-  "KCC,아동생활공간개선동참…산업계주거복지나눔확산"
+  "KCC,아동생활공간개선동참…산업계주거복지나눔확산",
+  "전문경영인자사주취득1·2위는?…노태문144억·곽노정91억",
+  "전문경영인자사주취득1위는노태문삼성전자사장...삼성·하이닉스...",
+  "삼성전자주식만144억원어치샀다…올해가장많이사들인'이사람'정...",
+  "정기선5978억증여받고최태원9440억처분…재계총수들자사주희비"
  ],
  "recent_sigs": [
   [
@@ -6027,9 +6027,17 @@
   [
    "2026-12-30T09:20:19.766288+09:00",
    "개선 동참 주거복지 KCC 산업계 아동 확산 나눔 생활공간"
+  ],
+  [
+   "2026-12-30T09:30:23.402171+09:00",
+   "샀다 삼성전자 올해 사들인 많이 사람 주식만 가장 144억원어치"
+  ],
+  [
+   "2026-12-30T09:30:23.402171+09:00",
+   "정기선 재계 증여받고 5978억 9440억 처분 자사주 희비 총수들"
   ]
  ],
- "last_run": "2026-12-30T09:20:33.476223+09:00",
+ "last_run": "2026-12-30T09:30:39.763162+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
