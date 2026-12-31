@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518720",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000004368",
-  "http://www.newstomato.com/ReadNews.aspx?no=1325653&inflow=N",
-  "http://www.opinionnews.co.kr/news/articleView.html?idxno=149025",
-  "https://www.newspim.com/news/view/20261229000234",
-  "https://www.news2day.co.kr/article/20261216500269",
   "https://www.sedaily.com/article/20132168",
   "https://www.mhj21.com/news/articleView.html?idxno=255569",
   "https://www.ntoday.co.kr/news/articleView.html?idxno=132040",
@@ -2999,15 +2993,15 @@
   "https://www.theguru.co.kr/news/article.html?no=111767",
   "https://www.mk.co.kr/article/12246838",
   "https://www.insightkorea.co.kr/news/articleView.html?idxno=262623",
-  "http://www.dailypop.kr/news/articleView.html?idxno=106384"
+  "http://www.dailypop.kr/news/articleView.html?idxno=106384",
+  "https://news.tf.co.kr/read/economy/2407592.htm",
+  "https://www.asiatime.co.kr/article/20261231500176",
+  "https://www.kfenews.co.kr/news/articleView.html?idxno=671023",
+  "https://www.newspim.com/news/view/20261231000512",
+  "https://www.thepublic.kr/news/articleView.html?idxno=333901",
+  "https://www.thepublic.kr/news/articleView.html?idxno=333837"
  ],
  "seen_titles": [
-  "서진시스템내년영업익4.2배…SK증권'병목해소'적임자지목",
-  "말한마디로선물·송금·정산까지…카카오,AI에이전트'하츠'첫선",
-  "빨라진셋톱박스,느려진채널전환…LGU+만족도1위",
-  "(초석다진2026중기)지방으로간대기업,성장판열린중소기업",
-  "[신년사]최태원대한상의회장\"AI시대경쟁력의핵심,바로'사람'\"",
-  "[단독]삼양식품'AI·로봇공정'으로제조혁신...원가'35%'절감",
   "[2026재계10대뉴스]상속세완납부터3세승계까지…재계지형변화",
   "AI칩메모리수요35배급증에…삼전닉스,HBM속도넘어용량경쟁",
   "SKT,연말연시AI기반네트워크운영\"통신집중관리\"",
@@ -6001,7 +5995,13 @@
   "롯데신사업투자'결실'…동박분기최대매출·바이오첫수주",
   "“올해232조넘게팔았다”…국장떠난외국인,그래도‘이것’은샀...",
   "'9440억'쥔노소영선택은...SK(주)주주·미술관·자녀증여거론",
-  "실질소득줄자달라진'짠테크'…생필품나눠사고포인트로주식산다"
+  "실질소득줄자달라진'짠테크'…생필품나눠사고포인트로주식산다",
+  "EU서철회된규제사례까지거론…공정위,네이버·두나무불허타당성...",
+  "조용익부천시장\"KTX-이음소사역정차승인이끌어'3·4·5프로젝트'...",
+  "SK하이닉스,여주행복AI스터디랩지원",
+  "[프로축구]'작은거인'김현욱,FC서울합류…\"선택에망설임없었다\"",
+  "통신사해킹최종발표1년…위약금면제도,추가제재도여전히'검토...",
+  "이상일용인시장\"경기남부광역철도반영큰보람…경강선연장추가검..."
  ],
  "recent_sigs": [
   [
@@ -6859,9 +6859,17 @@
   [
    "2026-12-31T13:21:22.091332+09:00",
    "주주 9440억 미술관 노소영 증여 자녀 선택은 거론"
+  ],
+  [
+   "2026-12-31T13:31:18.110847+09:00",
+   "1년 추가 여전히 위약금 최종 면제도 통신사 제재도 해킹 검토 발표"
+  ],
+  [
+   "2026-12-31T13:31:18.110847+09:00",
+   "경강선 용인시장 추가검 반영 연장 보람 경기남부광역철도 이상일"
   ]
  ],
- "last_run": "2026-12-31T13:21:30.624944+09:00",
+ "last_run": "2026-12-31T13:31:26.511576+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
