@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "http://www.newstomato.com/ReadNews.aspx?no=1324399&inflow=N",
-  "http://www.breaknews.com/1257772",
-  "https://www.newspenguin.com/news/articleView.html?idxno=22539",
   "https://magazine.hankyung.com/business/article/202612086066b",
   "https://www.khan.co.kr/article/202612072040005",
   "https://www.electimes.com/news/articleView.html?idxno=375780",
@@ -2999,12 +2996,12 @@
   "https://it.donga.com/110309/",
   "https://www.m-i.kr/news/articleView.html?idxno=2036708",
   "https://www.naeil.com/news/read/614262",
-  "https://www.naeil.com/news/read/614277"
+  "https://www.naeil.com/news/read/614277",
+  "https://www.insight.co.kr/news/588124",
+  "https://www.pointdaily.co.kr/news/articleView.html?idxno=331939",
+  "https://www.insightkorea.co.kr/news/articleView.html?idxno=262623"
  ],
  "seen_titles": [
-  "2040년'탈석탄'…LNG의존은'딜레마'",
-  "\"LNG발전이친환경?\"환경단체,발전공기업5사그린워싱신고",
-  "남부발전,화석연료쓰면서'친환경'...발전5사도넘은그린워싱",
   "EU,기업인수합병심사에지속가능성반영[ESG뉴스5]",
   "“발전공기업,그린워싱광고멈춰라”[포토뉴스]",
   "\"발전공기업가스발전광고는그린워싱\"…시민환경단체,공정위신고",
@@ -6001,7 +5998,10 @@
   "[위클리크립토]공정위,네이버파이낸셜·두나무기업결합불허外",
   "탈퇴·해지숨기면위법…이커머스멤버십'진짜충성도'시험대",
   "[수사권쥔경찰,2027년새해과제]국민안전과권리제대로지켜질까",
-  "78년만에수사·기소분리마무리"
+  "78년만에수사·기소분리마무리",
+  "네이버·두나무결합막히자...가상자산업계선'투자유치위축'우려",
+  "[기자수첩]13개월희망고문끝'전면불허'…공정위의구시대적잣대가...",
+  "'9440억'쥔노소영선택은...SK(주)주주·미술관·자녀증여거론"
  ],
  "recent_sigs": [
   [
@@ -6011,9 +6011,13 @@
   [
    "2026-12-31T08:11:32.037502+09:00",
    "결정에 총수일가 보수 장치 견제 마련"
+  ],
+  [
+   "2026-12-31T13:21:01.904351+09:00",
+   "9440억 선택은 미술관 자녀 거론 증여 주주 노소영"
   ]
  ],
- "last_run": "2026-12-31T13:11:02.409901+09:00",
+ "last_run": "2026-12-31T13:21:09.309617+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
