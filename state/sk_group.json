@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.wikileaks-kr.org/news/articleView.html?idxno=196562",
-  "https://www.globale.co.kr/news/articleView.html?idxno=42337",
-  "https://news.bbsi.co.kr/news/articleView.html?idxno=4125822",
-  "https://www.lawissue.co.kr/view.php?ud=2026121814335826459817d053b9_12",
-  "https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890195.html",
-  "http://www.finomy.com/news/articleView.html?idxno=270452",
-  "https://www.moneystorm.kr/news/articleView.html?idxno=9758",
-  "http://www.opinionnews.co.kr/news/articleView.html?idxno=148575",
-  "https://www.fetv.co.kr/news/articleView.html?idxno=315633",
   "https://www.fnnews.com/news/202612181359361904",
   "https://www.edaily.co.kr/News/Read?newsId=03060246645679832&mediaCodeNo=257",
   "https://www.koreaittimes.com/news/articleView.html?idxno=160321",
@@ -2999,18 +2990,18 @@
   "https://www.news1.kr/finance/general-stock/6404800",
   "http://www.yonhapnewstv.co.kr/news/MYH202701010628228VA",
   "https://www.cbci.co.kr/news/articleView.html?idxno=640523",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=309952"
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=309952",
+  "https://m.sports.naver.com/basketball/article/065/0000307167",
+  "https://www.thesportstimes.co.kr/news/articleView.html?idxno=378770",
+  "https://www.cbci.co.kr/news/articleView.html?idxno=640526",
+  "https://www.edaily.co.kr/News/Read?newsId=01672806648593456&mediaCodeNo=257",
+  "https://www.mt.co.kr/world/2027/01/01/2027010106325053725",
+  "https://www.yna.co.kr/view/AKR20270101012900009?input=1195m",
+  "http://www.beyondpost.co.kr/view.php?ud=20270101062510222aaae0046f_30",
+  "https://www.segye.com/newsView/20270101501199?OutUrl=naver",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=309950"
  ],
  "seen_titles": [
-  "IT업계,기획예산처와'탄소제거산업육성'MOU·서울대와피지컬AI공...",
-  "SK하이닉스,기후테크초기자금·판로뚫는다…\"탄소제거생태계조성...",
-  "SK하이닉스·기획예산처,'기후테크'육성MOU···EPC선구매로초기시...",
-  "기획처-SK하이닉스,탄소제거산업육성협력",
-  "SK하이닉스,기획예산처와탄소제거기술기업육성협력",
-  "기획처-SK하이닉스업무협약,탄소제거'미래실적'선구매",
-  "SK하이닉스,기획예산처와기후테크기업육성···탄소제거시장활성...",
-  "SK최태원회장이제안한'EPC'민관협력시동…SK하이닉스·기획예산처...",
-  "SK하이닉스,정부와'탄소제거생태계'마중물놓는다…기후테크초기...",
   "SK하이닉스-기획예산처MOU,기후테크기업공동지원",
   "SK하이닉스,기획예산처와탄소제거산업육성...'환경성과크레딧'확대",
   "최태원이띄운‘탄소감축성과선구매’…SK하닉·정부맞손",
@@ -6001,7 +5992,16 @@
   "2027년증시는'AI2막'이자'오디세이'…센터장24인의키워드",
   "\"신사업중심핀셋쇄신\"2026년재계키워드",
   "대주전자재료·롯데에너지머티리얼즈4~5%대오름…전고체배터리주일제...",
-  "[분석]반도체세수급증이바꾼지방재정지도…불교부지자체7곳시대"
+  "[분석]반도체세수급증이바꾼지방재정지도…불교부지자체7곳시대",
+  "[기록]4분14초만에실화냐?삼성맥컬러,역대외국선수최단시간5...",
+  "울산,'호주국가대표사령탑출신'포포비치감독선임...K리그1외국인...",
+  "CXL주,엑시콘1%대오르고파두는낙폭줄여…SK하이닉스2%대하락",
+  "연간6.1%↑그친S&P500…'산타'없이끝난2026년[월스트리트in]",
+  "이란공습설·구리관세까지…빛바랜4년연속랠리[뉴욕마감]",
+  "美반도체지수작년32%↑마감…4분기엔26%급락",
+  "앤트로픽,소송휘말리며6%가까이급락...뉴욕증시,반도체기술주약...",
+  "지하2.5m맨홀부터사다리까지…협력사안전챙기는기업들",
+  "LG·SKT·네이버참전한독자AI…'기술개방역설'풀해법은"
  ],
  "recent_sigs": [
   [
@@ -6159,9 +6159,41 @@
   [
    "2027-01-01T06:31:09.577197+09:00",
    "지방재정 지자체 반도체 급증이 불교부 세수 바꾼 시대 7곳 지도"
+  ],
+  [
+   "2027-01-01T06:41:03.554489+09:00",
+   "외국인 국가대표 포포비치 호주 감독 K리그1 사령탑 울산 선임 출신"
+  ],
+  [
+   "2027-01-01T06:41:03.554489+09:00",
+   "줄여 엑시콘 SK하이닉스 하락 파두는 CXL주 오르고 낙폭"
+  ],
+  [
+   "2027-01-01T06:41:03.554489+09:00",
+   "끝난 산타 그친 P500 2026년 연간 없이"
+  ],
+  [
+   "2027-01-01T06:41:03.554489+09:00",
+   "이란 구리 4년 연속 관세까지 빛바랜 공습설 랠리"
+  ],
+  [
+   "2027-01-01T06:41:03.554489+09:00",
+   "급락 4분기엔 작년 반도체지수 마감"
+  ],
+  [
+   "2027-01-01T06:41:03.554489+09:00",
+   "뉴욕증시 급락 기술주 휘말리며 소송 앤트로픽 가까이 반도체"
+  ],
+  [
+   "2027-01-01T06:41:03.554489+09:00",
+   "기업들 챙기는 맨홀부터 사다리까지 5m 안전 협력사 지하"
+  ],
+  [
+   "2027-01-01T06:41:03.554489+09:00",
+   "네이버 LG 역설 SKT 참전한 해법은 AI 기술개방 독자"
   ]
  ],
- "last_run": "2027-01-01T06:31:20.738170+09:00",
+ "last_run": "2027-01-01T06:41:28.625118+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
