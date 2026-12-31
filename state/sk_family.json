@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.joongangenews.com/news/articleView.html?idxno=571216",
-  "https://www.mk.co.kr/article/12234650",
   "http://www.financialreview.co.kr/news/articleView.html?idxno=47149",
   "http://www.dailysmart.co.kr/news/articleView.html?idxno=134142",
   "https://www.metroseoul.co.kr/article/20261215500746",
@@ -2999,11 +2997,11 @@
   "https://www.bloter.net/news/articleView.html?idxno=682810",
   "https://www.bntnews.co.kr/article/view/bnt202612310071",
   "https://www.topstarnews.net/news/articleView.html?idxno=16314721",
-  "https://www.gpkorea.com/news/articleView.html?idxno=150113"
+  "https://www.gpkorea.com/news/articleView.html?idxno=150113",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519099",
+  "https://kjmbc.co.kr/NewsArticle/1552750"
  ],
  "seen_titles": [
-  "[속보]대법,최태원·노소영재산분할재상고심25일선고",
-  "[속보]최태원·노소영'9440억재산분할'재상고심24일선고",
   "[속보]대법,최태원·노소영재산분할재상고심24일선고",
   "대법원,최태원·노소영'재산분할'재상고심24일선고",
   "[2보]최태원·노소영재산분할재상고심24일선고…파기환송5개월만",
@@ -6001,7 +5999,9 @@
   "[거버넌스리포트]SK,총수일가보수결정에'견제장치'마련",
   "스피드퀸,눈물의동메달",
   "스피드퀸신새봄,발목부상딛고회장배동메달",
-  "신새봄,넘어지고도동메달…'스피드퀸'빙판위눈물의투혼"
+  "신새봄,넘어지고도동메달…'스피드퀸'빙판위눈물의투혼",
+  "'열흘휴가'부터'영상신년사'까지…키워드로본삼성·SK·LG연말풍경",
+  "<2026결산_반도체>'정치적운명'건호남반도체…숨가빴던6개월,갈..."
  ],
  "recent_sigs": [
   [
@@ -6039,9 +6039,17 @@
   [
    "2026-12-31T08:10:34.904851+09:00",
    "견제 장치 마련 총수일가 보수 결정에"
+  ],
+  [
+   "2026-12-31T09:00:28.459043+09:00",
+   "열흘 휴가 신년사 삼성 풍경 LG 까지 영상 부터 연말 키워드로"
+  ],
+  [
+   "2026-12-31T09:00:28.459043+09:00",
+   "호남 가빴던 2026결산 운명 6개월 정치적 반도체"
   ]
  ],
- "last_run": "2026-12-31T08:50:31.241649+09:00",
+ "last_run": "2026-12-31T09:00:44.072064+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
