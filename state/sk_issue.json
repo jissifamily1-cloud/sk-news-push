@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newsis.com/view/NISX20261224_0003923392",
-  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297354&CMPT_CD=P0010",
-  "https://www.news1.kr/society/incident-accident/6398661",
-  "https://www.newsis.com/view/NISX20261224_0003923697",
-  "https://www.fnnews.com/news/202612250249353822",
   "https://www.mt.co.kr/society/2026/12/25/2026122416553961853",
   "https://www.seoulfn.com/news/articleView.html?idxno=646616",
   "https://www.dentalnews.or.kr/news/article.html?no=49187",
@@ -2999,14 +2994,14 @@
   "https://thetracker.co.kr/View.aspx?No=4381252",
   "https://www.donga.com/news/Society/article/all/20261231/135298578/1",
   "https://lawtalknews.co.kr/article/LGYQASZS7NF9",
-  "https://www.dailian.co.kr/news/view/1734486/?sc=Naver"
+  "https://www.dailian.co.kr/news/view/1734486/?sc=Naver",
+  "http://www.lkp.news/news/articleView.html?idxno=87808",
+  "https://www.businesspost.co.kr/BP?command=article_view&num=455713",
+  "https://www.insight.co.kr/news/588178",
+  "https://www.siminsori.com/news/articleView.html?idxno=403040",
+  "https://www.obsnews.co.kr/news/articleView.html?idxno=1548942"
  ],
  "seen_titles": [
-  "설탕·밀가루·전분당…식품원재료가격담합파문[다사다난식품업계...",
-  "[박순찬의장도리카툰]우는아이는선물을안주신대",
-  "국내대학·기업4곳랜섬웨어공격…국제범죄조직원7년만에송환",
-  "국내대학·기업해킹한'클롭랜섬웨어'조직원7년만에송환",
-  "국내대학·기업전산망마비시킨랜섬웨어조직원…7년여추적끝국내...",
   "국내대학·기업마비시킨'클롭랜섬웨어'…우크라조직원,7년만에송...",
   "[연말기획/위기의식탁②]플랫폼거래비용에짓눌린외식업계···소...",
   "2026년치과계를뜨겁게달군이슈는바로...",
@@ -6001,7 +5996,12 @@
   "[2026재계결산⑩]신세계,백화점강남점4조시대…이마트오프라인...",
   "선관위특검,‘400억특혜의혹’선거장비업체대표소환",
   "\"숙환별세\"3년만에터진살인의혹?효성조석래회장죽음둘러싼미...",
-  "2027년달라지는법…변호사비밀유지권신설·형사재판절차손질"
+  "2027년달라지는법…변호사비밀유지권신설·형사재판절차손질",
+  "두나무,네이버합병기회무산...글로벌주도권전략수정불가피",
+  "두나무빅딜무산에'메기'피한KB·신한·우리안도,'1조묶인'하나...",
+  "184개종목272차례'주가조작'해94억챙긴주식강사,재판행",
+  "AI대화에쌓이는내밀한경험과생각…사생활보호법적기준마련해야",
+  "[OBS뉴스오늘2]'냥이연인'에'냥이부부'까지…제천약혼남살인사..."
  ],
  "recent_sigs": [
   [
@@ -6009,7 +6009,7 @@
    "9440억 선택은 미술관 자녀 거론 증여 주주 노소영"
   ]
  ],
- "last_run": "2026-12-31T16:21:19.395375+09:00",
+ "last_run": "2026-12-31T16:31:08.996416+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
