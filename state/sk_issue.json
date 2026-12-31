@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.pennmike.com/news/articleView.html?idxno=135319",
-  "https://www.nocutnews.co.kr/news/6627219",
   "https://www.jemin.com/news/articleView.html?idxno=855123",
   "https://www.ytn.co.kr/_ln/0103_202612251347537767",
   "https://biz.chosun.com/topics/topics_social/2026/12/25/64NJ6T7JWJGVHIOCKVA72OAM2Y/",
@@ -2999,11 +2997,11 @@
   "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753179",
   "https://www.kyeonggi.com/article/20261231580219",
   "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299076&CMPT_CD=P0010",
-  "https://www.gameple.co.kr/news/articleView.html?idxno=217409"
+  "https://www.gameple.co.kr/news/articleView.html?idxno=217409",
+  "http://www.breaknews.com/1266054",
+  "http://www.breaknews.com/1266055"
  ],
  "seen_titles": [
-  "[재계핫이슈]경찰은왜서울대병원교수를故조석래'살인'혐의로입...",
-  "국내대학·기업가상자산갈취…랜섬웨어우크라조직원송환",
   "골드만삭스,티맵모빌리티6천억원에경영권인수…SK스퀘어2대주주로",
   "경찰,'조석래회장사망'수사...29일영장심의위개최",
   "경찰,국내대학·기업해킹해비트코인갈취한‘클롭’랜섬웨어우크...",
@@ -6001,7 +5999,9 @@
   "인천해경,항만부지불법전대의혹업체등6곳압수수색",
   "해경,인천남항아암물류1단지6개업체압수수색…불법전대겨냥",
   "외국자본에문열었던중국,이제는'안보'의잣대들이대는이유",
-  "[인터뷰]정민욱변호사가말하는'거상'사태,운영사법적책임은?"
+  "[인터뷰]정민욱변호사가말하는'거상'사태,운영사법적책임은?",
+  "공정위\"온라인쇼핑몰거래관행개선도가장낮아\"..납품업체불공정...",
+  "공정위\"한본사에묶인대리점일수록불공정행위경험많아\"..2배이상..."
  ],
  "recent_sigs": [
   [
@@ -6009,7 +6009,7 @@
    "9440억 선택은 미술관 자녀 거론 증여 주주 노소영"
   ]
  ],
- "last_run": "2026-12-31T18:21:10.553955+09:00",
+ "last_run": "2026-12-31T18:31:10.637707+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
