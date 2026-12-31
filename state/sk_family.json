@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "http://www.newsprime.co.kr/news/article.html?no=759343",
-  "https://www.edupress.kr/news/articleView.html?idxno=30746",
   "https://bizhankook.com/articles/easy-to-use-ai-review.html",
   "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5236494",
   "http://www.opinionnews.co.kr/news/articleView.html?idxno=148396",
@@ -2999,11 +2997,11 @@
   "https://www.edaily.co.kr/News/Read?newsId=03444006645684096&mediaCodeNo=257",
   "https://news.bizwatch.co.kr/article/real_estate/2026/12/31/0003",
   "https://www.news1.kr/local/kangwon/6404883",
-  "https://www.obsnews.co.kr/news/articleView.html?idxno=1548969"
+  "https://www.obsnews.co.kr/news/articleView.html?idxno=1548969",
+  "http://mbn.mk.co.kr/pages/news/newsView.php?news_seq_no=5239308",
+  "https://www.ekn.kr/web/view.php?key=20261231029470259"
  ],
  "seen_titles": [
-  "대웅제약,세명종합병원전병동에'씽크'공급",
-  "'세기의재산분할'최태원-노소영24일대법선고…9년소송종지부찍...",
   "최태원·노소영재산분할소송재상고심24일선고...파기환송5개월만",
   "최태원·노소영재산분할소송24일결론…9년법정공방매듭짓나",
   "최태원·노소영재산분할소송24일대법원선고",
@@ -6001,7 +5999,9 @@
   "[단독]SK,돈으로노조길들였나…인텔릭스직원60명,노동부집단진정",
   "국가철도공단,조직개편…\"안전관리체계강화\"",
   "선로위시민구한'경찰영웅'고심연수경사,강릉서흉상제막",
-  "한국경제에던지는묵직한[최태원의질문]"
+  "한국경제에던지는묵직한[최태원의질문]",
+  "수사권'완전소멸'된공소청,과거검찰수사개시사건300여건이송",
+  "[신간도서출간]‘최태원의질문’·‘그바닷가에는꽃들이피어난다..."
  ],
  "recent_sigs": [
   [
@@ -6075,9 +6075,13 @@
   [
    "2026-12-31T17:20:20.679060+09:00",
    "묵직한 던지는 경제에 한국"
+  ],
+  [
+   "2026-12-31T17:40:21.054740+09:00",
+   "바닷가에는 질문 피어난다 최태원의 꽃들이"
   ]
  ],
- "last_run": "2026-12-31T17:30:34.893742+09:00",
+ "last_run": "2026-12-31T17:40:31.625574+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
