@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.news1.kr/it-science/internet-platform/6401951",
-  "https://www.sedaily.com/article/20132238",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518897",
-  "https://www.etoday.co.kr/news/view/2666538",
-  "https://www.hankookilbo.com/news/article/A2026122908520005652?did=NA",
-  "https://www.edaily.co.kr/News/Read?newsId=04490326645683440&mediaCodeNo=257",
-  "https://www.ekn.kr/web/view.php?key=20261229021129041",
-  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100564",
   "https://www.thebigdata.co.kr/view.php?ud=202612291543463960a47484cf8_23",
   "https://www.sisajournal-e.com/news/articleView.html?idxno=426086",
   "https://www.newsway.co.kr/news/view?ud=2026122915200286933",
@@ -2999,17 +2991,17 @@
   "https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150055.html",
   "https://www.sisajournal-e.com/news/articleView.html?idxno=426149",
   "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612301529432000101315",
-  "https://www.mk.co.kr/article/12246922"
+  "https://www.mk.co.kr/article/12246922",
+  "http://www.osen.co.kr/article/G1112930480",
+  "https://mhnse.com/news/articleView.html?idxno=1760198",
+  "https://view.asiae.co.kr/article/2026123115162993356",
+  "http://www.srtimes.kr/news/articleView.html?idxno=221792",
+  "https://www.ppss.kr/news/articleView.html?idxno=329489",
+  "https://www.todayeconomic.com/news/article.html?no=33538",
+  "https://daily.hankooki.com/news/articleView.html?idxno=1440686",
+  "https://www.sisajournal.com/news/articleView.html?idxno=399369"
  ],
  "seen_titles": [
-  "[재계투데이]삼성전자,CES2027서C랩스타트업지원外",
-  "'피클'일간이용자200만돌파…'뮤즈'79만·'버드'22만",
-  "트럼프,수출통제비판직후‘블랙리스트’서CXMT삭제",
-  "[코스피지수선물옵션]한화에어로·현대로템·LIG디펜스'방긋'…방산...",
-  "K리그1제주SK,‘11골4도움’네게바와한시즌만에결별",
-  "코트를가로지른기적…농구역사에남은버저비터",
-  "창원기전,엘티씨2000억원에인수…\"반도체밸류체인확보\"",
-  "“세계최고에서반면교사로”…외신이조명한한국증시의명암[머니...",
   "강원중도개발공사,신임대표이사에권규섭선임",
   "[기업인사이드]10대그룹현금1년새193조불었지만...반도체제외8...",
   "[2026결산⑧끝-조선]'슈퍼사이클'결실거둔K조선···군함·데이터...",
@@ -6001,7 +5993,15 @@
   "'반도체착시'갇힌새,韓제조업위기골더깊어져…'차이나웨이브...",
   "보름새10조줄어든공급계약···배터리소재사,증설'제동'",
   "[더벨][코스닥신사업'옥석가리기']보안주탈바꿈추진네이블,단독...",
-  "한파속새해해맞이줄줄이취소…진행하는곳어딘지보니[제철축제..."
+  "한파속새해해맞이줄줄이취소…진행하는곳어딘지보니[제철축제...",
+  "[홍윤표의휘뚜루마뚜루]아듀!잠실구장…그추억밖으로나온최동원...",
+  "최주환,내년에도키움유니폼입는다...구단관계자,\"선수측과이야...",
+  "[신년사]이상일시장“새해10월‘용인산HBM’첫수출…150만광역시...",
+  "SK하닉,일본반도체공장신설說…끊이지않는까닭은",
+  "[PPSS기획특집]9천피의환호,5천피의추락…이재명정부증시정책의...",
+  "주가는고점서반토막,판은뒤집히는중…삼성전자'HBM1위탈환'시나...",
+  "LS전선,전력인프라선제투자결실…매출10조원성큼",
+  "기승전반도체…10위권서사라진'조방원'[2026증시결산]"
  ],
  "recent_sigs": [
   [
@@ -6807,9 +6807,29 @@
   [
    "2026-12-31T15:11:21.464901+09:00",
    "취소 진행하는 새해 제철축제 줄줄이 보니 어딘지 한파 해맞이"
+  ],
+  [
+   "2026-12-31T15:21:15.362431+09:00",
+   "않는 일본 공장 SK하닉 신설 끊이지 까닭은 반도체"
+  ],
+  [
+   "2026-12-31T15:21:15.362431+09:00",
+   "이재명 증시정책의 5천피의 추락 정부 9천피의 환호"
+  ],
+  [
+   "2026-12-31T15:21:15.362431+09:00",
+   "판은 탈환 시나 주가는 HBM 삼성전자 고점서 반토막 1위 뒤집히는"
+  ],
+  [
+   "2026-12-31T15:21:15.362431+09:00",
+   "인프라 LS전선 선제투자 결실 성큼 전력 10조원 매출"
+  ],
+  [
+   "2026-12-31T15:21:15.362431+09:00",
+   "10위권서 조방원 기승전 사라진 반도체"
   ]
  ],
- "last_run": "2026-12-31T15:11:49.414876+09:00",
+ "last_run": "2026-12-31T15:21:31.384923+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
