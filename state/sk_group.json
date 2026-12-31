@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ddaily.co.kr/page/view/2026122916052927549",
-  "https://www.ziksir.com/news/articleView.html?idxno=158721",
-  "https://www.itdaily.kr/news/articleView.html?idxno=243931",
   "https://www.fntimes.com/html/view.php?ud=202612280832275704048b718333_18",
   "https://www.catchnews.kr/news/articleView.html?idxno=132061",
   "https://www.g-enews.com/view.php?ud=202612280808016535923c501012_1",
@@ -2999,12 +2996,12 @@
   "https://biz.sbs.co.kr/article_hub/20000356212?division=NAVER",
   "https://www.topstarnews.net/news/articleView.html?idxno=16315749",
   "https://www.newspim.com/news/view/20261231000755",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519838"
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519838",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519839",
+  "https://www.nbntv.co.kr/news/articleView.html?idxno=4029955",
+  "https://www.kpinews.kr/newsView/1065566262476064"
  ],
  "seen_titles": [
-  "[4th리포트]초고령사회'외로움'도처방한다…의료·돌봄체계의진화",
-  "'모두의AI'3곳중2곳,검찰사칭문자써줬다…'국민AI'라더니안전...",
-  "[직썰2027전망]K제약바이오성장축해외로…신약·CDMO투자결실기...",
   "[2027IT산업대전망]통신,AI로넓힌경쟁무대…이제사업성과입증...",
   "송파구'잠실엘스'26평,4.4억떨어진29억원에거래[일일하락가]",
   "12월24일주식시장주요공시",
@@ -6001,7 +5998,10 @@
   "美반도체지수작년32%↑마감…4분기26%급락",
   "한국증시전망,코스피5000선위협받나…삼성전자·SK하이닉스에겹친...",
   "[신년사]이장섭청주시장\"첨단산업키워100만도시도약\"",
-  "미국사이버보안ETF6개월64%상승…안랩·지니언스도기회잡나"
+  "미국사이버보안ETF6개월64%상승…안랩·지니언스도기회잡나",
+  "엔비디아·마이크론에369억달러몰렸다…월가돈의방향은AI반도체",
+  "박영사,'ESG경영전략적실행과한국사례'출간",
+  "삼성D램30%인상수용한애플…中메모리저가공세우려무색"
  ],
  "recent_sigs": [
   [
@@ -6355,9 +6355,17 @@
   [
    "2027-01-01T07:51:17.810611+09:00",
    "ETF 6개월 상승 잡나 사이버보안 기회 미국 안랩 지니언스도"
+  ],
+  [
+   "2027-01-01T08:01:09.822938+09:00",
+   "한국 전략적 박영사 경영 실행과 출간 사례 ESG"
+  ],
+  [
+   "2027-01-01T08:01:09.822938+09:00",
+   "수용한 애플 삼성 무색 메모리 우려 인상 공세 D램 저가"
   ]
  ],
- "last_run": "2027-01-01T07:51:28.515022+09:00",
+ "last_run": "2027-01-01T08:01:20.404008+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
