@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.wikitree.co.kr/articles/1187349",
-  "https://www.webeconomy.co.kr/news/articleView.html?idxno=2433088",
-  "https://www.newsian.co.kr/news/articleView.html?idxno=104076",
-  "http://www.seouleconews.com/news/articleView.html?idxno=95936",
   "http://www.efnews.co.kr/news/articleView.html?idxno=135152",
   "http://www.inews24.com/view/9993007",
   "https://www.etnews.com/20261229000354",
@@ -2999,13 +2995,13 @@
   "https://www.newscj.com/news/articleView.html?idxno=3462331",
   "https://www.energy-news.co.kr/news/articleView.html?idxno=231062",
   "https://www.econovill.com/news/articleView.html?idxno=763037",
-  "https://biz.chosun.com/industry/company/2026/12/31/4JAB6GZOAJCKBMIRUPET72ANIU/"
+  "https://biz.chosun.com/industry/company/2026/12/31/4JAB6GZOAJCKBMIRUPET72ANIU/",
+  "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/31/2026123180069.html",
+  "https://www.koreaittimes.com/news/articleView.html?idxno=160717",
+  "https://www.koreaittimes.com/news/articleView.html?idxno=160716",
+  "https://www.tokenpost.kr/news/blockchain/462796"
  ],
  "seen_titles": [
-  "[특징주]정부태양광보급확대에중국구조조정까지…태양광株급등",
-  "카타르월드컵주역이전부한국에…K리그1,'18년'만에외국인감독...",
-  "SK텔레콤·LG유플러스,연말연시AI기반통신특별대책마련",
-  "[신년사]최태원\"경제계,수출서거둔성과…기술·사람에재투자\"",
   "美,창신메모리군사기업명단서제외…中D램해외진출가능성확대",
   "[신년사]최태원상의회장\"경제계,수출에서거둔성과기술·사람에...",
   "삼성전자,첫업무용AI에이전트도입...DS부문도확대예정",
@@ -6001,7 +5997,11 @@
   "수원시,새해첫날영하13도한파에해맞이행사취소",
   "간편결제2026년12월브랜드평판...네이버페이,삼성페이,토스페이順",
   "[반도체정산④]젠슨황방한부터사임·복귀까지…韓,기회와변수는...",
-  "샤힌프로젝트가동지연에엇갈린희비…한숨돌린석화업계,투자비..."
+  "샤힌프로젝트가동지연에엇갈린희비…한숨돌린석화업계,투자비...",
+  "[미리보는CES2027]올해도피지컬AI에쏠린눈…글로벌기술경쟁이...",
+  "SKhynixCommitsOverKRW21TrilliontoASMLLithographyEquipmentasA",
+  "SK하이닉스,ASML노광장비에21조원투자…AI메모리생산기반확대",
+  "[로빈후드온체인]유나이티드스테이츠오일펀드토큰13만달러어치가..."
  ],
  "recent_sigs": [
   [
@@ -7007,9 +7007,13 @@
   [
    "2026-12-31T12:41:33.611727+09:00",
    "샤힌 엇갈린 희비 돌린 석화업계 투자비 한숨 프로젝트 가동 지연에"
+  ],
+  [
+   "2026-12-31T12:49:10.258283+09:00",
+   "스테이츠 펀드 13만달러어치가 토큰 오일 유나이티드"
   ]
  ],
- "last_run": "2026-12-31T12:41:42.472418+09:00",
+ "last_run": "2026-12-31T12:49:16.341785+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
