@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ajunews.com/view/20261215140901104",
-  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294619&CMPT_CD=P0010",
   "https://www.yna.co.kr/view/AKR20261215166000011?input=1195m",
   "https://www.kfenews.co.kr/news/articleView.html?idxno=670079",
   "https://biz.chosun.com/science-chosun/science/2026/12/15/MWR64NVPDRH5LC2KTQIPCI77QQ/",
@@ -2999,11 +2997,11 @@
   "https://www.businesspost.co.kr/BP?command=article_view&num=455514",
   "https://www.hankyung.com/article/2026121519411",
   "https://www.hitnews.co.kr/news/articleView.html?idxno=82239",
-  "https://sports.hankooki.com/news/articleView.html?idxno=6946273"
+  "https://sports.hankooki.com/news/articleView.html?idxno=6946273",
+  "https://www.news1.kr/local/gwangju-jeonnam/6403547",
+  "https://www.bloter.net/news/articleView.html?idxno=682910"
  ],
  "seen_titles": [
-  "SK하이닉스,日에첫패키징거점추진…美·동남아이어전방위확장",
-  "‘K-콘텐츠플랫폼생태계실증분석세미나’서구조적불평등최초로...",
   "한국벤처창업학회,'K-콘텐츠플랫폼세미나'서구조적불평등최초로...",
   "SK하이닉스\"日미야기현후공정공장신설,확정된바없어\"",
   "﻿SK텔레콤'에이닷올',출시첫날정보통제논란...총수사생활엔'선...",
@@ -6001,7 +5999,9 @@
   "최태원동남아새사업전략선봉장은SK이노베이션추형욱,베트남LNG발...",
   "모두가말릴때하이닉스인수…\"회사아닌미래를샀다\"",
   "CDMO인허가지원,HLB합병서류오류,46호국산신약경쟁…",
-  "레전드의마지막발자국…최민정이장식할2027년마지막전설[2027년프..."
+  "레전드의마지막발자국…최민정이장식할2027년마지막전설[2027년프...",
+  "삼성·SK800조투자,용인보다86%넓은산단…'호남반도체신화'쓴다",
+  "[디깅노트]최태원대한상의회장이꿈꾸는'아시안유니언'"
  ],
  "recent_sigs": [
   [
@@ -6019,9 +6019,17 @@
   [
    "2027-01-01T06:20:17.385539+09:00",
    "HLB 오류 국산 인허가 46호 신약 CDMO 경쟁 합병서류 지원"
+  ],
+  [
+   "2027-01-01T07:10:18.961015+09:00",
+   "반도체 쓴다 800조 산단 투자 넓은 삼성 호남 신화 용인보다"
+  ],
+  [
+   "2027-01-01T07:10:18.961015+09:00",
+   "유니언 대한상의 꿈꾸는 회장이 아시안"
   ]
  ],
- "last_run": "2027-01-01T07:00:35.264706+09:00",
+ "last_run": "2027-01-01T07:10:34.625350+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
