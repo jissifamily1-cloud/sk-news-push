@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.news1.kr/local/sejong-chungbuk/6397816",
-  "https://www.segye.com/newsView/20261229514694?OutUrl=naver",
-  "https://www.newspim.com/news/view/20261228000820",
-  "https://realty.chosun.com/site/data/html_dir/2026/12/29/2026122902478.html",
-  "https://realty.chosun.com/site/data/html_dir/2026/12/29/2026122902527.html",
-  "https://www.kukinews.com/article/view/kuk202612280146?mtm_campaign=naver",
-  "https://www.ajunews.com/view/20261224151504408",
   "https://www.ajunews.com/view/20261228094628978",
   "https://biz.chosun.com/real_estate/real_estate_general/2026/12/30/SV7FE7TNNREBBFHUMRAIJ3HASI/",
   "https://biz.chosun.com/topics/law_firm/2026/12/30/VPCQVGPS7ZCLVPTFGW257XW6XE/",
@@ -2999,16 +2992,16 @@
   "https://biz.heraldcorp.com/article/10985815",
   "https://www.sedaily.com/article/20133164",
   "https://www.press9.kr/news/articleView.html?idxno=91186",
-  "http://www.fieldnews.kr/news/articleView.html?idxno=34386"
+  "http://www.fieldnews.kr/news/articleView.html?idxno=34386",
+  "https://sports.donga.com/region/article/all/20270101/135301312/1",
+  "http://www.breaknews.com/1263841",
+  "https://www.ngonews.kr/news/articleView.html?idxno=247054",
+  "https://www.getnews.co.kr/news/articleView.html?idxno=891657",
+  "https://www.koit.co.kr/news/articleView.html?idxno=210651",
+  "https://www.newsis.com/view/NISX20270101_0003932097",
+  "https://www.ppss.kr/news/articleView.html?idxno=329559"
  ],
  "seen_titles": [
-  "메모리값폭등에부품절도확산…SK하이닉스협력사직원은1억7천만...",
-  "[결산2026]청주하이닉스100조투자성과…스포츠콤플렉스등숙제",
-  "‘12단정공법’vs‘8단속도전’…7세대HBM주도권싸움팽팽",
-  "[2027K-자동차,성장의해법](完)AI촉발車원가상승...현대차그룹...",
-  "\"공정위전관들돈잔치벌이나\"느닷없는정비사업담합조사에음모론...",
-  "재산분할9440억이끝이아니다…SK최태원앞에놓인3중청구서",
-  "전기차시장커졌지만좁아진K배터리입지…ESS로반등모색[2026산업...",
   "[중기AX,내일을바꾼다]장인의손맛에이전트가잇다...아이제라,식...",
   "[전병서칼럼]2027년,한국반도체'최고의해'가가장위험하다",
   "동탄집값올해31.6%뛰었다…매매·전세상승률전국1위",
@@ -6001,7 +5994,14 @@
   "380조도놀라운데…매분기‘새역사’삼성전자,올해‘영업익500조...",
   "40대회장·30대상무…2027년젊어진재계,안팎난제마주한다",
   "생산기지넘어글로벌사업거점으로…한국기업,해외사업전략바꾼다",
-  "[메자닌워치]장현국,빌린계약금으로'원'최대주주…5월까지134억마..."
+  "[메자닌워치]장현국,빌린계약금으로'원'최대주주…5월까지134억마...",
+  "용인시,반도체생산시설용수공급본격화..‘하루26만5천톤’확보",
+  "SK,'희망2027나눔캠페인'성금400억원기부",
+  "SK그룹,사회복지공동모금회에이웃사랑성금400억원기부",
+  "AI發재계오너3·4세초고속대관식...1980년대생주축'MZ기수론'부...",
+  "새해경제성장청신호…AI인프라활성화기대",
+  "[신년사]박정원두산회장\"AI시대적기투자·신속결정으로성장기...",
+  "용인반도체클러스터에하루26만톤공업용수공급…1단계시설가동"
  ],
  "recent_sigs": [
   [
@@ -6403,9 +6403,13 @@
   [
    "2027-01-01T08:11:08.311466+09:00",
    "134억 장현국 빌린 최대주주 5월까지 계약금으로"
+  ],
+  [
+   "2027-01-01T08:21:26.525188+09:00",
+   "반도체클러스터에 1단계 공업용수 26만 하루 공급 용인 시설 가동"
   ]
  ],
- "last_run": "2027-01-01T08:11:38.421317+09:00",
+ "last_run": "2027-01-01T08:21:32.030995+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
