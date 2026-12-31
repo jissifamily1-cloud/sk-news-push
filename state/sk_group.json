@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.hani.co.kr/arti/economy/economy_general/1293404.html",
-  "https://www.bloter.net/news/articleView.html?idxno=682284",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516612",
-  "https://www.wsobi.com/news/articleView.html?idxno=400648",
   "https://www.wikileaks-kr.org/news/articleView.html?idxno=196562",
   "https://www.globale.co.kr/news/articleView.html?idxno=42337",
   "https://news.bbsi.co.kr/news/articleView.html?idxno=4125822",
@@ -2999,13 +2995,13 @@
   "https://www.yna.co.kr/view/AKR20261231148900007?input=1195m",
   "https://www.yna.co.kr/view/AKR20261231148800007?input=1195m",
   "https://www.thesportstimes.co.kr/news/articleView.html?idxno=378775",
-  "https://www.hitnews.co.kr/news/articleView.html?idxno=82239"
+  "https://www.hitnews.co.kr/news/articleView.html?idxno=82239",
+  "https://www.news1.kr/finance/general-stock/6404800",
+  "http://www.yonhapnewstv.co.kr/news/MYH202701010628228VA",
+  "https://www.cbci.co.kr/news/articleView.html?idxno=640523",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=309952"
  ],
  "seen_titles": [
-  "중복상장한SKIET,20분의1주가로모회사에흡수…설자리잃은K-배터...",
-  "SK,금융취약계층지원위해800억원추가출연",
-  "\"놀면뭐하니\"한마디에예능찾아준다…말통하는'Btv에이닷'인기",
-  "'잭팟'기대감다시피어나나…스틱인베스트먼트·미래에셋벤처투자불...",
   "IT업계,기획예산처와'탄소제거산업육성'MOU·서울대와피지컬AI공...",
   "SK하이닉스,기후테크초기자금·판로뚫는다…\"탄소제거생태계조성...",
   "SK하이닉스·기획예산처,'기후테크'육성MOU···EPC선구매로초기시...",
@@ -6001,7 +5997,11 @@
   "◇내일의경기(2·3일)",
   "◇오늘의경기(1일)",
   "'안양에서처음농구영신열렸다'입석까지모두팔리며5,500명운집…정...",
-  "CDMO인허가지원,HLB합병서류오류,46호국산신약경쟁…"
+  "CDMO인허가지원,HLB합병서류오류,46호국산신약경쟁…",
+  "2027년증시는'AI2막'이자'오디세이'…센터장24인의키워드",
+  "\"신사업중심핀셋쇄신\"2026년재계키워드",
+  "대주전자재료·롯데에너지머티리얼즈4~5%대오름…전고체배터리주일제...",
+  "[분석]반도체세수급증이바꾼지방재정지도…불교부지자체7곳시대"
  ],
  "recent_sigs": [
   [
@@ -6147,9 +6147,21 @@
   [
    "2027-01-01T06:21:25.726120+09:00",
    "오류 합병서류 경쟁 국산 신약 지원 46호 HLB CDMO 인허가"
+  ],
+  [
+   "2027-01-01T06:31:09.577197+09:00",
+   "핀셋 신사업 키워드 2026년 재계 쇄신 중심"
+  ],
+  [
+   "2027-01-01T06:31:09.577197+09:00",
+   "오름 일제 롯데에너지머티리얼즈 대주전자재료 전고체배터리주"
+  ],
+  [
+   "2027-01-01T06:31:09.577197+09:00",
+   "지방재정 지자체 반도체 급증이 불교부 세수 바꾼 시대 7곳 지도"
   ]
  ],
- "last_run": "2027-01-01T06:21:40.894138+09:00",
+ "last_run": "2027-01-01T06:31:20.738170+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
