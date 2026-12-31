@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.bntnews.co.kr/article/view/bnt202612240142",
-  "https://www.fntimes.com/html/view.php?ud=202612240925582827b372994c95_18",
-  "http://www.choicenews.co.kr/news/articleView.html?idxno=174308",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517566",
-  "https://www.catchnews.kr/news/articleView.html?idxno=131986",
-  "https://www.hani.co.kr/arti/economy/marketing/1293428.html",
   "https://www.hani.co.kr/arti/economy/economy_general/1293404.html",
   "https://www.bloter.net/news/articleView.html?idxno=682284",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516612",
@@ -2999,15 +2993,15 @@
   "https://biz.chosun.com/it-science/ict/2027/01/01/5Y7BO276AJGLNJX5T2VI3JA4TE/",
   "https://www.newsis.com/view/NISX20261224_0003922580",
   "https://www.newsis.com/view/NISX20261231_0003931680",
-  "https://www.newspim.com/news/view/20261228000706"
+  "https://www.newspim.com/news/view/20261228000706",
+  "http://www.osen.co.kr/article/G1112930420",
+  "https://www.g-enews.com/view.php?ud=202612292148197242bd56fbc3c_1",
+  "https://www.yna.co.kr/view/AKR20261231148900007?input=1195m",
+  "https://www.yna.co.kr/view/AKR20261231148800007?input=1195m",
+  "https://www.thesportstimes.co.kr/news/articleView.html?idxno=378775",
+  "https://www.hitnews.co.kr/news/articleView.html?idxno=82239"
  ],
  "seen_titles": [
-  "성시경,크리스마스이브에돌아온'성발라'",
-  "성시경,오늘신곡발매",
-  "마포구'신공덕1차삼성래미안1'35평,3.1억오른22억원에거래[일일신...",
-  "동아제약,노사문화대상장관상수상...산업계노사소통확대",
-  "벤처투자시장에정책훈풍…아주IB투자·미래에셋벤처투자상승랠리",
-  "12월23일주식시장주요공시",
   "중복상장한SKIET,20분의1주가로모회사에흡수…설자리잃은K-배터...",
   "SK,금융취약계층지원위해800억원추가출연",
   "\"놀면뭐하니\"한마디에예능찾아준다…말통하는'Btv에이닷'인기",
@@ -6001,7 +5995,13 @@
   "“佛마트냉장고해킹남일아냐”…노후장비·유지보수부실韓산...",
   "[한일경제협력,새로운미래로①]'AI패권·저성장파고'함께넘는다...",
   "이억원·이찬진이그렸던2026년금융정책…1년지나돌아보니",
-  "[2027증시전망]②반도체에기댄코스피…실적10%미달땐114조원증..."
+  "[2027증시전망]②반도체에기댄코스피…실적10%미달땐114조원증...",
+  "'대전·전북·울산·서울밖에없다'수원삼성·대구보다돈많이쓴구...",
+  "[전망2027·배터리지형도]ESS저장용량19%↑…2027년배터리수요증...",
+  "◇내일의경기(2·3일)",
+  "◇오늘의경기(1일)",
+  "'안양에서처음농구영신열렸다'입석까지모두팔리며5,500명운집…정...",
+  "CDMO인허가지원,HLB합병서류오류,46호국산신약경쟁…"
  ],
  "recent_sigs": [
   [
@@ -6131,9 +6131,25 @@
   [
    "2027-01-01T06:11:10.583903+09:00",
    "미달 실적 코스피 반도체에 기댄 114조원"
+  ],
+  [
+   "2027-01-01T06:21:25.726120+09:00",
+   "내일의 경기 3일"
+  ],
+  [
+   "2027-01-01T06:21:25.726120+09:00",
+   "오늘의 경기 1일"
+  ],
+  [
+   "2027-01-01T06:21:25.726120+09:00",
+   "입석까지 농구영신 처음 안양에서 팔리며 모두 열렸다 운집 500명"
+  ],
+  [
+   "2027-01-01T06:21:25.726120+09:00",
+   "오류 합병서류 경쟁 국산 신약 지원 46호 HLB CDMO 인허가"
   ]
  ],
- "last_run": "2027-01-01T06:12:03.284726+09:00",
+ "last_run": "2027-01-01T06:21:40.894138+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
