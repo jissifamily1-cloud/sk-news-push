@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.daejonilbo.com/news/articleView.html?idxno=2323084",
-  "https://www.m-economynews.com/news/article.html?no=74803",
-  "https://zdnet.co.kr/view/?no=20261225113221",
   "https://weekly.khan.co.kr/article/202612251231001",
   "https://www.pennmike.com/news/articleView.html?idxno=135319",
   "https://www.nocutnews.co.kr/news/6627219",
@@ -2999,12 +2996,12 @@
   "http://www.newslock.co.kr/news/articleView.html?idxno=143775",
   "https://www.fnnews.com/news/202612311744430956",
   "https://www.jbnews.com/news/articleView.html?idxno=1519199",
-  "https://www.news1.kr/local/incheon/6404949"
+  "https://www.news1.kr/local/incheon/6404949",
+  "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753179",
+  "https://www.kyeonggi.com/article/20261231580219",
+  "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299076&CMPT_CD=P0010"
  ],
  "seen_titles": [
-  "명태균수사장기화에홍준표전시장\"권력남용대가혹독하게치를...",
-  "국내대학·기업해킹한국제랜섬웨어조직원송환...20개국국제공조...",
-  "싱가포르,엔비디아GPU中우회수출의혹'메가스피드'기소예정",
   "홍준표“나는니들처럼그렇게지저분하게살지않았다”",
   "[재계핫이슈]경찰은왜서울대병원교수를故조석래'살인'혐의로입...",
   "국내대학·기업가상자산갈취…랜섬웨어우크라조직원송환",
@@ -6001,7 +5998,10 @@
   "[2026조선10대뉴스]실적은웃고,수주는쫓겼다",
   "수사권관할조정협의회2월가동…압수수색全과정녹화는8월부터",
   "충북혁신도시한국소비자원새원장에윤영미소비자와함께상임대표",
-  "해경,인천항아암물류1단지'불법전대의혹'업체6곳압수수색"
+  "해경,인천항아암물류1단지'불법전대의혹'업체6곳압수수색",
+  "인천해경,항만부지불법전대의혹업체등6곳압수수색",
+  "해경,인천남항아암물류1단지6개업체압수수색…불법전대겨냥",
+  "외국자본에문열었던중국,이제는'안보'의잣대들이대는이유"
  ],
  "recent_sigs": [
   [
@@ -6009,7 +6009,7 @@
    "9440억 선택은 미술관 자녀 거론 증여 주주 노소영"
   ]
  ],
- "last_run": "2026-12-31T18:01:28.625027+09:00",
+ "last_run": "2026-12-31T18:11:09.703158+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
