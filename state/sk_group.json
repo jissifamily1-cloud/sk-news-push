@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://www.discoverynews.kr/news/articleView.html?idxno=1111165",
-  "https://ilyo.co.kr/?ac=article_view&entry_id=514308",
-  "https://www.smartbizn.com/news/articleView.html?idxno=163799",
-  "https://www.bloter.net/news/articleView.html?idxno=682720",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518930",
   "https://www.sportsseoul.com/news/read/1659455",
   "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027376",
@@ -2999,13 +2995,13 @@
   "https://www.greened.kr/news/articleView.html?idxno=359228",
   "https://www.greened.kr/news/articleView.html?idxno=359233",
   "https://www.pressman.kr/news/articleView.html?idxno=105194",
-  "https://www.bloter.net/news/articleView.html?idxno=682945"
+  "https://www.bloter.net/news/articleView.html?idxno=682945",
+  "https://www.sisajournal-e.com/news/articleView.html?idxno=426159",
+  "https://www.econovill.com/news/articleView.html?idxno=763074",
+  "https://www.ajunews.com/view/20261231160848104",
+  "https://www.impacton.net/news/articleView.html?idxno=31295"
  ],
  "seen_titles": [
-  "[마켓인]김병주불기소에한숨돌린MBK…남은불씨는",
-  "용인특례시,시정발전유공시민101명표창",
-  "삼전닉스에물린개미들1월이분수령…'옆집부자형'이주목한다음주...",
-  "동의과학대전기자동차과,BB21plus우수사업단선정···학생연구성...",
   "금양그린파워,수소발전에264억베팅…다른투자자풋옵션까지부담",
   "삼성전자AI에이전트확대하면…삼성SDS·LG씨엔에스매수해볼까",
   "감잡아가는KT,봄농구경쟁승리위한‘다음과제’→배스의존도줄...",
@@ -6001,7 +5997,11 @@
   "SK하이닉스,지역청소년AI교육확대…5개거점서8785명참여",
   "[2026결산]삼성전자·SK하이닉스,내년합산영업익'1000조'전망…승...",
   "[이주의차트in]V3에서로봇보안까지…안랩의변신에쏠린시선",
-  "[NOWAI]\"연결돼야돈된다\"…피클·버드·하츠,생태계확장사활"
+  "[NOWAI]\"연결돼야돈된다\"…피클·버드·하츠,생태계확장사활",
+  "용인엔반도체,새만금엔AI센터···2027년재계투자달력보니",
+  "수주곳간비어가는K방산…2027년새로운돌파구는?",
+  "AI수요폭증에D램값상승지속…내년에도두자릿수인상전망",
+  "【데일리ESG정책브리핑】노동분야AI윤리원칙수립·석유화학3개산..."
  ],
  "recent_sigs": [
   [
@@ -6735,9 +6735,21 @@
   [
    "2026-12-31T16:21:30.278026+09:00",
    "확장 생태계 사활 된다 하츠 연결돼야 버드 피클"
+  ],
+  [
+   "2026-12-31T16:31:21.755043+09:00",
+   "돌파구는 수주 새로운 K방산 곳간 2027년 비어가는"
+  ],
+  [
+   "2026-12-31T16:31:21.755043+09:00",
+   "지속 전망 내년에도 인상 폭증에 D램값 수요 AI 자릿수 상승"
+  ],
+  [
+   "2026-12-31T16:31:21.755043+09:00",
+   "ESG 브리핑 데일리 수립 석유화학 윤리원칙 3개 AI 정책 노동분야"
   ]
  ],
- "last_run": "2026-12-31T16:21:38.705104+09:00",
+ "last_run": "2026-12-31T16:31:32.420461+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
