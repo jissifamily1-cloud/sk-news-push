@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "http://www.4th.kr/news/articleView.html?idxno=2125202",
-  "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510056",
-  "https://www.khan.co.kr/article/202612301130001",
-  "https://economist.co.kr/article/view/ecn202612300021",
-  "https://www.munhwa.com/article/11642264",
-  "http://www.newsprime.co.kr/news/article.html?no=761264",
-  "https://www.meconomynews.com/news/articleView.html?idxno=205139",
   "http://www.newsprime.co.kr/news/article.html?no=761259",
   "https://en.yna.co.kr/view/AEN20261230003800320?input=2106m",
   "http://www.yonhapnewstv.co.kr/news/MYH20261230115134LbU",
@@ -2999,16 +2992,16 @@
   "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510984",
   "https://www.newspim.com/news/view/20270101000197",
   "https://www.topstarnews.net/news/articleView.html?idxno=16316089",
-  "https://www.thefairnews.co.kr/news/articleView.html?idxno=99595"
+  "https://www.thefairnews.co.kr/news/articleView.html?idxno=99595",
+  "https://www.maniareport.com/view.php?ud=2027010116160820526cf2d78c68_19",
+  "http://www.stoo.com/article.php?aid=110657560255",
+  "https://www.newsworker.co.kr/news/articleView.html?idxno=522972",
+  "https://www.newsworker.co.kr/news/articleView.html?idxno=522969",
+  "https://www.kjdaily.com/article.php?aid=1798796409696875276",
+  "https://basketkorea.com/news/newsview.php?ncode=1065606057790080",
+  "https://www.ytn.co.kr/_ln/0102_202701011839579265"
  ],
  "seen_titles": [
-  "동부건설,3천213억규모SK하이닉스용인반도체클러스터수주",
-  "은행권'초개인화금융'경쟁…고객정보통합하고AI로상담",
-  "이상일용인시장\"경기남부광역철도반영큰보람…경강선연장보류유...",
-  "대기업대표이사올해자사주7652억원취득…사주일가는‘증여’,전...",
-  "'32만전자·190만닉스'나란히하향…투자의견들어보니",
-  "개인정보보호위“재난사망자휴대전화계정등은유족에도제공불가...",
-  "[2026코스닥결산②]서른살된'한국판나스닥'…성장보다생존이급...",
   "SK온헝가리공장,환경·안전벌금2억포린트...오염지하수등시설...",
   "[2026코스닥결산①]'삼천닥'꿈꾸다600선추락…반토막난성장주의...",
   "SeoulstockssharplydownlateWed.morningonchiplosses",
@@ -6001,13 +5994,16 @@
   "용인시,반도체클러스터하루26만5000톤공업용수공급개시",
   "[AI그래픽]1일KBL현대모비스-SK전기록,현대모비스리바운드14개우...",
   "이관희♥유시은,유튜브로올해결혼발표",
-  "[중국증시연간결산]중학개미보유액4조9천억→2조3천억원…상하이9..."
+  "[중국증시연간결산]중학개미보유액4조9천억→2조3천억원…상하이9...",
+  "'21점열세뒤집었다'원주DB,창원LG에93-89대역전승으로4연패탈출",
+  "프림27점+베즐리·이우석더블더블…최하위현대모비스,SK25점차완파",
+  "[뉴스워커_SK텔레콤]정재헌CEO,신년사서통신AI전환·사업화확대...",
+  "[뉴스워커_SK그룹]AI인프라·전기화확대…모델·서비스로활동무대...",
+  "美반도체지수지난해31.9%상승…4분기엔26%급락",
+  "[승리뷰]‘완승’양동근감독“새해에는더많이이기길”",
+  "'양극화극복·초지능진화AI'...올해경제전망과변수는?"
  ],
  "recent_sigs": [
-  [
-   "2027-01-01T12:51:03.082237+09:00",
-   "발행 오르비오소 앤트로픽 42만달러 토큰 A주 신규"
-  ],
   [
    "2027-01-01T13:01:13.879887+09:00",
    "SK인텔릭스 공시 노조위원장 누락 8억 논란 보수 8개월간"
@@ -6247,9 +6243,25 @@
   [
    "2027-01-01T18:41:26.565732+09:00",
    "4조9천억 중학개미 2조3천억원 보유액 상하이"
+  ],
+  [
+   "2027-01-01T18:51:19.525516+09:00",
+   "서비스로 전기화 무대 모델 AI 인프라 활동 확대"
+  ],
+  [
+   "2027-01-01T18:51:19.525516+09:00",
+   "상승 4분기엔 급락 지난해 반도체지수"
+  ],
+  [
+   "2027-01-01T18:51:19.525516+09:00",
+   "이기길 완승 양동근 많이 새해에는 감독"
+  ],
+  [
+   "2027-01-01T18:51:19.525516+09:00",
+   "전망과 진화 AI 경제 변수는 올해 양극화 극복 초지능"
   ]
  ],
- "last_run": "2027-01-01T18:41:37.569060+09:00",
+ "last_run": "2027-01-01T18:51:35.212574+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
