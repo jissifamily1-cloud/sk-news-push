@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.fntoday.co.kr/news/articleView.html?idxno=401664",
-  "https://www.gokorea.kr/news/articleView.html?idxno=887642",
-  "https://magazine.hankyung.com/business/article/202611308294b",
   "https://www.dailybrief.co.kr/news/articleView.html?idxno=7439",
   "https://www.newsclaim.co.kr/news/articleView.html?idxno=3083203",
   "https://www.medipana.com/news/articleView.html?idxno=422105",
@@ -2999,12 +2996,12 @@
   "https://www.thepowernews.co.kr/view.php?ud=2027010111332231016cf2d78c68_7",
   "https://news.bbsi.co.kr/news/articleView.html?idxno=4128180",
   "https://www.hankyung.com/article/202701014831i",
-  "https://imnews.imbc.com/news/2027/econo/article/10004654_36932.html"
+  "https://imnews.imbc.com/news/2027/econo/article/10004654_36932.html",
+  "https://www.techm.kr/news/articleView.html?idxno=158841",
+  "https://kpenews.com/View.aspx?No=4382699",
+  "https://zdnet.co.kr/view/?no=20270101110435"
  ],
  "seen_titles": [
-  "충주시새마을회라오스동캄쌍마을에새마을운동전파",
-  "서석라이온스클럽,독거어르신위한사랑의김장봉사펼쳐",
-  "\"40년성찰,새로운10년모색\"…한국경영사학회,창립40주년학술대회...",
   "한국경영사학회,창립40주년기념추계학술대회개최",
   "충주시새마을회,라오스유치원보수…교실천장·바닥공사",
   "한국경영사학회,40주년기념추계학술대회서연구성과공유",
@@ -6001,7 +5998,10 @@
   "최태원SK그룹회장,신년사서AI인프라확대·전기화제시",
   "[신년사]최태원SK그룹회장\"AI플라이휠로더큰성장이끌자\"",
   "새해마다사자성어꺼낸최태원…'상득익창'무슨뜻?[신정은의기업인...",
-  "SK최태원\"유례없는기회‥AI인프라확대·전기화분야개척\""
+  "SK최태원\"유례없는기회‥AI인프라확대·전기화분야개척\"",
+  "[신년사]최태원SK회장\"AI플라이휠,전례없는SK성장동력\"",
+  "최태원SK회장\"기업작동원리새로짜야\"..반도체·전력선순환가속",
+  "AI풀스택승부수던진SK…최태원\"성취를새성장동력으로\""
  ],
  "recent_sigs": [
   [
@@ -6083,9 +6083,13 @@
   [
    "2027-01-01T11:50:14.672354+09:00",
    "전기화 AI 확대 기회 유례없는 개척 인프라 분야"
+  ],
+  [
+   "2027-01-01T12:00:26.094776+09:00",
+   "AI 성장동력으로 풀스택 성취를 승부수 던진"
   ]
  ],
- "last_run": "2027-01-01T11:50:25.895644+09:00",
+ "last_run": "2027-01-01T12:00:40.390936+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
