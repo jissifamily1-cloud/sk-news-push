@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.thepublic.kr/news/articleView.html?idxno=333184",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517799",
-  "https://www.apnews.kr/news/articleView.html?idxno=3054611",
-  "https://www.newsis.com/view/NISX20261224_0003923775",
-  "http://www.sisajournal.com/news/articleView.html?idxno=289648",
-  "http://www.4th.kr/news/articleView.html?idxno=2061717",
-  "https://isplus.com/article/view/isp202404300120",
   "https://www.asiatoday.co.kr/view.php?key=20240430010016820",
   "http://www.metroseoul.co.kr/article/20240430500326",
   "http://www.consumernews.co.kr/news/articleView.html?idxno=705048",
@@ -2999,16 +2992,16 @@
   "https://www.jnilbo.com/news/articleView.html?idxno=90000102205",
   "https://view.asiae.co.kr/article/2027010116453950984",
   "https://www.news1.kr/society/incident-accident/6405381",
-  "https://www.khan.co.kr/article/202701011640001"
+  "https://www.khan.co.kr/article/202701011640001",
+  "https://www.industrynews.co.kr/news/articleView.html?idxno=92634",
+  "https://www.fnnews.com/news/202701011636430823",
+  "https://www.kmib.co.kr/article/20270101500267",
+  "https://www.jnilbo.com/news/articleView.html?idxno=90000102209",
+  "https://www.cjb.co.kr/home/sub.php?menukey=61&mod=view&P_NO=270101508&PRO_CODE=99",
+  "https://www.daejonilbo.com/news/articleView.html?idxno=2324417",
+  "https://www.yna.co.kr/view/AKR20270101055500004?input=1195m"
  ],
  "seen_titles": [
-  "뒤늦은겨울추위에살아난난방가전수요…롯데하이마트,연말매출잡...",
-  "롯데하이마트,영하권추위에난방가전매출34%증가",
-  "[데스크칼럼]노소영의9440억,국민의몫은누가묻나",
-  "중수청·경찰'수사권교통정리'…이첩사건공적인정도추진",
-  "공정위,SK계열사제재…\"계열사간채무보증금지규정위반\"",
-  "SK그룹계열킨앤파트너스'위법채무보증'1.5억과징금",
-  "공정위,'불법채무보증'SK소속회사에과징금부과",
   "SK계열사,위장법인으로120억채무보증…과징금1.5억부과",
   "공정위,'채무보증금지위반'SK플레이스포에과징금1.5억원부과",
   "공정위,SK계열사에과징금1억5300만…채무보증금지위반",
@@ -6001,10 +5994,17 @@
   "공소청'디지털캐비닛'논란디넷폐쇄…신규증거엔디파스로",
   "'별건수사논란'공소청디넷폐쇄…기능이관",
   "세무사수석여친,'AI커닝'알고도계정빌려준정황…가족포함20여...",
-  "‘세무냥이’,여친·가족에게구글·AI계정20여개빌려시험부정행위..."
+  "‘세무냥이’,여친·가족에게구글·AI계정20여개빌려시험부정행위...",
+  "\"랭킹1위가운영자조작계정?\"게임협,'거상'운영사전자상거래법위...",
+  "'공범없다'던세무사수석…연인·가족AI계정20여개빌렸다",
+  "‘세무냥이’,여자친구·가족에게구글·AI계정20여개빌려",
+  "AI부정행위세무사수석,연인·가족계정20여개빌려범행",
+  "[속보]세무냥이한모씨,\"공범없다\"더니...여친·가족AI계정20여개...",
+  "별건수사활용논란빚은공소청'디넷'폐쇄…증거관리체계전환",
+  "'세무사수석',애인·가족에게AI계정20여개빌려부정행위"
  ],
  "recent_sigs": [],
- "last_run": "2027-01-01T16:50:55.007764+09:00",
+ "last_run": "2027-01-01T17:01:04.065022+09:00",
  "initialized": true,
  "press_names": {
   "getnews.co.kr": "글로벌경제신문",
