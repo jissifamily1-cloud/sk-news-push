@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "http://www.newstomato.com/ReadNews.aspx?no=1325758&inflow=N",
-  "https://www.esgeconomy.com/news/articleView.html?idxno=17955",
-  "http://www.fieldnews.kr/news/articleView.html?idxno=34315",
-  "http://www.newskr.kr/news/articleView.html?idxno=109414",
   "https://www.fnnews.com/news/202612301023071291",
   "https://www.thebigdata.co.kr/view.php?ud=202612301035012408d0a8833aad_23",
   "http://www.ikld.kr/news/articleView.html?idxno=346583",
@@ -2999,13 +2995,13 @@
   "http://www.breaknews.com/1266322",
   "http://www.breaknews.com/1266319",
   "https://www.mk.co.kr/article/12247745",
-  "https://m.sports.naver.com/basketball/article/065/0000307187"
+  "https://m.sports.naver.com/basketball/article/065/0000307187",
+  "https://www.jejusori.net/news/articleView.html?idxno=509841",
+  "https://www.seoul.co.kr/news/economy/industry/2027/01/01/20270101500143?wlog_tag3=naver",
+  "http://www.fieldnews.kr/news/articleView.html?idxno=34402",
+  "https://www.g-enews.com/view.php?ud=202701011630031890056c162803_1"
  ],
  "seen_titles": [
-  "투수김대유은퇴…17년간5개팀거친프로생활,KIA를끝으로마무리",
-  "노태문144억,곽노정91억…전문경영인자사주나란히1·2위",
-  "노태문삼성전자대표,올해자사주144억원취득...전문경영인중1위",
-  "이상일용인시장,국가철도망신규사업3개반영결실…처인구철도망...",
   "삼성전자노태문,자사주144억취득…전문경영인1위",
   "\"삼전45만→32만,하닉300만→190만목표가뚝\"…4분기영업익은나란...",
   "개인정보위,SK텔레콤유심인증키암호화등시정조치이행확인...상반...",
@@ -6001,25 +5997,13 @@
   "[신년인터뷰]이충우여주시장\"현장이곧답,시민이곧기준“",
   "[신년인터뷰]이상일용인특례시장\"반도체결실,시민일상에스민다\"",
   "\"ETF3대꿀조합으로조기은퇴합니다\"",
-  "[웜업터뷰]‘2027년첫경기’양동근감독“선수들더이상안다쳤으..."
+  "[웜업터뷰]‘2027년첫경기’양동근감독“선수들더이상안다쳤으...",
+  "제주SKFC신임대표에배정한SK에너지부문장",
+  "김성수“창립30주년맞은SK브로드밴드,새로운30년준비해야”",
+  "[신년사]박정원두산회장\"AI시대성장기회선점…적기투자로사업...",
+  "프로농구DB,대역전승…4연패탈출"
  ],
  "recent_sigs": [
-  [
-   "2027-01-01T10:41:10.916574+09:00",
-   "어느쪽 김민석 질문 제미나이에 탄핵소추철회와 헌재심판승복"
-  ],
-  [
-   "2027-01-01T10:41:10.916574+09:00",
-   "반등할까 대차게 1월은 삼전닉스에 물려있는데"
-  ],
-  [
-   "2027-01-01T10:41:10.916574+09:00",
-   "최태원 열리고 있다 유례없는 기회의 SK에게"
-  ],
-  [
-   "2027-01-01T10:41:10.916574+09:00",
-   "HBM에 AI칩 쏠린 확산에 생산능력 D램도 귀해진다"
-  ],
   [
    "2027-01-01T10:51:24.205850+09:00",
    "독주 HBM 엔비디아 가격 2배 흔들리나 뛴다"
@@ -6289,7 +6273,7 @@
    "ETF 3대 조기 꿀조합으로 은퇴합니다"
   ]
  ],
- "last_run": "2027-01-01T16:31:46.723050+09:00",
+ "last_run": "2027-01-01T16:41:25.437844+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
