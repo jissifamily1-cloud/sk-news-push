@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.socialvalue.kr/news/view/1065578983818670",
-  "https://www.newsworker.co.kr/news/articleView.html?idxno=520005",
   "https://www.m-i.kr/news/articleView.html?idxno=2031723",
   "https://www.etoday.co.kr/news/view/2661605",
   "https://www.etoday.co.kr/news/view/2661593",
@@ -2999,11 +2997,11 @@
   "https://www.hanyangeconomy.com/news/articleView.html?idxno=80358",
   "https://www.itdaily.kr/news/articleView.html?idxno=244086",
   "https://imnews.imbc.com/replay/2027/nwdesk/article/10004742_37004.html",
-  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919729&plink=ORI&cooper=NAVER"
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919729&plink=ORI&cooper=NAVER",
+  "https://www.webeconomy.co.kr/news/articleView.html?idxno=2436489",
+  "http://www.newsbrite.net/news/articleView.html?idxno=202417"
  ],
  "seen_titles": [
-  "다시불붙은SK하이닉스日공장설…이번엔'후공정'",
-  "\"평생다못써\"…노소영'1조3800억사회기부설'일파만파",
   "최태원SK그룹회장\"끝내못푼숙제,기업안에있었다\"",
   "[SK인사이드]최태원의반도체생산망구상…한국제조기반에일본소...",
   "[신간]\"韓앞으로절체절명의5년,新성장동력필요\"…최태원,상의회...",
@@ -6001,7 +5999,9 @@
   "[2027신년사]'AI플라이휠'가동하는SK…최태원회장의2027년'선순환...",
   "[신년사]최태원SK회장\"메모리경쟁력기반AI인프라확대\"",
   "새해첫날부터진천은맹훈련‥최민정도굵은땀",
-  "새해첫날부터구슬땀…쉼표없는태극전사들"
+  "새해첫날부터구슬땀…쉼표없는태극전사들",
+  "[신년사]최태원SK그룹회장\"기업의작동원리를근본부터다시설계...",
+  "최태원SK회장\"AI파도올라타야\"…기술주도권강조"
  ],
  "recent_sigs": [
   [
@@ -6023,9 +6023,13 @@
   [
    "2027-01-01T19:20:39.032536+09:00",
    "HBM 역전 황의 이재용의 젠슨 역설 최태원과 동맹의"
+  ],
+  [
+   "2027-01-01T21:50:15.843693+09:00",
+   "AI 회장 파도 올라타야 강조 주도권 기술"
   ]
  ],
- "last_run": "2027-01-01T21:40:25.541372+09:00",
+ "last_run": "2027-01-01T21:50:28.838659+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
