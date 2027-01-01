@@ -1,15 +1,5 @@
 {
  "seen_urls": [
-  "https://www.busan.com/view/busan/view.php?code=2026122813500692184",
-  "http://www.beyondpost.co.kr/view.php?ud=2026123014273755974c878f8fa1_30",
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519247",
-  "https://www.ggilbo.com/news/articleView.html?idxno=1202594",
-  "https://www.sedaily.com/article/20132631",
-  "https://www.sisaon.co.kr/news/articleView.html?idxno=207364",
-  "https://www.socialvalue.kr/news/view/1065590168586979",
-  "https://www.newsis.com/view/NISX20261230_0003929540",
-  "https://www.gokorea.kr/news/articleView.html?idxno=890991",
-  "https://www.mk.co.kr/article/12245991",
   "https://www.huffingtonpost.kr/article/263370",
   "https://en.yna.co.kr/view/AEN20261230002051315?input=2106m",
   "https://www.munhwa.com/article/11642347",
@@ -2999,19 +2989,19 @@
   "https://www.press9.kr/news/articleView.html?idxno=91189",
   "https://www.apnews.kr/news/articleView.html?idxno=3054836",
   "http://woman.chosun.com/news/articleView.html?idxno=127070",
-  "https://biz.chosun.com/stock/finance/2027/01/02/M47SB3TGJZH5XJ6YJ2XPPWCGLU/"
+  "https://biz.chosun.com/stock/finance/2027/01/02/M47SB3TGJZH5XJ6YJ2XPPWCGLU/",
+  "https://www.socialvalue.kr/news/view/1065565683783083",
+  "https://www.sedaily.com/article/20133214",
+  "https://www.bloter.net/news/articleView.html?idxno=683019",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519890",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4452196",
+  "https://www.cbci.co.kr/news/articleView.html?idxno=640682",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519889",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519888",
+  "https://news.dealsitetv.com/articles/180757",
+  "https://view.asiae.co.kr/article/2026122816240270441"
  ],
  "seen_titles": [
-  "SK오션플랜트,3600톤급해군호위함‘전남함’인도",
-  "울산대,정시122명선발…내달4~6일원서접수",
-  "성수석이천시장“하이패스IC·연결도로차질없이마무리”",
-  "약이못들어가면무용지물…뇌혈관장벽뚫는에이비엘바이오·젬백스...",
-  "데스틴파워주가,급등세...어떤회사길래?",
-  "임단협타결·美규제완화…삼바·에피스9%대불기둥[줍줍리포트]",
-  "강민석IPARK현산대표,분당목련마을재건축현장방문[건설·분양오...",
-  "붕어빵과어묵으로전한온기…케이투세이프티(K2Safety),겨울건설현...",
-  "신장식\"청년들극우로몰기전왜미운털박혔는지봐야\"",
-  "가습기살균제피해자9개단체\"일방적배상기준받아들일수없다\"…산...",
   "“없어서못팔았다”…AI가바꿔놓은반도체산업[2026반도체결산]",
   "SK텔레콤5G통신품질차별화서비스출시타진,정재헌고가요금제유...",
   "(LEAD)New3,600-tonfrigatedeliveredtoNavyforfuturedeployment",
@@ -6001,7 +5991,17 @@
   "산업정책무게중심'투자실행'으로…2027년기업현장변화주목",
   "SK하이닉스,'지역AI교육'출발선바꾼다…'행복스터디랩'1만명육박",
   "군복입은재벌가자녀들",
-  "해킹손실눈덩이,사이버보험은걸음마…기업위험분산한계"
+  "해킹손실눈덩이,사이버보험은걸음마…기업위험분산한계",
+  "[신년사]박정원\"적기투자로AI성장기반강화…새성장동력발굴\"",
+  "[人터뷰+]“AI시대,‘T자형’인재가되라”",
+  "두산行앞둔SK실트론,1.5조차환여력확보…신용도는시험대",
+  "온라인쇼핑25조원시대눈앞…CJ대한통운·NHNKCP주목을",
+  "AI·보안열풍에다시뜨는SI기업들…지주사가치도'들썩'",
+  "아이씨티케이·케이씨에스상승·우리넷2%대하락…양자컴퓨터주혼조",
+  "머니마켓ETF에4조6000억원…개미들,증시대신현금쌓는다",
+  "연준독립성흔들리고국채시장까지위기…월가가경고한금융충격",
+  "[K반도체딜레마]美D램생산은마이크론뿐…삼성우위흔들리나",
+  "삼성·SK中공장,가동해도고도화엔제약…첨단공정韓·美이전압박..."
  ],
  "recent_sigs": [
   [
@@ -6239,9 +6239,41 @@
   [
    "2027-01-02T08:01:12.716411+09:00",
    "해킹 사이버 눈덩이 위험 걸음마 보험은 한계 분산 손실 기업"
+  ],
+  [
+   "2027-01-02T08:11:30.878022+09:00",
+   "차환 5조 여력 확보 두산 시험대 SK실트론 앞둔 신용도는"
+  ],
+  [
+   "2027-01-02T08:11:30.878022+09:00",
+   "온라인쇼핑 시대 눈앞 주목을 NHN CJ대한통운 KCP 25조원"
+  ],
+  [
+   "2027-01-02T08:11:30.878022+09:00",
+   "뜨는 다시 지주사 가치도 들썩 SI AI 보안 열풍에 기업들"
+  ],
+  [
+   "2027-01-02T08:11:30.878022+09:00",
+   "하락 양자컴퓨터주 상승 아이씨티케이 우리넷 케이씨에스 혼조"
+  ],
+  [
+   "2027-01-02T08:11:30.878022+09:00",
+   "대신 ETF에 현금 머니마켓 쌓는다 4조6000억원 개미들 증시"
+  ],
+  [
+   "2027-01-02T08:11:30.878022+09:00",
+   "국채시장까지 독립성 금융충격 경고한 위기 월가가 흔들리고 연준"
+  ],
+  [
+   "2027-01-02T08:11:30.878022+09:00",
+   "마이크론뿐 삼성 D램 흔들리나 생산은 우위"
+  ],
+  [
+   "2027-01-02T08:11:30.878022+09:00",
+   "첨단공정 제약 삼성 가동해도 이전 압박 공장 고도화엔"
   ]
  ],
- "last_run": "2027-01-02T08:01:26.449480+09:00",
+ "last_run": "2027-01-02T08:11:54.919914+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
