@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.sentv.co.kr/article/view/sentv202612300063",
-  "https://www.besteleven.com/news/articleView.html?idxno=315330",
-  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100818",
-  "https://www.newsis.com/view/NISX20261230_0003929010",
-  "http://www.yonhapnewstv.co.kr/news/MYH202612301016409g1",
   "https://www.etoday.co.kr/news/view/2666788",
   "https://www.pointdaily.co.kr/news/articleView.html?idxno=331772",
   "http://www.finomy.com/news/articleView.html?idxno=271432",
@@ -2999,14 +2994,14 @@
   "https://www.jasm.co.kr/news/view/329692/?sc=Naver",
   "https://www.chosun.com/economy/tech_it/2027/01/01/YG4FQSEPLRGTVDHMCVMQGTTHKE/",
   "https://www.m-i.kr/news/articleView.html?idxno=2037514",
-  "https://www.news1.kr/local/gyeonggi/6405295"
+  "https://www.news1.kr/local/gyeonggi/6405295",
+  "http://www.paxetv.com/news/articleView.html?idxno=290737",
+  "https://www.econovill.com/news/articleView.html?idxno=763136",
+  "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005996620",
+  "https://www.joongang.co.kr/article/25492652",
+  "https://www.kjdaily.com/article.php?aid=1798730862696867276"
  ],
  "seen_titles": [
-  "[내년자산전략]박양서신한銀\"변수는금리·전쟁…6월강세장온다\"",
-  "코스피,美반도체주약세에장초반1%대하락…5160선출발",
-  "[오피셜]전남드래곤즈,호샤감독체제힘보탤'3인'한종무·이상명...",
-  "SK하이닉스용인공사따낸동부건설…반도체수주1조원돌파",
-  "\"의심에도편견있었다\"…신영증권,다섯번째연말반성문",
   "코스피,1%넘게하락출발…코스닥도약세",
   "동부건설,SK하이닉스용인반도체클러스터서3213억원공사수주",
   "'9114→5200'천당과지옥오간2026년증시…2027년'코스피7500~9000'재...",
@@ -6001,7 +5996,12 @@
   "이천·용인·평택,반도체호황에되레보통교부세못받는다",
   "고점대비반토막에도작년승자는메모리?엔비디아울고애플웃었다",
   "[신년사]김성수SK브로드밴드사장\"AI로일하는방식·사업구조혁신\"",
-  "SK하이닉스,HBM생산준비'착착'…용인반도체클러스터용수공급개시"
+  "SK하이닉스,HBM생산준비'착착'…용인반도체클러스터용수공급개시",
+  "[신년사]최태원SK회장\"AI플라이휠로더큰성장\"…AI인프라·전기...",
+  "[2027신년사]박정원두산회장\"중요한기회의시기\"…반도체·원전적...",
+  "새해재계화두는'AI신사업'확대…4대그룹,산업간경계허문다",
+  "최태원“엄두조차못낸일에도전하자”…새해화두는‘상득익창’",
+  "12월주가100%이상상승25종목…보안·바이오강세"
  ],
  "recent_sigs": [
   [
@@ -6487,9 +6487,13 @@
   [
    "2027-01-01T13:31:31.146513+09:00",
    "생산 공급 개시 용수 용인반도체클러스터 HBM 준비 착착 SK하이닉스"
+  ],
+  [
+   "2027-01-01T13:41:00.918340+09:00",
+   "바이오 상승 강세 12월 보안 25종목 주가 이상"
   ]
  ],
- "last_run": "2027-01-01T13:31:36.534048+09:00",
+ "last_run": "2027-01-01T13:41:06.963069+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
