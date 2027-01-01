@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300086&t=NN",
-  "https://www.newsquest.co.kr/news/articleView.html?idxno=307985",
-  "https://www.joongboo.com/news/articleView.html?idxno=363746581",
-  "https://www.newscj.com/news/articleView.html?idxno=3461974",
-  "https://www.energy-news.co.kr/news/articleView.html?idxno=231029",
   "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065590339069238",
   "http://www.seouleconews.com/news/articleView.html?idxno=95960",
   "https://www.etoday.co.kr/news/view/2666926",
@@ -2999,14 +2994,14 @@
   "https://www.dailian.co.kr/news/view/1734292/?sc=Naver",
   "https://weekly.donga.com/3/all/11/6521449/1",
   "https://biz.heraldcorp.com/article/10985493",
-  "https://www.newspim.com/news/view/20261230001072"
+  "https://www.newspim.com/news/view/20261230001072",
+  "https://www.ikbc.co.kr/article/view/kbc202701020004",
+  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096728",
+  "https://www.mt.co.kr/tech/2027/01/02/2026122716442538220",
+  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089684",
+  "https://www.thesportstimes.co.kr/news/articleView.html?idxno=378793"
  ],
  "seen_titles": [
-  "'야수의심장'서학개미,'반도체3X'만67조원",
-  "삼전-29%·닉스-37%'이제팔아야하나'했는데…\"반등여력충분\"이유...",
-  "\"공룡탄생안된다\"…공정위,네이버파이낸셜·두나무빅딜'전격불허...",
-  "[사람in]지인구이천대월농협조합장\"12년받은조합원사랑…이젠...",
-  "공정위,네이버·두나무합병불허…시장독과점우려",
   "SK가스,2027년1월LPG가격'동결'…2개월연속",
   "동부건설,반도체산업시설수주액1조원돌파…첨단산업시설사업확대",
   "대졸신입채용기업3%p늘어도…'핀셋채용'규모는0.8%p감소",
@@ -6001,7 +5996,12 @@
   "항공우주도약조원태·신년현장경영이재용·'계왕개래'최태원[재계...",
   "매달100만원나오자노동이멈췄다…시골서본‘기본소득’의그늘",
   "내년집값상승1위?강남은10%만골랐다…전문가75%는‘여기’[2027...",
-  "[2027증시전망]③\"성과급60조원풀린다는데\"…삼전닉스수혜주벌써..."
+  "[2027증시전망]③\"성과급60조원풀린다는데\"…삼전닉스수혜주벌써...",
+  "휘발유가격33주연속하락…경유1,700원대",
+  "[인생2막,실버블루오션-②이통3사'AI돌봄']IT로시니어일상파고든...",
+  "나만보던농구팀앱,아이들골장면넣었더니…SKT홍보맨의AI개발기",
+  "2027금융시장전망…코스피전망4300~9200·환율전망·금리전망",
+  "강원,'195㎝큰키자랑하는'크로아티아중앙수비수마트코비치영입"
  ],
  "recent_sigs": [
   [
@@ -6179,9 +6179,25 @@
   [
    "2027-01-02T07:10:58.266691+09:00",
    "벌써 삼전닉스 풀린다는데 성과급 60조원 수혜주"
+  ],
+  [
+   "2027-01-02T07:20:58.440118+09:00",
+   "시니어 일상 파고든 IT로"
+  ],
+  [
+   "2027-01-02T07:20:58.440118+09:00",
+   "SKT 보던 홍보맨의 넣었더니 AI 나만 장면 아이들 농구팀 개발기"
+  ],
+  [
+   "2027-01-02T07:20:58.440118+09:00",
+   "금융시장 금리 코스피 전망 환율"
+  ],
+  [
+   "2027-01-02T07:20:58.440118+09:00",
+   "마트코비치 영입 자랑하는 강원 크로아티아 중앙수비수"
   ]
  ],
- "last_run": "2027-01-02T07:11:20.248823+09:00",
+ "last_run": "2027-01-02T07:21:12.889887+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
