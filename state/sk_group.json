@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "https://news-s.kr/view.html?id=L261230114439d38f",
-  "https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050116.html",
-  "https://www.tournews21.com/news/articleView.html?idxno=151386",
-  "https://www.jemin.com/news/articleView.html?idxno=856235",
   "https://dgmbc.com/NewsArticle/881729",
   "https://biz.sbs.co.kr/article_hub/20000355817?division=NAVER",
   "https://www.jemin.com/news/articleView.html?idxno=856241",
@@ -2999,13 +2995,13 @@
   "https://m.sports.naver.com/basketball/article/065/0000307198",
   "https://www.dailian.co.kr/news/view/1734806/?sc=Naver",
   "http://www.beyondpost.co.kr/view.php?ud=202701011916025317be44c0aacd_30",
-  "https://www.pennmike.com/news/articleView.html?idxno=135827"
+  "https://www.pennmike.com/news/articleView.html?idxno=135827",
+  "https://m.sports.naver.com/basketball/article/065/0000307200",
+  "https://m.sports.naver.com/basketball/article/065/0000307199",
+  "http://www.breaknews.com/1266348",
+  "https://www.m-i.kr/news/articleView.html?idxno=2037468"
  ],
  "seen_titles": [
-  "단일종목레버리지ETF,상장7개월만에순자산급감…상폐가능성은",
-  "‘기후위기·AI시대’첫전력청사진2월확정…탄소중립시간표맞출...",
-  "오픈AI·MS전면에세운JP모건…K바이오,글로벌수주·기술수출경쟁",
-  "이상일의뚝심…\"아직끝나지않았다\"...용인철도망확충다시뛴다",
   "현대차,연말폐장일상승분반납…31만6,000원거래",
   "이번겨울가장뜨거운한국가스공사···2026마지막승부,울산에서...",
   "반도체가가른3분기지역경제…충북,역대최대17.6%성장",
@@ -6001,7 +5997,11 @@
   "‘더블더블활약’이우석이반긴프림의복귀“다양한공격가능해져...",
   "‘3점슛성공률100%’알바노앞세운DB,새해첫날대역전극",
   "[신년사]SKT정재헌CEO\"통신혁신·AI사업화로결실맺자\"",
-  "[재계핫이슈]최태원과젠슨황의'동맹의역설'…이재용의HBM역전기..."
+  "[재계핫이슈]최태원과젠슨황의'동맹의역설'…이재용의HBM역전기...",
+  "[오늘의농구장여신]현대모비스치어리더'모비스피버스승리를위하...",
+  "[포토]현대모비스,울산에서프림과베즐리,이우석활약으로SK에98-7...",
+  "2027년이재명정부,지난해실패거울삼아경제정책원점에서재검토해...",
+  "용인특례시,용인반도체클러스터1단계공업용수공급시설가동"
  ],
  "recent_sigs": [
   [
@@ -6251,9 +6251,17 @@
   [
    "2027-01-01T19:21:22.001828+09:00",
    "역전 동맹의 최태원과 황의 역설 이재용의 젠슨 HBM"
+  ],
+  [
+   "2027-01-01T19:31:26.523886+09:00",
+   "이재명 원점에서 정부 2027년 실패 지난해 재검토해 거울삼아 경제정책"
+  ],
+  [
+   "2027-01-01T19:31:26.523886+09:00",
+   "1단계 공업용수 용인반도체클러스터 공급시설 용인특례시 가동"
   ]
  ],
- "last_run": "2027-01-01T19:21:28.077724+09:00",
+ "last_run": "2027-01-01T19:31:34.971148+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
