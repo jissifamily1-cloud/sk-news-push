@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.s-journal.co.kr/news/articleView.html?idxno=46903",
-  "https://www.sisajournal.com/news/articleView.html?idxno=399211",
   "https://www.peoplewatch.co.kr/article/view/ppw202612300010",
   "http://www.smarttimes.co.kr/news/articleView.html?idxno=51836",
   "https://www.ajunews.com/view/20261230141939201",
@@ -2999,11 +2997,11 @@
   "https://imnews.imbc.com/replay/2027/nwtoday/article/10004775_37012.html",
   "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089690",
   "https://www.betanews.net/article/view/beta202701020004",
-  "https://basketkorea.com/news/newsview.php?ncode=1065616285953406"
+  "https://basketkorea.com/news/newsview.php?ncode=1065616285953406",
+  "https://www.socialvalue.kr/news/view/1065565673755980",
+  "https://www.wikitree.co.kr/articles/1188388"
  ],
  "seen_titles": [
-  "코스피,AI·반도체우려에5200선아래로",
-  "SK오션플랜트,3600t급'전남함'해군인도…특수선경쟁력입증",
   "공정위,간편결제·가상자산1위결합불허…네이버·두나무'유감'",
   "삼전닉스,낙관도비관도빗나갔다..신영증권애널17인의반성문",
   "노태문삼성전자사장,올해자사주144억원취득…전문경영인중1위",
@@ -6001,7 +5999,9 @@
   "수출1조달러시대‥사상첫세계4위전망",
   "1월4일증시개장…국제유가80달러·트럼프관세·AI반도체·금리4대...",
   "SK하이닉스,그룹심장부서린빌딩으로…SK이노베이션은30년만에이전",
-  "[게임리포트]양동근감독의용병술,프림선발카드적중"
+  "[게임리포트]양동근감독의용병술,프림선발카드적중",
+  "[신년사]최태원\"더큰성장이끄는AI플라이휠돌려야…'상득익창'의...",
+  "제미나이에'탄핵논리'물었다가딱걸린김민석"
  ],
  "recent_sigs": [
   [
@@ -6215,9 +6215,17 @@
   [
    "2027-01-02T07:41:05.611992+09:00",
    "적중 선발 용병술 양동근 프림 감독의 카드"
+  ],
+  [
+   "2027-01-02T07:51:00.515001+09:00",
+   "성장 최태원 이끄는 플라이휠 돌려야 AI 상득익창"
+  ],
+  [
+   "2027-01-02T07:51:00.515001+09:00",
+   "논리 탄핵 걸린 제미나이에 물었다가 김민석"
   ]
  ],
- "last_run": "2027-01-02T07:41:15.091536+09:00",
+ "last_run": "2027-01-02T07:51:10.050082+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
