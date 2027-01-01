@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ytn.co.kr/_ln/0102_202612301005230723",
-  "https://www.chosun.com/economy/tech_it/2026/12/30/Z3XCNSAFANHOHCUE22EEQ4TPXM/",
-  "https://www.jnilbo.com/news/articleView.html?idxno=90000100810",
-  "https://www.ziksir.com/news/articleView.html?idxno=158960",
-  "https://www.arunews.com/news/articleView.html?idxno=71419",
-  "https://news.dealsitetv.com/articles/180684",
   "https://www.jnilbo.com/news/articleView.html?idxno=90000100819",
   "https://www.edaily.co.kr/News/Read?newsId=02919206645683768&mediaCodeNo=257",
   "https://www.dailian.co.kr/news/view/1733601/?sc=Naver",
@@ -2999,15 +2993,15 @@
   "http://www.newsfc.co.kr/news/articleView.html?idxno=83574",
   "https://www.lcnews.co.kr/news/articleView.html?idxno=213938",
   "https://www.fnnews.com/news/202701010933283998",
-  "https://www.the-today.com/news/articleView.html?idxno=96028"
+  "https://www.the-today.com/news/articleView.html?idxno=96028",
+  "https://www.insight.co.kr/news/588214",
+  "https://www.etnews.com/20270101000076",
+  "http://www.newsfc.co.kr/news/articleView.html?idxno=83575",
+  "https://www.yna.co.kr/view/AKR20270101040500017?input=1195m",
+  "https://www.sedaily.com/article/20133381",
+  "https://www.mk.co.kr/article/12242575"
  ],
  "seen_titles": [
-  "코스피'올해마지막거래일'반도체주약세에1%대하락5170선,코스닥...",
-  "'마지막거래일'코스피,1%대하락출발",
-  "‘엔비디아천하’에균열…“내년구글AI반도체생산량엔비디아맞...",
-  "폐장일코스피1.6%대하락5153선…코스닥은1%대반등",
-  "동부건설,SK하이닉스용인반도체클러스터공사수주…3213억원규모",
-  "10대건설사,정비사업수주70조원돌파…너도나도'신기록'",
   "[뉴욕브리핑]美국채금리상승에산타랠리흔들…나스닥0.6%하락",
   "'전력보강'전남드래곤즈,한종무·이상명·김현석영입",
   "개인정보위\"상반기시정조치98%이행…2건은점검중\"",
@@ -6001,7 +5995,13 @@
   "'4300선추락'vs'9000선회복'…새해코스피전망'극과극'",
   "[신년사]정재헌SKTCEO\"'따뜻한패기'로'원팀'뭉쳐야…AI사업화결...",
   "[신년사]정재헌SKTCEO\"통신전영역혁신…AI사업화본격확대\"",
-  "SK인텔릭스,노조위원장8억보수8개월간공시누락논란"
+  "SK인텔릭스,노조위원장8억보수8개월간공시누락논란",
+  "정재헌SKTCEO의새해주문...'따뜻한패기'로통신혁신·AI사업화",
+  "김성수SK브로드밴드사장“AI로사업구조혁신...새로운30년열자”",
+  "'없어서못팔던'삼성중고D램…中서가격60%넘게급락",
+  "[신년사]김성수SK브로드밴드사장\"AI로업무·사업혁신\"",
+  "또날뛰는전쟁·관세에실종된연말연시랠리[트럼프스톡커]",
+  "희망퇴직줄잇는데배당잔치라니[취재수첩]"
  ],
  "recent_sigs": [
   [
@@ -6547,9 +6547,17 @@
   [
    "2027-01-01T13:01:13.879887+09:00",
    "SK인텔릭스 공시 노조위원장 누락 8억 논란 보수 8개월간"
+  ],
+  [
+   "2027-01-01T13:10:57.214579+09:00",
+   "관세에 전쟁 날뛰는 연말연시 랠리 실종된"
+  ],
+  [
+   "2027-01-01T13:10:57.214579+09:00",
+   "잇는데 잔치라니 배당 희망퇴직"
   ]
  ],
- "last_run": "2027-01-01T13:01:20.139359+09:00",
+ "last_run": "2027-01-01T13:11:05.885867+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
