@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ekn.kr/web/view.php?key=20261230024029578",
-  "https://www.m-i.kr/news/articleView.html?idxno=2036914",
-  "https://www.cnbizm.com/news/articleView.html?idxno=326424",
   "https://www.ekn.kr/web/view.php?key=20261230023249217",
   "https://www.hankyung.com/article/202612300252g",
   "https://www.laborplus.co.kr/news/articleView.html?idxno=42082",
@@ -2999,12 +2996,12 @@
   "https://www.kbmaeil.com/article/20270102500024",
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=900568",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519898",
-  "http://kor.theasian.asia/archives/428668"
+  "http://kor.theasian.asia/archives/428668",
+  "https://www.imaeil.com/page/view/2027010208364863338",
+  "http://www.srtimes.kr/news/articleView.html?idxno=221790",
+  "https://www.tokenpost.kr/news/insights/463777"
  ],
  "seen_titles": [
-  "SK하이닉스배당금지급일…100주보유시실수령액은?",
-  "동부건설,SK하이닉스용인서3213억수주…반도체수주1조돌파",
-  "노태문삼성전자사장,올해전문경영인주식취득액1위",
   "SK오션플랜트,韓해군최신예호위함'전남함'인도…특수선사업경쟁...",
   "對中반도체수출통제강화…OCI,원료脫中공급망으로공략",
   "올해668조번삼전닉스,내년엔…\"낸드가격내린다\"전망[테크로그]",
@@ -6001,7 +5998,10 @@
   "SK하이닉스,그룹심장부로…반도체중심위상재편",
   "250대기업ESG평가…삼성전자·KT&G'최고등급'",
   "반도체수출이끌고온라인소비가받친다…삼성전자·SK하이닉스눈여...",
-  "[동북아정세브리핑]中AI법에대외반격조항·美반도체수출통제강..."
+  "[동북아정세브리핑]中AI법에대외반격조항·美반도체수출통제강...",
+  "'탄핵철회vs헌재승복'AI에물은김민석…주진우\"논리없는민주당...",
+  "[주간브리핑]정부,2차공공기관이전대상140곳고시…물가3년만에...",
+  "[온체인주식선물]SK하이닉스,정규장종가보다4.67%할인"
  ],
  "recent_sigs": [
   [
@@ -6279,9 +6279,13 @@
   [
    "2027-01-02T08:31:05.963731+09:00",
    "대외 반격 조항 반도체 AI법에 수출통제"
+  ],
+  [
+   "2027-01-02T08:41:35.215635+09:00",
+   "SK하이닉스 정규장 종가보다 할인"
   ]
  ],
- "last_run": "2027-01-02T08:31:11.353069+09:00",
+ "last_run": "2027-01-02T08:41:41.480072+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
