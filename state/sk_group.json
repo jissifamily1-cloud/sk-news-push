@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://news.einfomax.co.kr/news/articleView.html?idxno=4451846",
-  "https://www.newsis.com/view/NISX20261230_0003928632",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000004433",
-  "https://www.mk.co.kr/article/12245819",
-  "https://biz.heraldcorp.com/article/10983749",
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=899619",
   "https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050067.html",
   "https://view.asiae.co.kr/article/2026123009473030345",
   "https://www.wikitree.co.kr/articles/1187597",
@@ -2999,15 +2993,15 @@
   "https://www.newstopkorea.com/ko-kr/articles/50089",
   "https://www.newscj.com/news/articleView.html?idxno=3462822",
   "http://www.newsfc.co.kr/news/articleView.html?idxno=83572",
-  "https://www.aitimes.kr/news/articleView.html?idxno=43522"
+  "https://www.aitimes.kr/news/articleView.html?idxno=43522",
+  "https://www.sidae.com/article/2027010112142067628",
+  "https://www.wolyo.co.kr/news/articleView.html?idxno=323074",
+  "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604774",
+  "https://www.lcnews.co.kr/news/articleView.html?idxno=213937",
+  "https://zdnet.co.kr/view/?no=20270101124127",
+  "https://www.tokenpost.kr/news/blockchain/463482"
  ],
  "seen_titles": [
-  "개인정보위,이행강제금도입추진…\"시정조치사후관리강화\"",
-  "[오늘의외환분석]배당은시작,'마(MAR)'는끝",
-  "정부시정요구에…투썸매장키오스크서폰번호없이커피주문",
-  "투썸은전화번호수집줄이고SKT는유심암호화",
-  "신영證리서치다섯번째반성문…“의심에도편견있었다”",
-  "AI미지의영역,‘국방AX’열린다…기술기업합종연횡가속",
   "올해개미돈84조ETF로…레버리지·커버드콜위험커졌다",
   "동시호가에30%폭락한SK하닉…거래소,'호가장난질'의혹에\"수급...",
   "‘시스템에어컨무상’이천대흥2지구…사전관심고객등록이벤트진...",
@@ -6001,7 +5995,13 @@
   "‘상득익창’띄운최태원…SKAI풀스택생태계확장",
   "[농구]안양서도'농구영신'흥행열기…5500명매진",
   "美반도체규제에中보복카드?…삼전·닉스'초긴장'",
-  "브레인크루,25억원시리즈A투자유치…기업용AI에이전트시장공략..."
+  "브레인크루,25억원시리즈A투자유치…기업용AI에이전트시장공략...",
+  "'용인반도체클러스터'공업용수이달부터1단계공급",
+  "[신년사]정재헌SKT대표,3대목표'AX·AI사업화·신뢰축적'제시",
+  "[인사]제주SKFC신임대표이사에배정한SK에너지부문장취임",
+  "[신년사]최태원SK회장\"'상득익창'지혜,하나의성취를또다른성장...",
+  "박정원\"AI시대,두산에기회\"…반도체·전자소재역대최대투자",
+  "[로빈후드온체인]앤트로픽A주토큰42만달러신규발행...오르비오소..."
  ],
  "recent_sigs": [
   [
@@ -6607,9 +6607,13 @@
   [
    "2027-01-01T12:41:20.140432+09:00",
    "AI 공략 기업용 브레인크루 25억원 투자 에이전트 시장 시리즈 유치"
+  ],
+  [
+   "2027-01-01T12:51:03.082237+09:00",
+   "발행 오르비오소 앤트로픽 42만달러 토큰 A주 신규"
   ]
  ],
- "last_run": "2027-01-01T12:41:31.415734+09:00",
+ "last_run": "2027-01-01T12:51:09.038042+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
