@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519009",
-  "https://www.yna.co.kr/view/AKR20261229100300052?input=1195m",
-  "https://www.ajunews.com/view/20261230072455599",
-  "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262883",
-  "https://www.womennews.co.kr/news/articleView.html?idxno=286277",
-  "https://www.topstarnews.net/news/articleView.html?idxno=16313286",
-  "https://it.chosun.com/news/articleView.html?idxno=3000000004420",
   "https://www.donga.com/news/Inter/article/all/20261230/135288361/1",
   "http://www.segyebiz.com/newsView/20261230502405?OutUrl=naver",
   "https://weekly.hankooki.com/news/articleView.html?idxno=7200426",
@@ -2999,16 +2992,16 @@
   "https://www.smartbizn.com/news/articleView.html?idxno=164089",
   "https://view.asiae.co.kr/article/2027010109213181632",
   "https://www.dailian.co.kr/news/view/1734718/?sc=Naver",
-  "https://www.newswhoplus.com/news/articleView.html?idxno=78624"
+  "https://www.newswhoplus.com/news/articleView.html?idxno=78624",
+  "https://www.edaily.co.kr/News/Read?newsId=02010646648593456&mediaCodeNo=257",
+  "https://www.edaily.co.kr/News/Read?newsId=02004086648593456&mediaCodeNo=257",
+  "https://www.newspim.com/news/view/20270101000076",
+  "https://www.press9.kr/news/articleView.html?idxno=91322",
+  "http://www.newsdream.kr/news/articleView.html?idxno=125487",
+  "https://www.hankookilbo.com/news/article/A2027010109160003068?did=NA",
+  "https://www.newswhoplus.com/news/articleView.html?idxno=78625"
  ],
  "seen_titles": [
-  "[실전재테크]워런버핏따라하기…\"좋은주식은결국시장을이긴다\"",
-  "반도체ETF한달반등했지만…3개월수익률은충격적인숫자",
-  "[신년인터뷰]하학열경남고성군수\"새해는모든분야성과거두는해...",
-  "[뉴욕증시마감]美국채금리상승·기술주약세에하락…나스닥0.61%↓",
-  "[넥스트-샷]\"내년엔좀다르려나?\"···마이크론4.5%하락,끝까지쉽...",
-  "뉴욕증시,반도체주약세에이틀째하락…나스닥0.6%↓",
-  "삼성전자·SK하이닉스주가전망,마이크론급락에코스피폐장일긴장",
   "美,中창신메모리군사기업명단서제외…마이크론4.5%급락",
   "뉴욕증시이틀째하락…AI매도세에S&P500‘데드크로스’",
   "타종식부터해맞이까지…통신3사,연말연시네트워크관리총력",
@@ -6001,7 +5994,14 @@
   "[신년사]박정원\"적기투자와차질없는실행으로AI시대성장기반공...",
   "[신년사]박정원두산회장\"적기투자·실행으로AI시대성장기반공고...",
   "최태원SK회장,AI로더큰무대에…새해화두는'상득익창'[신년사]",
-  "[2027신년사]정재헌SK텔레콤CEO\"따뜻한패기로통신혁신·AI사업화..."
+  "[2027신년사]정재헌SK텔레콤CEO\"따뜻한패기로통신혁신·AI사업화...",
+  "정재헌SKTCEO\"따뜻한패기로통신혁신·AI사업화결실\"[신년사]",
+  "최태원SK회장“상득익창지혜로AI플라이휠성장이어가자”",
+  "[신년사]최태원회장\"반도체성과,AI사업성장동력으로\"",
+  "[2027신년사]최태원회장\"AI시대기업작동원리바꿔야\"",
+  "[주식도락]'삼전닉스화양연화'…다시오려나",
+  "최태원\"AI선순환본격가동…기업작동원리근본부터바꿀것\"",
+  "[2027신년사]김성수SK브로드밴드사장\"새로운30년여는'New브로드밴..."
  ],
  "recent_sigs": [
   [
@@ -6539,9 +6539,21 @@
   [
    "2027-01-01T09:25:52.346217+09:00",
    "사업화 통신 CEO 패기로 혁신 AI 따뜻한 정재헌 SK텔레콤"
+  ],
+  [
+   "2027-01-01T09:31:39.700366+09:00",
+   "화양연화 오려나 삼전닉스 다시"
+  ],
+  [
+   "2027-01-01T09:31:39.700366+09:00",
+   "바꿀 최태원 선순환 기업 본격 원리 근본부터 가동 AI 작동"
+  ],
+  [
+   "2027-01-01T09:31:39.700366+09:00",
+   "새로운 30년여는 사장 김성수 브로드밴 New SK브로드밴드"
   ]
  ],
- "last_run": "2027-01-01T09:26:00.469542+09:00",
+ "last_run": "2027-01-01T09:31:51.020716+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
