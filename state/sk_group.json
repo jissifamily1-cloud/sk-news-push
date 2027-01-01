@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.s-journal.co.kr/news/articleView.html?idxno=46913",
-  "https://www.g-enews.com/view.php?ud=202612301433147017153ddfb15a_1",
-  "https://www.edaily.co.kr/News/Read?newsId=03808086645683768&mediaCodeNo=257",
   "https://www.s-journal.co.kr/news/articleView.html?idxno=46903",
   "https://www.sisajournal.com/news/articleView.html?idxno=399211",
   "https://www.peoplewatch.co.kr/article/view/ppw202612300010",
@@ -2999,12 +2996,12 @@
   "https://www.womennews.co.kr/news/articleView.html?idxno=286390",
   "https://www.g-enews.com/view.php?ud=202701011749422350fbbec65dfb_1",
   "https://www.jnilbo.com/news/articleView.html?idxno=90000100870",
-  "https://imnews.imbc.com/replay/2027/nwtoday/article/10004775_37012.html"
+  "https://imnews.imbc.com/replay/2027/nwtoday/article/10004775_37012.html",
+  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089690",
+  "https://www.betanews.net/article/view/beta202701020004",
+  "https://basketkorea.com/news/newsview.php?ncode=1065616285953406"
  ],
  "seen_titles": [
-  "안성농·축협조합장,“12·18추가상생협약원천무효…고삼저수지...",
-  "동부건설,반도체서1조일감확보…SK하이닉스용인까지품었다",
-  "2027년증시키워드도'AI'…HBM·기판·MLCC병목株주목",
   "코스피,AI·반도체우려에5200선아래로",
   "SK오션플랜트,3600t급'전남함'해군인도…특수선경쟁력입증",
   "공정위,간편결제·가상자산1위결합불허…네이버·두나무'유감'",
@@ -6001,7 +5998,10 @@
   "주유소휘발유가격33주째하락…경유10개월만에1800원아래",
   "[2027세계경제안보질서대전환⑦·끝]미·중이필요로하는한국의...",
   "화순군,용인특례시반도체팹건설현장방문",
-  "수출1조달러시대‥사상첫세계4위전망"
+  "수출1조달러시대‥사상첫세계4위전망",
+  "1월4일증시개장…국제유가80달러·트럼프관세·AI반도체·금리4대...",
+  "SK하이닉스,그룹심장부서린빌딩으로…SK이노베이션은30년만에이전",
+  "[게임리포트]양동근감독의용병술,프림선발카드적중"
  ],
  "recent_sigs": [
   [
@@ -6207,9 +6207,17 @@
   [
    "2027-01-02T07:31:14.657058+09:00",
    "세계 전망 시대 수출 1조 4위 달러 사상"
+  ],
+  [
+   "2027-01-02T07:41:05.611992+09:00",
+   "SK이노베이션은 심장부 서린빌딩으로 SK하이닉스 30년 만에 이전"
+  ],
+  [
+   "2027-01-02T07:41:05.611992+09:00",
+   "적중 선발 용병술 양동근 프림 감독의 카드"
   ]
  ],
- "last_run": "2027-01-02T07:31:25.437578+09:00",
+ "last_run": "2027-01-02T07:41:15.091536+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
