@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.arunews.com/news/articleView.html?idxno=71420",
-  "https://www.greened.kr/news/articleView.html?idxno=359005",
-  "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604604",
-  "https://www.asiatoday.co.kr/kn/view.php?key=20261230001007445",
-  "https://www.insightkorea.co.kr/news/articleView.html?idxno=262478",
   "https://www.insightkorea.co.kr/news/articleView.html?idxno=262479",
   "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100758",
   "https://www.todayenergy.kr/news/articleView.html?idxno=307568",
@@ -2999,14 +2994,14 @@
   "https://www.chosun.com/economy/tech_it/2027/01/01/F5C23X65UVEJPP6SI5YPMJPSJQ/",
   "https://kpenews.com/View.aspx?No=4382800",
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=900478",
-  "https://www.gokorea.kr/news/articleView.html?idxno=891000"
+  "https://www.gokorea.kr/news/articleView.html?idxno=891000",
+  "https://www.news1.kr/local/gyeonggi/6405324",
+  "https://www.donga.com/news/Economy/article/all/20270101/135302363/1",
+  "https://www.apnews.kr/news/articleView.html?idxno=3054822",
+  "https://www.koreajoongangdaily.com/business/sk-chief-sees-ai-flywheel-as-powering-groups-next-phase-of-growth/13049911",
+  "https://www.seoulfn.com/news/articleView.html?idxno=647243"
  ],
  "seen_titles": [
-  "해넘기면기업이익증가율20%P떨어진다고[트럼프스톡커]",
-  "[조단위수주,건설사성적표갈렸다]압구정·성수·목동12곳서만25조...",
-  "[데이터뉴스룸]정보통신업체50곳영업益11%넘게증가…NC·펄어비...",
-  "제주SK,수비수김재우와재계약...2026시즌종료후첫재계약오피셜",
-  "스튜디오스탠드,기획예산처특집‘미래를그리는대담’영상제작",
   "与三星的领先差距缩小，SK海力士打出全球首款HBM4E量产牌",
   "SKHynixBetsonWorld'sFirstHBM4EMassProductionasSamsungNarrows",
   "'미대중반도체규제'OCI,생산능력20%확대…'비중국산인산'경쟁력...",
@@ -6001,7 +5996,12 @@
   "PC용D램값9개월만에상승멈춰…낸드는두달새21%하락",
   "[기자수첩]다시'8000피'외치는증권가..숫자에도설명이필요하다",
   "서버D램값45%빠졌는데…스마트폰은또'칩플레이션'",
-  "LG전자베스트샵노은점,'올해의전문점우수상'2년연속수상…2027새..."
+  "LG전자베스트샵노은점,'올해의전문점우수상'2년연속수상…2027새...",
+  "이상일시장\"반도체·철도망확충해'용인르네상스시즌2'열겠다\"",
+  "11년만에가장많이오른달러…반도체수출호황에원화도강세",
+  "[신년사]최태원\"SK무대,AI서비스·토큰이코노미로확장해야\"",
+  "SKchiefsees‘AIflywheel’aspoweringgroup'snextphaseofgrowth",
+  "[신년기획/유통3세경영본색②]백화점넘어종합생활문화기업으로·..."
  ],
  "recent_sigs": [
   [
@@ -6451,9 +6451,13 @@
   [
    "2027-01-01T14:11:21.809279+09:00",
    "LG전자 올해의 베스트샵 노은점 2년 전문점 연속 우수상 수상"
+  ],
+  [
+   "2027-01-01T14:21:09.106040+09:00",
+   "백화점 넘어 종합생활문화기업으로"
   ]
  ],
- "last_run": "2027-01-01T14:11:40.881999+09:00",
+ "last_run": "2027-01-01T14:21:15.500790+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
