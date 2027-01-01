@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://view.asiae.co.kr/article/2026123010063051989",
-  "https://www.munhwa.com/article/11642243",
-  "https://www.etnews.com/20261230000207",
-  "https://biz.sbs.co.kr/article_hub/20000355828?division=NAVER",
-  "https://www.cbci.co.kr/news/articleView.html?idxno=640036",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3796410",
   "https://www.kgnews.co.kr/news/article.html?no=925713",
   "https://www.sisajournal.com/news/articleView.html?idxno=399153",
   "https://biz.heraldcorp.com/article/10983942",
@@ -2999,15 +2993,15 @@
   "https://www.koreajoongangdaily.com/sports/ulsan-hd-names-tony-popovic-as-firstever-foreign-head-coach/13050428",
   "https://www.seoulfn.com/news/articleView.html?idxno=647475",
   "https://www.betanews.net/article/view/beta202701010043",
-  "http://www.inews24.com/view/9994355"
+  "http://www.inews24.com/view/9994355",
+  "https://sateconomy.co.kr/news/view/1065602102503167",
+  "https://www.betanews.net/article/view/beta202701010048",
+  "https://theopiniontimes.news/%ec%88%98%ec%b6%9c-%ec%82%ac%ec%83%81-%ec%b5%9c%eb%8c%80-%eb%b0%98%eb%8f%84%ec%b2%b4-%ed%98%b8%ed%99%a9-%ec%98%a8%ea%b8%b0-%ea%b0%80%ea%b3%84%ec%97%94-%ec%96%b8%ec%a0%9c/",
+  "https://www.gukjenews.com/news/articleView.html?idxno=3798718",
+  "https://biz.heraldcorp.com/article/10985583",
+  "https://www.newspim.com/news/view/20270101000109"
  ],
  "seen_titles": [
-  "SK오션플랜트,3600t급호위함‘전남함’해군인도",
-  "美'군사기업'명단서빠진CXMT…삼성·SK추격빨라지나",
-  "방사청,최신예3600t급호위함‘전남함’해군인도…장거리대잠어뢰...",
-  "개인정보위,상반기시정조치98.1%이행확인",
-  "신한투자증권,삼전·닉스목표가대폭하향…'32만전자·190만닉스'",
-  "전기제품상장기업브랜드평판2026년12월빅데이터…1위LG에너지솔루...",
   "제주SK,연령별대표팀거친수비수김재우와재계약",
   "인천시‘환경보건안심집’후원기업3곳으로늘어…1억1600만원기탁",
   "노태문144억·정기선5978억…자사주취득액각각1위",
@@ -6001,7 +5995,13 @@
   "UlsanHDnamesTonyPopovicasfirst-everforeignheadcoach",
   "[신년사]정재헌SKTCEO\"통신과AI결합이해자···AI사업화결실맺...",
   "김성수SK브로드밴드사장\"창립30주년,AI로'New브로드밴드'만들자...",
-  "7568억투입'반도체소부장안성캠퍼스'최종승인"
+  "7568억투입'반도체소부장안성캠퍼스'최종승인",
+  "이재용·최태원·정의선·구광모...4대그룹,AI경쟁력강화에'올인'",
+  "정재헌SKTCEO신년사\"통신AX혁신·AI사업화로결실맺자\"",
+  "수출사상최대1조1931억달러…반도체호황온기,가계엔언제오나",
+  "안성반도체소부장안성캠퍼스산업단지계획최종승인·고시",
+  "외국인232조팔아치웠는데…그와중에주식쓸어담은‘뜻밖의큰손’...",
+  "[신년사]반인숙안성시의회의장\"시민권익최우선…현장중심의정실현..."
  ],
  "recent_sigs": [
   [
@@ -6235,9 +6235,17 @@
   [
    "2027-01-01T17:31:32.403095+09:00",
    "소부장 7568억 투입 안성캠퍼스 최종 반도체 승인"
+  ],
+  [
+   "2027-01-01T17:41:24.985648+09:00",
+   "큰손 외국인 주식 담은 232조 뜻밖의 와중에 팔아치웠는데 쓸어"
+  ],
+  [
+   "2027-01-01T17:41:24.985648+09:00",
+   "의장 실현 의정 안성시의회 최우선 시민권익 현장중심 반인숙"
   ]
  ],
- "last_run": "2027-01-01T17:31:37.883880+09:00",
+ "last_run": "2027-01-01T17:41:34.102509+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
