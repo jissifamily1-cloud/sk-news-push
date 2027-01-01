@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "http://www.newsprime.co.kr/news/article.html?no=761259",
-  "https://en.yna.co.kr/view/AEN20261230003800320?input=2106m",
-  "http://www.yonhapnewstv.co.kr/news/MYH20261230115134LbU",
-  "http://www.inews24.com/view/9993470",
-  "https://www.livebiz.today/news/articleView.html?idxno=208219",
   "http://www.e2news.com/news/articleView.html?idxno=337639",
   "https://www.namdonews.com/news/articleView.html?idxno=933510",
   "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298071&CMPT_CD=P0010",
@@ -2999,14 +2994,14 @@
   "https://www.newsworker.co.kr/news/articleView.html?idxno=522969",
   "https://www.kjdaily.com/article.php?aid=1798796409696875276",
   "https://basketkorea.com/news/newsview.php?ncode=1065606057790080",
-  "https://www.ytn.co.kr/_ln/0102_202701011839579265"
+  "https://www.ytn.co.kr/_ln/0102_202701011839579265",
+  "https://m.sports.naver.com/basketball/article/065/0000307197",
+  "https://m.sports.naver.com/basketball/article/065/0000307196",
+  "https://www.kyeonggi.com/article/20270101580113",
+  "https://www.newstopkorea.com/ko-kr/articles/50090",
+  "https://basketkorea.com/news/newsview.php?ncode=1065606756751578"
  ],
  "seen_titles": [
-  "SK온헝가리공장,환경·안전벌금2억포린트...오염지하수등시설...",
-  "[2026코스닥결산①]'삼천닥'꿈꾸다600선추락…반토막난성장주의...",
-  "SeoulstockssharplydownlateWed.morningonchiplosses",
-  "코스피,장중1%약세…올해마지막거래일휘청",
-  "빅테크'칩독립'속도…엔비디아독주흔들리나",
   "동부건설,앰코테크놀로지이어SK하이닉스공사수주...올해반도체시...",
   "LPG가격두달연속동결…2월에도동결에무게",
   "전남광주,2028G20정상회의유치전…공항·숙박등관건",
@@ -6001,7 +5996,12 @@
   "[뉴스워커_SK그룹]AI인프라·전기화확대…모델·서비스로활동무대...",
   "美반도체지수지난해31.9%상승…4분기엔26%급락",
   "[승리뷰]‘완승’양동근감독“새해에는더많이이기길”",
-  "'양극화극복·초지능진화AI'...올해경제전망과변수는?"
+  "'양극화극복·초지능진화AI'...올해경제전망과변수는?",
+  "‘프림-베즐리’조합본격가동한현대모비스,양동근감독“선수들...",
+  "‘25점차패배’고개숙인전희철감독...“경기력을논하기전에경...",
+  "새해삼성닉스반등온다?…물린개미들주목할분석나왔다",
+  "‘AI동료’꺼낸박정원…두산3대사업축투자고삐",
+  "[BK플레이어]현대모비스이우석이밝힌연승의조건"
  ],
  "recent_sigs": [
   [
@@ -6259,9 +6259,13 @@
   [
    "2027-01-01T18:51:19.525516+09:00",
    "전망과 진화 AI 경제 변수는 올해 양극화 극복 초지능"
+  ],
+  [
+   "2027-01-01T19:01:07.656766+09:00",
+   "조건 이우석이 현대모비스 밝힌 연승의"
   ]
  ],
- "last_run": "2027-01-01T18:51:35.212574+09:00",
+ "last_run": "2027-01-01T19:01:14.447316+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
