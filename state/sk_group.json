@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ntoday.co.kr/news/articleView.html?idxno=132067",
-  "https://www.koreatimes.co.kr/path/A2026123015280004441",
-  "https://www.pointdaily.co.kr/news/articleView.html?idxno=331838",
-  "http://www.choicenews.co.kr/news/articleView.html?idxno=174477",
-  "https://www.topstarnews.net/news/articleView.html?idxno=16313764",
   "http://www.hansbiz.co.kr/news/articleView.html?idxno=899958",
   "https://www.news1.kr/finance/market-exr/6403379",
   "https://www.metroseoul.co.kr/article/20261230500813",
@@ -2999,14 +2994,14 @@
   "https://www.gokorea.kr/news/articleView.html?idxno=891256",
   "https://www.yeongnam.com/web/view.php?key=20270102022220202",
   "https://www.newsis.com/view/NISX20261231_0003931022",
-  "https://www.newspim.com/news/view/20270102000028"
+  "https://www.newspim.com/news/view/20270102000028",
+  "https://www.epnc.co.kr/news/articleView.html?idxno=412038",
+  "https://news.jtbc.co.kr/article/NB12335941?influxDiv=NAVER",
+  "https://www.nocutnews.co.kr/news/6630203",
+  "https://www.m-i.kr/news/articleView.html?idxno=2037583",
+  "https://www.peoplewatch.co.kr/article/view/ppw202701020002"
  ],
  "seen_titles": [
-  "코스피,外人2거래일'팔자'에…하루만에5200선붕괴",
-  "동부건설,반도체산업시설서1조원쌓았다…첨단산업입지강화",
-  "KOSPIendsyearonweaknote;Kosdaqjumpsonbattery,biotechstocks",
-  "코스피,2026년폐장일5180선후퇴…원·달러환율1333.0원마감",
-  "증시폐장일,코스피'하락'...개인은1조넘게순매수",
   "삼성전자·SK하이닉스공매도1,922억원…코스피증가분83%집중",
   "올해폐장일코스피,반도체약세1.16%내린5,177.80마감",
   "코스피5177.80마감'올해23%↑'…9000선고점서43%급락[시황종합]",
@@ -6001,29 +5996,14 @@
   "주유소휘발윳값33주째하락…경유도43주만에1천800원아래로",
   "올해코스피전망4,300~9,000선…반도체실적·美금리변수",
   "K-바이오투톱\"매출5조시대연다\"…제약사는?",
-  "[핌포커스]키움최주환의방출요청…7경기서운함에가려진93경기의..."
+  "[핌포커스]키움최주환의방출요청…7경기서운함에가려진93경기의...",
+  "[신년사]곽노정SK하이닉스사장\"성공속에서도위기생각해야\"",
+  "\"AI보다더빨리변해야\"...SK하이닉스곽노정,새해화두는'속도'",
+  "두산박정원\"적기투자와실행으로AI시대주도권확보\"",
+  "주유소휘발유값33주연속하락…경유1700원대진입",
+  "SK이노베이션떠나고하이닉스입성…달라진SK의중심축"
  ],
  "recent_sigs": [
-  [
-   "2027-01-02T07:31:14.657058+09:00",
-   "필요로 중이 하는 한국의"
-  ],
-  [
-   "2027-01-02T07:31:14.657058+09:00",
-   "방문 화순군 반도체 용인특례시 건설현장"
-  ],
-  [
-   "2027-01-02T07:31:14.657058+09:00",
-   "세계 전망 시대 수출 1조 4위 달러 사상"
-  ],
-  [
-   "2027-01-02T07:41:05.611992+09:00",
-   "SK이노베이션은 심장부 서린빌딩으로 SK하이닉스 30년 만에 이전"
-  ],
-  [
-   "2027-01-02T07:41:05.611992+09:00",
-   "적중 선발 용병술 양동근 프림 감독의 카드"
-  ],
   [
    "2027-01-02T07:51:00.515001+09:00",
    "성장 최태원 이끄는 플라이휠 돌려야 AI 상득익창"
@@ -6395,9 +6375,13 @@
   [
    "2027-01-02T13:31:02.213571+09:00",
    "7경기 키움 최주환의 방출 서운함에 93경기의 가려진 요청"
+  ],
+  [
+   "2027-01-02T13:41:35.272871+09:00",
+   "SK의 SK이노베이션 떠나고 중심축 하이닉스 입성 달라진"
   ]
  ],
- "last_run": "2027-01-02T13:31:15.920519+09:00",
+ "last_run": "2027-01-02T13:41:41.551793+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
