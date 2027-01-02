@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newstopkorea.com/ko-kr/articles/50065",
-  "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510271",
-  "https://www.m-economynews.com/news/article.html?no=74971",
-  "https://magazine.hankyung.com/job-joy/article/202612301561d",
-  "https://www.jasm.co.kr/news/view/329542/?sc=Naver",
   "https://www.ntoday.co.kr/news/articleView.html?idxno=132067",
   "https://www.koreatimes.co.kr/path/A2026123015280004441",
   "https://www.pointdaily.co.kr/news/articleView.html?idxno=331838",
@@ -2999,14 +2994,14 @@
   "https://www.jnilbo.com/news/articleView.html?idxno=90000102518",
   "https://daily.hankooki.com/news/articleView.html?idxno=1440666",
   "https://www.cbci.co.kr/news/articleView.html?idxno=640355",
-  "https://www.wikitree.co.kr/articles/1188319"
+  "https://www.wikitree.co.kr/articles/1188319",
+  "https://www.ekn.kr/web/view.php?key=20270102022520518",
+  "https://www.gokorea.kr/news/articleView.html?idxno=891256",
+  "https://www.yeongnam.com/web/view.php?key=20270102022220202",
+  "https://www.newsis.com/view/NISX20261231_0003931022",
+  "https://www.newspim.com/news/view/20270102000028"
  ],
  "seen_titles": [
-  "급증하는'1원분배'ETF···운용사별로1원분배기준'들쑥날쑥'",
-  "이스트브릿지·어펄마,기업가치반토막‘티맵’서1.4배벌었다",
-  "정부,직류전력기반건물실증허용···SAF원료수입문턱도낮춘다",
-  "코스피,올해22.9%상승한5177.80마감...우주·로봇·AIETF‘산타랠...",
-  "네이버·두나무‘빅딜’에제동…공정위,13개월만에기업결합불허",
   "코스피,外人2거래일'팔자'에…하루만에5200선붕괴",
   "동부건설,반도체산업시설서1조원쌓았다…첨단산업입지강화",
   "KOSPIendsyearonweaknote;Kosdaqjumpsonbattery,biotechstocks",
@@ -6001,7 +5996,12 @@
   "삼성·SK중국공장,미국반도체규제직접적용피했다…장비반입은...",
   "[2027전망]SKT·KT·LGU+,공들인AI인프라고도화",
   "파이오링크6%대약세·케이엔솔상승…데이터센터·액침냉각주종목별...",
-  "주가빠지는데기관은쓸어담았다…12월순매수1위차지한'이주식'"
+  "주가빠지는데기관은쓸어담았다…12월순매수1위차지한'이주식'",
+  "곽노정SK하이닉스CEO“AI가세상바꾸는속도보다더빨리변해야”",
+  "주유소휘발윳값33주째하락…경유도43주만에1천800원아래로",
+  "올해코스피전망4,300~9,000선…반도체실적·美금리변수",
+  "K-바이오투톱\"매출5조시대연다\"…제약사는?",
+  "[핌포커스]키움최주환의방출요청…7경기서운함에가려진93경기의..."
  ],
  "recent_sigs": [
   [
@@ -6379,9 +6379,25 @@
   [
    "2027-01-02T13:10:57.627634+09:00",
    "차지한 주가 기관은 1위 담았다 빠지는데 순매수 쓸어 주식 12월"
+  ],
+  [
+   "2027-01-02T13:31:02.213571+09:00",
+   "1천800원 경유도 하락 휘발윳값 43주 만에 33주째 아래로 주유소"
+  ],
+  [
+   "2027-01-02T13:31:02.213571+09:00",
+   "변수 금리 코스피 실적 반도체 올해 000선 전망"
+  ],
+  [
+   "2027-01-02T13:31:02.213571+09:00",
+   "연다 5조시대 매출 투톱 제약사는 바이오"
+  ],
+  [
+   "2027-01-02T13:31:02.213571+09:00",
+   "7경기 키움 최주환의 방출 서운함에 93경기의 가려진 요청"
   ]
  ],
- "last_run": "2027-01-02T13:24:06.766193+09:00",
+ "last_run": "2027-01-02T13:31:15.920519+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
