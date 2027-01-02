@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.mt.co.kr/industry/2026/12/16/2026121615493699828",
-  "https://www.mk.co.kr/article/12235786",
   "https://www.sedaily.com/article/20127526",
   "https://www.nocutnews.co.kr/news/6622936",
   "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505234",
@@ -2999,11 +2997,11 @@
   "https://www.ziksir.com/news/articleView.html?idxno=159300",
   "http://www.yonhapnewstv.co.kr/news/MYH20270102135841dwH",
   "https://www.pointe.co.kr/news/articleView.html?idxno=90013",
-  "https://www.m-i.kr/news/articleView.html?idxno=2037589"
+  "https://www.m-i.kr/news/articleView.html?idxno=2037589",
+  "https://www.dailian.co.kr/news/view/1734902/?sc=Naver",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=900598"
  ],
  "seen_titles": [
-  "[재계투데이]삼성전자,美메리티지홈즈에가전독점공급外",
-  "\"이지용,김희영\"미국또호칭잘못불러...의전논란",
   "美'관세25%·현지증설'압박에삼성·SK반도체셈법'복잡'",
   "최태원\"한국에남은시간5년\"..반도체의존벗어날해법제시",
   "클리앙·모두앙등서“모두의짭AI”“톡톡고졸”조롱…혹평받는‘...",
@@ -6001,7 +5999,9 @@
   "SK하이닉스,그룹심장부서린빌딩입성…강남엔신사옥추진",
   "트럼프,새해첫날이란공습…이란최고지도자겨냥",
   "2027년재계신년사관통한'AI전환'…연결·실행력에사활",
-  "SK하이닉스,서린빌딩에핵심조직집결…SK이노는수송동으로"
+  "SK하이닉스,서린빌딩에핵심조직집결…SK이노는수송동으로",
+  "SK심장부로들어가는하이닉스…30년터줏대감SK이노는이사",
+  "[신년사]최태원\"AI시대,기업의작동원리부터바꿔라\""
  ],
  "recent_sigs": [
   [
@@ -6031,9 +6031,17 @@
   [
    "2027-01-02T14:00:22.618767+09:00",
    "실행력에 사활 AI 관통한 재계 2027년 신년사 연결"
+  ],
+  [
+   "2027-01-02T15:40:32.653513+09:00",
+   "심장부로 하이닉스 SK이노는 이사 30년 터줏대감 들어가는"
+  ],
+  [
+   "2027-01-02T15:40:32.653513+09:00",
+   "바꿔라 AI 원리부터 기업의 작동 시대"
   ]
  ],
- "last_run": "2027-01-02T15:30:40.304726+09:00",
+ "last_run": "2027-01-02T15:40:45.989496+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
