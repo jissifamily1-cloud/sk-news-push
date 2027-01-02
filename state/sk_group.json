@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.metroseoul.co.kr/article/20261230500807",
-  "https://www.ziksir.com/news/articleView.html?idxno=159093",
-  "https://www.pointdaily.co.kr/news/articleView.html?idxno=331837",
   "http://www.newstomato.com/ReadNews.aspx?no=1325815&inflow=N",
   "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089248",
   "https://www.news2day.co.kr/article/20261230500221",
@@ -2999,12 +2996,12 @@
   "https://economist.co.kr/article/view/ecn202701020006",
   "https://www.ziksir.com/news/articleView.html?idxno=159300",
   "https://www.webeconomy.co.kr/news/articleView.html?idxno=2436620",
-  "https://www.newspim.com/news/view/20270102000097"
+  "https://www.newspim.com/news/view/20270102000097",
+  "http://www.newsroad.co.kr/news/articleView.html?idxno=70640",
+  "https://www.g-enews.com/view.php?ud=202701021348029554923c501012_1",
+  "https://www.pointe.co.kr/news/articleView.html?idxno=90013"
  ],
  "seen_titles": [
-  "코스피,폐장일하락에도연간23%상승…올해증시마무리",
-  "SK이노,차입부담덜고실적반등…내년정유불확실성속재편효과주...",
-  "\"9300선찍고5100선으로\"…2026년폐장,코스피22.9%상승마감",
   "석화재편데드라인D-1…울산·여수협상난항에정부지원원칙시험...",
   "코스피,반도체쇼크에1%대하락…5177.80폐장",
   "코스피1%대하락으로2026년마감",
@@ -6001,25 +5998,12 @@
   "SK이노베이션비운서린빌딩…하이닉스전략·영업조직모인다",
   "SK하이닉스,그룹심장부서린빌딩입성…강남엔신사옥추진",
   "[신년사]곽노정SK하이닉스사장\"AI시대,우리의성장방식도달라져...",
-  "\"이란발고유가장기화하면기업이익까지훼손\"-하나증권"
+  "\"이란발고유가장기화하면기업이익까지훼손\"-하나증권",
+  "[신년사]곽노정SK하이닉스사장\"AI가세상바꾸는속도보다우리변화...",
+  "K-바이오,'2027JP모건헬스케어'총출동…글로벌파트너발굴가속",
+  "2027년재계신년사관통한'AI전환'…연결·실행력에사활"
  ],
  "recent_sigs": [
-  [
-   "2027-01-02T08:01:12.716411+09:00",
-   "투자 으로 변화 주목 무게중심 실행 2027년 산업정책 현장 기업"
-  ],
-  [
-   "2027-01-02T08:01:12.716411+09:00",
-   "행복스터디랩 1만명 바꾼다 지역 SK하이닉스 교육 육박 AI 출발선"
-  ],
-  [
-   "2027-01-02T08:01:12.716411+09:00",
-   "입은 재벌가 자녀들 군복"
-  ],
-  [
-   "2027-01-02T08:01:12.716411+09:00",
-   "해킹 사이버 눈덩이 위험 걸음마 보험은 한계 분산 손실 기업"
-  ],
   [
    "2027-01-02T08:11:30.878022+09:00",
    "차환 5조 여력 확보 두산 시험대 SK실트론 앞둔 신용도는"
@@ -6375,9 +6359,13 @@
   [
    "2027-01-02T13:51:03.250461+09:00",
    "장기화하면 이익까지 고유가 하나증권 기업 이란발 훼손"
+  ],
+  [
+   "2027-01-02T14:01:27.260371+09:00",
+   "신년사 연결 실행력에 재계 관통한 사활 2027년 AI"
   ]
  ],
- "last_run": "2027-01-02T13:51:09.229029+09:00",
+ "last_run": "2027-01-02T14:01:33.987067+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
