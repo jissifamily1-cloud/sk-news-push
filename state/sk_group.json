@@ -1,9 +1,5 @@
 {
  "seen_urls": [
-  "http://www.newstomato.com/ReadNews.aspx?no=1325815&inflow=N",
-  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089248",
-  "https://www.news2day.co.kr/article/20261230500221",
-  "https://www.dailian.co.kr/news/view/1733932/?sc=Naver",
   "https://www.pointe.co.kr/news/articleView.html?idxno=89972",
   "https://www.namdonews.com/news/articleView.html?idxno=933539",
   "https://biz.heraldcorp.com/article/10984422",
@@ -2999,13 +2995,13 @@
   "https://www.newspim.com/news/view/20270102000097",
   "http://www.newsroad.co.kr/news/articleView.html?idxno=70640",
   "https://www.g-enews.com/view.php?ud=202701021348029554923c501012_1",
-  "https://www.pointe.co.kr/news/articleView.html?idxno=90013"
+  "https://www.pointe.co.kr/news/articleView.html?idxno=90013",
+  "https://www.techm.kr/news/articleView.html?idxno=158845",
+  "https://www.ziksir.com/news/articleView.html?idxno=159302",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519940",
+  "https://www.hankyung.com/article/2026123131516"
  ],
  "seen_titles": [
-  "석화재편데드라인D-1…울산·여수협상난항에정부지원원칙시험...",
-  "코스피,반도체쇼크에1%대하락…5177.80폐장",
-  "코스피1%대하락으로2026년마감",
-  "(마감시황)코스피,반도체주약세에1%대하락…연간상승률22.87%",
   "2026년거래마친韓증시…코스피내리고코스닥올랐다[시황]",
   "사상첫'9천피'찍고반토막…올해사이드카107회·서킷브레이커16회",
   "[사설]보내는2026년,이제역사속으로",
@@ -6001,7 +5997,11 @@
   "\"이란발고유가장기화하면기업이익까지훼손\"-하나증권",
   "[신년사]곽노정SK하이닉스사장\"AI가세상바꾸는속도보다우리변화...",
   "K-바이오,'2027JP모건헬스케어'총출동…글로벌파트너발굴가속",
-  "2027년재계신년사관통한'AI전환'…연결·실행력에사활"
+  "2027년재계신년사관통한'AI전환'…연결·실행력에사활",
+  "[신년사]곽노정SK하이닉스대표\"맞춤형통합AI메모리선점\"",
+  "[2027신년사]곽노정SK하이닉스CEO\"AI변화속도앞서야…고객맞춤...",
+  "중동긴장고조에방산주도부각…한화에어로·LIG넥스원주가향방",
+  "병오년개미가쓸어담은美지수·단종레성적표…'희비교차'[이수의E..."
  ],
  "recent_sigs": [
   [
@@ -6363,9 +6363,17 @@
   [
    "2027-01-02T14:01:27.260371+09:00",
    "신년사 연결 실행력에 재계 관통한 사활 2027년 AI"
+  ],
+  [
+   "2027-01-02T14:11:25.652542+09:00",
+   "고조에 긴장 중동 방산주도 주가 LIG넥스원 부각 한화에어로 향방"
+  ],
+  [
+   "2027-01-02T14:11:25.652542+09:00",
+   "병오년 희비교차 이수의 개미가 지수 성적표 쓸어담은 단종레"
   ]
  ],
- "last_run": "2027-01-02T14:01:33.987067+09:00",
+ "last_run": "2027-01-02T14:11:33.882952+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
