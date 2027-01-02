@@ -1,6 +1,5 @@
 {
  "seen_urls": [
-  "https://www.newsgn.com/news/articleView.html?idxno=589739",
   "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262421",
   "https://www.mk.co.kr/article/12235722",
   "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065599711355961",
@@ -2999,10 +2998,10 @@
   "https://news.tvchosun.com/site/data/html_dir/2027/01/02/2027010290032.html",
   "https://www.youthdaily.co.kr/news/article.html?no=231900",
   "http://www.4th.kr/news/articleView.html?idxno=2125370",
-  "https://www.jasm.co.kr/news/view/329734/?sc=Naver"
+  "https://www.jasm.co.kr/news/view/329734/?sc=Naver",
+  "http://www.worktoday.co.kr/news/articleView.html?idxno=94727"
  ],
  "seen_titles": [
-  "'24년간장애인복지시설봉사'김희영광주지법행정주사법조봉사대상",
   "제25회법조봉사대상에'24년간장애인지원'김희영씨",
   "“5년내새성장동력못찾으면60년신화사라져”…최태원의경고",
   "최태원이꼽은韓경제과제와해법…\"지능생산국으로전환해야\"",
@@ -6001,7 +6000,8 @@
   "SK하이닉스,그룹본사에전략·영업집결…강남엔신사옥추진",
   "SK하이닉스,2028년서린빌딩입주추진…전략·재무·영업등주요부서...",
   "곽노정\"AI보다빠른변화\"…SK하이닉스체질전환",
-  "SK하이닉스,그룹본사에전략·영업집결…강남엔신사옥건립추진"
+  "SK하이닉스,그룹본사에전략·영업집결…강남엔신사옥건립추진",
+  "SK하이닉스핵심조직,2028년SK서린빌딩입주한다…그룹내위상변..."
  ],
  "recent_sigs": [
   [
@@ -6051,9 +6051,13 @@
   [
    "2027-01-02T10:50:18.163943+09:00",
    "SK하이닉스 곽노정 AI보다 변화 빠른 체질"
+  ],
+  [
+   "2027-01-02T11:10:15.890944+09:00",
+   "SK서린빌딩 2028년 입주한다 SK하이닉스 위상 핵심"
   ]
  ],
- "last_run": "2027-01-02T11:00:47.450929+09:00",
+ "last_run": "2027-01-02T11:10:29.358344+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
