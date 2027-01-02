@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "http://www.inews24.com/view/9993692",
-  "https://www.edaily.co.kr/News/Read?newsId=04592006645683768&mediaCodeNo=257",
-  "https://www.delighti.co.kr/news/articleView.html?idxno=127637",
-  "https://www.hanyangeconomy.com/news/articleView.html?idxno=80346",
-  "https://www.autodaily.co.kr/news/articleView.html?idxno=603290",
-  "https://www.newsian.co.kr/news/articleView.html?idxno=104177",
-  "https://www.newsis.com/view/NISX20261230_0003929849",
-  "https://www.mstoday.co.kr/news/articleView.html?idxno=200936",
-  "https://www.bntnews.co.kr/article/view/bnt202612300224",
   "http://www.smarttimes.co.kr/news/articleView.html?idxno=51852",
   "https://it.chosun.com/news/articleView.html?idxno=3000000004487",
   "https://www.edaily.co.kr/News/Read?newsId=04546086645683768&mediaCodeNo=257",
@@ -2999,15 +2990,18 @@
   "https://www.ngonews.kr/news/articleView.html?idxno=247804",
   "https://biz.newdaily.co.kr/site/data/html/2027/01/02/2027010250046.html",
   "https://www.topstarnews.net/news/articleView.html?idxno=16316530",
-  "https://www.jejumaeil.net/news/articleView.html?idxno=408297"
+  "https://www.jejumaeil.net/news/articleView.html?idxno=408297",
+  "https://www.hidomin.com/news/articleView.html?idxno=736275",
+  "https://www.newspim.com/news/view/20270101000209",
+  "https://www.kukinews.com/article/view/kuk202701020011?mtm_campaign=naver",
+  "https://www.newsis.com/view/NISI20270102_0002340928",
+  "https://www.newsis.com/view/NISI20270102_0002340926",
+  "https://www.newsis.com/view/NISI20270102_0002340927",
+  "https://www.dailian.co.kr/news/view/1734918/?sc=Naver",
+  "https://www.newspim.com/news/view/20270101000208",
+  "https://www.newsis.com/view/NISI20270102_0002340925"
  ],
  "seen_titles": [
-  "올해마지막코스피파란불에'5177'마감…변동성의한해",
-  "동부건설,SK하이닉스용인반도체클러스터3213억원규모공사수주",
-  "외국인역대최대순매도에ATM된코스피…삼전닉스샀다가200조원'팔...",
-  "지난6월'9000'고지밟았던'롤러코스피',올해5177.8로마감",
-  "[마감시황]코스피,반도체대형주약세에1.16%하락...코스닥은2.27%상...",
-  "美,반도체최대위협CXMT군사기업명단서제외⋯삼성·SK하이닉스긴...",
   "'9000피'찍었던코스피,5177로올해마감…고점대비43%'뚝'",
   "공소청직접수사오늘종료…'노태우비자금''반도체부품담합'중수...",
   "엔비디아독주에균열…구글·AMD추격가속",
@@ -6001,33 +5995,15 @@
   "우리시대의새로운지도자상",
   "휘발유최고가격제해제하루만에원점으로…정부\"재도입검토\"[이...",
   "이주영20점결승포…가스공사4연승질주",
-  "제주SK,모기업현직임원첫대표이사선임"
+  "제주SK,모기업현직임원첫대표이사선임",
+  "[프로농구]'슈퍼루키'이주영데뷔후9경기연속두자릿수득점...한...",
+  "[신년사]이상일용인시장\"새해에도새역사\"…반도체·교통망확충에...",
+  "슈퍼루키넘어이제는‘대구슈퍼스타’…이주영위닝샷가스공사4연...",
+  "산업통상부차관주재자원수급상황긴급점검회의",
+  "숨돌린지하루만에…정유사,휘발유가격규제다시받나",
+  "용인반도체클러스터1단계공업용수공급시작…하루최대26.5만t"
  ],
  "recent_sigs": [
-  [
-   "2027-01-02T11:01:24.700784+09:00",
-   "해킹 막바지 위약금 은폐 가입자 면제될 의혹 수사 LGU"
-  ],
-  [
-   "2027-01-02T11:01:24.700784+09:00",
-   "중원 국가대표 무게감 미드필더 제주SK 김동현 더했다 영입 출신"
-  ],
-  [
-   "2027-01-02T11:01:24.700784+09:00",
-   "상승 기관 신호일까 매수세"
-  ],
-  [
-   "2027-01-02T11:11:06.102273+09:00",
-   "위상 SK하이닉스 입주한다 핵심 SK서린빌딩 2028년"
-  ],
-  [
-   "2027-01-02T11:11:06.102273+09:00",
-   "SK하이닉스 입성 서린빌딩"
-  ],
-  [
-   "2027-01-02T11:11:06.102273+09:00",
-   "위임장 전화 어디까지 할까 이유 디지털 필요한 AI가 믿어야 대신"
-  ],
   [
    "2027-01-02T11:21:09.322224+09:00",
    "한국 중국차 격랑 미중 통제 불똥 금지에 산업계"
@@ -6279,9 +6255,21 @@
   [
    "2027-01-02T17:01:04.555948+09:00",
    "임원 모기업 선임 제주SK 대표이사 현직"
+  ],
+  [
+   "2027-01-02T17:11:26.723104+09:00",
+   "만에 다시 돌린 하루 가격 받나 규제 휘발유 정유사"
+  ],
+  [
+   "2027-01-02T17:11:26.723104+09:00",
+   "용인반도체클러스터 1단계 공업용수 하루 5만t 공급 시작"
+  ],
+  [
+   "2027-01-02T17:11:26.723104+09:00",
+   "차관 수급상황 긴급 산업통상부 자원 점검회의 주재"
   ]
  ],
- "last_run": "2027-01-02T17:01:10.800849+09:00",
+ "last_run": "2027-01-02T17:11:37.784760+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
