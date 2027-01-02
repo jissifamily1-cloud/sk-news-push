@@ -1,12 +1,5 @@
 {
  "seen_urls": [
-  "https://www.etnews.com/20261230000344",
-  "https://www.inews365.com/news/article.html?no=950079",
-  "https://www.yna.co.kr/view/AKR20261230081551002?input=1195m",
-  "http://www.joseilbo.com/news/news_read.php?uid=582875&class=17",
-  "https://www.asiatoday.co.kr/kn/view.php?key=20261230010011934",
-  "https://www.greened.kr/news/articleView.html?idxno=359064",
-  "https://weekly.hankooki.com/news/articleView.html?idxno=7201294",
   "https://www.fetv.co.kr/news/articleView.html?idxno=316206",
   "https://www.newsworker.co.kr/news/articleView.html?idxno=522555",
   "https://news.bizwatch.co.kr/article/mobile/2026/12/30/0010",
@@ -2999,16 +2992,16 @@
   "https://www.chosun.com/economy/industry-company/2027/01/02/PB4WGLNKBNDSZDFOBLKNS2TWLI/",
   "https://www.hankyung.com/article/2027010256967",
   "https://www.financialpost.co.kr/news/articleView.html?idxno=309982",
-  "https://www.theguru.co.kr/news/article.html?no=111791"
+  "https://www.theguru.co.kr/news/article.html?no=111791",
+  "https://www.news1.kr/sports/soccer/6405541",
+  "http://www.inews24.com/view/9993618",
+  "https://www.segye.com/newsView/20270102502675?OutUrl=naver",
+  "https://biz.sbs.co.kr/article_hub/20000356273?division=NAVER",
+  "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20270102.99099000055",
+  "https://magazine.hankyung.com/business/article/202701025720b",
+  "https://www.yna.co.kr/view/AKR20270102026300007?input=1195m"
  ],
  "seen_titles": [
-  "케이런벤처스합류한전상민이사,첫승부수는전력반도체",
-  "[AI·NET임팩트2026]“통신망이로봇두뇌”…산업현장피지컬AI적용...",
-  "충북경찰청,범죄피해자보호·지원'역대최다'",
-  "공정위,네이버·두나무합병불허…시장독과점우려(종합)",
-  "AI칩판도흔드는구글…삼성·SK하이닉스순위도바뀌나",
-  "삼성·SK·현대차·LG,AI총력전…2027년성과로답한다",
-  "클라우드4사잇단해킹…고객사통제밖'인프라보안'비상",
   "이천시,반도체산업교통망새길열었다…고담·대월IC가동",
   "네이버·두나무,결합승인'불허'…카카오·지마켓과다른지점은",
   "화순군,'용인반도체현장시찰'...소부장유치모색",
@@ -6001,7 +5994,14 @@
   "주유소휘발윳값33주째하락…경유도10달만에1700원대진입",
   "\"다시긴장의끈조일때\"…SK하이닉스곽노정의새해주문",
   "전국휘발윳값33주째하락…경유10개월만1700원대복귀",
-  "[통신리뷰]LG유플러스,고객아이디어로완성한'Simply.U+'1주년행사..."
+  "[통신리뷰]LG유플러스,고객아이디어로완성한'Simply.U+'1주년행사...",
+  "K리그1챔피언FC서울,공격수이건희영입…\"팀득점력상승기대\"",
+  "[거버넌스모니터]원익·코오롱·DN,해외법인거쳐금산분리우회",
+  "주유소휘발윳값33주째하락…기름값더내릴까",
+  "[신년사]SK곽노정CEO\"AI가세상바꾸는속도보다더빨리차별화\"",
+  "부산주유소휘발유평균가ℓ당1788.8원…전주보다5.4원↓",
+  "새해부터'날벼락'...코스피,'초비상'",
+  "바이시클킥으로FC서울골망흔든이건희,새해엔'서울맨'"
  ],
  "recent_sigs": [
   [
@@ -6359,9 +6359,21 @@
   [
    "2027-01-02T09:41:18.822090+09:00",
    "유플러스 행사 완성한 고객 아이디어로 Simply 1주년 LG"
+  ],
+  [
+   "2027-01-02T09:50:57.427693+09:00",
+   "4원 휘발유 8원 주유소 전주보다 부산 평균가"
+  ],
+  [
+   "2027-01-02T09:50:57.427693+09:00",
+   "새해부터 초비상 날벼락 코스피"
+  ],
+  [
+   "2027-01-02T09:50:57.427693+09:00",
+   "바이시클킥으로 이건희 새해엔 서울맨 FC서울 흔든 골망"
   ]
  ],
- "last_run": "2027-01-02T09:41:25.566091+09:00",
+ "last_run": "2027-01-02T09:51:09.058285+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
