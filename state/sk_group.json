@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://biz.sbs.co.kr/article_hub/20000355930?division=NAVER",
-  "https://www.dt.co.kr/article/12103243",
   "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510307",
   "https://www.goodkyung.com/news/articleView.html?idxno=294989",
   "https://www.yna.co.kr/view/AKR20261230150400061?input=1195m",
@@ -2999,11 +2997,11 @@
   "https://basketkorea.com/news/newsview.php?ncode=1065602845957026",
   "https://biz.heraldcorp.com/article/10986121",
   "https://www.spotvnews.co.kr/news/articleView.html?idxno=1028208",
-  "https://www.topstarnews.net/news/articleView.html?idxno=16316546"
+  "https://www.topstarnews.net/news/articleView.html?idxno=16316546",
+  "https://www.thepowernews.co.kr/view.php?ud=2027010210260637956cf2d78c68_7",
+  "https://www.venturesquare.net/1141469/"
  ],
  "seen_titles": [
-  "[2026증시결산①]삼전·하이닉스고점대비반토막···대형주쏠림...",
-  "올해증시뒤흔들었던삼전닉스,최고치대비50∼60%대'뚝'(종합)",
   "신한superSOL26-27핸드볼H리그남자부,김락찬39골로1라운드득점...",
   "수급이희비가른국내증시…내년에도순환매이어질까[증시인사이트...",
   "풀리는낸드품귀…AI서버용SSD만가격지킨다",
@@ -6001,7 +5999,9 @@
   "[BK플레이어]2G연속더블더블,알루마가밝힌리바운드가많아진이유",
   "삼전닉스입사직행‘서울대는반대합니다’…반도체학과신설에학생...",
   "'대한민국경사났네'신태용인도네시아서또일낸다!홈8전전승→리...",
-  "프로농구소노·한국가스공사나란히승리…현재순위?"
+  "프로농구소노·한국가스공사나란히승리…현재순위?",
+  "삼성바이오로직스·셀트리온메인트랙선다...K-바이오5개사,JP모건콘...",
+  "[문지은의미래산업리포트]2035대만,AI공장의‘설계권력’을쥐다"
  ],
  "recent_sigs": [
   [
@@ -6259,9 +6259,17 @@
   [
    "2027-01-02T18:01:41.870199+09:00",
    "승리 현재 순위 프로농구 나란히 한국가스공사 소노"
+  ],
+  [
+   "2027-01-02T18:11:05.037722+09:00",
+   "삼성바이오로직스 JP모건 메인 5개사 바이오 선다 트랙 셀트리온"
+  ],
+  [
+   "2027-01-02T18:11:05.037722+09:00",
+   "설계권력 대만 공장의 쥐다 AI"
   ]
  ],
- "last_run": "2027-01-02T18:01:48.451980+09:00",
+ "last_run": "2027-01-02T18:11:13.147726+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
