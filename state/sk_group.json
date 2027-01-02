@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "http://www.the-biz.co.kr/news/articleView.html?idxno=734398",
-  "https://www.lcnews.co.kr/news/articleView.html?idxno=213844",
-  "https://www.thepublic.kr/news/articleView.html?idxno=333882",
   "https://www.g-enews.com/view.php?ud=202612301534249894923c501012_1",
   "https://www.thepublic.kr/news/articleView.html?idxno=333886",
   "https://www.dt.co.kr/article/12103221",
@@ -2999,12 +2996,12 @@
   "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101577",
   "https://www.mediatoday.co.kr/news/articleView.html?idxno=339494",
   "https://www.financialpost.co.kr/news/articleView.html?idxno=309985",
-  "https://www.goal.com/kr/뉴스/a/bltda1d89649533f699"
+  "https://www.goal.com/kr/뉴스/a/bltda1d89649533f699",
+  "http://www.kdfnews.com/news/articleView.html?idxno=193029",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=309986",
+  "https://www.ppss.kr/news/articleView.html?idxno=329609"
  ],
  "seen_titles": [
-  "외국인·기관'팔자'코스피5170대로D램가격둔화우려…삼성전자3%...",
-  "코스피,5100선으로밀려나며올해거래마감…코스닥은3거래일연속상...",
-  "[마감시황]9천피찍던롤러코스터코스피,5177로올해마감…코스닥...",
   "\"성과급받고사내대출끼고\"…반도체직원몰린동탄,집값상승률'1위...",
   "[2026증시결산]'반토막'난코스피간판株…업종불문낙폭확대",
   "콘텐츠페이,이통3사이용자대상디지털상품자동매입시스템도입",
@@ -6001,7 +5998,10 @@
   "[2027신년사]SKT정재헌\"'따뜻한패기'통해AI사업화결실\"",
   "이재명정부가TK패싱?매일신문\"돔구장공모또떨어져,행정통합도...",
   "미국·이스라엘,이란공습재개…유가충격은월요일개장부터",
-  "[오피셜]“대한민국대표하는구단의일원돼영광”…‘디펜딩챔피언..."
+  "[오피셜]“대한민국대표하는구단의일원돼영광”…‘디펜딩챔피언...",
+  "[신년사]SK하이닉스곽노정사장\"AI가세상을바꾸는속도보다우리의...",
+  "삼전닉스,공장예외받았지만허가는해넘겼다…칩통제법발효",
+  "[PPSS기획특집②·끝]외국인은262조팔고국민연금적립금은넉달새..."
  ],
  "recent_sigs": [
   [
@@ -6495,9 +6495,17 @@
   [
    "2027-01-02T11:42:05.932064+09:00",
    "구단의 일원 영광 대표하는 디펜딩 챔피언 대한민국"
+  ],
+  [
+   "2027-01-02T11:51:08.992330+09:00",
+   "통제법 받았지만 허가는 삼전닉스 예외 발효 넘겼다 공장"
+  ],
+  [
+   "2027-01-02T11:51:08.992330+09:00",
+   "적립금은 팔고 외국인은 262조 국민연금"
   ]
  ],
- "last_run": "2027-01-02T11:42:17.060765+09:00",
+ "last_run": "2027-01-02T11:51:17.118020+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
