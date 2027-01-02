@@ -1,14 +1,5 @@
 {
  "seen_urls": [
-  "https://www.joongangenews.com/news/articleView.html?idxno=574322",
-  "https://news.bbsi.co.kr/news/articleView.html?idxno=4127943",
-  "https://www.jasm.co.kr/news/view/329523/?sc=Naver",
-  "https://www.newsian.co.kr/news/articleView.html?idxno=104161",
-  "https://www.jejumaeil.net/news/articleView.html?idxno=408249",
-  "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726382",
-  "https://www.womentimes.co.kr/news/articleView.html?idxno=109261",
-  "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510149",
-  "http://www.inews24.com/view/9993618",
   "https://www.financialpost.co.kr/news/articleView.html?idxno=309561",
   "https://www.koreaherald.com/article/10984314",
   "https://www.koreaherald.com/article/10984312",
@@ -2999,18 +2990,18 @@
   "https://www.edaily.co.kr/News/Read?newsId=01210326648593784&mediaCodeNo=257",
   "https://economist.co.kr/article/view/ecn202701020001",
   "http://www.footballist.co.kr/news/articleView.html?idxno=218403",
-  "https://www.mediapen.com/news/view/1148482"
+  "https://www.mediapen.com/news/view/1148482",
+  "https://www.newscj.com/news/articleView.html?idxno=3462993",
+  "https://zdnet.co.kr/view/?no=20270102084305",
+  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089705",
+  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089706",
+  "https://www.yna.co.kr/view/AKR20270102022600003?input=1195m",
+  "https://www.edaily.co.kr/News/Read?newsId=01220166648593784&mediaCodeNo=257",
+  "https://www.newsworks.co.kr/news/articleView.html?idxno=908883",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519912",
+  "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519910"
  ],
  "seen_titles": [
-  "충북경찰청,피해자보호·지원사업역대최고기록",
-  "[반도체패권下]내년하루3조원버는삼성전자·SK하이닉스?…메모리...",
-  "공정위,네이버파이낸셜·두나무기업결합불허…간편결제·가상자산시...",
-  "공정위,네이버-두나무합병불허…경쟁제한우려",
-  "[초점]공정위,네이버·두나무'초대형금융플랫폼'탄생막았다…8개...",
-  "제주SK,수비수김재우와재계약…수비진연속성확보",
-  "두나무합병무산네이버…13개월기다림끝에다시출발점",
-  "동부건설,SK하이닉스용인3213억원수주...반도체시설수주1조원돌...",
-  "SK하이닉스,HBM고단경쟁속역주행···공급효율로삼성견제",
   "[거버넌스모니터]원익·코오롱·DN,해외법인거쳐금산분리우회",
   "수주·합병·무상증자…연말장마감앞4인방승부수",
   "Korea'simmigrationdatabreach:Howtoprotectyourself",
@@ -6001,7 +5992,16 @@
   "곽노정SK하닉사장“AI보다빠르게변화해야…긴장의끈조일때”",
   "휘발윳값33주째내렸는데…전국에서가장비싼곳은?",
   "[오피셜]서울,제주공격수이건희영입!'이미상암에서원더골넣어...",
-  "[김이코의시장분석]2027년증시엔'외국인'돌아올까"
+  "[김이코의시장분석]2027년증시엔'외국인'돌아올까",
+  "[2027신년사]곽노정SK하이닉스사장\"AI가세상바꾸는속도보다더...",
+  "곽노정SK하이닉스사장\"AI속도보다우리변화가더빨라야\"",
+  "2027AI전망…글로벌기업승부는수익화·전력·AI반도체",
+  "AI해킹사례2027AI보안위협…딥페이크보이스피싱·프롬프트인젝...",
+  "[신년사]SK곽노정CEO\"AI가세상바꾸는속도보다더빨리변해야\"",
+  "바이시클킥으로서울골망흔든이건희,이젠서울유니폼입는다",
+  "휘발윳값33주연속하락…경유43주만에1700원대",
+  "앤트로픽상장후급락한SK텔레콤…통신본업가치는절반도안담겼다",
+  "코오롱글로벌,주택원가율낮추고풍력키운다…실적성장기대"
  ],
  "recent_sigs": [
   [
@@ -6347,9 +6347,17 @@
   [
    "2027-01-02T09:21:01.194104+09:00",
    "돌아올까 증시엔 2027년 외국인"
+  ],
+  [
+   "2027-01-02T09:31:03.518458+09:00",
+   "통신 상장 앤트로픽 SK텔레콤 담겼다 절반도 가치는 급락한 본업"
+  ],
+  [
+   "2027-01-02T09:31:03.518458+09:00",
+   "코오롱글로벌 풍력 실적 낮추고 성장 기대 주택 원가율 키운다"
   ]
  ],
- "last_run": "2027-01-02T09:21:09.360612+09:00",
+ "last_run": "2027-01-02T09:31:12.050474+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
