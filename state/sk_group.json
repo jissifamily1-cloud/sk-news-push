@@ -1,10 +1,5 @@
 {
  "seen_urls": [
-  "http://www.hansbiz.co.kr/news/articleView.html?idxno=899958",
-  "https://www.news1.kr/finance/market-exr/6403379",
-  "https://www.metroseoul.co.kr/article/20261230500813",
-  "https://www.jemin.com/news/articleView.html?idxno=856302",
-  "https://www.g-enews.com/view.php?ud=202612301600471052923c501012_1",
   "https://www.metroseoul.co.kr/article/20261230500807",
   "https://www.ziksir.com/news/articleView.html?idxno=159093",
   "https://www.pointdaily.co.kr/news/articleView.html?idxno=331837",
@@ -2999,14 +2994,14 @@
   "https://news.jtbc.co.kr/article/NB12335941?influxDiv=NAVER",
   "https://www.nocutnews.co.kr/news/6630203",
   "https://www.m-i.kr/news/articleView.html?idxno=2037583",
-  "https://www.peoplewatch.co.kr/article/view/ppw202701020002"
+  "https://www.peoplewatch.co.kr/article/view/ppw202701020002",
+  "https://www.viva100.com/article/20270102500118",
+  "https://economist.co.kr/article/view/ecn202701020006",
+  "https://www.ziksir.com/news/articleView.html?idxno=159300",
+  "https://www.webeconomy.co.kr/news/articleView.html?idxno=2436620",
+  "https://www.newspim.com/news/view/20270102000097"
  ],
  "seen_titles": [
-  "삼성전자·SK하이닉스공매도1,922억원…코스피증가분83%집중",
-  "올해폐장일코스피,반도체약세1.16%내린5,177.80마감",
-  "코스피5177.80마감'올해23%↑'…9000선고점서43%급락[시황종합]",
-  "AI추론확산에달라진HBM경쟁…삼성·SK,고용량·생산효율확보속...",
-  "SK하이닉스,폐장일2.85%하락…메모리업황둔화우려부각",
   "코스피,폐장일하락에도연간23%상승…올해증시마무리",
   "SK이노,차입부담덜고실적반등…내년정유불확실성속재편효과주...",
   "\"9300선찍고5100선으로\"…2026년폐장,코스피22.9%상승마감",
@@ -6001,17 +5996,14 @@
   "\"AI보다더빨리변해야\"...SK하이닉스곽노정,새해화두는'속도'",
   "두산박정원\"적기투자와실행으로AI시대주도권확보\"",
   "주유소휘발유값33주연속하락…경유1700원대진입",
-  "SK이노베이션떠나고하이닉스입성…달라진SK의중심축"
+  "SK이노베이션떠나고하이닉스입성…달라진SK의중심축",
+  "곽노정SK하이닉스대표“AI가세상을바꾸는속도보다더빨리변화해...",
+  "SK이노베이션비운서린빌딩…하이닉스전략·영업조직모인다",
+  "SK하이닉스,그룹심장부서린빌딩입성…강남엔신사옥추진",
+  "[신년사]곽노정SK하이닉스사장\"AI시대,우리의성장방식도달라져...",
+  "\"이란발고유가장기화하면기업이익까지훼손\"-하나증권"
  ],
  "recent_sigs": [
-  [
-   "2027-01-02T07:51:00.515001+09:00",
-   "성장 최태원 이끄는 플라이휠 돌려야 AI 상득익창"
-  ],
-  [
-   "2027-01-02T07:51:00.515001+09:00",
-   "논리 탄핵 걸린 제미나이에 물었다가 김민석"
-  ],
   [
    "2027-01-02T08:01:12.716411+09:00",
    "투자 으로 변화 주목 무게중심 실행 2027년 산업정책 현장 기업"
@@ -6379,9 +6371,13 @@
   [
    "2027-01-02T13:41:35.272871+09:00",
    "SK의 SK이노베이션 떠나고 중심축 하이닉스 입성 달라진"
+  ],
+  [
+   "2027-01-02T13:51:03.250461+09:00",
+   "장기화하면 이익까지 고유가 하나증권 기업 이란발 훼손"
   ]
  ],
- "last_run": "2027-01-02T13:41:41.551793+09:00",
+ "last_run": "2027-01-02T13:51:09.229029+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
