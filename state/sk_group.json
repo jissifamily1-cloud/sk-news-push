@@ -1,13 +1,5 @@
 {
  "seen_urls": [
-  "https://www.ajunews.com/view/20261230153850527",
-  "https://www.etoday.co.kr/news/view/2667024",
-  "https://www.fnnews.com/news/202612301554195321",
-  "https://www.financialpost.co.kr/news/articleView.html?idxno=309578",
-  "https://www.insight.co.kr/news/588039",
-  "http://www.footballist.co.kr/news/articleView.html?idxno=218353",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3796784",
-  "https://www.cstimes.com/news/articleView.html?idxno=733864",
   "http://www.segyebiz.com/newsView/20261230513695?OutUrl=naver",
   "http://www.nongaek.com/news/articleView.html?idxno=98095",
   "https://news.mtn.co.kr/article/2026123015552611020",
@@ -2999,17 +2991,17 @@
   "https://news.sbs.co.kr/news/endPage.do?news_id=N1008920171&plink=ORI&cooper=NAVER",
   "https://news.dealsitetv.com/articles/180814",
   "https://www.newspim.com/news/view/20270102000047",
-  "https://www.dt.co.kr/article/12103444"
+  "https://www.dt.co.kr/article/12103444",
+  "https://www.sportsworldi.com/newsView/20270102503625",
+  "https://www.ppss.kr/news/articleView.html?idxno=329601",
+  "https://kpenews.com/View.aspx?No=4383333",
+  "https://www.koreareport.co.kr/news/articleView.html?idxno=56664",
+  "https://www.newsis.com/view/NISX20270102_0003932605",
+  "https://www.etnews.com/20270102000027",
+  "https://www.newscj.com/news/articleView.html?idxno=3463013",
+  "https://www.e-science.co.kr/news/articleView.html?idxno=143619"
  ],
  "seen_titles": [
-  "연초보다20%올랐는데고점보단43%빠졌다…코스피,올해마지막51...",
-  "이천시,영동고속도로고담·대월하이패스IC상행선개통",
-  "한해마무리한국내증시⋯코스피5170선·코스닥770선서폐장",
-  "올해9000까지오르던코스피,5177.80에폐장[fn마감시황]",
-  "[현장]김형철NIA원장\"AI네트워크,통신수단넘어스스로판단하는...",
-  "\"발굴넘어임상·기술이전까지\"...AI신약개발확대하는제약업계",
-  "[공식발표]제주,'100m11초주파'발빠른센터백김재우재계약",
-  "크리스마스빌리지부산2026성료…지역경제효과300억원추산",
   "코스피,1%하락마감...삼전닉스약세",
   "[마감시황]코스피,2026년마지막거래일5177마감…코스닥2%대상승",
   "네이버·두나무'결합'불허…스테이블코인시장,은행·핀테크주도할...",
@@ -6001,7 +5993,15 @@
   "제주,코스타감독과대표팀서만났던MF김동현영입",
   "[신년사][2027]곽노정SK하이닉스사장\"AI보다빠르게변해야\"",
   "[프로축구]대표팀시절부터눈여겨봤다…제주코스타감독의첫선택은...",
-  "美칩통제·중국차금지에‘미중격랑’…한국산업계불똥"
+  "美칩통제·중국차금지에‘미중격랑’…한국산업계불똥",
+  "2027시즌첫영입은김동현…막강중원구축한제주SK",
+  "주유소휘발윳값,33주연속내림세...경유는43주만에1천800원아래로",
+  "곽노정SK하이닉스사장'거안사위'강조..HBM4E·맞춤형메모리속도전",
+  "곽노정SK하이닉스사장\"성공속에서도위기생각,처음품었던각오잊...",
+  "프로축구K리그1서울,공격수이건희영입",
+  "SK하이닉스,전략·재무·영업조직서린빌딩으로…SK이노베이션은수송...",
+  "[농구]DB,21점열세뒤집고LG에승리…4연패탈출",
+  "김성수SK브로드밴드사장,AI로일하는방식부터사업구조까지바꾼다..."
  ],
  "recent_sigs": [
   [
@@ -6479,9 +6479,13 @@
   [
    "2027-01-02T11:21:09.322224+09:00",
    "한국 중국차 격랑 미중 통제 불똥 금지에 산업계"
+  ],
+  [
+   "2027-01-02T11:31:05.119152+09:00",
+   "김성수 일하는 사장 바꾼다 구조까지 AI로 방식부터 사업 SK브로드밴드"
   ]
  ],
- "last_run": "2027-01-02T11:21:15.299301+09:00",
+ "last_run": "2027-01-02T11:31:10.921397+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
