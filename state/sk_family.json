@@ -1,7 +1,5 @@
 {
  "seen_urls": [
-  "https://www.insightkorea.co.kr/news/articleView.html?idxno=261547",
-  "https://www.fnnews.com/news/202612161643087493",
   "https://www.chosun.com/economy/tech_it/2026/12/16/7EBDUWYFWNG5FCOP5X4NJXP4TA/",
   "https://www.mt.co.kr/industry/2026/12/16/2026121615493699828",
   "https://www.mk.co.kr/article/12235786",
@@ -2999,11 +2997,11 @@
   "https://news.jtbc.co.kr/article/NB12335941?influxDiv=NAVER",
   "https://www.peoplewatch.co.kr/article/view/ppw202701020002",
   "https://economist.co.kr/article/view/ecn202701020006",
-  "https://www.ziksir.com/news/articleView.html?idxno=159300"
+  "https://www.ziksir.com/news/articleView.html?idxno=159300",
+  "http://www.yonhapnewstv.co.kr/news/MYH20270102135841dwH",
+  "https://www.pointe.co.kr/news/articleView.html?idxno=90013"
  ],
  "seen_titles": [
-  "호남반도체,부지·용수·전력확보…투자·착공속도내야",
-  "“호남반도체,75%더커졌다”…삼성·SK,반도체팹추가증설하나",
   "“평생다못쓰는돈”…노소영‘1조3800억기부설’일파만파",
   "[재계투데이]삼성전자,美메리티지홈즈에가전독점공급外",
   "\"이지용,김희영\"미국또호칭잘못불러...의전논란",
@@ -6001,7 +5999,9 @@
   "\"AI보다더빨리변해야\"...SK하이닉스곽노정,새해화두는'속도'",
   "SK이노베이션떠나고하이닉스입성…달라진SK의중심축",
   "SK이노베이션비운서린빌딩…하이닉스전략·영업조직모인다",
-  "SK하이닉스,그룹심장부서린빌딩입성…강남엔신사옥추진"
+  "SK하이닉스,그룹심장부서린빌딩입성…강남엔신사옥추진",
+  "트럼프,새해첫날이란공습…이란최고지도자겨냥",
+  "2027년재계신년사관통한'AI전환'…연결·실행력에사활"
  ],
  "recent_sigs": [
   [
@@ -6043,9 +6043,13 @@
   [
    "2027-01-02T13:50:13.757865+09:00",
    "신사옥 SK하이닉스 심장부 입성 강남엔 서린빌딩"
+  ],
+  [
+   "2027-01-02T14:00:22.618767+09:00",
+   "실행력에 사활 AI 관통한 재계 2027년 신년사 연결"
   ]
  ],
- "last_run": "2027-01-02T13:50:29.531245+09:00",
+ "last_run": "2027-01-02T14:00:33.160176+09:00",
  "initialized": true,
  "press_names": {
   "mhns.co.kr": "더쎈뉴스(The CEN News)",
