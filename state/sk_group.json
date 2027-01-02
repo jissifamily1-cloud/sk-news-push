@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.nocutnews.co.kr/news/6629222",
-  "https://www.yna.co.kr/view/AKR20261230133751008?input=1195m",
-  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101130",
   "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726491",
   "https://www.kukinews.com/article/view/kuk202612300185?mtm_campaign=naver",
   "https://www.todayenergy.kr/news/articleView.html?idxno=307750",
@@ -2999,12 +2996,12 @@
   "http://www.inews24.com/view/9994417",
   "https://www.newsian.co.kr/news/articleView.html?idxno=104303",
   "http://www.econonews.co.kr/news/articleView.html?idxno=449653",
-  "https://www.jemin.com/news/articleView.html?idxno=856881"
+  "https://www.jemin.com/news/articleView.html?idxno=856881",
+  "https://www.newscj.com/news/articleView.html?idxno=3463028",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=309988",
+  "https://www.tokenpost.kr/news/blockchain/463864"
  ],
  "seen_titles": [
-  "‘9000’고지밟았던코스피,올해5177.8로마감[마켓시그널]",
-  "충북도,올해으뜸성과'투자유치106조원달성'",
-  "'9천'찍었던코스피,5,177로올해마감…연간상승률22.9%(종합)",
   "화순군,자매도시용인특례시방문…반도체·캐릭터산업협력모색",
   "코스피,올해마지막거래일1.16%하락…코스닥은2%대상승",
   "‘9000피’달성했던코스피,5170선으로올해거래마감",
@@ -6001,7 +5998,10 @@
   "곽노정SK하이닉스사장\"거안사위·초심불망⋯다시긴장의끈조일때...",
   "곽노정SK하이닉스사장\"'거안사위·초심불망'자세로AI변곡점넘자\"",
   "곽노정SK하이닉스사장,신년사서\"AI가세상바꾸는속도보다우리의...",
-  "SK하이닉스,서울종로에경영거점마련…그룹본사로핵심조직이전"
+  "SK하이닉스,서울종로에경영거점마련…그룹본사로핵심조직이전",
+  "[축구]제주,강원에서뛴MF김동현영입",
+  "[CES2027]삼성전자·SK하이닉스·LG전자,AI메모리·AI홈·로봇총력전",
+  "[로빈후드온체인]스트래티지온체인가격정규장대비4.8%낮아...레슬..."
  ],
  "recent_sigs": [
   [
@@ -6455,9 +6455,13 @@
   [
    "2027-01-02T12:31:13.019358+09:00",
    "엔비디아 테슬라 마이크론 3억5천만달러 순매도"
+  ],
+  [
+   "2027-01-02T12:51:00.310790+09:00",
+   "가격 레슬 낮아 스트래티지 정규장 온체인 대비"
   ]
  ],
- "last_run": "2027-01-02T12:41:34.518850+09:00",
+ "last_run": "2027-01-02T12:51:05.606854+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
