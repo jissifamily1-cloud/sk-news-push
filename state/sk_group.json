@@ -1,11 +1,5 @@
 {
  "seen_urls": [
-  "https://www.inews365.com/news/article.html?no=950128",
-  "https://www.metroseoul.co.kr/article/20261230500409",
-  "https://www.sedaily.com/article/20132686",
-  "https://news.skbroadband.com/news/articleView.html?idxno=247357",
-  "https://www.gukjenews.com/news/articleView.html?idxno=3796796",
-  "https://www.businesspost.co.kr/BP?command=article_view&num=455610",
   "http://www.joseilbo.com/news/news_read.php?uid=582876&class=18",
   "https://www.g-enews.com/view.php?ud=202612301334577812bb91c46fcd_1",
   "https://www.hankyung.com/article/202612301241i",
@@ -2999,15 +2993,15 @@
   "http://www.smedaily.co.kr/news/articleView.html?idxno=368345",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519935",
   "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519932",
-  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089707"
+  "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089707",
+  "https://www.mediafine.co.kr/news/articleView.html?idxno=97876",
+  "https://biz.sbs.co.kr/article_hub/20000356285?division=NAVER",
+  "https://www.youthdaily.co.kr/news/article.html?no=231900",
+  "https://www.edaily.co.kr/News/Read?newsId=01285766648593784&mediaCodeNo=257",
+  "https://biz.newdaily.co.kr/site/data/html/2027/01/02/2027010250017.html",
+  "https://www.the-today.com/news/articleView.html?idxno=96036"
  ],
  "seen_titles": [
-  "인천시,환경보건취약가구지원에기업후원금1억1600만원확보…안...",
-  "민선9기첫해도정최대성과'106조투자유치'…충북도10대성과발표",
-  "[시작이반,모두의AI③]공공AI첫걸음…기술자립·민관협력사이...",
-  "스마트폰메모리도양극화…모바일용D램21%뛸때낸드는8%하락",
-  "SK트리켐㈜,세종부강면경로당노후시설개선지원",
-  "코스피,올해마지막거래일반도체주약세에1%대하락마감",
   "[사설]아득해진'코스피9000P'와외국인232조이탈,밸류업만큼MSCI도...",
   "코스피9000시대의명암…전쟁·고금리·반도체가뒤흔든한해[2026금...",
   "[2026년결산③]'반도체호황'원·달러환율변동폭239원…롤러코스...",
@@ -6001,7 +5995,13 @@
   "SK하이닉스주요부서그룹본사로옮긴다",
   "세노바메이트앞세운SK바이오팜…JP모건서성장성입증할까",
   "실적은우상향인데주가는제자리…KX하이텍재평가가능할까",
-  "삼성전자4분기실적8일예상…중국장비허가공백에눈높이126조원..."
+  "삼성전자4분기실적8일예상…중국장비허가공백에눈높이126조원...",
+  "FC서울,공격수이건희영입…K리그12연패도전전력강화",
+  "K바이오,새해JP모건콘퍼런스출격…글로벌확장전략공개",
+  "SK하이닉스,2028년서린빌딩입주추진…전략·재무·영업등주요부서...",
+  "‘벤투호’시절부터눈여겨봤다…코스타의새해첫선택은김동현",
+  "이란전재점화세계경제초긴장…증시또블랙먼데이오나[트럼프공...",
+  "SK,노조위원장4억위로금·재고용…보수누락공시엔안무인서명(2부..."
  ],
  "recent_sigs": [
   [
@@ -6431,9 +6431,21 @@
   [
    "2027-01-02T10:31:29.020618+09:00",
    "실적 중국 8일 장비 눈높이 126조원 4분기 공백에 삼성전자 예상 허가"
+  ],
+  [
+   "2027-01-02T10:40:58.763850+09:00",
+   "벤투호 눈여겨봤다 선택은 코스타의 새해 김동현 시절부터"
+  ],
+  [
+   "2027-01-02T10:40:58.763850+09:00",
+   "블랙먼데이 세계 재점화 초긴장 트럼프 증시 오나 경제 이란전"
+  ],
+  [
+   "2027-01-02T10:40:58.763850+09:00",
+   "공시엔 4억 2부 위로금 노조위원장 누락 보수 서명 안무인 재고용"
   ]
  ],
- "last_run": "2027-01-02T10:31:42.399146+09:00",
+ "last_run": "2027-01-02T10:41:09.640257+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
