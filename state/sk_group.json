@@ -1,8 +1,5 @@
 {
  "seen_urls": [
-  "https://www.m-i.kr/news/articleView.html?idxno=2037051",
-  "https://www.cctoday.co.kr/news/articleView.html?idxno=2243099",
-  "https://www.newsis.com/view/NISX20261230_0003930039",
   "https://www.hani.co.kr/arti/economy/finance/1294370.html",
   "http://www.econonews.co.kr/news/articleView.html?idxno=449501",
   "https://www.etnews.com/20261230000426",
@@ -2999,12 +2996,12 @@
   "https://www.etnews.com/20270102000041",
   "https://www.newsis.com/view/NISX20270102_0003932686",
   "https://sports.khan.co.kr/article/202701022058003?pt=nv",
-  "https://news.jtbc.co.kr/article/NB12335971?influxDiv=NAVER"
+  "https://news.jtbc.co.kr/article/NB12335971?influxDiv=NAVER",
+  "https://www.newspim.com/news/view/20270102000200",
+  "https://www.jemin.com/news/articleView.html?idxno=856944",
+  "https://kpenews.com/View.aspx?No=4383599"
  ],
  "seen_titles": [
-  "신약개발'웃음'약가인하'울상'…희비교차한K제약·바이오[2026결...",
-  "[산업브리핑]삼성SDI·부영그룹·삼성물산·동부건설",
-  "LNG선왕좌지킨K조선…2027년핵심'선가'",
   "남기천우리투자증권대표,첨단산업금융리더꿈꾼다...전담조직신설",
   "2026년충청권10대뉴스",
   "구천피까지직진했던코스피,5177.8올해마감…고점대비시총3100조원...",
@@ -6001,7 +5998,10 @@
   "외국인'232조'매도폭탄버티다무너진코스피…새해증시버팀목될...",
   "코스피8000다시갈까…2분기삼성전자·하이닉스실적에달렸다",
   "[오피셜]‘세르지우호의첫영입’나왔다!제주SKFC,대표팀출신MF...",
-  "\"주영아,실수해도괜찮아\"…감독믿음에위닝샷으로응답"
+  "\"주영아,실수해도괜찮아\"…감독믿음에위닝샷으로응답",
+  "이란재공습에새해증시긴장…증권가가경계한세가지",
+  "JP모건,2027년코스피7,200제시…강세장땐9,000전망",
+  "이재용회장새해첫주말삼성사장단소집..최대실적에도'독한쇄신..."
  ],
  "recent_sigs": [
   [
@@ -6175,9 +6175,17 @@
   [
    "2027-01-02T21:01:11.840454+09:00",
    "주영아 믿음에 괜찮아 위닝샷으로 실수해도 감독 응답"
+  ],
+  [
+   "2027-01-02T21:41:04.995912+09:00",
+   "코스피 JP모건 강세장 2027년 제시 전망"
+  ],
+  [
+   "2027-01-02T21:41:04.995912+09:00",
+   "삼성 새해 사장단 회장 소집 쇄신 실적에도 주말 독한 이재용"
   ]
  ],
- "last_run": "2027-01-02T21:31:23.788834+09:00",
+ "last_run": "2027-01-02T21:41:12.966514+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
