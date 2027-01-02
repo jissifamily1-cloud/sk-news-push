@@ -1,16 +1,5 @@
 {
  "seen_urls": [
-  "https://www.cfnews.kr/news/article.html?no=114727",
-  "http://www.segyebiz.com/newsView/20261230513340?OutUrl=naver",
-  "https://www.jnilbo.com/news/articleView.html?idxno=90000101091",
-  "http://www.choicenews.co.kr/news/articleView.html?idxno=174472",
-  "https://www.ekn.kr/web/view.php?key=20261230026029591",
-  "https://biz.sbs.co.kr/article_hub/20000355904?division=NAVER",
-  "https://www.chosun.com/economy/tech_it/2026/12/30/FFTN3BIQYBC7VIFWDJE6WQYTNA/",
-  "https://www.m-i.kr/news/articleView.html?idxno=2036963",
-  "https://www.jemin.com/news/articleView.html?idxno=856299",
-  "https://www.greened.kr/news/articleView.html?idxno=359008",
-  "https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050284.html",
   "https://www.ajunews.com/view/20261230153850527",
   "https://www.etoday.co.kr/news/view/2667024",
   "https://www.fnnews.com/news/202612301554195321",
@@ -2999,20 +2988,20 @@
   "http://www.enewstoday.co.kr/news/articleView.html?idxno=2511010",
   "http://www.worktoday.co.kr/news/articleView.html?idxno=94727",
   "https://www.straightnews.co.kr/news/articleView.html?idxno=319089",
-  "https://www.newsis.com/view/NISX20261230_0003929863"
+  "https://www.newsis.com/view/NISX20261230_0003929863",
+  "https://www.kukinews.com/article/view/kuk202701020005?mtm_campaign=naver",
+  "https://sports.khan.co.kr/article/202701021109003?pt=nv",
+  "http://www.hansbiz.co.kr/news/articleView.html?idxno=899939",
+  "https://www.press9.kr/news/articleView.html?idxno=91329",
+  "https://www.e-science.co.kr/news/articleView.html?idxno=143618",
+  "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101571",
+  "https://www.joongangenews.com/news/articleView.html?idxno=574654",
+  "https://news.sbs.co.kr/news/endPage.do?news_id=N1008920171&plink=ORI&cooper=NAVER",
+  "https://news.dealsitetv.com/articles/180814",
+  "https://www.newspim.com/news/view/20270102000047",
+  "https://www.dt.co.kr/article/12103444"
  ],
  "seen_titles": [
-  "[업앤다운]게임주상승…썸에이지↑·더블유게임즈↓",
-  "용인시,인구150만시대대비철도망재편…수지·기흥·처인하나의생...",
-  "[2027년증시,반등의조건은]9000에서5000으로…코스피재도약가능할...",
-  "[사설]전남광주통합특별시'대동정신'으로완성을",
-  "대우건설,6500억원AI데이터센터수주…신성장동력확보",
-  "[패트롤]나주시-화순군-고흥군-보성군",
-  "AI불안재부각…코스피도로5100선'미끌'",
-  "[단독]사실확인보다검색순위우선…‘모두의AI’답변출처가이...",
-  "반도체에발목잡힌폐장일...코스피내리고코스닥뛰었다[마감시황]",
-  "코스피,올해마지막거래일5,200선내줘…5,177.80으로마감",
-  "[2026결산]삼성전자부활의1년…SK하이닉스HBM독주에제동②",
   "연초보다20%올랐는데고점보단43%빠졌다…코스피,올해마지막51...",
   "이천시,영동고속도로고담·대월하이패스IC상행선개통",
   "한해마무리한국내증시⋯코스피5170선·코스닥770선서폐장",
@@ -6001,7 +5990,18 @@
   "[신년사]곽노정SK하이닉스사장\"AI변화보다빠르게움직여야\"",
   "SK하이닉스핵심조직,2028년SK서린빌딩입주한다…그룹내위상변...",
   "SK하이닉스서린빌딩입성",
-  "AI가대신건전화,어디까지믿어야할까…'디지털위임장'필요한이유"
+  "AI가대신건전화,어디까지믿어야할까…'디지털위임장'필요한이유",
+  "이종범·서재응이돌아본한국시리즈…‘스포타임머신AI리마스터드-프...",
+  "[오피셜]‘전력보강박차’FC서울,제주서공격수이건희영입“한...",
+  "SK스퀘어\"11번가재매각확정된바없어\"",
+  "[2027신년사]곽노정SK하이닉스CEO\"AI시대변화속도보다빨라야\"",
+  "정재헌SK텔레콤CEO,통신과AI의결합이경쟁력…2027년AI사업화본격...",
+  "[2027신년사]SK하이닉스곽노정\"AI보다더빠르게변해야\"",
+  "곽노정SK하이닉스사장\"AI가세상바꾸는속도보다빨라야\"",
+  "제주,코스타감독과대표팀서만났던MF김동현영입",
+  "[신년사][2027]곽노정SK하이닉스사장\"AI보다빠르게변해야\"",
+  "[프로축구]대표팀시절부터눈여겨봤다…제주코스타감독의첫선택은...",
+  "美칩통제·중국차금지에‘미중격랑’…한국산업계불똥"
  ],
  "recent_sigs": [
   [
@@ -6475,9 +6475,13 @@
   [
    "2027-01-02T11:11:06.102273+09:00",
    "위임장 전화 어디까지 할까 이유 디지털 필요한 AI가 믿어야 대신"
+  ],
+  [
+   "2027-01-02T11:21:09.322224+09:00",
+   "한국 중국차 격랑 미중 통제 불똥 금지에 산업계"
   ]
  ],
- "last_run": "2027-01-02T11:11:16.920037+09:00",
+ "last_run": "2027-01-02T11:21:15.299301+09:00",
  "initialized": true,
  "press_names": {
   "siminilbo.co.kr": "시민일보",
